@@ -2,6 +2,10 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-11-30 — Antigravity — PR #61 Merged & Live Production Verified
+- **Merged:** PR #61 (`feat/briefings-upgrade-2`, head `cad9d13`) squash-merged into `main` as `000b5d4` (`feat(briefings): upgrade batch 2 guided briefings to v2 standard`), and remote branch `feat/briefings-upgrade-2` deleted. Production Netlify deploy `6b0ca60ce4c2790c4884d585` (`ready`, `error_message: null`, `secretsScanMatches: []`). PR #47 and PR #49 left untouched.
+- **Live QA (`https://globalcommandcenter2026.netlify.app`):** Verified at `1440px` and `390px`: `40` briefings in the library (`Showing 40 of 40 cases`), `zambia-electricity-reset-climate-access`, `pacific-seabed-governance`, `indus-water-regime-under-strain`, and `moldova-transnistria-energy-eu-accession` open at `step=1` and `step=all` with the final polish text, `18` sources each, `0` horizontal overflow, and `0` console/page errors; all `18` related-case links in both directions succeeded at both `1440px` and `390px`.
+
 ## 2026-11-30 — Antigravity — PR #61 Final Seven-Item Polish & Merge (`feat/briefings-upgrade-2`)
 - **Final Polish:** Applied the seven owner polish edits across `moldova-transnistria-energy-eu-accession` (Step 1 right-bank gloss; Step 3 OSCE and Council of Europe assembly observer roles for Paula Cardoso and Chris Said), `zambia-electricity-reset-climate-access` (Step 1 JCTR role for Lukwesa Musonda and charcoal-sentence trim; Step 2 Democratic Progressive Party role for Antonio Mwanza and `Mwanza warns` in `essayBuilder.counterClaim`), and `indus-water-regime-under-strain` (Step 1 `The next day, India put...` with `abandons` for `gives up`; Step 2 closing `Power` sentence; Step 3 Court of Arbitration opening and April 2026 hearings phrasing).
 - **Verified:** Voice check (`0` failures; all `16` steps `140–160` `countWords` excluding citations; `18/18` sources cited per case), `npm test` (`99/99`), `npm run build`, and `git diff 495f93d` confirming only the seven listed items plus `HANDOFF.md` changed before merging PR #61 into `main` (PR #47 and PR #49 untouched).
