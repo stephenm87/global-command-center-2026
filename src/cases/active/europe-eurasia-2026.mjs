@@ -950,17 +950,22 @@ export const EUROPE_EURASIA_CASES_2026 = [
             {
                 "caseId": "usmca-2026-joint-review",
                 "note": "Compare Brussels' single-market compliance power over tech firms with Washington's tariff pressure inside USMCA."
+            },
+            {
+                "caseId": "moldova-transnistria-energy-eu-accession",
+                "note": "Compare EU single-market AI enforcement with Brussels' accession benchmarks and conditional energy aid in Moldova."
             }
         ]
     },
     {
         "id": "moldova-transnistria-energy-eu-accession",
         "status": "active",
-        "reviewStatus": "update-in-progress",
+        "briefingVersion": 2,
         "title": "Moldova and Transnistria: Energy Resilience During EU Accession",
-        "subtitle": "How an energy shock reshapes rights, leverage, and a contested political settlement",
+        "subtitle": "How a winter gas cutoff, a new domestic power line, and EU talks reshape a divided country",
         "coverageRegion": "Europe & Eurasia",
         "regionTags": [
+            "Europe",
             "Eastern Europe",
             "Moldova",
             "Transnistria"
@@ -973,28 +978,39 @@ export const EUROPE_EURASIA_CASES_2026 = [
             "Human rights",
             "Contested authority"
         ],
+        "concepts": [
+            "Interdependence",
+            "Power",
+            "Legitimacy",
+            "Sovereignty"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "rights-and-justice",
+            "peace-and-conflict"
+        ],
         "actors": [
-            "Republic of Moldova authorities",
-            "Residents of the Transnistrian region",
-            "De facto Transnistrian authorities",
+            "Government of the Republic of Moldova",
+            "Residents of the Transnistrian region and Security Zone",
+            "De facto Transnistrian authorities in Tiraspol",
             "European Union",
-            "Russia"
+            "Russian Federation and Gazprom"
         ],
         "nexusNodeIds": [
             "Europe",
             "Russia",
             "UN_OPEC"
         ],
-        "statusSummary": "The Council of the EU reports that Moldova opened accession negotiations on the fundamentals cluster on 15 June 2026 and external-relations cluster 6 on 14 July 2026. Promo-LEX says the January 2025 loss of Russian gas supplies deepened energy, economic, and human-rights pressures in the Transnistrian region. ECFR independently analyzes the same shock as a source of political leverage affecting both the de facto region and Moldova's electricity system.",
-        "whyItMatters": "Moldova links accession reform, energy diversification, Russian influence, the welfare and rights of people in a de facto separated region, and the unresolved question of reintegration.",
-        "updatedAt": "2026-08-09",
+        "statusSummary": "Between June and October 2026, Moldova opened four EU accession negotiation clusters [2, 15]. On 8 November 2026, it inaugurated the 157-kilometre Vulcănești–Chișinău transmission line inside Moldova [16]. That line opens a Romanian electricity route bypassing Cuciurgan with capacity for over 50% of peak demand [16]. Tiraspol refused a conditional 60 million euro EU offer in February 2025 [10]. After Brussels reaffirmed the offer in November 2026, Tiraspol still had not accepted its terms [17]. After mid-November gas payment delays and a Cuciurgan coal switch, Chișinău extended a 30-day energy alert on 25 November [17, 18].",
+        "whyItMatters": "Moldova shows how breaking Soviet-era grid dependence can strengthen an EU candidate's autonomy while leaving hundreds of thousands of citizens in an unrecognized breakaway region exposed to fragile outside gas deals.",
+        "updatedAt": "2026-11-29",
         "confidence": "high",
-        "uncertainty": "Energy flows, tariffs, accession benchmarks, negotiations with the de facto authorities, and Russian policy can change quickly. Political-intent claims require clear attribution.",
+        "uncertainty": "By October 2026, the European Commission had released 660.8 million euros under Moldova's Reform and Growth Facility [15]. Brussels also committed to supporting Moldova's objective to provisionally close talks by early 2028 if reform momentum holds, though two negotiation clusters remain unopened [15]. Across the Dniester, advance-paid European gas transported by the MET Group under Russian funding remains vulnerable to payment delays despite about 136 million cubic metres in cold-season reserves [17].",
         "sensitivity": "standard",
-        "editorialCaution": "Use “Transnistrian region of the Republic of Moldova” for the internationally recognized legal context and “de facto Transnistrian authorities” for local control. Do not conflate residents with authorities or present any external actor's motive as established fact.",
+        "editorialCaution": "Use 'Transnistrian region of the Republic of Moldova' for the recognized legal territory and 'de facto Transnistrian authorities' for Tiraspol's administration, distinguish ordinary residents from authorities, and attribute Chișinău, Tiraspol, and Moscow claims directly.",
         "featured": true,
         "reviewCadenceDays": 45,
-        "reviewBy": "2026-09-23",
+        "reviewBy": "2027-01-13",
         "coordinates": {
             "latitude": 47.0105,
             "longitude": 28.8638
@@ -1003,55 +1019,51 @@ export const EUROPE_EURASIA_CASES_2026 = [
             "mode": "regional",
             "locations": [
                 {
-                    "label": "Chișinău",
+                    "label": "Chișinău, Moldova",
                     "latitude": 47.0105,
                     "longitude": 28.8638,
-                    "role": "National accession, energy, and reintegration policy"
+                    "role": "National capital advancing EU accession talks, connecting to the 400 kV line from Vulcănești, and managing nationwide energy alerts"
+                },
+                {
+                    "label": "Copanca, Moldova",
+                    "latitude": 46.7139,
+                    "longitude": 29.6272,
+                    "role": "Chișinău-administered village wired to Transnistria's Soviet-era grid where residents endured eight-hour January 2025 outages"
                 },
                 {
                     "label": "Tiraspol",
                     "latitude": 46.8403,
                     "longitude": 29.6433,
-                    "role": "De facto administration and resident welfare"
+                    "role": "Seat of the de facto Transnistrian authorities that refused conditional EU energy aid in favour of Russian-funded gas deliveries"
                 },
                 {
-                    "label": "Cuciurgan power station",
-                    "latitude": 46.635,
-                    "longitude": 29.944,
-                    "role": "Electricity generation and cross-river dependency"
-                },
-                {
-                    "label": "Vulcănești",
+                    "label": "Vulcănești, Moldova",
                     "latitude": 45.684,
                     "longitude": 28.406,
-                    "role": "Romania interconnection and diversification corridor"
+                    "role": "Southern Moldovan substation connected to Chișinău via the 157-kilometre line inaugurated on 8 November 2026 to carry Romanian electricity"
                 }
             ]
         },
         "sources": [
             {
-                "title": "Human Rights in the Transnistrian Region of the Republic of Moldova: Retrospective of 2025",
+                "title": "Promo-LEX Association launches the report \"Human Rights in the Transnistrian Region of the Republic of Moldova. Retrospective of 2025\"",
                 "publisher": "Promo-LEX Association",
                 "publishedAt": "2026-02-26",
                 "url": "https://promolex.md/en/promo-lex-association-launches-the-report-human-rights-in-the-transnistrian-region-of-the-republic-of-moldova-retrospective-of-2025/",
                 "perspectiveType": "local",
-                "perspective": "Moldovan civil-society monitoring of resident welfare, rights, detention, education, and the local effects of the energy crisis",
-                "supports": [
-                    "Promo-LEX reports that the January 2025 gas cutoff caused disconnections, job losses, and worsening living standards.",
-                    "It documents alleged rights restrictions and recommends that human rights remain central in dialogue with Tiraspol."
-                ]
+                "perspective": "Moldovan human-rights association release on a 2025 retrospective report prepared with financial support from the National Endowment for Democracy and Soros Foundation Moldova",
+                "supports": "Supports Promo-LEX's February 2026 report—prepared with financial support from the National Endowment for Democracy and Soros Foundation Moldova—documenting 2025 gas-crisis job losses, Tiraspol austerity protecting security and propaganda budgets, and discriminatory utility tariffs on eight Romanian-language schools using the Latin script."
             },
             {
                 "title": "Moldova",
                 "publisher": "Council of the European Union",
-                "publishedAt": "2026-07-14",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-11-29",
                 "url": "https://www.consilium.europa.eu/en/policies/moldova/",
                 "perspectiveType": "institutional",
-                "perspective": "Official EU record of Moldova's accession process, cooperation, security support, and negotiation milestones",
-                "supports": [
-                    "The EU and Moldova opened negotiations on cluster 1 on 15 June 2026.",
-                    "They opened cluster 6, covering external relations and foreign, security, and defense policy, on 14 July 2026."
-                ]
+                "perspective": "Official EU Council record of Moldova's accession conferences, trade reorientation, and Reform and Growth Facility",
+                "supports": "Supports accession negotiations opening on fundamentals on 15 June 2026, external relations on 14 July 2026, and internal market plus competitiveness on 13 October 2026, alongside EU trade exceeding half of Moldova's goods trade in 2025."
             },
             {
                 "title": "Cold calculations: Why a freezing Transnistria helps Moscow",
@@ -1059,45 +1071,393 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "publishedAt": "2025-01-08",
                 "url": "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
                 "perspectiveType": "independent",
-                "perspective": "Independent policy analysis of energy interdependence, Russian leverage, EU options, and Moldovan political vulnerability",
-                "supports": [
-                    "The analysis links the end of Russian gas transit to hardship in Transnistria and higher electricity costs in Moldova.",
-                    "It presents possible Russian motives and EU response options as analysis rather than verified fact."
+                "perspective": "Independent policy analysis by ECFR Senior Policy Fellow Andrew Wilson on the January 2025 gas shock and Romanian power imports",
+                "supports": "Supports expiry of Russian gas transit across Ukraine on 1 January 2025, power cuts reaching eight hours a day in Transnistria, right-bank Moldova buying half its electricity from Romania as tariffs doubled, and attributed analysis of Moscow's pre-election leverage."
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "Report: Human Rights in the Transnistrian Region of the Republic of Moldova. Retrospective of 2025",
+                "publisher": "Promo-LEX Association",
+                "publishedAt": "2026-02-26",
+                "url": "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                "perspective": "Full 51-page Promo-LEX human-rights report detailing left-bank household disconnections, export losses, and school tariff disparities",
+                "supports": "Supports over 51,000 left-bank households losing gas and about 1,500 apartment blocks losing winter heating in January 2025, Cuciurgan ending right-bank electricity sales after 31 December 2024, Moldovagaz staying regulated left-bank supplier, stalled return of Rîbnița's Evrika High School premises, and Romanian-language schools paying roughly four times higher gas rates."
+            },
+            {
+                "title": "Moscow-backed enclave in Moldova feels pain from lack of Russian gas",
+                "publisher": "Reuters",
+                "publishedAt": "2025-01-03",
+                "url": "https://www.reuters.com/world/europe/moscow-backed-enclave-moldova-feels-pain-lack-russian-gas-2025-01-03/",
+                "perspective": "International reporting from Bender and Rîbnița on factory shutdowns, Russian troops, and Gazprom's disputed debt claim",
+                "supports": "Supports early-1990s breakaway split, about 1,500 Russian troops in Transnistria, Gazprom halting deliveries on 1 January 2025 over a claimed US$709 million debt disputed by Moldova at US$8.6 million, central heating cutoffs, and non-food factories halting work on 2 January."
+            },
+            {
+                "title": "The President Vadim Krasnoselsky spoke about the causes of the energy crisis in the course of the PMR Security Council meeting",
+                "publisher": "Supreme Council of the Pridnestrovian Moldavian Republic",
+                "publishedAt": "2025-01-08",
+                "url": "https://en.vspmr.org/news/supreme-council/na-zasedanii-soveta-bezopasnosti-pmr-prezident-vadim-krasnoseljskiy-rasskazal-o-prichinah-energokrizisa.html",
+                "perspective": "First-hand statement by de facto Transnistrian president Vadim Krasnoselsky blaming Moldovan banking and customs restrictions",
+                "supports": "Supports de facto president Vadim Krasnoselsky stating in Tiraspol on 8 January 2025 that Transnistria funded social obligations through a Russian 'special gas account', sold electricity to Moldova at 6 cents per kilowatt-hour, and demanded unblocked bank accounts and an end to 'double taxation'."
+            },
+            {
+                "title": "Moldovans grapple with outages as energy crisis grips pro-Russia region",
+                "publisher": "Associated Press",
+                "publishedAt": "2025-01-10",
+                "url": "https://apnews.com/article/moldova-gas-energy-transnistria-russia-crisis-42014b507406da842778b076289e646b",
+                "perspective": "On-scene reporting from Copanca, Moldova featuring retired teacher Vasili Donici and Prime Minister Dorin Recean",
+                "supports": "Supports 73-year-old retired teacher and former deputy school director Vasili Donici lighting a gas lamp in Copanca on 8 January 2025 after eight hours without power the day before, stockpiling firewood to stay warm, Prime Minister Dorin Recean accusing Russia on 9 January of inducing the crisis to destabilize Moldova, and Moldova's audit figure near US$8.6 million."
+            },
+            {
+                "title": "Foreign Ministry Spokeswoman Maria Zakharova's answer to a media question on the energy crisis in Transnistria",
+                "publisher": "Ministry of Foreign Affairs of the Russian Federation",
+                "publishedAt": "2025-01-30",
+                "url": "https://mid.ru/en/maps/md/1993711/",
+                "perspective": "Primary Russian government statement blaming Ukraine's transit halt and accusing Chișinău of obstructing aid",
+                "supports": "Supports Russian Foreign Ministry spokeswoman Maria Zakharova stating on 30 January 2025 that Ukraine's transit closure sparked the supply problem, accusing Chișinău of obstructing Russian and EU humanitarian aid in breach of a 1992 treaty, and saying Chișinău 'seems to be interested in using the energy crisis as a weapon'."
+            },
+            {
+                "title": "European Commission and Moldova agree on a 2-year Comprehensive Strategy for Energy Independence and Resilience and immediate support with the energy bills",
+                "publisher": "European Commission",
+                "publishedAt": "2025-02-04",
+                "url": "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+                "perspective": "Official European Commission announcement of 250 million euros in Moldovan energy support plus a conditional 60 million euro left-bank offer",
+                "supports": "Supports the 30 million euro EU emergency grant announced on 27 January 2025 (20 million for Transnistria gas, 10 million for right-bank power), 250 million euros for Moldova in 2025, and a 60 million euro offer for more than 350,000 people in Transnistria conditioned on human-rights steps and excluding energy-intensive activities."
+            },
+            {
+                "title": "Moldovan Commission for Emergency Situations allows transit of gas to Tiraspol",
+                "publisher": "Government of the Republic of Moldova",
+                "publishedAt": "2025-02-10",
+                "url": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                "perspective": "Primary Moldovan government decision allowing MET Gas transit after Tiraspol refused the EU's 60 million euro offer",
+                "supports": "Supports Chișinău authorizing gas transit under a contract between Moldovagaz and Hungarian company MET Gas and Energy Marketing AG on 10 February 2025—with transit costs paid in advance by Tiraspoltransgaz—after Tiraspol refused the 60 million euro EU offer, plus Prime Minister Dorin Recean's unpredictability warning and four openness steps."
+            },
+            {
+                "title": "The Interview of Vadim Krasnoselsky to RIA News Agency",
+                "publisher": "Novosti Pridnestrovya",
+                "publishedAt": "2025-03-21",
+                "url": "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0",
+                "perspective": "First-hand transcript from Tiraspol's official news agency giving Vadim Krasnoselsky's account of rejecting follow-on demands and taking Russian credit",
+                "supports": "Supports Krasnoselsky thanking the EU for the 1–10 February gas bridge, recounting Moldovan demands on 3 February to halt industrial gas and raise prices to European levels as 'obviously impossible demands', claiming 13 million euros lost on 2024 double duties, and stating Russian credit-financed gas began flowing on 14 February 2025."
+            },
+            {
+                "title": "What is actually happening with gas in Moldova?",
+                "publisher": "Ministry of Energy of the Republic of Moldova",
+                "publishedAt": "2025-09-08",
+                "url": "https://energie.gov.md/en/content/what-actually-happening-gas-moldova-article",
+                "perspective": "Official Moldovan Ministry of Energy explainer on Energocom public gas supply, Moldovagaz distribution, and the UAE–MET payment chain",
+                "supports": "Supports public gas supply transferring to state trader Energocom while Moldovagaz retained gas distribution from 1 August 2025, and Chișinău describing a UAE company paying a Swiss-registered company in the Hungarian MET Group to deliver left-bank gas as non-transparent and unsustainable."
+            },
+            {
+                "title": "Moldova's parliamentary elections were competitive but campaign marred by cyberattacks, illegal funding and disinformation, international observers say",
+                "publisher": "OSCE Office for Democratic Institutions and Human Rights",
+                "publishedAt": "2025-09-29",
+                "url": "https://odihr.osce.org/odihr/598219",
+                "perspective": "Joint international election observation assessment by ODIHR, OSCE PA, PACE, and the European Parliament",
+                "supports": "Supports 415 observers across 50 countries assessing the 28 September 2025 elections, OSCE Special Coordinator Paula Cardoso citing 'unprecedented hybrid threats coming from Russia', and PACE delegation head Chris Said noting last-minute candidate deregistration and persistent left-bank voter obstacles 'may have discouraged some'."
+            },
+            {
+                "title": "Moldova's pro-EU party wins vote mired in claims of Russian interference",
+                "publisher": "BBC News",
+                "publishedAt": "2025-09-29",
+                "url": "https://www.bbc.com/news/articles/cx2rdlj8ejgo",
+                "perspective": "Independent election reporting covering PAS's majority, left-bank voter queues, and Kremlin reaction",
+                "supports": "Supports Party of Action and Solidarity winning 50.2% (55 of 101 seats) on 28 September 2025, long car queues from Transnistria to 12 polling stations—some more than 20 km away—with just over 12,000 left-bank voters, and Kremlin spokesman Dmitry Peskov saying Moldovans in Russia had only two polling stations, which he called insufficient."
+            },
+            {
+                "title": "2026 Communication on EU enlargement policy (COM(2026) 690 final)",
+                "publisher": "European Commission",
+                "publishedAt": "2026-11-04",
+                "url": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf",
+                "perspective": "Official 2026 European Commission enlargement package and Annex III 2027 negotiation outlook for Moldova",
+                "supports": "Supports opening of four negotiation clusters in June, July, and October 2026, urging opening of the remaining two by end-2026, conditional Commission support for Moldova's objective to provisionally close negotiations by early 2028, a 2027 priority chapter-closure outlook, and release of 660.8 million euros under the 1.9 billion euro Reform and Growth Facility by October 2026."
+            },
+            {
+                "title": "Moldova inaugurates strategic Vulcănești–Chișinău power line",
+                "publisher": "Moldova 1 (Teleradio-Moldova)",
+                "publishedAt": "2026-11-08",
+                "url": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                "perspective": "Moldovan public-broadcaster report on the 8 November 2026 commissioning of the 400 kV Vulcănești–Chișinău power line",
+                "supports": "Supports Sunday 8 November 2026 inauguration of the 157-kilometre, 400 kV overhead line between Moldova's Vulcănești and Chișinău substations—opening a Romanian electricity route bypassing Cuciurgan with capacity for more than 50% of peak consumption—quoting President Maia Sandu and European Commissioner for Enlargement Marta Kos."
+            },
+            {
+                "title": "Cuciurgan thermal power plant resumes gas use, partly relying on reserves",
+                "publisher": "Moldova 1 (Teleradio-Moldova)",
+                "publishedAt": "2026-11-21",
+                "url": "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves",
+                "perspective": "Local reporting on November 2026 left-bank gas payment delays, Cuciurgan's coal switch, and the unaccepted 60 million euro EU offer",
+                "supports": "Supports payment delays forcing Inter RAO-owned Cuciurgan onto coal from 15 to 20 November 2026 while Moldovagaz drew on roughly 136 million cubic metres of cold-season reserves, Marta Kos reaffirming the 60 million euro EU offer on 10 November with Tiraspol not yet accepting its conditions, and Tiraspol economy chief Serghei Obolonik saying gas funds are available until 1 April 2027."
+            },
+            {
+                "title": "Energy alert extended 30 days; Tofan says tensions remain",
+                "publisher": "Moldova 1 (Teleradio-Moldova)",
+                "publishedAt": "2026-11-25",
+                "url": "https://moldova1.md/p/91127",
+                "perspective": "Local reporting on Prime Minister Vasile Tofan's Cabinet extending Moldova's nationwide energy state of alert",
+                "supports": "Supports Prime Minister Vasile Tofan's Cabinet unanimously extending a nationwide energy state of alert for another 30 days on 25 November 2026 over risks to winter electricity, heating, and petroleum supplies."
+            }
+        ],
+        "background": "As the Soviet Union collapsed in the early 1990s, Russian-backed separatists split from Moldova along the left bank of the Dniester River [5]. Russia still bases about 1,500 troops in the unrecognized Transnistrian region around Tiraspol [5, 7]. For years, Russia supplied free gas; de facto president Vadim Krasnoselsky stated unpaid gas money funded local social spending, while the Cuciurgan plant supplied much of right-bank Moldova's electricity until 31 December 2024 [4, 5, 6].\n\nThat arrangement ended on 1 January 2025, when gas transit through Ukraine expired and Gazprom halted deliveries over a disputed debt claim [3, 5]. Right-bank Moldova bought half its electricity from Romania as tariffs doubled [3]. Pro-EU lawmakers kept their parliamentary majority in September 2025 [14]. In 2026, Moldova opened four EU negotiation clusters and inaugurated a domestic high-voltage line opening a Romanian power route bypassing Cuciurgan [2, 16].\n\nMeanwhile, the Transnistrian region's more than 350,000 people endured January 2025 heating cuts [4, 9]. Promo-LEX later documented 2025 austerity and rights curbs under Tiraspol, while left-bank gas still depends on advance-paid deliveries prone to payment delays [1, 17].",
+        "backgroundSources": [
+            "https://promolex.md/en/promo-lex-association-launches-the-report-human-rights-in-the-transnistrian-region-of-the-republic-of-moldova-retrospective-of-2025/",
+            "https://www.consilium.europa.eu/en/policies/moldova/",
+            "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
+            "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+            "https://www.reuters.com/world/europe/moscow-backed-enclave-moldova-feels-pain-lack-russian-gas-2025-01-03/",
+            "https://en.vspmr.org/news/supreme-council/na-zasedanii-soveta-bezopasnosti-pmr-prezident-vadim-krasnoseljskiy-rasskazal-o-prichinah-energokrizisa.html",
+            "https://apnews.com/article/moldova-gas-energy-transnistria-russia-crisis-42014b507406da842778b076289e646b",
+            "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+            "https://www.bbc.com/news/articles/cx2rdlj8ejgo",
+            "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+            "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+        ],
+        "keyTerms": [
+            {
+                "term": "Transnistrian region",
+                "definition": "A strip of internationally recognized Moldovan territory controlled since an early-1990s split by Russian-backed separatist authorities in Tiraspol.",
+                "sourceUrl": "https://www.reuters.com/world/europe/moscow-backed-enclave-moldova-feels-pain-lack-russian-gas-2025-01-03/"
+            },
+            {
+                "term": "Cuciurgan power station",
+                "definition": "A thermal power plant on the left bank of the Dniester owned by Russian company Inter RAO and controlled by the de facto administration in Tiraspol.",
+                "sourceUrl": "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+            },
+            {
+                "term": "Vulcănești–Chișinău power line",
+                "definition": "A 157-kilometre, 400-kilovolt overhead line between Moldova's Vulcănești and Chișinău substations inaugurated on 8 November 2026, opening a Romanian electricity route that bypasses Cuciurgan.",
+                "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line"
+            },
+            {
+                "term": "EU accession clusters",
+                "definition": "Thematic groups of negotiation chapters—beginning with democratic and institutional fundamentals—opened in intergovernmental conferences between the EU and a candidate state.",
+                "sourceUrl": "https://www.consilium.europa.eu/en/policies/moldova/"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "European Commission (February 2025) & President Maia Sandu and Commissioner Marta Kos (November 2026)",
+                "claim": "Inaugurating the Vulcănești–Chișinău line ends energy blackmail against Moldova [16], while Brussels' 60 million euro left-bank offer—reaffirmed by Kos in November 2026—links aid to human rights and excludes energy-intensive industry [9, 17].",
+                "counterBy": "De Facto Transnistrian President Vadim Krasnoselsky (January–March 2025)",
+                "counterClaim": "Krasnoselsky recounted 3 February demands to halt industry and raise gas prices to European levels as impossible blackmail [11]. He also blamed Moldovan banking restrictions and 13 million euros in 2024 double customs duties [6, 11].",
+                "sourceUrls": [
+                    "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+                    "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                    "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves",
+                    "https://en.vspmr.org/news/supreme-council/na-zasedanii-soveta-bezopasnosti-pmr-prezident-vadim-krasnoseljskiy-rasskazal-o-prichinah-energokrizisa.html",
+                    "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0"
                 ]
+            },
+            {
+                "claimBy": "Prime Minister Dorin Recean & Ministry of Energy in Chișinău (January–September 2025)",
+                "claim": "Recean said Russia induced the crisis to destabilize Moldova, and warned Tiraspol's choice prolonged unpredictability as Chișinău allowed MET Gas transit with costs to be prepaid by Tiraspoltransgaz [7, 10]. Moldova's Energy Ministry called the scheme of a UAE firm paying a Swiss-registered MET Group company non-transparent and unsustainable [12].",
+                "counterBy": "Russian Foreign Ministry Spokeswoman Maria Zakharova (30 January 2025)",
+                "counterClaim": "Ukraine's transit closure sparked the shortage, and Chișinău obstructed Russian and EU humanitarian aid—giving Moscow the impression Chișinău sought to use the crisis as a weapon against Transnistria [8].",
+                "sourceUrls": [
+                    "https://apnews.com/article/moldova-gas-energy-transnistria-russia-crisis-42014b507406da842778b076289e646b",
+                    "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                    "https://energie.gov.md/en/content/what-actually-happening-gas-moldova-article",
+                    "https://mid.ru/en/maps/md/1993711/"
+                ]
+            },
+            {
+                "claimBy": "OSCE Special Coordinator Paula Cardoso (29 September 2025)",
+                "claim": "Leader of the Organization for Security and Co-operation in Europe short-term observers Paula Cardoso said Moldova's vote showed strong democratic commitment despite unprecedented Russian cyberattacks, disinformation, and illicit financing [13].",
+                "counterBy": "PACE Delegation Head Chris Said (September 2025) & Promo-LEX Association (February 2026)",
+                "counterClaim": "Head of the Parliamentary Assembly of the Council of Europe delegation Chris Said noted last-minute candidate deregistration and persistent left-bank voter obstacles may have discouraged some [13]. In a report prepared with financial support from the National Endowment for Democracy and Soros Foundation Moldova, Promo-LEX documented Tiraspol protecting security budgets and overcharging Romanian-language Latin-script schools [1, 4].",
+                "sourceUrls": [
+                    "https://promolex.md/en/promo-lex-association-launches-the-report-human-rights-in-the-transnistrian-region-of-the-republic-of-moldova-retrospective-of-2025/",
+                    "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                    "https://odihr.osce.org/odihr/598219"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "End of 2026",
+                "indicator": "Whether the EU accession conference opens Moldova's two remaining negotiation clusters covering the green agenda and agriculture.",
+                "sourceUrl": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf"
+            },
+            {
+                "date": "Through 1 April 2027",
+                "indicator": "Whether Russian-backed gas procurement funds—which Tiraspol economy chief Serghei Obolonik said are available until 1 April 2027—prevent further payment delays and reserve drawdowns.",
+                "sourceUrl": "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+            },
+            {
+                "date": "Early 2028 target",
+                "indicator": "Progress against the European Commission's 2027 chapter-closure outlook toward Moldova's objective of provisionally closing accession negotiations by early 2028.",
+                "sourceUrl": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate how energy infrastructure and external financial conditionality reshape sovereignty in protracted territorial disputes.",
+            "To what extent can European Union accession advance democratic legitimacy and human rights when part of a state's territory lies outside government control?"
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "The 1 January 2025 Russian gas cutoff turned Soviet-era electricity and pipeline links into an urgent test of Moldovan grid independence, EU crisis aid, and left-bank winter heating.",
+                "sourceUrls": [
+                    "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
+                    "https://www.reuters.com/world/europe/moscow-backed-enclave-moldova-feels-pain-lack-russian-gas-2025-01-03/",
+                    "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "Moldova shifted public gas supply to state trader Energocom while limiting Moldovagaz to distribution and regulated left-bank delivery, opened four EU accession clusters in 2026, and inaugurated the Vulcănești–Chișinău line.",
+                "sourceUrls": [
+                    "https://www.consilium.europa.eu/en/policies/moldova/",
+                    "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                    "https://energie.gov.md/en/content/what-actually-happening-gas-moldova-article",
+                    "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Right-bank Moldova opened a direct Romanian electricity route and unlocked 660.8 million euros in EU reform funds. Yet Tiraspol had still not accepted EU aid conditions by November 2026, and payment delays forced Cuciurgan onto coal.",
+                "sourceUrls": [
+                    "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                    "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf",
+                    "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                    "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "Brussels tied a follow-on energy offer to human-rights steps and limits on heavy industry while Moscow backed alternative gas financing, each using energy funds to influence Tiraspol.",
+            "sovereignty": "Opening the Vulcănești–Chișinău transmission line strengthened Chișinău's practical control over right-bank electricity routes even as de facto authorities and Russian troops remained on the left bank.",
+            "legitimacy": "Moldova's pro-EU party retained its parliamentary majority in September 2025, yet left-bank voter hurdles, austerity, and stalled human-rights commitments leave citizens unequally protected.",
+            "interdependence": "Shared pipelines, Security Zone villages wired to left-bank grids, and continuing exports to EU markets bind both banks of the Dniester despite political separation since the early 1990s."
+        },
+        "essayBuilder": {
+            "prompt": "Evaluate how energy infrastructure and external financial conditionality reshape sovereignty in protracted territorial disputes.",
+            "claim": "New domestic transmission links for Romanian electricity strengthened Moldova's practical sovereignty against energy coercion, yet external financial conditionality has not ended de facto division in Transnistria.",
+            "evidence": "After the January 2025 gas cutoff ended Cuciurgan power sales, right-bank Moldova imported Romanian electricity and shifted public gas supply to state trader Energocom. In November 2026, it inaugurated the 157-kilometre Vulcănești–Chișinău line, adding capacity for over 50% of peak demand without crossing Transnistria.",
+            "counterClaim": "However, Tiraspol refused a conditional 60 million euro EU offer in favour of Russian-funded MET Group gas, stalled on returning Rîbnița's Romanian-language Latin-script high school premises, and faced a November 2026 coal switch.",
+            "judgment": "On balance, physical grid integration gives Chișinău durable autonomy for EU accession, whereas reintegrating the left bank still depends on replacing fragile outside gas subsidies with accountable protections for residents.",
+            "sourceUrls": [
+                "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
+                "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+                "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0",
+                "https://energie.gov.md/en/content/what-actually-happening-gas-moldova-article",
+                "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+            ]
+        },
+        "keyFigures": [
+            {
+                "value": "157-kilometre",
+                "unit": "Vulcănești–Chișinău line",
+                "label": "Domestic 400 kV transmission line opening a Romanian electricity route bypassing Cuciurgan with capacity for more than 50% of peak demand",
+                "asOf": "Inaugurated 8 November 2026",
+                "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line"
+            },
+            {
+                "value": "660.8 million euros",
+                "unit": "EU facility funds released",
+                "label": "Grants and loans disbursed by October 2026 under the EU's 1.9 billion euro Reform and Growth Facility for Moldova",
+                "asOf": "4 November 2026 report",
+                "sourceUrl": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf"
+            },
+            {
+                "value": "60 million euro",
+                "unit": "conditional EU offer",
+                "label": "EU energy support package for the Transnistrian region reaffirmed on 10 November 2026 whose conditions Tiraspol had not yet accepted",
+                "asOf": "Reported 21 November 2026",
+                "sourceUrl": "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+            }
+        ],
+        "timeline": [
+            {
+                "date": "2025-01-01",
+                "label": "Russian gas transit across Ukraine expires and Gazprom halts deliveries over a disputed debt claim, cutting central heating and factory output in Transnistria.",
+                "sourceUrl": "https://www.reuters.com/world/europe/moscow-backed-enclave-moldova-feels-pain-lack-russian-gas-2025-01-03/"
+            },
+            {
+                "date": "2025-02-10",
+                "label": "After Tiraspol refuses a 60 million euro EU offer, Chișinău allows gas transit under a Moldovagaz–MET Gas contract with transit costs prepaid by Tiraspoltransgaz.",
+                "sourceUrl": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol"
+            },
+            {
+                "date": "2025-09-28",
+                "label": "Moldova's pro-EU Party of Action and Solidarity wins 50.2% in parliamentary elections while just over 12,000 left-bank voters travel to 12 polling stations.",
+                "sourceUrl": "https://www.bbc.com/news/articles/cx2rdlj8ejgo"
+            },
+            {
+                "date": "2026-10-13",
+                "label": "Following June and July openings on fundamentals and external relations, the EU and Moldova open internal-market and competitiveness accession clusters.",
+                "sourceUrl": "https://www.consilium.europa.eu/en/policies/moldova/"
+            },
+            {
+                "date": "2026-11-08",
+                "label": "Moldova inaugurates the 157-kilometre Vulcănești–Chișinău 400 kV line, opening a Romanian electricity route that bypasses the left-bank Cuciurgan hub.",
+                "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line"
+            },
+            {
+                "date": "2026-11-25",
+                "label": "Prime Minister Vasile Tofan's Cabinet unanimously extends a nationwide energy state of alert for another 30 days over winter electricity, heating, and fuel risks.",
+                "sourceUrl": "https://moldova1.md/p/91127"
             }
         ],
         "waypoints": [
             {
                 "nodeId": "Europe",
-                "title": "Measure the Accession Track",
-                "perspectiveLabel": "EU accession institutions",
-                "perspectiveType": "institutional",
-                "narration": "The EU records concrete 2026 milestones on the fundamentals and external-relations clusters, but opening negotiations is the start of benchmarked reform rather than a guarantee of membership.",
-                "focusQuestion": "Which accession reforms can also strengthen energy resilience, democratic accountability, and public trust?"
-            },
-            {
-                "nodeId": "Russia",
-                "title": "Interrogate Energy Leverage",
-                "perspectiveLabel": "Independent geopolitical analysis",
-                "perspectiveType": "independent",
-                "narration": "ECFR interprets the 2025 energy shock as a possible Russian pressure strategy; that motive remains an attributed analysis while the material energy disruption is documented separately.",
-                "focusQuestion": "How can Moldova reduce external leverage without worsening conditions for residents across the Dniester?"
+                "title": "Crosswords by Gas Lamp",
+                "perspectiveLabel": "Copanca outages and the January gas cutoff",
+                "perspectiveType": "local",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2025-01-01",
+                "narration": "On 8 January 2025 in Copanca, a Moldovan-administered village wired to the breakaway Transnistrian grid, Vasili Donici, a 73-year-old retired teacher, lit a small gas lamp at home [7]. During planned cuts, he solves crosswords by lamplight [7]. He had also stockpiled firewood to heat the room he shares with his wife [7]. \"Yesterday, we were without power for eight hours,\" he said [7].\n\nOn 1 January 2025, Russian gas transit across Ukraine expired [5]. Separately, Gazprom halted Moldovan deliveries [5]. Gazprom claimed US$709 million in debt, whereas Chișinău cited an international audit near US$8.6 million [5, 7]. Losing gas cut heating on the left bank, meaning Moldova's breakaway Transnistrian region [4, 5, 9]. After 31 December 2024, the Cuciurgan plant ended power sales to the right bank, the part of Moldova its government controls [3, 4]. Tariffs there doubled as Chișinău bought half its power from Romania [3]. Interdependence—mutual reliance among states and communities on shared networks—carried the shock across the Dniester and into Romanian power imports.",
+                "focusQuestion": "How did the January 2025 Russian gas cutoff trigger outages and higher electricity tariffs in Moldovan-controlled territory?"
             },
             {
                 "nodeId": "Europe",
-                "title": "Center People in the De Facto Region",
-                "perspectiveLabel": "Promo-LEX human-rights monitoring",
-                "perspectiveType": "local",
-                "narration": "Promo-LEX reports that the energy crisis magnified economic hardship and rights concerns for residents under de facto Transnistrian administration.",
-                "focusQuestion": "How should assistance reach residents while avoiding reinforcement of coercive or unaccountable institutions?"
+                "title": "Rival Bailouts and Strings Attached",
+                "perspectiveLabel": "Chișinău, Tiraspol, Brussels, and Moscow",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2025-02-10",
+                "narration": "On 27 January 2025, the European Commission announced a 30 million euro emergency energy grant [9]. On 4 February 2025, Brussels offered another 60 million euros for the Transnistrian region [9]. It tied that funding to human-rights steps and excluded energy-intensive industry [9]. De facto authorities refused [10]. Moldova's emergency commission allowed alternative gas transit on 10 February 2025 [10]. Dorin Recean, Moldova's prime minister, warned refusal prolonged unpredictability [10].\n\nOn 30 January 2025 in Moscow, Maria Zakharova, a Russian government spokeswoman, accused Moldovan officials of obstructing aid and seeming \"interested in using the energy crisis as a weapon\" [8]. Vadim Krasnoselsky, the de facto president in Tiraspol, thanked the EU for ten days of initial gas [11]. Yet he rejected 3 February demands to stop gas to industry and raise prices near European levels as \"obviously impossible demands\" [11]. He said gas backed by Russian credit began flowing on 14 February 2025 [11]. Power—the ability to shape choices through resources or conditions—pulled Tiraspol between rival backers.",
+                "focusQuestion": "Why did de facto authorities in Tiraspol refuse conditional EU energy aid in favour of gas deliveries backed by Russian credit?"
             },
             {
-                "nodeId": "UN_OPEC",
-                "title": "Keep Settlement and Rights Connected",
-                "perspectiveLabel": "Rules-based settlement lens",
+                "nodeId": "Europe",
+                "title": "Long Queues on Election Day",
+                "perspectiveLabel": "September parliamentary vote and rights checks",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2025-09-28",
+                "narration": "On 28 September 2025 at the edge of the Transnistrian region, drivers waited in a long queue of cars to reach polling stations in government-held territory [14]. Some stations lay more than 20 kilometres away [14]. Just over 12,000 left-bank residents voted [14]. Nationwide, Maia Sandu, Moldova's president, saw her pro-EU Party of Action and Solidarity win 50.2% to keep its parliamentary majority [14].\n\nPaula Cardoso, who led short-term observers for the Organization for Security and Co-operation in Europe, praised Moldova's democratic commitment amid \"unprecedented hybrid threats coming from Russia\" [13]. Chris Said, who led the Council of Europe assembly's observers, noted last-minute candidate deregistration may have discouraged some voters [13]. Persistent obstacles for left-bank voters, he added, may likewise have discouraged participation [13]. In Russia, Dmitry Peskov, the Russian presidential spokesman, said opening only two polling stations there deprived many Moldovans of the chance to vote [14]. Legitimacy—public acceptance that authority rests on fair representation and consent—strains when outside interference meets unequal voting access.",
+                "focusQuestion": "How do hybrid election interference and left-bank rights restrictions test democratic legitimacy on both banks of the Dniester?"
+            },
+            {
+                "nodeId": "Europe",
+                "title": "A New Power Line and Winter Alerts",
+                "perspectiveLabel": "Vulcănești–Chișinău line and EU talks",
                 "perspectiveType": "institutional",
-                "narration": "Energy stabilization, accession, and any settlement process have different timelines, but the sources show that each can affect rights, legitimacy, and bargaining power.",
-                "focusQuestion": "What principles should govern reintegration dialogue when immediate welfare and long-term political status are intertwined?"
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-11-08",
+                "narration": "On 8 November 2026, Maia Sandu, Moldova's president, and Marta Kos, the EU enlargement commissioner, inaugurated the 157-kilometre Vulcănești–Chișinău high-voltage power line [16]. Linking southern Vulcănești directly to Chișinău, the line opens a Romanian electricity route bypassing the Cuciurgan plant [16]. It can carry more than 50% of peak national demand [16]. \"Nobody can blackmail us anymore, cut off our electricity or shut off our heating,\" Sandu said [16].\n\nBetween June and October 2026, Moldova opened EU membership talks across four policy clusters [2, 15]. In November, Brussels backed Moldova's goal to provisionally close talks by early 2028 if reform momentum holds [15]. From 15 to 20 November, gas payment delays forced Cuciurgan onto coal [17]. Gas generation then resumed partly using reserves [17]. On 25 November, Vasile Tofan, Moldova's prime minister, led ministers in extending a 30-day energy alert [18]. Sovereignty—a state's legal right and practical capacity to govern its territory—strengthens on Moldova's right bank while left-bank energy stays fragile.",
+                "focusQuestion": "How does bypassing the Cuciurgan power plant strengthen Chișinău's autonomy without resolving Transnistria's political status?"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "zambia-electricity-reset-climate-access",
+                "note": "Compare Moldova's new Romanian electricity route and tariff pressures with Zambia's post-drought grid diversification."
+            },
+            {
+                "caseId": "somaliland-recognition-red-sea-order",
+                "note": "Compare Moldovan de jure sovereignty and de facto Transnistrian rule with Somalia's territorial claim over Somaliland."
+            },
+            {
+                "caseId": "eu-ai-act-transparency-implementation",
+                "note": "Compare Brussels' accession benchmarks and conditional energy grants in Moldova with EU single-market regulatory leverage."
             }
         ]
     }

@@ -1140,13 +1140,20 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "asOf": "15 November 2026 (reported 16 November 2026)",
                 "sourceUrl": "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code"
             }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "indus-water-regime-under-strain",
+                "note": "Compare Beijing's rejection of the 2016 South China Sea award with New Delhi's boycott and rejection of the 2026 Hague Indus ruling."
+            }
         ]
     },
     {
         "id": "indus-water-regime-under-strain",
         "status": "active",
+        "briefingVersion": 2,
         "title": "Indus Waters Treaty: Security, Law, and Basin Livelihoods",
-        "subtitle": "When a river-sharing framework becomes part of a wider security confrontation",
+        "subtitle": "When a 1960 river-sharing treaty collides with security reprisals and boycotted arbitration",
         "coverageRegion": "Asia-Pacific",
         "regionTags": [
             "Asia-Pacific",
@@ -1161,26 +1168,36 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "Interstate security",
             "Food and livelihoods"
         ],
+        "concepts": [
+            "Interdependence",
+            "Power",
+            "Sovereignty",
+            "Legitimacy"
+        ],
+        "ibThemes": [
+            "peace-and-conflict",
+            "development-and-sustainability"
+        ],
         "actors": [
-            "India",
-            "Pakistan",
-            "Indus basin communities",
-            "Permanent Court of Arbitration registry"
+            "Government of India",
+            "Government of Pakistan",
+            "Indus basin farmers and communities",
+            "Court of Arbitration and Neutral Expert"
         ],
         "nexusNodeIds": [
             "AsiaPacific",
             "UN_OPEC"
         ],
-        "statusSummary": "India says it has placed the Indus Waters Treaty in abeyance as part of its security response, while Pakistan rejects unilateral abeyance and maintains the treaty remains binding. On 31 August 2026, the Court of Arbitration administered through the Permanent Court of Arbitration unanimously found that none of the reasons presented by India justified suspending or terminating the 1960 treaty—affirming that the treaty remains in force—and issued an interim-measures order on the Ratle project, while India continues to reject the Court's authority.",
-        "whyItMatters": "The case links deterrence and treaty compliance to irrigation, hydropower, food security, and the daily needs of communities that cannot be separated from a shared river system.",
-        "updatedAt": "2026-11-17",
-        "confidence": "medium",
-        "uncertainty": "Although the Court of Arbitration issued a unanimous treaty-status award in August 2026, India does not recognize the Court's jurisdiction, leaving practical compliance, data sharing, and basin operations contested.",
+        "statusSummary": "On 31 August 2026, a Court of Arbitration at The Hague unanimously ruled that the Indus Waters Treaty remains fully in force, rejecting India's April 2025 abeyance decision [2, 14]. Its companion order immediately barred concreting above specified levels on India's 850-megawatt Ratle dam [2, 7, 15]. That limit runs until 90 days after a Neutral Expert's ruling expected around July 2027 [2, 15]. On 31 August in Bishkek, India categorically rejected both rulings and kept abeyance in force [16]. On 2 September in Islamabad, Pakistan welcomed them [17].",
+        "whyItMatters": "The Indus standoff tests whether a durable river-sharing treaty and binding international arbitration can hold when an upstream state suspends cooperation after a deadly security crisis.",
+        "updatedAt": "2026-11-29",
+        "confidence": "high",
+        "uncertainty": "India boycotted the Court of Arbitration hearings and informed the technical Neutral Expert on 28 July 2025 that it would no longer participate [2, 14]. Although India's existing run-of-the-river dams lack significant storage to stop summer flows, late-2025 flood alerts carried no detailed hydrological data [6, 7, 12]. At UN climate talks in Antalya in November 2026, Indian and Pakistani statements showed continuing political deadlock over rivers irrigating up to 80% of Pakistan's farmland [5, 18].",
         "sensitivity": "high",
-        "editorialCaution": "The parties dispute both the legal effect of India's action and the authority of ongoing proceedings. Project operations and basin conditions also change independently of the diplomatic dispute.",
+        "editorialCaution": "Attribute Indian security and jurisdictional claims and Pakistani treaty-law claims directly to each government, and distinguish temporary flow swings from permanent river diversion.",
         "featured": true,
         "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-01",
+        "reviewBy": "2026-12-13",
         "coordinates": {
             "latitude": 32.5,
             "longitude": 73.5
@@ -1189,118 +1206,432 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "mode": "route",
             "locations": [
                 {
-                    "label": "New Delhi",
+                    "label": "New Delhi, India",
                     "latitude": 28.6139,
                     "longitude": 77.209,
-                    "role": "Indian federal government asserting unilateral abeyance of the 1960 treaty and rejecting arbitration"
+                    "role": "Where India's Cabinet Committee on Security placed the 1960 treaty in abeyance on 23 April 2025"
                 },
                 {
-                    "label": "Srinagar",
-                    "latitude": 34.0837,
-                    "longitude": 74.7973,
-                    "role": "Upstream basin location tied to disputes over hydroelectric design and shared Indus waters"
+                    "label": "Akhnoor, Jammu and Kashmir",
+                    "latitude": 32.8969,
+                    "longitude": 74.7356,
+                    "role": "Chenab River town downstream of the Salal and Baglihar dams where low water briefly exposed the riverbed on 5 May 2025"
                 },
                 {
-                    "label": "Tarbela",
-                    "latitude": 34.0894,
-                    "longitude": 72.6987,
-                    "role": "Downstream Pakistani basin site representing irrigation, hydropower, and river-flow reliance"
+                    "label": "Khanewal, Pakistan",
+                    "latitude": 30.3017,
+                    "longitude": 71.9321,
+                    "role": "Punjab wheat-farming district hit by dry canals during abrupt Chenab flow drops measured at Marala in December 2025"
                 },
                 {
-                    "label": "Islamabad",
+                    "label": "Islamabad, Pakistan",
                     "latitude": 33.6844,
                     "longitude": 73.0479,
-                    "role": "Pakistani government arguing the 1960 Indus Waters Treaty remains binding and invoking arbitration"
+                    "role": "Pakistani capital invoking binding arbitration and maintaining that unilateral abeyance has no basis in international law"
                 }
             ]
         },
         "sources": [
             {
-                "title": "Statement by the Spokesperson Regarding Indian Home Minister's Assertion that the Indus Waters Treaty Will Never be Restored",
-                "publisher": "Ministry of Foreign Affairs, Government of Pakistan",
-                "publishedAt": "2025-06-21",
-                "url": "https://mofa.gov.pk/press-releases/statement-by-the-spokesperson-regarding-indian-home-ministers-assertion-that-the-indus-waters-treaty-will-never-be-restored",
+                "title": "Variations in Chenab flow put agricultural cycle at risk",
+                "publisher": "Dawn",
+                "publishedAt": "2025-12-19",
+                "url": "https://www.dawn.com/news/1961937",
                 "perspectiveType": "local",
-                "perspective": "Official Pakistani treaty-law and water-security position",
-                "supports": "Pakistan's attributed rejection of unilateral abeyance and its stated commitment to the treaty"
+                "perspective": "Pakistani reporting from Punjab featuring Khanewal farmer Ameer Langra and Marala headworks flow data",
+                "supports": "Supports Khanewal farmer Ameer Langra reporting tubewell water purchases as Marala Chenab inflows dropped from 10,100 cusecs on 9 December to 1,800 cusecs on 16 December 2025 during a 9–18 December alarm period, and Pakistan asking India to refrain from unilateral flow manipulation."
             },
             {
-                "title": "PCA Case No. 2023-01: The Indus Waters Western Rivers Arbitration",
-                "publisher": "Permanent Court of Arbitration",
-                "publishedAt": "2026-02-09",
-                "url": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-3/",
-                "perspectiveType": "institutional",
-                "perspective": "Arbitral registry account of proceedings conducted under the treaty framework",
-                "supports": "The continuation of institutional adjudication despite disagreement between the parties"
-            },
-            {
-                "title": "India–Pakistan ceasefire remains shaky, with relations unlikely to return to status quo",
-                "publisher": "Chatham House",
-                "publishedAt": "2025-06-05",
-                "url": "https://www.chathamhouse.org/2025/05/india-pakistan-ceasefire-remains-shaky-relations-unlikely-return-status-quo",
-                "perspectiveType": "independent",
-                "perspective": "Independent regional-security analysis of Indian and Pakistani positions",
-                "supports": "How the water dispute became embedded in a wider breakdown of bilateral relations"
-            }
-        ],
-        "supplementalSources": [
-            {
-                "title": "PCA Case No. 2023-01: Award on the Continued Legal Force of the Indus Waters Treaty and Order on Interim Measures",
+                "title": "PCA Press Release – PCA Case No. 2023-01: The Indus Waters Western Rivers Arbitration (Islamic Republic of Pakistan v. Republic of India)",
                 "publisher": "Permanent Court of Arbitration",
                 "publishedAt": "2026-08-31",
                 "url": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-6/",
                 "alternateUrls": [
                     {
-                        "label": "Open mirrored 31 August 2026 PCA press release PDF (italaw)",
-                        "url": "https://www.italaw.com/sites/default/files/case-documents/pca/PCA-2023-01/italaw181268432%20-%20Pakistan%20v.%20India%20-%20PCA%20Press%20Release%20-%20Award%20on%20Status%20of%20Indus%20Waters%20Treaty%20and%20Order%20on%20Interim%20Measures%2C%20August%2031%2C%202026.pdf"
-                    },
-                    {
-                        "label": "Open the official PCA Indus Waters case repository",
-                        "url": "https://pca-cpa.org/en/cases/291/"
+                        "label": "Open official 31 August 2026 PCA press release PDF",
+                        "url": "https://docs.pca-cpa.org/2026/08/3c1dbc21-2023-01-20260831-pca-press-release.pdf"
                     }
                 ],
-                "perspective": "Official arbitral registry press release summarizing the unanimous 31 August 2026 treaty-status award and Ratle interim-measures order"
+                "perspectiveType": "institutional",
+                "perspective": "Official arbitral registry summary of the unanimous 31 August 2026 Award on Treaty Status and Ratle Interim Measures Order",
+                "supports": "Supports unanimous 31 August 2026 ruling that the 1960 treaty remains in force, Ratle concreting limits until 90 days after the Neutral Expert's decision expected around 16 July 2027, 2022 empanelling of the court and appointment of the Neutral Expert, and 26–28 April 2026 Peace Palace hearings."
             },
             {
-                "title": "Court of Arbitration Finds that the Indus Water Treaty Remains in Force",
-                "publisher": "American Society of International Law",
-                "publishedAt": "2026-09-21",
-                "url": "https://asil.org/ilib/court-of-arbitration-finds-that-the-indus-water-treaty-remains-in-force/",
-                "perspective": "Accessible legal-brief summary of the 31 August 2026 unanimous treaty-status award, Ratle interim measures, and India's jurisdictional rejection"
+                "title": "India–Pakistan ceasefire remains shaky, with relations unlikely to return to status quo",
+                "publisher": "Chatham House",
+                "publishedAt": "2025-05-13",
+                "url": "https://www.chathamhouse.org/2025/05/india-pakistan-ceasefire-remains-shaky-relations-unlikely-return-status-quo",
+                "perspectiveType": "independent",
+                "perspective": "Independent security analysis by Chatham House Senior Research Fellow Dr Chietigj Bajpaee (published 13 May 2025, updated 5 June 2025)",
+                "supports": "Supports 22 April 2025 Pahalgam attack killing 26 civilians, four days of military conflict ending in a 10 May 2025 ceasefire, and India keeping the Indus Waters Treaty in abeyance afterward."
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "Statement by Foreign Secretary on the decision of the Cabinet Committee on Security (CCS)",
+                "publisher": "Ministry of External Affairs, Government of India",
+                "publishedAt": "2025-04-23",
+                "url": "https://www.mea.gov.in/speeches-statements?dtl/39442",
+                "perspective": "Primary Indian government statement announcing immediate abeyance of the 1960 Indus Waters Treaty",
+                "supports": "Supports Foreign Secretary briefing on 23 April 2025 that following the 22 April Pahalgam attack killing 25 Indians and one Nepali citizen, India held the 1960 treaty in abeyance with immediate effect until Pakistan credibly and irrevocably abjures its support for cross-border terrorism."
+            },
+            {
+                "title": "Panic in Pakistan as India vows to cut off water supply over Kashmir",
+                "publisher": "Reuters",
+                "publishedAt": "2025-04-28",
+                "url": "https://www.reuters.com/world/asia-pacific/panic-pakistan-india-vows-cut-off-water-supply-over-kashmir-2025-04-27/",
+                "perspective": "Cross-border reporting from Sindh and New Delhi on expected data halts, Pakistani denial, and farm reliance",
+                "supports": "Supports Western Rivers irrigating more than 16 million hectares, or up to 80% of Pakistan's farmland, Islamabad denying any role in the Kashmir attack and warning water diversion would be considered an Act of War, and retired CWC head Kushvinder Vohra saying India would stop sharing flow data and skip Commission meetings."
+            },
+            {
+                "title": "Chenab river runs dry near Pakistan as sluice gates of Salal, Baglihar dams are closed",
+                "publisher": "The Indian Express",
+                "publishedAt": "2025-05-05",
+                "url": "https://indianexpress.com/article/india/chenab-river-pakistan-sala-baglihar-dam-closed-pahalgam-terror-attack-9984171/",
+                "perspective": "On-scene Indian reporting from Akhnoor, Jammu after reported gate closures at the Salal and Baglihar run-of-the-river dams",
+                "supports": "Supports Chenab levels falling below waist height at Akhnoor on Monday 5 May 2025 after sources said Salal and Baglihar sluice gates closed on Sunday 4 May following weekend desiltation, local journalist Mohan Singh Jamwal's quote, and run-of-the-river design limits."
+            },
+            {
+                "title": "India advances Kashmir hydro projects after suspending pact with Pakistan, document shows",
+                "publisher": "Reuters",
+                "publishedAt": "2025-05-06",
+                "url": "https://www.reuters.com/world/asia-pacific/india-advances-kashmir-hydro-projects-after-suspending-pact-with-pakistan-2025-05-06/",
+                "perspective": "Investigative reporting from Srinagar and New Delhi on fast-tracked NHPC hydropower projects on the Chenab River",
+                "supports": "Supports India expediting four Chenab hydropower projects totaling 3,014 MW—Pakal Dul (1,000 MW), Kiru (624 MW), Kwar (540 MW), and Ratle (850 MW)—built without significant storage."
+            },
+            {
+                "title": "Statement by the Spokesperson Regarding Indian Home Minister's Assertion that the Indus Waters Treaty Will Never be Restored",
+                "publisher": "Ministry of Foreign Affairs, Government of Pakistan",
+                "publishedAt": "2025-06-21",
+                "url": "https://mofa.gov.pk/press-releases/statement-by-the-spokesperson-regarding-indian-home-ministers-assertion-that-the-indus-waters-treaty-will-never-be-restored",
+                "perspective": "Primary Pakistani government statement rejecting permanent abeyance and accusing India of weaponizing water",
+                "supports": "Supports Pakistan's Foreign Ministry stating on 21 June 2025 that the treaty has no provision for unilateral action and calling abeyance a violation of international law."
+            },
+            {
+                "title": "Matters pertaining to the illegally-constituted so-called Court of Arbitration",
+                "publisher": "Ministry of External Affairs, Government of India",
+                "publishedAt": "2025-06-27",
+                "url": "https://www.mea.gov.in/press-releases?dtl/39719/Matters_pertaining_to_the_illegallyconstituted_socalled_Court_of_Arbitration",
+                "perspective": "Primary Indian government rejection of the Court of Arbitration's June 2025 Supplemental Award on Competence",
+                "supports": "Supports India asserting it never recognized the Court of Arbitration's existence in law concerning the Kishenganga and Ratle projects and claiming that while the treaty is in abeyance India is not bound to perform any obligations under it."
+            },
+            {
+                "title": "Can India stop Pakistan's river water — and will it spark a new war?",
+                "publisher": "Al Jazeera",
+                "publishedAt": "2025-07-09",
+                "url": "https://www.aljazeera.com/features/2025/7/9/can-india-stop-pakistans-river-water-and-will-it-spark-a-new",
+                "perspective": "Analytical reporting citing basin scholars, World Bank President Ajay Banga, and Pakistani reservoir storage limits",
+                "supports": "Supports treaty serving more than 270 million people, agriculture employing more than 40% of Pakistan's workforce, Pakistan's three reservoirs storing just under 15 million acre-feet (enough for approximately four weeks), and World Bank President Ajay Banga noting the treaty has no suspension clause."
+            },
+            {
+                "title": "Pakistan Welcomes the Award Rendered by the Court of Arbitration on the Issues of General Interpretation of the Indus Waters Treaty (IWT)",
+                "publisher": "Ministry of Foreign Affairs, Government of Pakistan",
+                "publishedAt": "2025-08-11",
+                "url": "https://mofa.gov.pk/press-releases/pakistan-welcomes-the-award-rendered-by-the-court-of-arbitration-on-the-issues-of-general-interpretation-of-the-indus-waters-treaty-iwt",
+                "perspective": "Primary Pakistani Foreign Ministry statement on the Court of Arbitration's 8 August 2025 general interpretation award",
+                "supports": "Supports the Court's 8 August 2025 ruling that India must 'let flow' Western Rivers waters for Pakistan's unrestricted use and strictly follow treaty design criteria."
+            },
+            {
+                "title": "Has India 'weaponised water' to deliberately flood Pakistan?",
+                "publisher": "Al Jazeera",
+                "publishedAt": "2025-09-05",
+                "url": "https://www.aljazeera.com/news/2025/9/5/has-india-weaponised-water-to-deliberately-flood-pakistan",
+                "perspective": "Independent assessment of the 2025 monsoon floods and ad-hoc Indian diplomatic flood notices",
+                "supports": "Supports monsoon deaths since late June 2025 reaching at least 884 in Pakistan and India's casualty count crossing 100 as of 5 September 2025, India's High Commission sending four humanitarian flood warnings without detailed hydrological data, and King's College London professor Daanish Mustafa and former Pakistani Indus Commission representative Shiraz Memon attributing the flooding to natural monsoon rains."
+            },
+            {
+                "title": "PCA Press Release – PCA Case No. 2023-01: The Indus Waters Western Rivers Arbitration (Islamic Republic of Pakistan v. Republic of India)",
+                "publisher": "Permanent Court of Arbitration",
+                "publishedAt": "2026-02-09",
+                "url": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-3/",
+                "perspective": "Official arbitral registry record of the 2–3 February 2026 Second Phase on the Merits hearing and five-member bench",
+                "supports": "Supports five-member Court of Arbitration chaired by Professor Sean D. Murphy concluding pondage hearings on 3 February 2026 with India not appearing."
+            },
+            {
+                "title": "Award on the Status of the Indus Waters Treaty in Respect of India's Decision on Abeyance",
+                "publisher": "Court of Arbitration / Permanent Court of Arbitration",
+                "publishedAt": "2026-08-31",
+                "url": "https://pcacases.com/web/sendAttach/106086",
+                "perspective": "Full primary text of the Court of Arbitration's unanimous 141-page Award on Treaty Status",
+                "supports": "Supports 19 September 1960 Karachi signature, Eastern vs. Western Rivers allocation and regulated Western Rivers uses, three wars survived, India's 24 April 2025 diplomatic letter and 28 July 2025 Neutral Expert withdrawal, October 2025 letter from four UN Special Rapporteurs, and operative finding that India's abeyance decision has no meaning under the treaty or international law."
+            },
+            {
+                "title": "Order on the Interim Measures Application of Pakistan dated 4 March 2026",
+                "publisher": "Court of Arbitration / Permanent Court of Arbitration",
+                "publishedAt": "2026-08-31",
+                "url": "https://pcacases.com/web/sendAttach/109631",
+                "perspective": "Full primary text of the Court of Arbitration's unanimous 107-page Order on Interim Measures for the Ratle plant",
+                "supports": "Supports unanimous order prohibiting concreting in the Ratle dam wall above the orifice spillway gate structure (below the EL 985.00 masl gate crest) and power intakes above EL 997.45 masl until 90 days after the Neutral Expert's final decision, plus construction-schedule reporting."
+            },
+            {
+                "title": "Matters pertaining to the illegally-constituted so-called Court of Arbitration",
+                "publisher": "Ministry of External Affairs, Government of India",
+                "publishedAt": "2026-08-31",
+                "url": "https://www.mea.gov.in/press-releases?dtl/41720/Matters_pertaining_to_the_illegallyconstituted_socalled_Court_of_Arbitration",
+                "perspective": "Primary Indian government press release issued in Bishkek rejecting the 31 August 2026 Award and Order",
+                "supports": "Supports India categorically rejecting the 31 August 2026 award and interim order in Bishkek, asserting the World Bank constituted the Court in patent breach of the treaty and that it lacks jurisdiction over India's sovereign decisions, stating pronouncements will have no effect on Indian projects, and keeping abeyance in force."
+            },
+            {
+                "title": "Transcript of the Press Briefing by the Spokesperson on Wednesday 02nd September 2026",
+                "publisher": "Ministry of Foreign Affairs, Government of Pakistan",
+                "publishedAt": "2026-09-02",
+                "url": "https://mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-wednesday-02nd-september-2026",
+                "perspective": "Primary Pakistani government briefing welcoming the unanimous 2026 Award and Ratle interim measures",
+                "supports": "Supports Pakistan welcoming the unanimous treaty-status award and Ratle interim order on 2 September 2026 and stating that India's rejection cannot extinguish or alter its binding treaty obligations."
+            },
+            {
+                "title": "River sharing can't ignore bilateral ties: India on Indus at COP31 Conference in Antalya",
+                "publisher": "The Indian Express",
+                "publishedAt": "2026-11-19",
+                "url": "https://indianexpress.com/article/india/river-sharing-bilateral-ties-indus-waters-treaty-cop31-conference-antalya-bhupender-yadav-10968924/",
+                "perspective": "Indian diplomatic reporting on Indian and Pakistani statements at UN COP31 in Antalya in November 2026",
+                "supports": "Supports Indian Environment Minister Bhupender Yadav stating in India's 18 November 2026 COP31 national statement in Antalya—without mentioning the treaty—that contemporary cooperation cannot rest on 'archaic mechanisms' or ignore bilateral ties, climate, and demographic changes, and Pakistani Prime Minister Shehbaz Sharif stating at COP31 that 'Water must never be weaponised'."
+            }
+        ],
+        "background": "Signed in Karachi on 19 September 1960 with World Bank mediation, the Indus Waters Treaty divided six rivers between India and Pakistan [10, 14]. India received the Eastern Rivers—the Sutlej, Beas, and Ravi—while Pakistan received the Western Rivers: the Indus, Jhelum, and Chenab [14]. India must let Western Rivers waters flow subject to regulated uses including run-of-the-river hydropower, small plants, and limited storage works [11, 14]. Across decades, the pact survived three wars and supported 118 bilateral commission meetings [14].\n\nStrains deepened in 2016, when Pakistan sought arbitration over India's Kishenganga and Ratle hydropower designs while India requested a technical Neutral Expert under the treaty [2]. In 2022, the World Bank lifted a six-year pause, leading to an empaneled Court of Arbitration and an appointed Neutral Expert [2, 14]. On 23 April 2025, a day after militants killed 26 civilians in Pahalgam, India placed the treaty in abeyance [3, 4].\n\nThe treaty serves more than 270 million people, mostly in Pakistan, where the Western Rivers irrigate up to 80% of total farmland [5, 10]. In late 2025, unnotified monsoon warnings and December Chenab flow drops disrupted Punjab wheat canals [1, 12]. Four UN Special Rapporteurs warned in October 2025 that flow disruptions threaten downstream human rights [14].",
+        "backgroundSources": [
+            "https://www.dawn.com/news/1961937",
+            "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-6/",
+            "https://www.chathamhouse.org/2025/05/india-pakistan-ceasefire-remains-shaky-relations-unlikely-return-status-quo",
+            "https://www.mea.gov.in/speeches-statements?dtl/39442",
+            "https://www.reuters.com/world/asia-pacific/panic-pakistan-india-vows-cut-off-water-supply-over-kashmir-2025-04-27/",
+            "https://www.aljazeera.com/features/2025/7/9/can-india-stop-pakistans-river-water-and-will-it-spark-a-new",
+            "https://mofa.gov.pk/press-releases/pakistan-welcomes-the-award-rendered-by-the-court-of-arbitration-on-the-issues-of-general-interpretation-of-the-indus-waters-treaty-iwt",
+            "https://www.aljazeera.com/news/2025/9/5/has-india-weaponised-water-to-deliberately-flood-pakistan",
+            "https://pcacases.com/web/sendAttach/106086"
+        ],
+        "keyTerms": [
+            {
+                "term": "Western Rivers",
+                "definition": "The Indus, Jhelum, and Chenab rivers allocated to Pakistan under the 1960 treaty, on which India may build strictly regulated hydropower and limited storage works.",
+                "sourceUrl": "https://pcacases.com/web/sendAttach/106086"
+            },
+            {
+                "term": "Run-of-the-river hydropower",
+                "definition": "Hydroelectric plants that generate power largely using a river's natural flow rather than large reservoirs designed to impound major seasonal volumes.",
+                "sourceUrl": "https://pcacases.com/web/sendAttach/106086"
+            },
+            {
+                "term": "Treaty abeyance",
+                "definition": "India's April 2025 declaration suspending performance of the 1960 treaty, which the Court of Arbitration unanimously found on 31 August 2026 has no meaning under the treaty or international law.",
+                "sourceUrl": "https://pcacases.com/web/sendAttach/106086"
+            },
+            {
+                "term": "Neutral Expert",
+                "definition": "A technical engineer appointed under Article IX and Annexure F of the Indus Waters Treaty—since October 2022, Michel Lino—to address plant-specific design differences.",
+                "sourceUrl": "https://pcacases.com/web/sendAttach/106086"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Ministry of External Affairs, Government of India (April 2025–August 2026)",
+                "claim": "Holding the 1960 treaty in abeyance exercises sovereign security rights until Pakistan credibly and irrevocably abjures—formally renounces—support for cross-border terrorism, and the Court of Arbitration was constituted in breach of the treaty [4, 9, 16].",
+                "counterBy": "Ministry of Foreign Affairs, Government of Pakistan (April 2025–September 2026)",
+                "counterClaim": "Islamabad denies any role in the Pahalgam attack, maintains the treaty allows no unilateral suspension, and argues rejecting a unanimous arbitral award cannot extinguish India's binding obligations [5, 8, 17].",
+                "sourceUrls": [
+                    "https://www.mea.gov.in/speeches-statements?dtl/39442",
+                    "https://www.reuters.com/world/asia-pacific/panic-pakistan-india-vows-cut-off-water-supply-over-kashmir-2025-04-27/",
+                    "https://www.mea.gov.in/press-releases?dtl/39719/Matters_pertaining_to_the_illegallyconstituted_socalled_Court_of_Arbitration",
+                    "https://www.mea.gov.in/press-releases?dtl/41720/Matters_pertaining_to_the_illegallyconstituted_socalled_Court_of_Arbitration",
+                    "https://mofa.gov.pk/press-releases/statement-by-the-spokesperson-regarding-indian-home-ministers-assertion-that-the-indus-waters-treaty-will-never-be-restored",
+                    "https://mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-wednesday-02nd-september-2026"
+                ]
+            },
+            {
+                "claimBy": "Court of Arbitration at The Hague (31 August 2026)",
+                "claim": "India's abeyance decision has no meaning under the treaty or international law, countermeasures cannot endanger downstream subsistence and human rights, and concreting above specified Ratle dam levels is barred pending technical review [14, 15].",
+                "counterBy": "Indian Environment Minister Bhupender Yadav (COP31 Antalya, 18 November 2026)",
+                "counterClaim": "Contemporary transboundary water cooperation cannot rest on archaic mechanisms or be divorced from climate and demographic changes, technology, and wider bilateral relations [18].",
+                "sourceUrls": [
+                    "https://pcacases.com/web/sendAttach/106086",
+                    "https://pcacases.com/web/sendAttach/109631",
+                    "https://indianexpress.com/article/india/river-sharing-bilateral-ties-indus-waters-treaty-cop31-conference-antalya-bhupender-yadav-10968924/"
+                ]
+            },
+            {
+                "claimBy": "Retired Indian Central Water Commission Head Kushvinder Vohra (April 2025)",
+                "claim": "Stopping hydrological data sharing leaves downstream planners without information on when or how much water is arriving while letting India pursue upstream projects freely [5].",
+                "counterBy": "King's College London Professor of Critical Geography Daanish Mustafa & Former Pakistani Permanent Indus Commission Representative Shiraz Memon (September 2025)",
+                "counterClaim": "Mustafa and Memon noted Indian releases did not cause Pakistan's 2025 monsoon floods—driven by natural rains once reservoirs filled [12]—though Al Jazeera reported Pakistani reservoirs store only about four weeks of water [10].",
+                "sourceUrls": [
+                    "https://www.reuters.com/world/asia-pacific/panic-pakistan-india-vows-cut-off-water-supply-over-kashmir-2025-04-27/",
+                    "https://www.aljazeera.com/features/2025/7/9/can-india-stop-pakistans-river-water-and-will-it-spark-a-new",
+                    "https://www.aljazeera.com/news/2025/9/5/has-india-weaponised-water-to-deliberately-flood-pakistan"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "Around 16 July 2027",
+                "indicator": "Expected circulation of Neutral Expert Michel Lino's final technical decision on the Kishenganga and Ratle hydroelectric designs, followed by the remaining 90-day Ratle concreting cap.",
+                "sourceUrl": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-6/"
+            },
+            {
+                "date": "Winter sowing and summer monsoon seasons",
+                "indicator": "Whether future Indian flood communications include detailed hydrological flow figures or resemble the late-2025 diplomatic warnings shared without data.",
+                "sourceUrl": "https://www.aljazeera.com/news/2025/9/5/has-india-weaponised-water-to-deliberately-flood-pakistan"
+            }
+        ],
+        "examPrompts": [
+            "To what extent can binding international arbitration protect a downstream state when an upstream power rejects the tribunal's jurisdiction?",
+            "Discuss whether resource-sharing treaties can remain insulated from wider national-security conflicts."
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Following the 22 April 2025 Pahalgam attack, India's abeyance decision, expected data freeze, and fast-tracked Kashmir dam schedules put water security at the centre of South Asian diplomacy.",
+                "sourceUrls": [
+                    "https://www.mea.gov.in/speeches-statements?dtl/39442",
+                    "https://www.reuters.com/world/asia-pacific/panic-pakistan-india-vows-cut-off-water-supply-over-kashmir-2025-04-27/",
+                    "https://www.reuters.com/world/asia-pacific/india-advances-kashmir-hydro-projects-after-suspending-pact-with-pakistan-2025-05-06/"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "On 31 August 2026, a unanimous five-member Court of Arbitration declared the 1960 treaty fully in force and prohibited concreting above specified elevations on India's 850-megawatt Ratle dam.",
+                "sourceUrls": [
+                    "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-6/",
+                    "https://www.reuters.com/world/asia-pacific/india-advances-kashmir-hydro-projects-after-suspending-pact-with-pakistan-2025-05-06/",
+                    "https://pcacases.com/web/sendAttach/106086",
+                    "https://pcacases.com/web/sendAttach/109631"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "WEAK",
+                "evidence": "India boycotted the proceedings, categorically rejected the August 2026 award and interim order, and kept abeyance in force after late-2025 flood notices lacked flow data and December Chenab drops hit Punjab canals.",
+                "sourceUrls": [
+                    "https://www.dawn.com/news/1961937",
+                    "https://www.aljazeera.com/news/2025/9/5/has-india-weaponised-water-to-deliberately-flood-pakistan",
+                    "https://www.mea.gov.in/press-releases?dtl/41720/Matters_pertaining_to_the_illegallyconstituted_socalled_Court_of_Arbitration",
+                    "https://indianexpress.com/article/india/river-sharing-bilateral-ties-indus-waters-treaty-cop31-conference-antalya-bhupender-yadav-10968924/"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "Upstream geography lets India flush silt, time gate closures, withhold flow data, and accelerate Chenab hydropower construction even where run-of-the-river dams lack large storage.",
+            "sovereignty": "New Delhi invokes sovereign security rights to hold treaty duties in abeyance and boycott tribunals, while Islamabad and the Court hold that the treaty remains binding until terminated by mutual pact.",
+            "legitimacy": "Article XII requires a ratified bilateral treaty to modify or end the 1960 pact, yet Indian officials criticize archaic mechanisms while UN rapporteurs warn flow disruptions threaten downstream human rights.",
+            "interdependence": "Because the Indus, Jhelum, and Chenab flow from Indian-administered uplands into Pakistan's main irrigation network, neither state can separate upstream dam operations from downstream crop planning."
+        },
+        "essayBuilder": {
+            "prompt": "To what extent can binding international arbitration protect a downstream state when an upstream power rejects the tribunal's jurisdiction?",
+            "claim": "International arbitration clarifies legal rights and denies legitimacy to unilateral treaty suspension, yet without an enforcement arm it cannot compel an upstream power to share data or halt construction.",
+            "evidence": "On 31 August 2026, a unanimous five-member Court of Arbitration rejected every ground considered for suspending or terminating the 1960 treaty and barred concreting above specified levels on the Ratle dam.",
+            "counterClaim": "However, India boycotted the proceedings, declared the rulings void in Bishkek the same day, and kept abeyance in force after late-2025 flood alerts lacked detailed data and December Chenab drops left Khanewal canals dry.",
+            "judgment": "On balance, arbitral rulings give downstream states durable legal and diplomatic backing, while existing run-of-the-river dam storage limits—rather than courtroom enforcement—currently prevent permanent upstream water cutoffs.",
+            "sourceUrls": [
+                "https://www.dawn.com/news/1961937",
+                "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-6/",
+                "https://www.reuters.com/world/asia-pacific/india-advances-kashmir-hydro-projects-after-suspending-pact-with-pakistan-2025-05-06/",
+                "https://www.aljazeera.com/news/2025/9/5/has-india-weaponised-water-to-deliberately-flood-pakistan",
+                "https://pcacases.com/web/sendAttach/106086",
+                "https://pcacases.com/web/sendAttach/109631",
+                "https://www.mea.gov.in/press-releases?dtl/41720/Matters_pertaining_to_the_illegallyconstituted_socalled_Court_of_Arbitration"
+            ]
+        },
+        "keyFigures": [
+            {
+                "value": "up to 80%",
+                "unit": "of Pakistani farmland",
+                "label": "Share of Pakistan's total farmland irrigated by the three Western Rivers allocated under the 1960 treaty",
+                "asOf": "April 2025",
+                "sourceUrl": "https://www.reuters.com/world/asia-pacific/panic-pakistan-india-vows-cut-off-water-supply-over-kashmir-2025-04-27/"
+            },
+            {
+                "value": "850-megawatt",
+                "unit": "Ratle hydro project",
+                "label": "Planned capacity of the Ratle hydropower plant on the Chenab River among four fast-tracked Indian projects totaling 3,014 MW",
+                "asOf": "Reported May 2025",
+                "sourceUrl": "https://www.reuters.com/world/asia-pacific/india-advances-kashmir-hydro-projects-after-suspending-pact-with-pakistan-2025-05-06/"
+            },
+            {
+                "value": "90 days",
+                "unit": "post-decision cap window",
+                "label": "Period after the Neutral Expert's expected July 2027 decision through which the Court's Ratle concreting limits remain in place",
+                "asOf": "31 August 2026",
+                "sourceUrl": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-6/"
+            }
+        ],
+        "timeline": [
+            {
+                "date": "2025-04-23",
+                "label": "A day after the Pahalgam attack killing 25 Indians and one Nepali citizen, India's Cabinet Committee on Security places the 1960 Indus Waters Treaty in abeyance.",
+                "sourceUrl": "https://www.mea.gov.in/speeches-statements?dtl/39442"
+            },
+            {
+                "date": "2025-05-05",
+                "label": "Chenab water falls below waist level at Akhnoor in Jammu, exposing the riverbed a day after sources say upstream Salal and Baglihar sluice gates closed.",
+                "sourceUrl": "https://indianexpress.com/article/india/chenab-river-pakistan-sala-baglihar-dam-closed-pahalgam-terror-attack-9984171/"
+            },
+            {
+                "date": "2025-12-16",
+                "label": "Chenab River inflows measured at Pakistan's Marala headworks drop to 1,800 cusecs during a 9–18 December swing that leaves Punjab wheat canals dry.",
+                "sourceUrl": "https://www.dawn.com/news/1961937"
+            },
+            {
+                "date": "2026-08-31",
+                "label": "The Court of Arbitration unanimously rules that the 1960 treaty remains fully in force and prohibits concreting above specified levels at the Ratle dam.",
+                "sourceUrl": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-6/"
+            },
+            {
+                "date": "2026-11-18",
+                "label": "Delivering India's national statement at COP31 in Antalya, Environment Minister Bhupender Yadav says water cooperation cannot rest on archaic mechanisms, while Pakistan's Prime Minister warns against weaponizing water.",
+                "sourceUrl": "https://indianexpress.com/article/india/river-sharing-bilateral-ties-indus-waters-treaty-cop31-conference-antalya-bhupender-yadav-10968924/"
             }
         ],
         "waypoints": [
             {
                 "nodeId": "AsiaPacific",
-                "title": "India's Security Rationale",
-                "perspectiveLabel": "Indian policy position",
+                "title": "Dry Canals in Pakistani Punjab",
+                "perspectiveLabel": "Khanewal wheat farms and halted flow data",
                 "perspectiveType": "local",
-                "narration": "India's government has described treaty abeyance as part of its response to security threats. The case record treats that as an attributed policy position rather than a neutral legal conclusion.",
-                "focusQuestion": "When, if ever, should a security crisis change how a state performs a long-running resource treaty?"
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2025-12-16",
+                "narration": "Between 9 and 18 December 2025 in Punjab, Chenab canals including the Marala-Ravi link ran dry [1]. Ameer Langra, a farmer in Khanewal, bought water from tubewell owners [1]. At Marala upstream, inflows dropped from 10,100 cubic feet per second on 9 December [1]. By 16 December, they fell to 1,800 [1]. \"Sometimes, we see a sudden rise in our watercourses and sometimes, there isn't even a drop of water in the respective canal and watercourses,\" he said, as growers missed wheat's first watering [1].\n\nThe Western Rivers irrigate up to 80% of Pakistani farmland [5, 14]. On 22 April 2025, militants killed 26 civilians in Pahalgam; India said Pakistani gunmen took part, while Islamabad denied any role [3, 5]. The next day, India put the 1960 pact in abeyance—on hold—until, it said, Pakistan credibly and permanently abandons cross-border terrorism support [4]. A former Indian water chief said data sharing would stop [5]. Pakistan urged India to halt unilateral flow manipulation [1]. Interdependence—mutual reliance across borders—exposes downstream crops when upstream coordination stops.",
+                "focusQuestion": "Why does losing upstream hydrological coordination disrupt downstream farming even when rivers are not permanently dammed?"
             },
             {
                 "nodeId": "AsiaPacific",
-                "title": "Pakistan's Treaty Claim",
-                "perspectiveLabel": "Pakistani policy position",
+                "title": "Dam Gates and Fast-Tracked Projects",
+                "perspectiveLabel": "Akhnoor riverbed and Kashmir dam push",
                 "perspectiveType": "local",
-                "narration": "Pakistan's Foreign Ministry argues that the treaty contains no route for unilateral abeyance and frames reliable river flows as a legal and livelihood concern.",
-                "focusQuestion": "How can a downstream state protect essential water interests when the parties disagree over the rules themselves?"
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2025-05-05",
+                "narration": "On 5 May 2025 in Akhnoor, Chenab water fell below waist height [6]. Hundreds of villagers gathered on the exposed riverbed [6]. Unofficial sources told The Indian Express all sluice gates at upstream Salal and Baglihar dams closed on 4 May [6]. Those closures refilled reservoirs emptied for weekend silt flushing [6]. \"I have not seen the Chenab going almost dry in my lifetime,\" Mohan Singh Jamwal, a local journalist, said [6]. Police cleared the riverbed that afternoon as water rose [6].\n\nThose Chenab dams are run-of-the-river plants, meaning they generate power from flowing water without large storage reservoirs [6, 7]. They cannot hold back high summer flows for long [6, 7]. Still, after suspending the pact, India sped up four Chenab hydropower projects totaling 3,014 megawatts [7]. Those include the 850-megawatt Ratle dam [7]. New Delhi kept abeyance in force after a 10 May 2025 ceasefire ended four days of fighting [3]. Power—the ability to shape outcomes through control of resources—sits upstream here, though small reservoirs limit it.",
+                "focusQuestion": "How can an upstream state exert pressure through run-of-the-river dams even without large water-storage reservoirs?"
             },
             {
                 "nodeId": "UN_OPEC",
-                "title": "Adjudication Without Consensus",
-                "perspectiveLabel": "Treaty institution",
+                "title": "A Unanimous Ruling Rejected",
+                "perspectiveLabel": "The Hague arbitration and rival capitals",
                 "perspectiveType": "institutional",
-                "narration": "On 31 August 2026, the Court of Arbitration unanimously ruled that the 1960 treaty remains legally in force, yet India continues to contest the tribunal's authority.",
-                "focusQuestion": "What practical influence can an arbitral process retain when one party rejects its authority?"
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-08-31",
+                "narration": "On 31 August 2026 in The Hague, a five-member Court of Arbitration chaired by Sean D. Murphy issued two unanimous rulings [2, 13, 14]. After hearings in April 2026 that India boycotted, the court found India's decision holding the 1960 treaty in \"abeyance\" has no meaning under the treaty or international law [2, 14]. It rejected every ground considered for suspension or termination [2, 14]. An order barred concreting—pouring concrete to raise Ratle dam parts—above set levels until 90 days after a Neutral Expert ruling expected around July 2027 [2, 15].\n\nThat day in Bishkek, India's Ministry of External Affairs rejected both rulings [16]. New Delhi argued the court was illegal because the World Bank set it up in breach of the treaty [16]. Indian projects, it added, would continue unaffected [16]. On 2 September in Islamabad, Pakistan's Foreign Ministry welcomed the award [17]. Rejection, it said, cannot extinguish binding duties [8, 17]. Sovereignty—a state's authority to govern itself without outside control—is invoked here both for security choices and ratified commitments.",
+                "focusQuestion": "What does an international arbitral award achieve when the losing state boycotts the court and rejects its authority?"
             },
             {
-                "nodeId": "AsiaPacific",
-                "title": "The Basin Beyond the Capitals",
-                "perspectiveLabel": "Basin livelihoods",
+                "nodeId": "UN_OPEC",
+                "title": "Flood Notices and Climate Diplomacy",
+                "perspectiveLabel": "Monsoon warnings and COP31 Antalya statements",
                 "perspectiveType": "independent",
-                "narration": "Farmers, electricity users, and river ecosystems experience the consequences of uncertainty even though national-security arguments dominate the public debate.",
-                "focusQuestion": "Which indicators would show whether diplomatic pressure is becoming material harm for basin communities?"
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-11-18",
+                "narration": "On 18 November 2026 at UN climate talks in Antalya, Bhupender Yadav, India's environment minister, spoke without naming the Indus treaty [18]. Water cooperation, he argued, cannot rest on \"archaic mechanisms\" or ignore wider bilateral ties [18]. Climate and demographic shifts also matter [18]. Shehbaz Sharif, Pakistan's prime minister, said, \"Water must never be weaponised,\" urging states to honour water pacts [18].\n\nAfter monsoon rains began in late June 2025, regional reservoirs filled by late August [12]. In late August and early September, India's mission in Islamabad sent four humanitarian flood notices lacking detailed flow data [12]. As of 5 September 2025, floods had killed at least 884 people in Pakistan [12]. India's toll passed 100 [12]. Daanish Mustafa, a geography professor, and Shiraz Memon, a former Pakistani representative on the bilateral water commission, attributed the flooding to natural rains rather than Indian releases [12]. Legitimacy—acceptance that shared rules rightly bind every side—strains when ad-hoc notices lack detailed treaty data.",
+                "focusQuestion": "Why do ad-hoc humanitarian flood warnings without detailed flow figures fall short of formal treaty obligations?"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "south-china-sea-arbitral-award-ten-years",
+                "note": "Compare India's boycott and rejection of the 2026 Hague Indus award with China's rejection of the 2016 South China Sea tribunal ruling."
+            },
+            {
+                "caseId": "ottawa-mine-ban-treaty-exits",
+                "note": "Compare India's security-based suspension of a binding river treaty with European withdrawals and wartime suspension claims under the Ottawa mine ban."
             }
         ]
     },
