@@ -2,9 +2,9 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
     {
         "id": "high-seas-bbnj-implementation",
         "status": "active",
-        "reviewStatus": "update-in-progress",
+        "briefingVersion": 2,
         "title": "High Seas: Implementing the BBNJ Agreement",
-        "subtitle": "From treaty entry into force to inclusive institutions, finance, and ocean protection",
+        "subtitle": "How the new ocean biodiversity treaty moves from entry into force to its first global summit",
         "coverageRegion": "Global / Transnational",
         "regionTags": [
             "Global",
@@ -20,131 +20,457 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             "Benefit sharing",
             "Capacity building"
         ],
+        "concepts": [
+            "Sovereignty",
+            "Power",
+            "Legitimacy",
+            "Interdependence"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "rights-and-justice"
+        ],
         "actors": [
             "BBNJ Agreement parties",
-            "Pacific small island developing states",
-            "Indigenous peoples and local communities",
-            "Ocean science networks",
-            "Existing maritime and sectoral bodies"
+            "Pacific Small Island Developing States",
+            "Major fishing nations and non-parties",
+            "Indigenous Peoples and local communities",
+            "Maritime and conservation bodies"
         ],
         "nexusNodeIds": [
             "UN_OPEC",
             "AsiaPacific",
-            "Africa"
+            "LatinAmerica",
+            "China"
         ],
-        "statusSummary": "The UN records that the BBNJ Agreement entered into force on 17 January 2026. IISD's independent summary of the third Preparatory Commission reports agreement on several institutional and financial preparations but unresolved provisions for COP1. Pacific small island developing states proposed stronger participation by Indigenous peoples and local communities, including an advisory mechanism, expert rosters, and opportunities to present concerns before recommendations are finalized.",
-        "whyItMatters": "The treaty's effect will depend on who participates, how benefits and capacity are shared, how institutions coordinate, and whether parties turn global rules into legitimate conservation decisions.",
-        "updatedAt": "2026-08-09",
+        "statusSummary": "Covering two-thirds of the world's ocean, the UN High Seas Treaty entered into force on 17 January 2026 and reached 100 ratification deposits in September 2026 [1, 5, 11]. Ahead of the first Conference of the Parties from 11 to 22 January 2027 in New York, Belgium and Chile merged their secretariat bids on 6 November 2026, prompting Chinese objections backing Xiamen on 12 November [2, 13, 17].",
+        "whyItMatters": "Nearly half of Earth's surface lies in international waters beyond national borders, making this treaty a live test of whether states can share conservation rules and ocean wealth fairly.",
+        "updatedAt": "2026-11-29",
         "confidence": "high",
-        "uncertainty": "COP1 decisions, participation rules, subsidiary-body design, finance, the secretariat seat, and future area-based measures remain subject to negotiation. Entry into force did not itself create a particular marine protected area.",
+        "uncertainty": "Conference voting rules, the permanent secretariat city, scientific advisory bodies, and rules for assessing future marine protected area proposals all await decisions in January 2027 [2, 3, 12, 17]. Entry into force has not yet created any protected high-seas zone on its own, and non-parties remain outside treaty duties, though states that signed must avoid acts that defeat its purpose [12, 15, 16].",
         "sensitivity": "standard",
-        "editorialCaution": "The agreement binds its parties and concerns areas beyond national jurisdiction; do not imply universal participation or automatic precedence over other competent bodies. Treat Indigenous peoples, local communities, coastal states, and small island states as distinct constituencies.",
+        "editorialCaution": "Distinguish treaty entry into force from future protected-area designations, and note that non-ratifiers are not bound by treaty obligations.",
         "featured": true,
         "reviewCadenceDays": 90,
-        "reviewBy": "2026-11-07",
+        "reviewBy": "2027-02-27",
         "map": {
             "mode": "global",
             "locations": [
                 {
+                    "label": "Hanga Roa, Rapa Nui (Easter Island), Chile",
+                    "latitude": -27.1492,
+                    "longitude": -109.4323,
+                    "role": "Remote South Pacific island of 8,000 residents whose artisanal fishers face foreign fleets along the edge of the exclusive economic zone"
+                },
+                {
                     "label": "United Nations Headquarters, New York",
-                    "latitude": 40.7505,
-                    "longitude": -73.9934,
-                    "role": "Preparatory Commission and COP institutional process"
+                    "latitude": 40.7489,
+                    "longitude": -73.968,
+                    "role": "Hosted PrepCom III from 23 March to 2 April 2026 and hosts COP1 from 11 to 22 January 2027"
                 },
                 {
                     "label": "Koror, Palau",
                     "latitude": 7.3419,
                     "longitude": 134.4793,
-                    "role": "Pacific small-island-state governance perspective"
+                    "role": "Home country of AOSIS Chair Ilana Seid and President Surangel Whipps Jr., pressing for predictable ocean finance"
                 },
                 {
-                    "label": "Suva, Fiji",
-                    "latitude": -18.1248,
-                    "longitude": 178.4501,
-                    "role": "Pacific regional capacity and community-participation perspective"
+                    "label": "Valparaíso, Chile",
+                    "latitude": -33.0472,
+                    "longitude": -71.6127,
+                    "role": "Proposed main headquarters under the 6 November 2026 joint Belgium–Chile secretariat bid"
                 },
                 {
-                    "label": "Cape Town, South Africa",
-                    "latitude": -33.9249,
-                    "longitude": 18.4241,
-                    "role": "African coastal science, capacity, and implementation perspective"
+                    "label": "Xiamen, China",
+                    "latitude": 24.4798,
+                    "longitude": 118.0894,
+                    "role": "Competing Chinese candidate city backed by Beijing's 12 November objection to splitting the secretariat"
                 }
             ]
         },
         "sources": [
             {
-                "title": "Proposals by the Pacific Small Island Developing States",
-                "publisher": "Pacific Small Island Developing States",
-                "publishedAt": "2026-03-25",
-                "url": "https://www.un.org/bbnjagreement/sites/default/files/2026-03/PSIDS_SubBodiesCorr_25March.pdf",
+                "title": "Pacific leaders welcome UN High Seas Treaty",
+                "publisher": "The New Atoll",
+                "publishedAt": "2026-01-17",
+                "url": "https://thenewatoll.com/2026/01/17/pacific-leaders-welcome-un-high-seas-treaty/",
                 "perspectiveType": "local",
-                "perspective": "Pacific small-island-state proposals for Indigenous, local-community, and traditional-knowledge participation in BBNJ institutions",
-                "supports": [
-                    "The proposal seeks an advisory mechanism and expert participation relating to Indigenous peoples, local communities, and traditional knowledge.",
-                    "It calls for affected communities to have an adequate opportunity to present concerns and alternatives before recommendations are finalized."
-                ]
+                "perspective": "Pacific Island reporting featuring Alliance of Small Island States Chair Ilana Seid of Palau",
+                "supports": "Supports AOSIS Chair Ilana Seid welcoming entry into force on 17 January 2026 and urging meaningful and equitable implementation."
             },
             {
-                "title": "BBNJ Agreement",
-                "publisher": "United Nations, Division for Ocean Affairs and the Law of the Sea",
+                "title": "Agreement on Marine Biological Diversity of Areas beyond National Jurisdiction Portal",
+                "publisher": "United Nations",
                 "publishedAt": null,
                 "sourceType": "living-reference",
-                "reviewedAt": "2026-08-09",
-                "milestoneDate": "2026-01-17",
-                "milestoneLabel": "Agreement entered into force",
+                "reviewedAt": "2026-11-29",
                 "url": "https://www.un.org/bbnjagreement/en",
                 "perspectiveType": "institutional",
-                "perspective": "Official treaty portal and institutional record for adoption, parties, entry into force, and implementation preparations",
-                "supports": [
-                    "The BBNJ Agreement was adopted on 19 June 2023.",
-                    "It entered into force on 17 January 2026 after the required treaty threshold and waiting period."
-                ]
+                "perspective": "Official UN treaty portal tracking entry into force, COP1 dates, and pre-collection notifications",
+                "supports": "Supports 19 June 2023 adoption, 17 January 2026 entry into force, 11–22 January 2027 COP1 schedule, and 2026 research notifications."
             },
             {
-                "title": "Summary of the Third Session of the Preparatory Commission for the Entry into Force of the BBNJ Agreement",
-                "publisher": "Earth Negotiations Bulletin, International Institute for Sustainable Development",
+                "title": "Summary of the Third Session of the Preparatory Commission for the Entry into Force of the BBNJ Agreement: 23 March – 2 April 2026",
+                "publisher": "Earth Negotiations Bulletin (IISD)",
                 "publishedAt": "2026-04-06",
                 "url": "https://enb.iisd.org/sites/default/files/2026-04/enb25262e.pdf",
                 "perspectiveType": "independent",
-                "perspective": "Independent negotiation reporting on areas of agreement, unresolved provisions, participation, finance, and the path to COP1",
-                "supports": [
-                    "PrepCom III agreed on several operational preparations while forwarding unresolved institutional and financial provisions to COP1.",
-                    "The report distinguishes treaty entry into force from the later decisions needed for implementation."
+                "perspective": "Independent diplomatic observation of PrepCom III negotiations, state interventions, and unresolved brackets",
+                "supports": "Supports over 200 delegates meeting under Co-Chairs Janine Coye-Felson and Adam McCarthy, 88 parties by April, Palau and Fiji closing remarks, and Russian and Japanese voting positions."
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "Historic High Seas Treaty enters into force, launching a new era of global ocean governance",
+                "publisher": "AIDA Americas",
+                "publishedAt": "2026-01-17",
+                "url": "https://aida-americas.org/en/press/historic-high-seas-treaty-enters-into-force-launching-a-new-era-of-global-ocean-governance",
+                "perspective": "Latin American environmental law release quoting negotiations president Rena Lee and Rebecca Hubbard",
+                "supports": "Supports Singapore Ambassador Rena Lee's 17 January 2026 multilateralism statement and immediate sanctuary-proposal and assessment powers from entry into force."
+            },
+            {
+                "title": "UN ‘high seas’ treaty clears ratification threshold, to enter into force in January",
+                "publisher": "UN News",
+                "publishedAt": "2025-09-20",
+                "url": "https://news.un.org/en/story/2025/09/1165901",
+                "perspective": "UN announcement when Morocco and Sierra Leone reached the 60-ratification trigger",
+                "supports": "Supports Morocco and Sierra Leone becoming the 60th and 61st parties on 19 September 2025 and treaty coverage of two-thirds of the ocean."
+            },
+            {
+                "title": "High Seas Treaty enters into force: a milestone for ocean conservation",
+                "publisher": "European Commission Oceans and Fisheries",
+                "publishedAt": "2026-01-16",
+                "url": "https://oceans-and-fisheries.ec.europa.eu/news/high-seas-treaty-enters-force-milestone-ocean-conservation-2026-01-16_en",
+                "perspective": "EU institutional statement on implementation aid and entry into force",
+                "supports": "Supports 81 ratifications recorded by 16 January 2026 and the 40 million euro EU Global Ocean Programme supporting developing countries."
+            },
+            {
+                "title": "China and Japan secure last-minute seat at writing rules for high seas treaty",
+                "publisher": "Climate Home News",
+                "publishedAt": "2026-01-20",
+                "url": "https://www.climatechangenews.com/2026/01/20/china-japan-secure-seat-bbnj-deep-sea-conservation-high-seas/",
+                "perspective": "Independent climate and ocean reporting on major fishing states joining before entry into force",
+                "supports": "Supports China, Japan, and Brazil joining just before entry into force to secure a seat at the table to negotiate procedural rules, funding, and other key issues ahead of the first COP."
+            },
+            {
+                "title": "From entry - into force - into action: why this moment for the High Seas cannot be missed",
+                "publisher": "International Union for Conservation of Nature (IUCN)",
+                "publishedAt": "2026-03-24",
+                "url": "https://iucn.org/blog/202603/entry-force-action-why-moment-high-seas-cannot-be-missed",
+                "perspective": "Conservation briefing by Minna Epps citing Palau President Surangel Whipps Jr. on treaty financing",
+                "supports": "Supports Minna Epps quoting Palau President Surangel Whipps Jr.'s warning that finance cannot be an afterthought."
+            },
+            {
+                "title": "Advisory Mechanism on Indigenous Peoples, Local Communities, and Traditional Knowledge",
+                "publisher": "Pacific Small Island Developing States (PSIDS)",
+                "publishedAt": "2026-03-25",
+                "url": "https://www.un.org/bbnjagreement/sites/default/files/2026-03/PSIDS_SubBodiesCorr_25March.pdf",
+                "perspective": "Official Pacific island negotiating text on Indigenous traditional knowledge seats",
+                "supports": "Supports Pacific island states proposing Indigenous Peoples and traditional-knowledge experts on treaty scientific bodies."
+            },
+            {
+                "title": "Preparatory Commission Third Session (23 March – 2 April 2026) Documents",
+                "publisher": "United Nations DOALOS",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-11-29",
+                "url": "https://www.un.org/bbnjagreement/en/third-session-23-march-2-april-2026",
+                "perspective": "UN secretariat record of draft rules of procedure, finance papers, and secretariat bids",
+                "supports": "Supports competing secretariat bids tabled by Belgium, Chile, and China during PrepCom III."
+            },
+            {
+                "title": "The High Seas Treaty reaches 100 parties, cementing momentum ahead of its first conference",
+                "publisher": "High Seas Alliance",
+                "publishedAt": "2026-09-23",
+                "url": "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/",
+                "perspective": "Global NGO coalition update quoting Rebecca Hubbard, Elle Lawless, and Susanna Fuller",
+                "supports": "Supports six states depositing ratifications in the week of 23 September 2026 to reach the 100-party milestone and Elle Lawless's Tasman Sea sanctuary call."
+            },
+            {
+                "title": "The countdown to the first High Seas COP begins: what happens, why it matters, and what's on the table",
+                "publisher": "High Seas Alliance",
+                "publishedAt": "2026-10-30",
+                "url": "https://highseasalliance.org/2026/10/30/the-countdown-to-the-first-high-seas-cop-begins-what-happens-why-it-matters-and-whats-on-the-table/",
+                "perspective": "Pre-COP1 analysis explaining party-only voting rules and the Clearing-House Mechanism",
+                "supports": "Supports non-ratifiers holding zero vote at COP1 and the Clearing-House Mechanism role in transparent data sharing."
+            },
+            {
+                "title": "Belgium and Chile decide to join their candidatures for the seat of the BBNJ Secretariat",
+                "publisher": "FPS Foreign Affairs Belgium",
+                "publishedAt": "2026-11-06",
+                "url": "https://diplomatie.belgium.be/en/news/belgium-and-chile-decide-join-their-candidatures-seat-bbnj-secretariat",
+                "perspective": "Joint European–South American diplomatic announcement on secretariat hosting",
+                "supports": "Supports 6 November 2026 joint bid placing the main secretariat in Valparaíso and the Clearing-House Mechanism infrastructure in Brussels."
+            },
+            {
+                "title": "Belgium-Chile BBNJ Bid Faces Legal Questions in New York 2026",
+                "publisher": "Brussels Morning",
+                "publishedAt": "2026-11-23",
+                "url": "https://brusselsmorning.com/belgium-chile-bbnj-bid-faces-legal-questions-in-new-york-2026/106863/",
+                "perspective": "Secondary European reporting summarizing international legal commentary on the split-secretariat proposal",
+                "supports": "Supports legal analysts questioning whether the treaty's single-seat text allows splitting the secretariat and data infrastructure across two continents."
+            },
+            {
+                "title": "Decades in the Making, the High Seas Treaty (BBNJ) Is Now Binding: What Happens Next?",
+                "publisher": "Earth Law Center",
+                "publishedAt": "2026-05-15",
+                "url": "https://www.earthlawcenter.org/blog-entries/2026/5/decades-in-the-making-the-high-seas-treaty-is-now-binding-what-happens-next",
+                "perspective": "Legal review highlighting state jurisdiction duties beyond borders and sector overlaps with seabed, shipping, and fisheries bodies",
+                "supports": "Supports obligations covering activities under a state's control in high-seas waters and non-ratifying states remaining outside treaty duties."
+            },
+            {
+                "title": "After 20 Years, an Agreement to Safeguard the 'High Seas' Takes Force",
+                "publisher": "World Resources Institute (WRI)",
+                "publishedAt": "2025-06-05",
+                "url": "https://www.wri.org/insights/high-seas-treaty-explainer",
+                "perspective": "Independent policy explainer originally published 5 June 2025 and updated 15 January 2026 on fragmented ocean rules",
+                "supports": "Supports less than 1% of high seas previously protected, non-ratifiers avoiding legal duties, and pharmaceutical and biotech interest in marine genetic resources."
+            },
+            {
+                "title": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on November 12, 2026",
+                "publisher": "Ministry of Foreign Affairs of the People's Republic of China",
+                "publishedAt": "2026-11-12",
+                "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261112_12058413.html",
+                "perspective": "Official first-hand Chinese government press-conference record objecting to the Belgium–Chile merged bid and backing Xiamen",
+                "supports": "Primary record of spokesperson Mao Ning stating on 12 November 2026 in Beijing that China nominated Xiamen and that the unconsulted Belgium–Chile joint bid is problematic in at least six aspects."
+            },
+            {
+                "title": "To Protect Vast Expanses of Ocean Beyond All National Boundaries, 60 Nations Must Ratify the Treaty of the High Seas",
+                "publisher": "Inside Climate News",
+                "publishedAt": "2024-11-16",
+                "url": "https://insideclimatenews.org/news/16112024/nations-must-ratify-treaty-of-high-seas-to-protect-oceans/",
+                "perspective": "Independent environmental reporting featuring Indigenous Rapa Nui ocean council member Sebastián Yankovic Pakarati",
+                "supports": "Supports Rapa Nui's community of 8,000 people whose artisanal fishers face foreign fleets at the edge of the 200-nautical-mile exclusive economic zone and Pakarati's October 2024 call in Cali to protect deep-sea ridges."
+            }
+        ],
+        "background": "International waters beyond national borders cover roughly two-thirds of the ocean and nearly half of Earth's surface [5, 16]. For decades, separate regional fishing bodies, shipping agencies, and seabed authorities governed those waters piecemeal, leaving less than 1% of the high seas inside marine protected areas [15, 16].\n\nAdopted in June 2023 after nearly twenty years of United Nations talks, the High Seas Treaty lets countries establish marine sanctuaries, require offshore impact studies, and share benefits from marine genetic discoveries [2, 16]. In September 2025, Morocco and Sierra Leone pushed the pact past its 60-country threshold [5]. The treaty entered into force on 17 January 2026 [2, 5]. Alongside the launch, the European Union backed a 40 million euro programme to help developing countries implement it [6].\n\nCoastal fishers and island communities pay the price when open-ocean protections lag, as foreign fleets fish right outside national waters and pharmaceutical and biotech companies seek marine genetic material [16, 18]. Unresolved disputes over voting rules, Indigenous seats, and the permanent secretariat now head to New York in January 2027 [2, 3, 9, 17].",
+        "backgroundSources": [
+            "https://www.un.org/bbnjagreement/en",
+            "https://enb.iisd.org/sites/default/files/2026-04/enb25262e.pdf",
+            "https://news.un.org/en/story/2025/09/1165901",
+            "https://oceans-and-fisheries.ec.europa.eu/news/high-seas-treaty-enters-force-milestone-ocean-conservation-2026-01-16_en",
+            "https://www.un.org/bbnjagreement/sites/default/files/2026-03/PSIDS_SubBodiesCorr_25March.pdf",
+            "https://www.earthlawcenter.org/blog-entries/2026/5/decades-in-the-making-the-high-seas-treaty-is-now-binding-what-happens-next",
+            "https://www.wri.org/insights/high-seas-treaty-explainer",
+            "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261112_12058413.html",
+            "https://insideclimatenews.org/news/16112024/nations-must-ratify-treaty-of-high-seas-to-protect-oceans/"
+        ],
+        "keyTerms": [
+            {
+                "term": "Areas beyond national jurisdiction",
+                "definition": "International high-seas waters beyond 200-nautical-mile exclusive economic zones and the deep seabed beyond national continental shelves.",
+                "sourceUrl": "https://www.earthlawcenter.org/blog-entries/2026/5/decades-in-the-making-the-high-seas-treaty-is-now-binding-what-happens-next"
+            },
+            {
+                "term": "Preparatory Commission (PrepCom)",
+                "definition": "The transitional UN body that held a June 2024 organizational meeting and three substantive sessions through April 2026 to draft rules for COP1.",
+                "sourceUrl": "https://enb.iisd.org/sites/default/files/2026-04/enb25262e.pdf"
+            },
+            {
+                "term": "Clearing-House Mechanism",
+                "definition": "The treaty's open-access online platform where parties log marine genetic research notices and share environmental impact assessments and sanctuary plans.",
+                "sourceUrl": "https://highseasalliance.org/2026/10/30/the-countdown-to-the-first-high-seas-cop-begins-what-happens-why-it-matters-and-whats-on-the-table/"
+            },
+            {
+                "term": "Marine genetic resources",
+                "definition": "Plant, animal, or microbe samples from international waters whose genetic material is sought for medicines, cosmetics, or industrial products.",
+                "sourceUrl": "https://www.wri.org/insights/high-seas-treaty-explainer"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Ambassador Rena Lee (Jan 2026) & Rebecca Hubbard (Sept 2026)",
+                "claim": "Entry into force put legal conservation tools in place immediately, and reaching 100 ratification deposits shows broad backing ahead of the first summit [4, 11].",
+                "counterBy": "Palau (AOSIS) & Fiji (PSIDS) Delegations at PrepCom III (2 April 2026)",
+                "counterClaim": "Disputes over voting procedures, secret ballots, and financing held preparatory progress below what the ocean crisis demands [3].",
+                "sourceUrls": [
+                    "https://aida-americas.org/en/press/historic-high-seas-treaty-enters-into-force-launching-a-new-era-of-global-ocean-governance",
+                    "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/",
+                    "https://enb.iisd.org/sites/default/files/2026-04/enb25262e.pdf"
                 ]
+            },
+            {
+                "claimBy": "Belgium & Chile Foreign Ministries (6 November 2026)",
+                "claim": "Pairing a main secretariat in Valparaíso with technical data infrastructure in Brussels bridges North and South to ease a decision at the first conference [13].",
+                "counterBy": "Chinese Foreign Ministry Spokesperson Mao Ning (12 November 2026)",
+                "counterClaim": "Announcing an unconsulted split package across two continents is problematic in at least six respects—including treaty rules, fairness, efficiency, and cost—whereas Xiamen offers a single host [17].",
+                "sourceUrls": [
+                    "https://diplomatie.belgium.be/en/news/belgium-and-chile-decide-join-their-candidatures-seat-bbnj-secretariat",
+                    "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261112_12058413.html"
+                ]
+            },
+            {
+                "claimBy": "PSIDS & Palau President Surangel Whipps Jr. (2026)",
+                "claim": "Small island states and Indigenous communities need formal seats on advisory bodies and dedicated finance so equity is not treated as an afterthought [1, 8, 9].",
+                "counterBy": "PrepCom III Interventions & Earth Law Center Legal Review (2026)",
+                "counterClaim": "Calls for secret ballots on general matters, Russian warnings against consensus, and overlapping regional fisheries bodies complicate how conference rules and future protections work [3, 15].",
+                "sourceUrls": [
+                    "https://thenewatoll.com/2026/01/17/pacific-leaders-welcome-un-high-seas-treaty/",
+                    "https://iucn.org/blog/202603/entry-force-action-why-moment-high-seas-cannot-be-missed",
+                    "https://www.un.org/bbnjagreement/sites/default/files/2026-03/PSIDS_SubBodiesCorr_25March.pdf",
+                    "https://enb.iisd.org/sites/default/files/2026-04/enb25262e.pdf",
+                    "https://www.earthlawcenter.org/blog-entries/2026/5/decades-in-the-making-the-high-seas-treaty-is-now-binding-what-happens-next"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "11–22 January 2027",
+                "indicator": "First Conference of the Parties (COP1) at UN Headquarters in New York.",
+                "sourceUrl": "https://www.un.org/bbnjagreement/en"
+            },
+            {
+                "date": "2027 and beyond",
+                "indicator": "Campaigns for initial high-seas sanctuaries after COP1 sets assessment procedures, including a proposed sanctuary in the Tasman Sea between Australia and New Zealand.",
+                "sourceUrl": "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate how effectively international treaties can govern shared global commons such as the high seas when powerful fishing or non-party states defend narrow national interests.",
+            "To what extent does giving small island developing states and Indigenous peoples formal institutional voice strengthen the legitimacy of global environmental governance?"
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Sustained diplomacy by small island states, Indigenous advocates, and conservation coalitions turned high-seas governance gaps into a binding UN treaty.",
+                "sourceUrls": [
+                    "https://thenewatoll.com/2026/01/17/pacific-leaders-welcome-un-high-seas-treaty/",
+                    "https://insideclimatenews.org/news/16112024/nations-must-ratify-treaty-of-high-seas-to-protect-oceans/"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "Crossing 60 ratifications and accessions in September 2025 brought the treaty into force on 17 January 2026, and treaty deposits reached 100 in September 2026.",
+                "sourceUrls": [
+                    "https://news.un.org/en/story/2025/09/1165901",
+                    "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Early genetic research notices were filed and the EU backed a 40 million euro ocean programme, yet preparatory talks left voting unsettled and China objected to the merged Belgium–Chile secretariat bid.",
+                "sourceUrls": [
+                    "https://www.un.org/bbnjagreement/en",
+                    "https://oceans-and-fisheries.ec.europa.eu/news/high-seas-treaty-enters-force-milestone-ocean-conservation-2026-01-16_en",
+                    "https://enb.iisd.org/sites/default/files/2026-04/enb25262e.pdf",
+                    "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261112_12058413.html"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "Major fishing nations China, Japan, and Brazil joined just before entry into force to gain seats in rule-writing talks, where disputes over secret ballots and consensus left conference voting rules unsettled.",
+            "sovereignty": "Although international waters lie outside 200-nautical-mile national zones, the treaty requires member states to regulate vessels and activities under their jurisdiction or control on the high seas.",
+            "legitimacy": "Small island states and Indigenous leaders argue that ocean rules earn trust only when paired with predictable funding and formal seats on scientific bodies.",
+            "interdependence": "Migratory fish and deep-sea ecosystems cross national boundaries across half the planet, so non-party holdouts can weaken protections agreed by treaty members."
+        },
+        "essayBuilder": {
+            "prompt": "Evaluate how effectively international treaties can govern shared global commons such as the high seas when powerful fishing or non-party states defend narrow national interests.",
+            "claim": "The BBNJ Agreement shows states can create binding law for shared ocean commons, yet procedural hurdles and non-party opt-outs still limit enforcement.",
+            "evidence": "After taking effect on 17 January 2026, the treaty reached 100 ratification deposits in September, logged initial genetic research notices, and drew a 40 million euro European support programme.",
+            "counterClaim": "However, disputes over secret ballots and consensus left conference voting rules unsettled in April, non-parties remain unbound by treaty duties, and Beijing's November challenge to the Valparaíso–Brussels bid exposed political divisions.",
+            "judgment": "On balance, entry into force establishes an essential legal framework whose practical strength depends on whether the January 2027 conference resolves voting and finance rules.",
+            "sourceUrls": [
+                "https://www.un.org/bbnjagreement/en",
+                "https://oceans-and-fisheries.ec.europa.eu/news/high-seas-treaty-enters-force-milestone-ocean-conservation-2026-01-16_en",
+                "https://enb.iisd.org/sites/default/files/2026-04/enb25262e.pdf",
+                "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/",
+                "https://www.wri.org/insights/high-seas-treaty-explainer",
+                "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261112_12058413.html"
+            ]
+        },
+        "keyFigures": [
+            {
+                "value": "100",
+                "unit": "ratification deposits",
+                "label": "Milestone reached as six states deposited instruments of ratification during UN General Assembly week in September 2026",
+                "asOf": "23 September 2026",
+                "sourceUrl": "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/"
+            },
+            {
+                "value": "two-thirds",
+                "unit": "of world's ocean",
+                "label": "Share of global ocean waters lying beyond national jurisdiction now covered by the treaty framework",
+                "asOf": "Entered into force 17 January 2026",
+                "sourceUrl": "https://news.un.org/en/story/2025/09/1165901"
+            },
+            {
+                "value": "11 to 22 January 2027",
+                "unit": "COP1 dates",
+                "label": "First Conference of the Parties scheduled at United Nations Headquarters in New York",
+                "asOf": "Scheduled",
+                "sourceUrl": "https://www.un.org/bbnjagreement/en"
+            }
+        ],
+        "timeline": [
+            {
+                "date": "2025-09-19",
+                "label": "Morocco and Sierra Leone become the 60th and 61st countries to join the treaty, starting the 120-day countdown to entry into force.",
+                "sourceUrl": "https://news.un.org/en/story/2025/09/1165901"
+            },
+            {
+                "date": "2026-01-17",
+                "label": "The BBNJ Agreement enters into force alongside a 40 million euro European Union Global Ocean Programme supporting developing countries.",
+                "sourceUrl": "https://oceans-and-fisheries.ec.europa.eu/news/high-seas-treaty-enters-force-milestone-ocean-conservation-2026-01-16_en"
+            },
+            {
+                "date": "2026-04-02",
+                "label": "The third Preparatory Commission closes in New York after two weeks of talks, sending unresolved voting and budget rules to COP1.",
+                "sourceUrl": "https://enb.iisd.org/sites/default/files/2026-04/enb25262e.pdf"
+            },
+            {
+                "date": "2026-09-23",
+                "label": "Germany, Papua New Guinea, Zimbabwe, Canada, Australia, and Brunei Darussalam deposit ratifications during UN General Assembly week, reaching 100 treaty deposits.",
+                "sourceUrl": "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/"
+            },
+            {
+                "date": "2026-11-12",
+                "label": "In Beijing, Foreign Ministry spokesperson Mao Ning objects to the 6 November Belgium–Chile joint secretariat bid and promotes Xiamen.",
+                "sourceUrl": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261112_12058413.html"
             }
         ],
         "waypoints": [
             {
+                "nodeId": "LatinAmerica",
+                "title": "High Seas Law Takes Effect",
+                "perspectiveLabel": "Rapa Nui ocean voice in Cali and treaty launch",
+                "perspectiveType": "local",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-01-17",
+                "narration": "At a UN biodiversity summit in Cali, Colombia, in October 2024, Indigenous Rapa Nui ocean advocate Sebastián Yankovic Pakarati described how his South Pacific island community of 8,000 people fishes from small artisanal boats [18]. Foreign fleets crowd the edge of Chile's exclusive economic zone, making local fish scarcer [18]. He called for the Salas y Gómez and Nazca ridges to be protected under the High Seas Treaty [18]. In September 2025, Morocco and Sierra Leone pushed the pact past its 60-country threshold [5].\n\nWhen the treaty took effect on 17 January 2026, Alliance of Small Island States Chair Ilana Seid of Palau urged fair implementation, and Rena Lee, who presided over the treaty negotiations, praised multilateral dialogue [1, 4]. International waters cover two-thirds of the ocean beyond coastal borders [5, 16]. Parties can now propose sanctuaries and require impact studies, and by September 2026, 100 parties had joined [4, 11]. Sovereignty—a state's authority over its land and coastal waters—ends at national limits, requiring shared rules on open seas.",
+                "focusQuestion": "Why did high-seas waters lack comprehensive protection before countries agreed to share rules beyond coastal borders?"
+            },
+            {
                 "nodeId": "UN_OPEC",
-                "title": "Separate Entry Into Force From Delivery",
-                "perspectiveLabel": "Official treaty process",
-                "perspectiveType": "institutional",
-                "narration": "The agreement entered into force in January 2026, but its institutions, funding, procedures, and conservation decisions still require implementation by parties.",
-                "focusQuestion": "Which early institutional decisions will most influence whether the treaty produces credible outcomes?"
+                "title": "Fishing Powers Guard the Rules",
+                "perspectiveLabel": "New York preparatory talks and voting clashes",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-04-02",
+                "narration": "In late March 2026 at United Nations Headquarters in New York, Co-Chairs Janine Coye-Felson of Belize and Adam McCarthy of Australia opened the third preparatory session for the treaty [3]. More than 200 government and civil-society delegates debated conference voting rules, scientific panels, and treaty finances [3]. When talks closed on 2 April 2026, Palau warned that \"the Ocean is not collateral to other processes,\" and Fiji urged governments to stop running down the clock [3].\n\nAhead of entry into force, major fishing nations China, Japan, and Brazil joined in time to secure seats in negotiating procedural rules and funding before the first conference [7]. Although 88 parties had ratified by April, Japan and Türkiye pressed for secret ballots on general matters, while Russia said that, if it took part in decisions, it would not join the consensus, meaning agreement without formal objection [3]. Power—maritime states using procedural rules to guard national positions—complicated talks before the summit.",
+                "focusQuestion": "How can procedural rules such as consensus voting protect large fishing states from unwanted treaty decisions?"
             },
             {
                 "nodeId": "AsiaPacific",
-                "title": "Design Participation Into the System",
-                "perspectiveLabel": "Pacific small-island-state proposal",
+                "title": "Pacific Voices Demand Fair Seats",
+                "perspectiveLabel": "Pacific sanctuary push and equity demands",
                 "perspectiveType": "local",
-                "narration": "PSIDS proposals seek structured roles for Indigenous peoples, local communities, and traditional knowledge rather than participation limited to observation.",
-                "focusQuestion": "How should expertise, representation, consent, and accountability operate when decisions affect communities with deep ocean relationships?"
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-09-23",
+                "narration": "In late September 2026, Greenpeace Australia Pacific campaigner Elle Lawless urged Canberra to champion a large high-seas sanctuary in the Tasman Sea between Australia and New Zealand [11]. That same week, ratifications deposited by Australia, Papua New Guinea, Brunei Darussalam, Canada, Germany, and Zimbabwe lifted treaty deposits to 100, and High Seas Alliance Director Rebecca Hubbard urged strong summit decisions [11]. Earlier, the European Union had backed a 40 million euro programme to help developing countries implement the pact [6].\n\nPacific leaders warned that legal text alone falls short without predictable funding and formal representation. Palau President Surangel Whipps Jr. cautioned that \"Finance cannot be an afterthought,\" and Pacific island negotiators proposed giving Indigenous traditional-knowledge holders seats on scientific panels [8, 9]. Meanwhile, pharmaceutical and biotech firms increasingly seek marine genetic material [16]. Legitimacy—public trust that global rules govern fairly rather than favour rich states—depends on equitable funding and seats.",
+                "focusQuestion": "Why do Pacific island states tie the treaty's legitimacy directly to funding and Indigenous representation?"
             },
             {
-                "nodeId": "Africa",
-                "title": "Make Capacity and Benefits Operational",
-                "perspectiveLabel": "Developing coastal-state implementation lens",
-                "perspectiveType": "local",
-                "narration": "The agreement's legitimacy depends partly on whether states and communities with fewer scientific and financial resources can participate in research, governance, and benefit sharing.",
-                "focusQuestion": "What funding and technology-transfer indicators would demonstrate more equal implementation capacity?"
-            },
-            {
-                "nodeId": "UN_OPEC",
-                "title": "Track the Unresolved Rules",
-                "perspectiveLabel": "Independent negotiation record",
-                "perspectiveType": "independent",
-                "narration": "IISD reports both negotiated progress and bracketed provisions that COP1 must resolve, preventing a premature claim that the governance architecture is complete.",
-                "focusQuestion": "Where could procedural disagreement most directly delay conservation, finance, or accountable decision-making?"
+                "nodeId": "China",
+                "title": "Secretariat Split Tests Cooperation",
+                "perspectiveLabel": "Beijing objection and the road to COP1",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-11-12",
+                "narration": "On 12 November 2026 at a press conference in Beijing, Chinese Foreign Ministry spokesperson Mao Ning formally objected to Belgium and Chile's merged secretariat bid while promoting China's candidate city of Xiamen [17]. On 6 November, Brussels and Santiago had combined their bids so Valparaíso would host the main secretariat while Brussels would house the clearing-house mechanism—the shared online hub for genetic research notices and conservation data [13]. Mao Ning called the unconsulted merger an \"unauthorized backroom deal\" flawed in at least six respects [17].\n\nInternational legal analysts also questioned whether the treaty permits splitting its seat across continents [14]. Parties open their first conference on 11 January 2027 in New York to settle voting rules, sanctuary review procedures, and a host city [2, 12]. Non-parties hold no vote and remain outside treaty duties even as scientists file initial genetic notices [2, 12, 16]. Interdependence—shared reliance on connected currents and migratory marine life—means opt-outs weaken conservation everywhere.",
+                "focusQuestion": "Why does a treaty governing nearly half of Earth's surface struggle when states split over its headquarters and non-parties opt out?"
             }
         ],
         "relatedCases": [
@@ -155,6 +481,10 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             {
                 "caseId": "ilo-seafarers-global-wage-floor",
                 "note": "Compare governing areas beyond national jurisdiction under BBNJ with flag-state labor jurisdiction at sea."
+            },
+            {
+                "caseId": "tuvalu-australia-falepili-union",
+                "note": "Compare multilateral ocean rules protecting half the planet with a bilateral Pacific treaty guarding atoll statehood."
             }
         ]
     },

@@ -2,9 +2,9 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
     {
         "id": "tuvalu-australia-falepili-union",
         "status": "active",
-        "reviewStatus": "update-in-progress",
+        "briefingVersion": 2,
         "title": "Tuvalu–Australia Falepili Union",
-        "subtitle": "Climate mobility, continuing statehood, and a new security partnership",
+        "subtitle": "How rising tides, up to 280 annual visas, and security pacts test Pacific statehood and fairness",
         "coverageRegion": "Pacific Islands",
         "regionTags": [
             "Pacific",
@@ -19,25 +19,37 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
             "Adaptation",
             "Asymmetric security partnership"
         ],
+        "concepts": [
+            "Sovereignty",
+            "Power",
+            "Interdependence",
+            "Legitimacy"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "peace-and-conflict"
+        ],
         "actors": [
-            "Tuvalu",
-            "Australia",
-            "Tuvaluan citizens"
+            "Government of Tuvalu",
+            "Government of Australia",
+            "Tuvaluan families and diaspora workers",
+            "Tuvalu opposition critics",
+            "Pacific regional observers"
         ],
         "nexusNodeIds": [
             "AsiaPacific",
             "UN_OPEC"
         ],
-        "statusSummary": "The Falepili Union entered into force on 28 August 2024. The treaty recognizes Tuvalu's continuing statehood and sovereignty despite climate-related sea-level rise and establishes a permanent-residence mobility pathway. For the 2026–27 program year, Australia allocated up to 280 visa places. Registration closed on 1 June 2026, while the published selection period runs from 9 June 2026 through 30 June 2027.",
-        "whyItMatters": "The arrangement links climate adaptation, mobility, legal continuity of a threatened state, culture, and security cooperation without treating mobility participants as refugees.",
-        "updatedAt": "2026-08-10",
+        "statusSummary": "In force since 28 August 2024, the Australia–Tuvalu Falepili Union closed registration on 1 June 2026 for its second annual ballot offering up to 280 permanent resident visas, after 8,750 people registered in 2025 [2, 5, 10]. Australia committed more than A$110 million in 2024 and coastal dredging had expanded Tuvalu's landmass by more than 10% by May 2026 [1, 3]. In October 2026, Prime Minister Anthony Albanese visited Tuvalu amid debate over the treaty's security terms and fossil-fuel exports [1, 3, 6].",
+        "whyItMatters": "The world's first bilateral climate-mobility treaty links permanent migration rights, enduring statehood recognition, coastal engineering, and strategic security leverage in a single bargain.",
+        "updatedAt": "2026-11-29",
         "confidence": "high",
-        "uncertainty": "The published selection window extends through 30 June 2027; registration having closed does not mean that all places have been filled. Annual allocations and administrative timing can change. The pathway is permanent-residence mobility, not formal refugee recognition, and claims about demographic or brain-drain effects need separate evidence.",
+        "uncertainty": "High registration in the first ballot—8,750 people, or more than half of Tuvalu's citizens—reflected families keeping their options open rather than immediate departure by every registrant [10]. Selection under the 2026–27 intake runs from 9 June 2026 through 30 June 2027, and long-term workforce loss remains contested [1, 5].",
         "sensitivity": "high",
-        "editorialCaution": "Describe the pathway as permanent-residence mobility rather than refugee status, preserve Tuvaluan agency, and distinguish registration, random selection, visa application, and actual migration.",
+        "editorialCaution": "Describe the Falepili Mobility Pathway as permanent-residence mobility rather than refugee status, highlight Tuvaluan constitutional leadership, and distinguish registration from actual departure.",
         "featured": false,
         "reviewCadenceDays": 30,
-        "reviewBy": "2026-09-09",
+        "reviewBy": "2026-12-29",
         "coordinates": {
             "latitude": -8.5211,
             "longitude": 179.1962
@@ -46,107 +58,386 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
             "mode": "regional",
             "locations": [
                 {
-                    "label": "Funafuti",
+                    "label": "Funafuti, Tuvalu",
                     "latitude": -8.5211,
                     "longitude": 179.1962,
-                    "role": "Tuvaluan government, community, and climate-continuity reference point"
+                    "role": "Capital atoll where ocean water surges through the ground at high tide and land reclamation has expanded Tuvalu's landmass by more than 10%"
                 },
                 {
-                    "label": "Canberra",
+                    "label": "Canberra, Australia",
                     "latitude": -35.2809,
                     "longitude": 149.13,
-                    "role": "Australian treaty and mobility-policy administration"
+                    "role": "Where Tuvalu opened its first High Commission in July 2025 and Australia administers up to 280 annual visas"
+                },
+                {
+                    "label": "Victoria, Australia",
+                    "latitude": -37.8136,
+                    "longitude": 144.9631,
+                    "role": "Destination state where Falepili visa recipients including Tuvaluan workers plan to settle"
                 }
             ]
         },
         "sources": [
             {
-                "title": "Hope in Tuvalu’s climate change response: Falepili to Digital Nation",
-                "publisher": "Development Policy Centre",
-                "publishedAt": "2026-02-20",
-                "url": "https://devpolicy.org/hope-in-tuvalus-climate-change-response-from-falepili-to-digital-nation-20260220/",
+                "title": "The majority of Tuvalu has applied to relocate to Australia to escape climate change. What happens now?",
+                "publisher": "ABC News Australia",
+                "publishedAt": "2026-05-21",
+                "url": "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
                 "perspectiveType": "local",
-                "perspective": "Tuvalu-centered account of mobility, culture, state continuity, and local adaptation choices",
-                "supports": "Why Tuvaluan agency and cultural continuity should not be reduced to a climate-loss narrative"
+                "perspective": "On-island reporting from Funafuti featuring Falepili visa recipient Tevaogali Elisala, Maina Talia, Stella Futiga, and Enele Sopoaga",
+                "supports": "Supports Falepili visa recipient Tevaogali Elisala and her four-year-old son Alfred, water seeping in from the ground and flooding the runway at high tide, Minister Maina Talia, Stella Futiga's Victoria plan, 15cm sea-level rise, James Lewis reporting >10% landmass growth, and Enele Sopoaga's critique."
             },
             {
-                "title": "Pacific Engagement visa (subclass 192) – Treaty stream ballot registration",
+                "title": "Australia-Tuvalu Falepili Union treaty",
+                "publisher": "Australian Department of Foreign Affairs and Trade (DFAT)",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-11-29",
+                "url": "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty",
+                "perspectiveType": "institutional",
+                "perspective": "Official Australian government treaty summary, annual allocation rules, and ballot dates",
+                "supports": "Supports 9 November 2023 signature, 28 August 2024 entry into force, up to 280 places agreed annually, 1 May to 1 June 2026 registration, and remittance pathway."
+            },
+            {
+                "title": "Whose security counts in the Pacific?",
+                "publisher": "University of Technology Sydney (reprinted from Crikey)",
+                "publishedAt": "2026-10-08",
+                "url": "https://www.uts.edu.au/news/2026/10/whose-security-counts-in-the-pacific",
+                "perspectiveType": "independent",
+                "perspective": "Independent analysis by Wanning Sun critiquing funding asymmetry and domestic rows over Pacific diplomacy",
+                "supports": "Supports breakdown of more than A$110 million immediate commitments, Dan Tehan calling the A$20 million pre-COP meeting in Fiji and Tuvalu a farce, Wanning Sun's security-spending critique, and Sopoaga/Teo sovereignty worries."
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "The Falepili Union: The Tuvalu–Australia Treaty Explained",
+                "publisher": "Office of the Ambassador to UNESCO and Special Envoy to the Commonwealth",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-11-23",
+                "url": "https://tuvalumission.tv/falepili-union.html",
+                "perspective": "Official Tuvaluan explanation emphasizing dignity, choice to stay, and non-refugee status",
+                "supports": "Supports Tuvalu framing Falepili around mutual neighbourly care, voluntary return freedom, and distinction from refugee status."
+            },
+            {
+                "title": "Pacific Engagement visa (subclass 192) – Treaty stream – Ballot country status",
                 "publisher": "Australian Department of Home Affairs",
                 "publishedAt": null,
                 "sourceType": "living-reference",
-                "updatedAt": "2026-04-16",
-                "reviewedAt": "2026-08-10",
-                "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/pacific-engagement/subclass-192-treaty-stream/ballot-registration",
-                "perspectiveType": "institutional",
-                "perspective": "Official eligibility, allocation, and 2026 ballot information",
-                "supports": "The pathway's legal status, annual allocation, and administrative operation"
+                "reviewedAt": "2026-11-29",
+                "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/pacific-engagement/subclass-192-treaty-stream/ballot-registration/ballot-country-status",
+                "perspective": "Official Australian immigration ballot notice",
+                "supports": "Supports 1 May to 1 June 2026 registration window and 9 June 2026 to 30 June 2027 selection period for the second Tuvalu ballot."
+            },
+            {
+                "title": "Tuvalu country brief",
+                "publisher": "Australian Department of Foreign Affairs and Trade (DFAT)",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-11-29",
+                "url": "https://www.dfat.gov.au/geo/tuvalu/tuvalu-country-brief",
+                "perspective": "Official bilateral diplomatic record through October 2026",
+                "supports": "Supports Tuvalu's 9,492 population (World Development Indicators, 2025), July 2025 Canberra High Commission opening, and October 2026 visit to Tuvalu by PM Albanese and Minister for Climate Change and Energy Chris Bowen for the Pre-COP Leaders' Event."
+            },
+            {
+                "title": "Tuvalu Development Cooperation Factsheet",
+                "publisher": "Australian Department of Foreign Affairs and Trade (DFAT)",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-11-29",
+                "url": "https://www.dfat.gov.au/sites/default/files/development-cooperation-fact-sheet-tuvalu.pdf",
+                "perspective": "Official May 2026 aid ledger tracking Australian development flows",
+                "supports": "Supports A$60.8 million total Australian ODA in 2024–25 and A$46.0 million total estimated ODA (A$26.0 million Country Programs) for 2026–27."
+            },
+            {
+                "title": "Tuvalu: One in three citizens apply for climate change visa",
+                "publisher": "BBC News",
+                "publishedAt": "2025-06-27",
+                "url": "https://www.bbc.com/news/articles/cvg9750vvwxo",
+                "perspective": "International coverage quoting Tuvalu Prime Minister Feleti Teo on statehood guarantees",
+                "supports": "Supports Prime Minister Feleti Teo praising legal recognition of future statehood and sovereignty, A$25 ballot fee, and healthcare and study benefits."
+            },
+            {
+                "title": "Earth Day: The battle to save a drowning Pacific island nation",
+                "publisher": "UN News",
+                "publishedAt": "2026-04-22",
+                "url": "https://news.un.org/en/story/2026/04/1167353",
+                "perspective": "UN reporting featuring UNDP Pacific official Tuya Altangerel on reclamation engineering",
+                "supports": "Supports Tuvalu Coastal Adaptation Project costing close to $55 million so far, phase-two plan adding eight hectares along Fongafale where 60% of the nation's population lives, and highest point under five metres."
+            },
+            {
+                "title": "Mobility provisions in recent Australia-Pacific bilateral agreements",
+                "publisher": "Devpolicy Blog (ANU Development Policy Centre)",
+                "publishedAt": "2026-09-11",
+                "url": "https://devpolicy.org/mobility-provisions-in-recent-australia-pacific-bilateral-agreements-20260911/",
+                "perspective": "Independent comparative policy analysis across six Pacific–Australia treaties",
+                "supports": "Supports 8,750 registrants in first ballot at A$25 each and absence of provisions for people forced to move suddenly after disasters."
+            },
+            {
+                "title": "Hope in Tuvalu's climate change response: Falepili to Digital Nation",
+                "publisher": "Devpolicy Blog (ANU Development Policy Centre)",
+                "publishedAt": "2026-02-20",
+                "url": "https://devpolicy.org/hope-in-tuvalus-climate-change-response-from-falepili-to-digital-nation-20260220/",
+                "perspective": "Pacific scholars challenging external narratives of inevitable island disappearance",
+                "supports": "Supports Funafuti Digital Nation consultations in late 2025 and January 2026 and criticism of deterministic media headlines."
+            },
+            {
+                "title": "Australia-Tuvalu mobility pathway: does it address the climate crisis?",
+                "publisher": "Devpolicy Blog (ANU Development Policy Centre)",
+                "publishedAt": "2025-07-01",
+                "url": "https://devpolicy.org/australia-tuvalu-mobility-pathway-20250701/",
+                "perspective": "First-hand policy critique flagging travel costs and Australia's emissions profile",
+                "supports": "Supports approximately US$1,600 round-trip airfares hindering easy circular travel and critique over Australia's global carbon emissions role."
+            },
+            {
+                "title": "Australia-Tuvalu Falepili Union: The First Bilateral Climate Mobility Treaty",
+                "publisher": "Carnegie Endowment for International Peace",
+                "publishedAt": "2025-09-09",
+                "url": "https://carnegieendowment.org/research/2025/09/australia-tuvalu-falepili-union-the-first-bilateral-climate-mobility-treaty",
+                "perspective": "Global climate-governance research tracing August 2023 proposal, October 2023 constitutional amendment, and 18 July 2025 close",
+                "supports": "Supports August 2023 Falepili proposal, October 2023 constitutional statehood and baseline coordinates amendment, and 18 July 2025 first ballot closing."
+            },
+            {
+                "title": "Friends to all: Falepili Union Treaty sets Tuvalu's security, Australia must deliver",
+                "publisher": "ASPI The Strategist",
+                "publishedAt": "2025-08-12",
+                "url": "https://www.aspistrategist.org.au/friends-to-all-falepili-union-treaty-sets-tuvalus-security-australia-must-deliver/",
+                "perspective": "Australian strategic analysis examining mutual-agreement security clauses and Pacific defense ties",
+                "supports": "Supports treaty mutual-agreement requirement on outside security deals and Tuvalu retaining diplomatic ties with Taiwan."
             },
             {
                 "title": "An Unthinkable Question: Tuvalu and the Falepili Union",
                 "publisher": "Victoria University of Wellington Law Review",
                 "publishedAt": "2026-06-15",
                 "url": "https://ojs.victoria.ac.nz/vuwlr/article/view/10760",
-                "perspectiveType": "independent",
-                "perspective": "Independent legal analysis of mobility, security, sovereignty, and continuing statehood",
-                "supports": "The treaty's legal innovations and tensions between protection and asymmetric security commitments"
+                "perspective": "Legal scholarship centering Tuvaluan agency in proposing and shaping the treaty",
+                "supports": "Supports evidence that Tuvalu initiated and aligned the Falepili Union with its long-standing constitutional and foreign-policy goals."
             }
         ],
-        "supplementalSources": [
+        "background": "Tuvalu comprises nine coral atolls and reef islands in the South Pacific with a population of 9,492 [6]. Its highest land sits less than five metres above sea level [1, 9]. Over the past three decades, surrounding seas have risen by about 15 centimetres, and at high tide ocean water surges through the ground and floods Funafuti's only international runway [1].\n\nAfter proposing a bilateral pact in August 2023, Tuvalu amended its constitution in October 2023 so its statehood and maritime baseline coordinates remain permanent even if physical land is lost [13]. Tuvalu and Australia signed the Falepili Union weeks later, and the treaty entered into force on 28 August 2024 [2, 13]. In July 2025, Tuvalu opened its first High Commission in Canberra [6].\n\nNamed after a Tuvaluan value of good neighbourliness, the treaty pairs statehood guarantees, up to 280 annual visas, and more than A$110 million in commitments with mutual consent over outside defence deals [2, 3, 4, 14]. Island families now weigh higher wages and safety abroad against losing essential workers at home [1].",
+        "backgroundSources": [
+            "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
+            "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty",
+            "https://www.uts.edu.au/news/2026/10/whose-security-counts-in-the-pacific",
+            "https://tuvalumission.tv/falepili-union.html",
+            "https://www.dfat.gov.au/geo/tuvalu/tuvalu-country-brief",
+            "https://news.un.org/en/story/2026/04/1167353",
+            "https://carnegieendowment.org/research/2025/09/australia-tuvalu-falepili-union-the-first-bilateral-climate-mobility-treaty",
+            "https://www.aspistrategist.org.au/friends-to-all-falepili-union-treaty-sets-tuvalus-security-australia-must-deliver/"
+        ],
+        "keyTerms": [
             {
-                "title": "Australia–Tuvalu Falepili Union treaty",
-                "publisher": "Australian Department of Foreign Affairs and Trade",
-                "publishedAt": null,
-                "sourceType": "living-reference",
-                "reviewedAt": "2026-08-10",
-                "milestoneDate": "2024-08-28",
-                "milestoneLabel": "Treaty entered into force",
-                "url": "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty",
-                "perspective": "Current official treaty and implementation overview"
+                "term": "Falepili",
+                "definition": "A Tuvaluan principle of good neighbourliness, mutual respect, and shared duty to care for neighbours in difficult times.",
+                "sourceUrl": "https://tuvalumission.tv/falepili-union.html"
             },
             {
-                "title": "Treaty stream ballot country status",
-                "publisher": "Australian Department of Home Affairs",
-                "publishedAt": null,
-                "sourceType": "living-reference",
-                "reviewedAt": "2026-08-10",
-                "milestoneDate": "2027-06-30",
-                "milestoneLabel": "Published 2026–27 selection period ends",
-                "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/pacific-engagement/subclass-192-treaty-stream/ballot-registration/ballot-country-status",
-                "perspective": "Official status and timing for the Tuvalu Treaty stream ballot"
+                "term": "Continuing statehood",
+                "definition": "Tuvalu's constitutional rule fixing its statehood and maritime baseline coordinates permanently, paired with Australia's treaty pledge to recognize Tuvalu's continuing statehood and sovereignty even if seas submerge land.",
+                "sourceUrl": "https://carnegieendowment.org/research/2025/09/australia-tuvalu-falepili-union-the-first-bilateral-climate-mobility-treaty"
+            },
+            {
+                "term": "Mobility with dignity",
+                "definition": "Permanent residency access in Australia with work, education, healthcare, and freedom to return so Tuvaluans move by choice rather than as refugees.",
+                "sourceUrl": "https://tuvalumission.tv/falepili-union.html"
+            },
+            {
+                "term": "Mutual security agreement clause",
+                "definition": "The treaty rule requiring Tuvalu and Australia to mutually agree on any future partnership on security or defence matters in Tuvalu with another state or entity.",
+                "sourceUrl": "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Prime Minister Feleti Teo (2024) & Climate Minister Maina Talia (May 2026)",
+                "claim": "The treaty secures binding legal recognition of future statehood while giving citizens options to stay on reclaimed land or work in Australia and return home [1, 8].",
+                "counterBy": "Former Prime Minister Enele Sopoaga (May 2026)",
+                "counterClaim": "The treaty restricts Tuvalu's security choices in an interventionist way while Australia refuses to commit to cutting fossil-fuel emissions [1, 3].",
+                "sourceUrls": [
+                    "https://www.bbc.com/news/articles/cvg9750vvwxo",
+                    "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
+                    "https://www.uts.edu.au/news/2026/10/whose-security-counts-in-the-pacific"
+                ]
+            },
+            {
+                "claimBy": "Australian High Commissioner David Charlton & DFAT (2026)",
+                "claim": "Opening a High Commission in Canberra supports a growing diaspora alongside circular movement, while Australia budgeted A$46 million in 2026-27 development aid [1, 6, 7].",
+                "counterBy": "Jess Marinaccio (Devpolicy) & Enele Sopoaga (2025–2026)",
+                "counterClaim": "Round-trip airfares of about US$1,600 make frequent travel home difficult [12]. Departures among adults aged 18 to 45 also risk draining Tuvalu's active workforce [1].",
+                "sourceUrls": [
+                    "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
+                    "https://www.dfat.gov.au/geo/tuvalu/tuvalu-country-brief",
+                    "https://www.dfat.gov.au/sites/default/files/development-cooperation-fact-sheet-tuvalu.pdf",
+                    "https://devpolicy.org/australia-tuvalu-mobility-pathway-20250701/"
+                ]
+            },
+            {
+                "claimBy": "Minister Chris Bowen & DFAT Diplomatic Record (October 2026)",
+                "claim": "Visiting Tuvalu for the Pre-COP Leaders' Event and co-hosting the regional climate meeting reflects the cost of doing sustained diplomacy in the Pacific [3, 6].",
+                "counterBy": "Shadow Energy Spokesman Dan Tehan & Analyst Wanning Sun (October 2026)",
+                "counterClaim": "Tehan called the meeting a farce and questioned taxpayer value, while Sun argued that Pacific defence spending escapes similar scrutiny [3].",
+                "sourceUrls": [
+                    "https://www.dfat.gov.au/geo/tuvalu/tuvalu-country-brief",
+                    "https://www.uts.edu.au/news/2026/10/whose-security-counts-in-the-pacific"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "Through 30 June 2027",
+                "indicator": "Selection window from 9 June 2026 through 30 June 2027 under the second Tuvalu treaty-stream visa ballot.",
+                "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/pacific-engagement/subclass-192-treaty-stream/ballot-registration/ballot-country-status"
+            },
+            {
+                "date": "Ongoing",
+                "indicator": "Progress on phase-two coastal land reclamation adding eight hectares along Fongafale in Funafuti, where 60% of Tuvalu's population lives.",
+                "sourceUrl": "https://news.un.org/en/story/2026/04/1167353"
+            }
+        ],
+        "examPrompts": [
+            "To what extent does the Australia–Tuvalu Falepili Union protect Tuvaluan sovereignty rather than deepen dependence on a larger regional power?",
+            "Evaluate whether bilateral mobility visas offer a legitimate and sufficient response for communities facing climate-driven displacement."
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Tuvalu's August 2023 treaty proposal and October 2023 constitutional amendment turned continuing statehood and dignified mobility into binding bilateral commitments.",
+                "sourceUrls": [
+                    "https://carnegieendowment.org/research/2025/09/australia-tuvalu-falepili-union-the-first-bilateral-climate-mobility-treaty",
+                    "https://ojs.victoria.ac.nz/vuwlr/article/view/10760"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "The Falepili Union entered into force on 28 August 2024, legally recognizing Tuvalu's continuing statehood and creating a mobility pathway agreed at up to 280 permanent resident visas a year.",
+                "sourceUrls": [
+                    "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty",
+                    "https://www.bbc.com/news/articles/cvg9750vvwxo"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "First-wave visa holders began moving to Australia and coastal reclamation expanded Tuvalu's landmass by over 10%, yet security strings drew domestic criticism and departures raised workforce concerns.",
+                "sourceUrls": [
+                    "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
+                    "https://www.uts.edu.au/news/2026/10/whose-security-counts-in-the-pacific"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "Australia combines more than A$110 million in commitments and up to 280 annual visas with a requirement for mutual consent over security and defence partnerships in Tuvalu.",
+            "sovereignty": "Fixed constitutional baselines and Australian treaty recognition affirm that Tuvalu retains sovereign statehood even if rising seas submerge land.",
+            "legitimacy": "Government leaders emphasize non-refugee dignity and coastal land reclamation, while critics argue Australia's coal and gas exports undercut climate credibility.",
+            "interdependence": "Diaspora remittances, work in Australia, and international adaptation grants tie Tuvaluan household resilience closely to Australian policy."
+        },
+        "essayBuilder": {
+            "prompt": "To what extent does the Australia–Tuvalu Falepili Union protect Tuvaluan sovereignty rather than deepen dependence on a larger regional power?",
+            "claim": "The Falepili Union sets an important precedent for continuing statehood and voluntary mobility, yet its security clause creates an asymmetric partnership.",
+            "evidence": "Australia legally recognizes Tuvalu's permanent sovereignty, offers up to 280 resident visas a year, and committed more than A$110 million toward coastal adaptation, connectivity, and budget support.",
+            "counterClaim": "However, the treaty requires mutual consent on any security or defence partnership in Tuvalu with third states or entities while working-age citizens relocate to Australia.",
+            "judgment": "On balance, Tuvalu secured legal guarantees that its own leaders proposed, though lasting autonomy depends on global emissions cuts and retaining skilled staff at home.",
+            "sourceUrls": [
+                "https://www.bbc.com/news/articles/cvg9750vvwxo",
+                "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty",
+                "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
+                "https://www.uts.edu.au/news/2026/10/whose-security-counts-in-the-pacific",
+                "https://carnegieendowment.org/research/2025/09/australia-tuvalu-falepili-union-the-first-bilateral-climate-mobility-treaty",
+                "https://ojs.victoria.ac.nz/vuwlr/article/view/10760"
+            ]
+        },
+        "keyFigures": [
+            {
+                "value": "280",
+                "unit": "annual visa cap",
+                "label": "Up to 280 permanent-residence places allocated yearly by ballot, with second-year registration running from 1 May to 1 June 2026",
+                "asOf": "2026–27 program year",
+                "sourceUrl": "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty"
+            },
+            {
+                "value": "8,750",
+                "unit": "2025 ballot registrants",
+                "label": "People who registered for the first Falepili visa ballot in 2025—more than half of Tuvalu's citizens—before random invitations to apply",
+                "asOf": "2025 inaugural ballot",
+                "sourceUrl": "https://devpolicy.org/mobility-provisions-in-recent-australia-pacific-bilateral-agreements-20260911/"
+            },
+            {
+                "value": "A$110 million",
+                "unit": "Australian commitments",
+                "label": "More than A$110 million in immediate commitments announced in 2024 across coastal reclamation, budget support, an undersea cable, and security infrastructure",
+                "asOf": "Announced 2024",
+                "sourceUrl": "https://www.uts.edu.au/news/2026/10/whose-security-counts-in-the-pacific"
+            }
+        ],
+        "timeline": [
+            {
+                "date": "2023-10",
+                "label": "After proposing the Falepili Union in August 2023, Tuvalu amends its constitution so statehood and baseline coordinates endure in perpetuity.",
+                "sourceUrl": "https://carnegieendowment.org/research/2025/09/australia-tuvalu-falepili-union-the-first-bilateral-climate-mobility-treaty"
+            },
+            {
+                "date": "2024-08-28",
+                "label": "The Australia–Tuvalu Falepili Union treaty enters into force across mobility, climate adaptation, and security.",
+                "sourceUrl": "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty"
+            },
+            {
+                "date": "2025-07-18",
+                "label": "Applications for the first annual Falepili visa ballot close on 18 July 2025 after opening on 16 June 2025.",
+                "sourceUrl": "https://carnegieendowment.org/research/2025/09/australia-tuvalu-falepili-union-the-first-bilateral-climate-mobility-treaty"
+            },
+            {
+                "date": "2026-06-01",
+                "label": "Registration closes for the second annual Falepili visa ballot, with selection running from 9 June 2026 through 30 June 2027.",
+                "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/pacific-engagement/subclass-192-treaty-stream/ballot-registration/ballot-country-status"
+            },
+            {
+                "date": "2026-10",
+                "label": "Australian Prime Minister Anthony Albanese and Minister for Climate Change and Energy Chris Bowen visit Tuvalu for the Pre-COP Leaders' Event.",
+                "sourceUrl": "https://www.dfat.gov.au/geo/tuvalu/tuvalu-country-brief"
             }
         ],
         "waypoints": [
             {
                 "nodeId": "AsiaPacific",
-                "title": "Continuing Statehood",
-                "perspectiveLabel": "Tuvalu and Australia treaty framework",
-                "perspectiveType": "institutional",
-                "narration": "Australia says the treaty legally recognizes Tuvalu's continuing statehood and sovereignty despite climate-related sea-level rise.",
-                "focusQuestion": "Can statehood remain legally continuous if habitable territory is severely reduced?"
-            },
-            {
-                "nodeId": "AsiaPacific",
-                "title": "Mobility With Dignity",
-                "perspectiveLabel": "Tuvaluan agency and community continuity",
+                "title": "Rising Tides, Enduring Statehood",
+                "perspectiveLabel": "Tuvalu visa recipient and treaty continuity",
                 "perspectiveType": "local",
-                "narration": "The pathway offers permanent residence in Australia to selected Tuvaluan citizens and their eligible families; it is not refugee status.",
-                "focusQuestion": "How can mobility policy preserve choice, culture, and connection to home?"
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2025-07-18",
+                "narration": "In May 2026, Falepili visa recipient Tevaogali Elisala sat at home in Tuvalu with her four-year-old son, Alfred, on her knee before leaving for Australia [1]. \"I don't want to leave,\" she said, explaining that even as islanders try to build seawalls along the coast, seawater keeps \"seeping in from the ground\" [1]. At high tide, the ocean surges through the ground and floods critical infrastructure, including Tuvalu's only international airport runway [1].\n\nTuvalu amended its constitution in October 2023 to fix its maritime baselines permanently, and Prime Minister Feleti Teo praised the Falepili Union—in force since August 2024—for legally recognizing Tuvalu's future statehood and sovereignty [2, 8, 13]. Under the treaty, Australia offers up to 280 permanent resident visas a year by ballot [2]. In the first ballot, in 2025, 8,750 people registered [10]. Those selected were invited to apply [4]. Sovereignty—continuing legal recognition of statehood and ocean rights—now holds in Tuvaluan and bilateral treaty law even if land recedes.",
+                "focusQuestion": "How can legal treaties protect a microstate's sovereign borders even as rising seas erode physical land?"
             },
             {
                 "nodeId": "AsiaPacific",
-                "title": "A Limited Annual Pathway",
-                "perspectiveLabel": "Australian Department of Home Affairs",
-                "perspectiveType": "institutional",
-                "narration": "Australia allocated up to 280 places for the 2026–27 program year. Registration closed on 1 June 2026, and the published selection period continues through 30 June 2027.",
-                "focusQuestion": "What does a fair allocation process look like when demand exceeds available places?"
+                "title": "Security Strings Behind the Ballot",
+                "perspectiveLabel": "May opposition critique and second visa ballot",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-06-01",
+                "narration": "In May 2026, while registration ran for the second annual visa ballot, former Tuvalu Prime Minister Enele Sopoaga condemned the treaty as \"interventionist\" and \"imperialistic\" [1, 5]. He argued that job and partnership promises covered over Australia's refusal to commit to cutting the greenhouse gas emissions warming Tuvalu [1]. Feleti Teo, the current prime minister, had earlier voiced concern that the treaty's security terms could limit Tuvalu's sovereignty [3].\n\nAlongside the visa pathway, Australia pledged more than A$110 million for coastal adaptation, budget support, Tuvalu's first undersea cable, and a national security coordination centre [3]. Under the treaty, both governments must mutually agree on any security or defence partnership in Tuvalu with another state or entity, even as Funafuti keeps diplomatic ties with Taiwan [1, 2, 14]. Power—tying urgent climate finance and residency access to joint control over security ties—tilts bargaining toward Canberra.",
+                "focusQuestion": "Why did Tuvaluan opposition leaders call the security clauses an unequal restriction on foreign policy?"
             },
             {
-                "nodeId": "UN_OPEC",
-                "title": "A Wider Legal Precedent",
-                "perspectiveLabel": "International-law implications",
-                "perspectiveType": "synthesis",
-                "narration": "The bilateral recognition of continuing statehood raises broader questions for international responses to sea-level rise.",
-                "focusQuestion": "Should international law adopt a general rule protecting statehood and maritime rights as seas rise?"
+                "nodeId": "AsiaPacific",
+                "title": "Rebuilding Land While Workers Depart",
+                "perspectiveLabel": "Funafuti dredging and Victoria migration",
+                "perspectiveType": "local",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2024-08-28",
+                "narration": "On Funafuti's shoreline in May 2026, Tuvalu Climate Change Minister Maina Talia stood on newly pumped lagoon sand where his house once sat on the beach, saying the raised land assures children of a future at home [1]. Elsewhere on the island, Stella Futiga, one of Tuvalu's first female camera operators at the Tuvalu Broadcasting Corporation, prepared to leave journalism for aged-care work in regional Victoria so her daughter could have \"a better life\" [1].\n\nAustralian coastal engineer James Lewis said dredging had expanded Tuvalu's landmass by more than 10%, part of a UN-backed coastal project costing close to US$55 million so far [1, 9]. Yet Sopoaga warned that many people leaving are aged 18 to 45, the country's active workforce [1]. Average annual incomes in Tuvalu sit just over A$22,000, and Australian officials note visa holders can send remittances home [1, 2]. Interdependence—households drawing on Australian wages while island services rely on local workers—links both countries.",
+                "focusQuestion": "How can outward migration simultaneously finance family resilience and hollow out an island's local workforce?"
+            },
+            {
+                "nodeId": "AsiaPacific",
+                "title": "Fairness Tests Beyond One Ballot",
+                "perspectiveLabel": "October leaders' visit and mobility limits",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-10",
+                "narration": "In October 2026, Australian Prime Minister Anthony Albanese and Climate Change and Energy Minister Chris Bowen visited Tuvalu for a pre-COP leaders' event [6]. In Australia, opposition spokesman Dan Tehan dismissed the A$20 million regional meeting in Fiji and Tuvalu as a \"farce\" [3]. Back in May, Minister Maina Talia had rejected calling citizens \"climate migrants,\" saying the treaty gives people options to work abroad and always come home, while Australian High Commissioner David Charlton called the pathway two-way [1, 4].\n\nAustralia also budgeted an estimated A$46 million in development aid to Tuvalu for 2026-27 [7]. Yet researcher Jess Marinaccio notes that return airfares of about US$1,600 make frequent visits home costly, and analysts point out that bilateral mobility deals say nothing about people forced to move suddenly after a disaster [10, 12]. Legitimacy—public trust that a wealthy neighbour acts as a fair climate partner rather than a patron—depends on pairing mobility with deeper emissions cuts.",
+                "focusQuestion": "Why do scholars say 280 voluntary visas cannot replace disaster assistance or global emissions cuts?"
             }
         ],
         "relatedCases": [
@@ -157,6 +448,10 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
             {
                 "caseId": "australia-meta-news-bargaining-tax",
                 "note": "Contrast Canberra's bilateral climate-mobility partnership in the Pacific with its sovereign tax confrontation against Meta."
+            },
+            {
+                "caseId": "high-seas-bbnj-implementation",
+                "note": "Compare a bilateral Pacific survival treaty with UN multilateral rules governing ocean ecosystems beyond national borders."
             }
         ]
     },

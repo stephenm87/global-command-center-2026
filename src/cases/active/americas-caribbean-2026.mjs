@@ -151,8 +151,9 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
     {
         "id": "usmca-2026-joint-review",
         "status": "active",
+        "briefingVersion": 2,
         "title": "USMCA After the 2026 Joint Review",
-        "subtitle": "Integration continues while annual bargaining replaces immediate extension",
+        "subtitle": "How North America's three economies bargain under annual reviews before 2036",
         "coverageRegion": "Americas & Caribbean",
         "regionTags": [
             "North America",
@@ -168,27 +169,37 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             "Industrial policy",
             "Supply-chain integration"
         ],
+        "concepts": [
+            "Sovereignty",
+            "Power",
+            "Interdependence",
+            "Legitimacy"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "rights-and-justice"
+        ],
         "actors": [
-            "United States",
-            "Mexico",
-            "Canada",
-            "North American workers",
-            "Manufacturers and agricultural producers"
+            "United States Trade Representative",
+            "Government of Mexico",
+            "Government of Canada",
+            "North American autoworker unions",
+            "Agricultural coalitions and manufacturers"
         ],
         "nexusNodeIds": [
             "USA",
             "LatinAmerica"
         ],
-        "statusSummary": "The United States declined an immediate 16-year extension at the 1 July 2026 joint review, moving the agreement into annual joint reviews while Canadian and Mexican statements confirm USMCA remains in force through 2036. On 2 October 2026, USTR opened a formal public-comment and hearing process (closing 12 January 2027) in advance of the 2027 annual joint review.",
-        "whyItMatters": "USMCA makes it possible to examine how deeply integrated economies use recurring negotiations to balance shared production networks against national industrial and political priorities.",
-        "updatedAt": "2026-11-17",
+        "statusSummary": "At the 1 July 2026 joint review, the US declined to extend the United States–Mexico–Canada Agreement (USMCA) for another 16 years, triggering annual reviews while the current pact runs until 2036 [2, 7, 14]. On 2 October 2026, US officials opened public comments closing on 12 January 2027 ahead of the next review, amid a 50% US tariff clash with Canada and a November Ontario auto-plant sale [3, 4, 15].",
+        "whyItMatters": "USMCA shows how integrated neighbours use rolling treaty reviews, industrial tariffs, and labor rules to bargain over factory jobs, farm exports, and supply-chain security.",
+        "updatedAt": "2026-11-29",
         "confidence": "high",
-        "uncertainty": "Negotiations and public consultations remain active ahead of the 2027 annual review and each government frames the review differently. Failure to grant an immediate extension must not be described as termination of the agreement.",
+        "uncertainty": "Negotiations ahead of the 1 July 2027 review deadline remain open: after imposing a 50% tariff on US$20 billion of Canadian imports in August 2026, Washington held back excess-capacity determinations on Mexico in November [3, 15, 16]. Declining an immediate 16-year renewal did not end the agreement, which remains in force until 2036 unless a party withdraws on six months' notice, though separate tariffs still alter cross-border trade [2, 3, 13, 14].",
         "sensitivity": "high",
-        "editorialCaution": "Negotiations remain active and each government frames the review differently. Failure to grant an immediate extension must not be described as termination of the agreement.",
+        "editorialCaution": "Distinguish non-renewal during the sixth-year review from treaty termination, and report labor, farm, and national government positions separately.",
         "featured": false,
         "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-17",
+        "reviewBy": "2026-12-29",
         "coordinates": {
             "latitude": 38.8951,
             "longitude": -77.0364
@@ -197,100 +208,402 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             "mode": "regional",
             "locations": [
                 {
-                    "label": "Washington, DC",
+                    "label": "Brampton, Ontario, Canada",
+                    "latitude": 43.7315,
+                    "longitude": -79.7624,
+                    "role": "Assembly plant Stellantis announced on 9 November 2026 that it had sold to defence contractor Roshel amid the US–Canada tariff war"
+                },
+                {
+                    "label": "Washington, D.C., United States",
                     "latitude": 38.8951,
                     "longitude": -77.0364,
-                    "role": "United States trade-policy capital and USTR seat driving the July 2026 non-extension decision and October 2026 review consultation"
+                    "role": "Where USTR declined a 16-year extension on 1 July 2026 and opened public comments for the 2027 review on 2 October"
                 },
                 {
-                    "label": "Ottawa",
-                    "latitude": 45.4215,
-                    "longitude": -75.6972,
-                    "role": "Canadian federal trade-negotiation capital where Global Affairs Canada leads provincial and national CUSMA review coordination"
-                },
-                {
-                    "label": "Mexico City",
+                    "label": "Mexico City, Mexico",
                     "latitude": 19.4326,
                     "longitude": -99.1332,
-                    "role": "Mexican capital and Secretaría de Economía seat for the trilateral T-MEC / USMCA joint review emphasizing treaty continuity through 2036"
+                    "role": "Site of the 23 July 2026 third bilateral negotiating round where Ambassador Greer met President Claudia Sheinbaum"
+                },
+                {
+                    "label": "Des Moines, Iowa, United States",
+                    "latitude": 41.5868,
+                    "longitude": -93.625,
+                    "role": "Site of the 2026 World Pork Expo producer roundtable ahead of the July review as nearly 160 farm and food groups urged USMCA renewal"
                 }
             ]
         },
         "sources": [
             {
-                "title": "Quinta Reunión de la Comisión de Libre Comercio del T-MEC: Proceso de Revisión Conjunta previsto en el artículo 34.7",
-                "publisher": "Secretaría de Economía de México",
+                "title": "NCGA Emphasizes USMCA Importance to Corn Growers, Calls for Renewal",
+                "publisher": "National Corn Growers Association (NCGA)",
                 "publishedAt": "2026-07-01",
-                "url": "https://www.gob.mx/se/prensa/quinta-reunion-de-la-comision-de-libre-comercio-del-t-mec-proceso-de-revision-conjunta-previsto-en-el-articulo-34-7?idiom=es-MX",
+                "url": "https://www.ncga.com/stay-informed/media/in-the-news/article/2026/07/ncga-emphasizes-usmca-importance-to-corn-growers-calls-for-renewal",
                 "perspectiveType": "local",
-                "perspective": "Mexican account of the joint review, continued term, and annual-review process",
-                "supports": "Mexico's regional-integration, industrial, and continued-agreement position"
+                "perspective": "Ohio farmer and NCGA President Jed Bower reacting on 1 July 2026 to non-renewal and calling for long-term certainty",
+                "supports": "Supports Jed Bower's title as an Ohio farmer and president of the National Corn Growers Association, his call for long-term certainty, Mexico as top US corn buyer and Canada as top ethanol market, and annual reviews through 2036."
             },
             {
-                "title": "American Farmers, Ranchers, Manufacturers, and Businesses Applaud President Trump for Not Rubber Stamping the USMCA",
-                "publisher": "Office of the United States Trade Representative",
-                "publishedAt": "2026-07-02",
-                "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/july/american-farmers-ranchers-manufacturers-and-businesses-applaud-president-trump-not-rubber-stamping",
+                "title": "Ambassador Greer Issues Statement on the USMCA Joint Review",
+                "publisher": "Office of the U.S. Trade Representative (USTR)",
+                "publishedAt": "2026-07-01",
+                "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review",
                 "perspectiveType": "institutional",
-                "perspective": "Official United States position explaining the decision not to extend immediately",
-                "supports": "The United States bargaining and economic-security rationale"
+                "perspective": "Official United States government statement on the 1 July 2026 Free Trade Commission virtual meeting",
+                "supports": "Supports Washington declining to renew USMCA in its current form on 1 July 2026 while keeping the agreement in force."
             },
             {
-                "title": "The United States Has Opted Not to Extend the USMCA",
-                "publisher": "Center for Strategic and International Studies",
-                "publishedAt": "2026-07-06",
-                "url": "https://www.csis.org/analysis/united-states-has-opted-not-extend-usmca",
+                "title": "USTR initiates next stage of USMCA review",
+                "publisher": "Supply Chain Dive",
+                "publishedAt": "2026-10-07",
+                "url": "https://www.supplychaindive.com/news/ustr-initiates-next-stage-of-usmca-review/832285/",
                 "perspectiveType": "independent",
-                "perspective": "Independent analysis of the legal timeline and economic costs of recurring review",
-                "supports": "The distinction between non-extension, annual review, and termination"
+                "perspective": "Independent supply-chain journalism reporting October 2026 public review steps and the August–September US–Canada tariff clash",
+                "supports": "Supports August 2026 50% US tariffs on US$20 billion in Canadian imports, Canada's September retaliation, Greer–Ebrard Milwaukee G20 sideline talk, and 1 July 2027 next review deadline."
             }
         ],
         "supplementalSources": [
             {
-                "title": "Minister LeBlanc updates provincial and territorial ministers responsible for International Trade on CUSMA Joint Review",
+                "title": "Sale of Brampton Assembly Plant a betrayal by Stellantis",
+                "publisher": "Unifor Auto Talks 2026",
+                "publishedAt": "2026-11-09",
+                "url": "https://autotalks.uniforautohub.ca/sale_of_brampton_assembly_plant_a_betrayal_by_stellantis",
+                "perspective": "First-hand Canadian autoworker union condemnation by Unifor National President Lana Payne and Vito Beato",
+                "supports": "Supports Stellantis's 9 November 2026 announcement selling Brampton Assembly Plant to defence contractor Roshel and Unifor's opposition citing lost auto jobs and US trade war promises."
+            },
+            {
+                "title": "Hundreds of UAW Members Speak Out for New Trade Deal as UAW Outlines Priorities for Worker-Centered Trade",
+                "publisher": "United Auto Workers (UAW)",
+                "publishedAt": "2025-11-04",
+                "url": "https://uaw.org/hundreds-of-uaw-members-speak-out-for-new-trade-deal-as-uaw-outlines-priorities-for-worker-centered-trade/",
+                "perspective": "First-hand U.S. autoworker union critique by UAW President Shawn Fain",
+                "supports": "Supports Shawn Fain citing 5 million manufacturing jobs lost and 90,000 plant closures since NAFTA and demanding a North American manufacturing wage floor."
+            },
+            {
+                "title": "Officials Must Use July 1 USMCA Six-Year Review Ministerial Meeting to Commit to Making Major, Necessary Improvements to Pact",
+                "publisher": "Office of Congresswoman Rosa DeLauro",
+                "publishedAt": "2026-06-30",
+                "url": "https://delauro.house.gov/media-center/press-releases/officials-must-use-july-1-usmca-six-year-review-ministerial-meeting",
+                "perspective": "Joint statement from U.S. lawmakers and industrial unions urging overhaul rather than extension as-is",
+                "supports": "Supports Rep. Rosa DeLauro and presidents of UAW, USW, IAM, and Carpenters citing Mexican manufacturing wages 88% below US manufacturing wages and rapid-response labor gains."
+            },
+            {
+                "title": "Statement by Minister LeBlanc following trilateral CUSMA joint review meeting",
                 "publisher": "Global Affairs Canada",
-                "publishedAt": "2026-07-03",
-                "url": "https://www.canada.ca/en/global-affairs/news/2026/07/minister-leblanc-updates-provincial-and-territorial-ministers-responsible-for-international-trade-on-cusma-joint-review.html",
-                "perspective": "Official Canadian account emphasizing continuity and Canadian priorities"
+                "publishedAt": "2026-07-01",
+                "url": "https://www.canada.ca/en/global-affairs/news/2026/07/statement-by-minister-leblanc-following-trilateral-cusma-joint-review-meeting.html",
+                "perspective": "Official Canadian government readout supporting full 16-year renewal and tariff relief",
+                "supports": "Supports Canada backing extension, C$3.5 billion daily US–Canada border trade in 2025, and talks on steel, aluminum, auto, and lumber tariffs."
+            },
+            {
+                "title": "Quinta Reunión de la Comisión de Libre Comercio del T-MEC Proceso de Revisión Conjunta previsto en el artículo 34.7",
+                "publisher": "Secretaría de Economía (Gobierno de México)",
+                "publishedAt": "2026-07-01",
+                "url": "https://www.gob.mx/se/prensa/quinta-reunion-de-la-comision-de-libre-comercio-del-t-mec-proceso-de-revision-conjunta-previsto-en-el-articulo-34-7?idiom=es-MX",
+                "perspective": "Official Mexican government statement presenting President Claudia Sheinbaum's pro-extension letter",
+                "supports": "Supports Secretary Marcelo Ebrard presenting President Sheinbaum's extension support letter and over 80% of Mexican exports entering the United States duty-free."
+            },
+            {
+                "title": "American Farmers, Ranchers, Manufacturers, and Businesses Applaud President Trump for Not Rubber Stamping the USMCA",
+                "publisher": "Office of the U.S. Trade Representative (USTR)",
+                "publishedAt": "2026-07-02",
+                "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/july/american-farmers-ranchers-manufacturers-and-businesses-applaud-president-trump-not-rubber-stamping",
+                "perspective": "U.S. industry and agricultural statements backing tough review demands",
+                "supports": "Supports US dairy groups shipping over 40% of exports by value to Mexico and Canada alongside R-CALF CEO Bill Bullard backing bilateral renegotiation."
+            },
+            {
+                "title": "Joint Statement from Ambassador Jamieson Greer and Mexican Secretary of Economy Marcelo Ebrard",
+                "publisher": "Office of the U.S. Trade Representative (USTR)",
+                "publishedAt": "2026-07-23",
+                "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/joint-statement-ambassador-jamieson-greer-and-mexican-secretary-economy-marcelo-ebrard",
+                "perspective": "Bilateral U.S.–Mexico negotiating readout from Mexico City Round 3",
+                "supports": "Supports Ambassador Greer meeting President Claudia Sheinbaum in Mexico City on 23 July 2026 and Greer and Secretary Ebrard directing further talks on autos, steel, labor, agriculture, and non-party free-riding."
+            },
+            {
+                "title": "Report to Congress on the Operation of the United States-Mexico-Canada Agreement with Respect to Trade in Automotive Goods",
+                "publisher": "Office of the U.S. Trade Representative (USTR)",
+                "publishedAt": "2026-07-01",
+                "url": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/2026%20USMCA%20Autos%20Report%20to%20Congress_070126.pdf",
+                "perspective": "Official U.S. government economic report evaluating auto content rules and deficits",
+                "supports": "Supports 75% North American vehicle-value rules, 40%–45% US$16/hour high-wage rules (with permitted credits), April 2025 25% vehicle duties and May 2025 auto-parts duties, and US$138.2 billion US auto deficit with Mexico in 2024."
+            },
+            {
+                "title": "USMCA: Reviewing the Backbone of North American Agriculture Trade",
+                "publisher": "American Farm Bureau Federation",
+                "publishedAt": "2026-08-03",
+                "url": "https://www.fb.org/intel/policy/usmca-reviewing-the-backbone-of-north-american-agriculture-trade",
+                "perspective": "U.S. farm federation analysis of integrated livestock chains and dispute panels",
+                "supports": "Supports live Canadian hogs finishing in US plants before returning north, growth in US farm exports from US$8.9 billion in 1993 to nearly US$60 billion in 2024, and USMCA's corn biotechnology panel ruling."
+            },
+            {
+                "title": "Trump says the U.S. doesn't need a trade deal with its neighbors. Farm groups push hard for renewal.",
+                "publisher": "Harvest Public Media / Illinois Public Media",
+                "publishedAt": "2026-07-06",
+                "url": "https://ipmnewsroom.org/trump-says-the-u-s-doesnt-need-a-trade-deal-with-its-neighbors-farm-groups-push-hard-for-renewal/",
+                "perspective": "Independent Midwest public-media farm journalism covering the World Pork Expo and nearly 160 trilateral farm groups",
+                "supports": "Supports Farmers for Free Trade board chairman Bob Hemesath moderating an earlier-month World Pork Expo roundtable in Des Moines, nearly 160 farm and food groups urging renewal, six-month withdrawal notice, and Purdue economist Joseph Balagtas citing about US$700 in annual household savings from a study funded by the Corn Refiners Association."
+            },
+            {
+                "title": "USMCA 2026 Joint Review: United States declines to extend Agreement, triggering annual reviews",
+                "publisher": "White & Case LLP",
+                "publishedAt": "2026-07-02",
+                "url": "https://www.whitecase.com/insight-alert/usmca-2026-joint-review-united-states-declines-extend-agreement-triggering-annual",
+                "perspective": "Cross-border trade law analysis explaining extension clauses and expiry timeline",
+                "supports": "Supports legal distinction between declining 16-year extension and the pact remaining in force until 1 July 2036 with annual joint reviews."
             },
             {
                 "title": "USTR Seeks Public Comment on the 2027 Joint Review of USMCA",
-                "publisher": "Office of the United States Trade Representative",
+                "publisher": "Office of the U.S. Trade Representative (USTR)",
                 "publishedAt": "2026-10-02",
                 "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ustr-seeks-public-comment-2027-joint-review-usmca",
-                "perspective": "Official USTR public-consultation and hearing notice for the 2027 annual joint review cycle (open through 12 January 2027)"
+                "perspective": "Official notice opening formal public input ahead of July 2027 annual review",
+                "supports": "Supports 2 October 2026 consultation opening with a 12 January 2027 written comment deadline."
+            },
+            {
+                "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+                "publisher": "Office of the U.S. Trade Representative (USTR)",
+                "publishedAt": "2026-11-25",
+                "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+                "perspective": "Official November 2026 trade-remedy update showing Mexico excluded from new determinations",
+                "supports": "Supports Washington targeting 14 trading partners on manufacturing excess capacity in November 2026 while withholding determinations on Mexico."
+            }
+        ],
+        "background": "In July 2020, the United States–Mexico–Canada Agreement (USMCA) replaced the older North American Free Trade Agreement (NAFTA) [7, 13]. The revised pact linked North America's economies under stricter rules on regional car content and factory pay, requiring at least 40% of passenger-car value—including permitted credits—to meet a US$16 hourly high-wage threshold [6, 11]. Unlike open-ended trade treaties, it added a 16-year sunset clause, so the pact expires in 2036 unless the member governments agree in writing to extend it [12, 14].\n\nDuty-free access deepened trade across both borders. By 2025, C$3.5 billion worth of goods and services crossed the US–Canada border every day [7]. More than 80% of Mexican exports also entered the US without tariffs [8]. Annual US farm exports to both neighbours had stood at US$8.9 billion in 1993 [12]. By 2024, those shipments reached nearly US$60 billion [12].\n\nYet workers and rural towns bear the cost of uneven gains and fresh tariff disputes [4, 13]. United Auto Workers (UAW) President Shawn Fain cited 5 million lost manufacturing jobs and 90,000 plant closures since NAFTA began [5]. Meanwhile, nearly 160 farm and food groups urged renewal to protect cross-border markets [13].",
+        "backgroundSources": [
+            "https://uaw.org/hundreds-of-uaw-members-speak-out-for-new-trade-deal-as-uaw-outlines-priorities-for-worker-centered-trade/",
+            "https://delauro.house.gov/media-center/press-releases/officials-must-use-july-1-usmca-six-year-review-ministerial-meeting",
+            "https://www.canada.ca/en/global-affairs/news/2026/07/statement-by-minister-leblanc-following-trilateral-cusma-joint-review-meeting.html",
+            "https://www.fb.org/intel/policy/usmca-reviewing-the-backbone-of-north-american-agriculture-trade",
+            "https://www.gob.mx/se/prensa/quinta-reunion-de-la-comision-de-libre-comercio-del-t-mec-proceso-de-revision-conjunta-previsto-en-el-articulo-34-7?idiom=es-MX",
+            "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/2026%20USMCA%20Autos%20Report%20to%20Congress_070126.pdf",
+            "https://ipmnewsroom.org/trump-says-the-u-s-doesnt-need-a-trade-deal-with-its-neighbors-farm-groups-push-hard-for-renewal/",
+            "https://autotalks.uniforautohub.ca/sale_of_brampton_assembly_plant_a_betrayal_by_stellantis",
+            "https://www.whitecase.com/insight-alert/usmca-2026-joint-review-united-states-declines-extend-agreement-triggering-annual"
+        ],
+        "keyTerms": [
+            {
+                "term": "Joint review and sunset clause",
+                "definition": "The treaty rule that triggered annual reviews until 2036 once the US declined renewal on 1 July 2026, while allowing the three governments to agree in writing to a 16-year extension at any time before expiry.",
+                "sourceUrl": "https://www.whitecase.com/insight-alert/usmca-2026-joint-review-united-states-declines-extend-agreement-triggering-annual"
+            },
+            {
+                "term": "Rules of origin",
+                "definition": "Minimum regional content thresholds—such as 75% North American value for passenger vehicles and light trucks—required for goods to qualify for USMCA tariff preferences.",
+                "sourceUrl": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/2026%20USMCA%20Autos%20Report%20to%20Congress_070126.pdf"
+            },
+            {
+                "term": "Labor value content rule",
+                "definition": "A rule requiring at least 40% of passenger-car value and 45% of light- and heavy-truck value—including permitted credits—to meet a high-wage standard averaging at least US$16 an hour.",
+                "sourceUrl": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/2026%20USMCA%20Autos%20Report%20to%20Congress_070126.pdf"
+            },
+            {
+                "term": "Facility-specific rapid response mechanism",
+                "definition": "A USMCA labor enforcement tool that lets unions or workers petition the US government to investigate denials of collective-bargaining rights at specific facilities in Mexico.",
+                "sourceUrl": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/2026%20USMCA%20Autos%20Report%20to%20Congress_070126.pdf"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Ambassador Jamieson Greer (USTR) & Bill Bullard (R-CALF CEO, 1–2 July 2026)",
+                "claim": "Declining an immediate extension avoids rubber-stamping trade deficits and lets Washington press for separate bilateral trade deals [2, 9].",
+                "counterBy": "Minister Dominic LeBlanc (Canada) & Jed Bower (NCGA President, 1 July 2026)",
+                "counterClaim": "Withholding full renewal creates yearly uncertainty for businesses and denies corn growers the long-term certainty they need across key corn and ethanol markets [1, 7].",
+                "sourceUrls": [
+                    "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review",
+                    "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/july/american-farmers-ranchers-manufacturers-and-businesses-applaud-president-trump-not-rubber-stamping",
+                    "https://www.ncga.com/stay-informed/media/in-the-news/article/2026/07/ncga-emphasizes-usmca-importance-to-corn-growers-calls-for-renewal",
+                    "https://www.canada.ca/en/global-affairs/news/2026/07/statement-by-minister-leblanc-following-trilateral-cusma-joint-review-meeting.html"
+                ]
+            },
+            {
+                "claimBy": "Shawn Fain (UAW President) & Lana Payne (Unifor National President, 2025–2026)",
+                "claim": "USMCA failed to stop corporations from shifting jobs south or selling off plants, so unions want continental wage floors and domestic production commitments [4, 5].",
+                "counterBy": "Purdue Economist Joseph Balagtas (Corn Refiners Association–funded study) & Farm Bureau (2026)",
+                "counterClaim": "A Purdue study funded by the Corn Refiners Association estimated NAFTA and USMCA tariff cuts save US households about US$700 a year [13]. Annual US farm exports to both neighbours also neared US$60 billion in 2024 [12].",
+                "sourceUrls": [
+                    "https://uaw.org/hundreds-of-uaw-members-speak-out-for-new-trade-deal-as-uaw-outlines-priorities-for-worker-centered-trade/",
+                    "https://autotalks.uniforautohub.ca/sale_of_brampton_assembly_plant_a_betrayal_by_stellantis",
+                    "https://www.fb.org/intel/policy/usmca-reviewing-the-backbone-of-north-american-agriculture-trade",
+                    "https://ipmnewsroom.org/trump-says-the-u-s-doesnt-need-a-trade-deal-with-its-neighbors-farm-groups-push-hard-for-renewal/"
+                ]
+            },
+            {
+                "claimBy": "U.S. & Mexican Trade Officials (23 July 2026 Mexico City Round)",
+                "claim": "Bilateral talks aim to grow North American manufacturing, strengthen regional supply chains, and address free-riding from non-parties [10].",
+                "counterBy": "Rep. Rosa DeLauro & Industrial Union Presidents (30 June 2026)",
+                "counterClaim": "Without stronger continental labor rules, multinational companies can keep using the threat of offshoring to hold down American workers' pay [6].",
+                "sourceUrls": [
+                    "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/joint-statement-ambassador-jamieson-greer-and-mexican-secretary-economy-marcelo-ebrard",
+                    "https://delauro.house.gov/media-center/press-releases/officials-must-use-july-1-usmca-six-year-review-ministerial-meeting"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "12 January 2027",
+                "indicator": "Closing deadline for U.S. Trade Representative public comments ahead of the first annual USMCA review cycle.",
+                "sourceUrl": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ustr-seeks-public-comment-2027-joint-review-usmca"
+            },
+            {
+                "date": "1 July 2027",
+                "indicator": "First mandatory annual joint review deadline for the United States, Mexico, and Canada.",
+                "sourceUrl": "https://www.supplychaindive.com/news/ustr-initiates-next-stage-of-usmca-review/832285/"
+            }
+        ],
+        "examPrompts": [
+            "To what extent does economic interdependence constrain a major state from using unilateral tariffs to reshape regional trade agreements?",
+            "Evaluate how state sovereignty over national tariff policy conflicts with workers' and farmers' demands for stable cross-border trade rules."
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Union protests over offshoring alongside a US$138.2 billion US automotive trade deficit with Mexico in 2024 sharpened pressure over origin rules and wages ahead of the 2026 review.",
+                "sourceUrls": [
+                    "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/2026%20USMCA%20Autos%20Report%20to%20Congress_070126.pdf",
+                    "https://uaw.org/hundreds-of-uaw-members-speak-out-for-new-trade-deal-as-uaw-outlines-priorities-for-worker-centered-trade/"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "MIXED",
+                "evidence": "On 1 July 2026, Washington declined a 16-year extension despite support from Mexico and Canada, shifting the agreement into annual reviews while keeping it in force until 2036.",
+                "sourceUrls": [
+                    "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review",
+                    "https://www.canada.ca/en/global-affairs/news/2026/07/statement-by-minister-leblanc-following-trilateral-cusma-joint-review-meeting.html",
+                    "https://www.gob.mx/se/prensa/quinta-reunion-de-la-comision-de-libre-comercio-del-t-mec-proceso-de-revision-conjunta-previsto-en-el-articulo-34-7?idiom=es-MX"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "WEAK",
+                "evidence": "US and Mexican officials held a third negotiating round in July and met again at Milwaukee's G20 trade meeting, yet a 50% US–Canada tariff clash erupted in August and Stellantis sold its Brampton plant in November.",
+                "sourceUrls": [
+                    "https://www.supplychaindive.com/news/ustr-initiates-next-stage-of-usmca-review/832285/",
+                    "https://autotalks.uniforautohub.ca/sale_of_brampton_assembly_plant_a_betrayal_by_stellantis"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "Washington uses 25% auto tariffs and 50% duties on selected Canadian goods to press neighbours for bilateral concessions despite a shared trade pact.",
+            "sovereignty": "Withholding unanimous consent on 1 July 2026 allowed the United States to force annual reviews without formally withdrawing from the agreement.",
+            "legitimacy": "A USMCA dispute panel backed the US challenge to Mexican corn biotech limits, but auto-plant sales and tariff fights leave industrial workers doubting the deal protects jobs.",
+            "interdependence": "C$3.5 billion in daily US–Canada border trade and cross-border livestock and dairy chains raise costs on both sides of the border when tariffs disrupt trade."
+        },
+        "essayBuilder": {
+            "prompt": "To what extent does economic interdependence constrain a major state from using unilateral tariffs to reshape regional trade agreements?",
+            "claim": "Deep North American production links prevent a sudden break in regional trade, yet unilateral tariff leverage still lets Washington reshape the terms of bargaining.",
+            "evidence": "Even though the US declined a 16-year renewal on 1 July 2026 and kept its 2025 25% vehicle and auto-parts duties in place, the pact remains in force until 2036 and bilateral talks with Mexico continue.",
+            "counterClaim": "However, after Washington placed a 50% tariff on US$20 billion of Canadian goods in August 2026, Ottawa retaliated in September and Stellantis sold its Brampton plant in November, showing integration does not shield factory towns.",
+            "judgment": "On balance, shared farm and factory supply chains preserve the baseline agreement in the short run while leaving long-term investment exposed to annual political pressure.",
+            "sourceUrls": [
+                "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review",
+                "https://www.whitecase.com/insight-alert/usmca-2026-joint-review-united-states-declines-extend-agreement-triggering-annual",
+                "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/2026%20USMCA%20Autos%20Report%20to%20Congress_070126.pdf",
+                "https://www.supplychaindive.com/news/ustr-initiates-next-stage-of-usmca-review/832285/",
+                "https://autotalks.uniforautohub.ca/sale_of_brampton_assembly_plant_a_betrayal_by_stellantis"
+            ]
+        },
+        "keyFigures": [
+            {
+                "value": "16 years",
+                "unit": "extension declined",
+                "label": "Renewal term Washington declined to confirm on 1 July 2026, triggering annual reviews while the current agreement runs until 2036",
+                "asOf": "1 July 2026",
+                "sourceUrl": "https://www.whitecase.com/insight-alert/usmca-2026-joint-review-united-states-declines-extend-agreement-triggering-annual"
+            },
+            {
+                "value": "50%",
+                "unit": "tariff rate",
+                "label": "US tariff placed on US$20 billion of Canadian imports in August 2026, prompting Canadian retaliatory duties in September",
+                "asOf": "August–September 2026",
+                "sourceUrl": "https://www.supplychaindive.com/news/ustr-initiates-next-stage-of-usmca-review/832285/"
+            },
+            {
+                "value": "12 January 2027",
+                "unit": "comment deadline",
+                "label": "Closing date for public comments opened on 2 October 2026 ahead of the 2027 annual joint review",
+                "asOf": "Opened 2 October 2026",
+                "sourceUrl": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ustr-seeks-public-comment-2027-joint-review-usmca"
+            }
+        ],
+        "timeline": [
+            {
+                "date": "2026-07-01",
+                "label": "At the sixth-year virtual joint review, the United States declines a 16-year renewal while Canada and Mexico back extension, starting annual reviews toward 2036.",
+                "sourceUrl": "https://www.whitecase.com/insight-alert/usmca-2026-joint-review-united-states-declines-extend-agreement-triggering-annual"
+            },
+            {
+                "date": "2026-07-23",
+                "label": "US Trade Representative Jamieson Greer meets President Claudia Sheinbaum in Mexico City during the third bilateral round, and Greer and Secretary Marcelo Ebrard direct further talks.",
+                "sourceUrl": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/joint-statement-ambassador-jamieson-greer-and-mexican-secretary-economy-marcelo-ebrard"
+            },
+            {
+                "date": "2026-09",
+                "label": "Canada imposes retaliatory duties in September after the US placed a 50% tariff on US$20 billion of Canadian goods in August.",
+                "sourceUrl": "https://www.supplychaindive.com/news/ustr-initiates-next-stage-of-usmca-review/832285/"
+            },
+            {
+                "date": "2026-10-02",
+                "label": "USTR opens a formal public comment period running through 12 January 2027 ahead of the 2027 annual joint review.",
+                "sourceUrl": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ustr-seeks-public-comment-2027-joint-review-usmca"
+            },
+            {
+                "date": "2026-11-09",
+                "label": "Stellantis announces the sale of its Brampton Assembly Plant to Roshel, drawing sharp criticism from Unifor National President Lana Payne and Local 1285.",
+                "sourceUrl": "https://autotalks.uniforautohub.ca/sale_of_brampton_assembly_plant_a_betrayal_by_stellantis"
             }
         ],
         "waypoints": [
             {
                 "nodeId": "USA",
-                "title": "No Immediate Extension",
-                "narration": "USTR says the United States declined to extend USMCA automatically while it seeks changes through further negotiation.",
-                "focusQuestion": "When does withholding certainty create useful leverage, and when does it impose excessive cost?"
-            },
-            {
-                "nodeId": "LatinAmerica",
-                "title": "The Agreement Continues",
-                "narration": "Canadian and Mexican official statements emphasize that USMCA remains in force through 2036 despite the absence of an immediate extension.",
-                "focusQuestion": "Why is the distinction between continuation and extension politically important?"
+                "title": "A Trade Pact Put on Notice",
+                "perspectiveLabel": "Brampton autoworkers and the July review",
+                "perspectiveType": "local",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-07-01",
+                "narration": "On 9 November 2026 in Brampton, Ontario, autoworkers learned that Stellantis had sold their assembly plant to the defence contractor Roshel [4]. Local union president Vito Beato said steady auto jobs were traded for uncertain defence roles, and Unifor National President Lana Payne said the sale broke Ottawa's promise to protect autoworkers in the US trade war [4]. Four months earlier, on 1 July 2026, US Trade Representative Jamieson Greer had told his Mexican and Canadian counterparts that Washington would not extend USMCA as written [2, 7].\n\nBecause the US declined to extend it, the agreement stays in force until 2036, and the three governments must now review it every year [14]. Canada and Mexico had backed renewal, and US–Canada trade reached C$3.5 billion a day in 2025 [7, 8]. Jed Bower, an Ohio farmer and president of the National Corn Growers Association, said growers needed \"long-term certainty\" [1]. Sovereignty—a state's legal authority over its trade rules—let Washington withhold renewal without leaving the pact.",
+                "focusQuestion": "How can one member withhold a long-term treaty extension while keeping duty-free trade rules in force?"
             },
             {
                 "nodeId": "USA",
-                "title": "Industrial Bargaining",
-                "narration": "Official updates describe continuing talks over steel, aluminum, strategic sectors, and regional supply chains.",
-                "focusQuestion": "Who gains and who loses when trade rules are redesigned around economic security?"
+                "title": "Unions and Tariff Leverage",
+                "perspectiveLabel": "Washington labor coalition and auto tariffs",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-07-01",
+                "narration": "On 30 June 2026 in Washington, Congresswoman Rosa DeLauro joined the presidents of the auto, steel, machinist, and carpenter unions to urge ministers not to extend the pact unchanged [6]. Although its rapid-response labor tool had helped workers at Mexican factories, the coalition said companies still used threats of moving production south to hold down pay [6]. According to the coalition, manufacturing wages in Mexico remained 88% lower than in the US [6].\n\nWashington paired labor demands with tariff pressure, keeping the 25% duties imposed on imported cars in April 2025 and on certain auto parts in May [11]. Under the treaty, passenger vehicles must already reach 75% North American value to qualify for USMCA tariff preferences [11]. Even so, the US auto trade deficit with Mexico hit US$138.2 billion in 2024, while Canadian Minister Dominic LeBlanc sought talks on steel, auto, and lumber duties [7, 11]. Power—using access to the US market and tariffs to narrow partners' choices—drove Washington's demands.",
+                "focusQuestion": "How do import duties turn US consumer market size into bargaining power over factory location?"
             },
             {
                 "nodeId": "LatinAmerica",
-                "title": "Competing National Narratives",
-                "narration": "The three governments frame the review differently while agreeing that negotiation and the agreement itself continue.",
-                "focusQuestion": "How should analysts separate a government's negotiating message from the agreement's legal status?"
+                "title": "Linked Farms and Factory Lines",
+                "perspectiveLabel": "Mexico City talks and cross-border supply chains",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-07-23",
+                "narration": "On 23 July 2026 in Mexico City, Ambassador Jamieson Greer met Mexican President Claudia Sheinbaum during the third bilateral round, while Greer and Economy Secretary Marcelo Ebrard directed their teams to continue talks [10]. Earlier that month, Ebrard had shared Sheinbaum's letter backing extension, noting that over 80% of Mexican exports enter the US duty-free [8]. They reviewed cars, steel, aluminum, farming, labor, and digital payments, and agreed to address free-riding from non-parties [10].\n\nIn November 2026, Washington announced findings against fourteen economies in an excess-capacity investigation but made no finding on Mexico for now [16]. Tighter borders also raise domestic costs because production crosses them repeatedly [12, 13]. Canadian farmers ship live hogs to the US for finishing and processing before pork returns north, and dairy executive Shawna Morris noted neighbours buy over 40% of US dairy exports by value [9, 12]. Interdependence—mutual reliance across shared supply chains—limits how sharply neighbours can split apart.",
+                "focusQuestion": "Why do cross-border livestock and factory chains constrain governments seeking rapid decoupling?"
+            },
+            {
+                "nodeId": "USA",
+                "title": "Tariff Clashes and Farm Appeals",
+                "perspectiveLabel": "Des Moines farm roundtable and the 2027 review",
+                "perspectiveType": "local",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-10-02",
+                "narration": "Ahead of the July 2026 review, at the World Pork Expo in Des Moines, Iowa, Farmers for Free Trade board chairman Bob Hemesath moderated a producer roundtable warning that growers rely on stable North American markets [13]. Nearly 160 farm and food organizations across the three countries urged leaders to renew and strengthen the agreement [13]. Purdue University economist Joseph Balagtas said a study funded by the Corn Refiners Association found that NAFTA and USMCA tariff cuts save US households about US$700 a year [13].\n\nTrade tensions with Ottawa escalated instead. After the US placed a 50% tariff on US$20 billion of Canadian imports in August, Prime Minister Mark Carney recalled negotiators and imposed retaliatory duties in September [3]. In October 2026, US officials opened public comments running into January 2027 ahead of the next review that July [3, 15]. Legitimacy—public trust that shared rules treat workers, farmers, and shoppers fairly—shapes whether annual reviews steady commerce or deepen conflict.",
+                "focusQuestion": "Can rolling annual trade reviews build public trust when tariff wars and plant sales hit local communities?"
             }
         ],
         "relatedCases": [
             {
                 "caseId": "ilo-seafarers-global-wage-floor",
                 "note": "Compare regional USMCA trade tariff labor leverage with non-binding global ILO wage floors for seafarers."
+            },
+            {
+                "caseId": "eu-ai-act-transparency-implementation",
+                "note": "Contrast Washington's bilateral tariff leverage in North America with Brussels' single-market product rules."
             }
         ]
     },
