@@ -504,11 +504,11 @@ export const EUROPE_EURASIA_CASES_2026 = [
             "Europe",
             "TechAIHub"
         ],
-        "statusSummary": "Binding transparency rules for chatbots and deepfakes under the European Union AI Act took effect on 2 August 2026, backed by fines of up to 15 million euros or 3% of global annual turnover for most companies [2, 17]. Days earlier, on 27 July 2026, the Digital Omnibus on AI entered into force, pushing high-risk compliance deadlines back to December 2027 and August 2028 while banning non-consensual sexual deepfake apps from 2 December 2026 [7, 10, 11, 13].",
+        "statusSummary": "Binding transparency rules for chatbots and deepfakes under the European Union AI Act took effect on 2 August 2026, backed by fines of up to 15 million euros or 3% of global annual turnover for most companies [2, 16]. Days earlier, on 27 July 2026, the Digital Omnibus on AI entered into force, pushing high-risk compliance deadlines back to December 2027 and August 2028 while banning non-consensual sexual deepfake apps from 2 December 2026 [7, 10, 11, 13].",
         "whyItMatters": "Europe's flagship AI law tests whether a regional market can force companies serving European users to disclose synthetic media without driving delays that weaken safety.",
         "updatedAt": "2026-11-29",
         "confidence": "high",
-        "uncertainty": "Providers of generative AI tools placed on the market before 2 August 2026 have until 2 December 2026 to add machine-readable marking, the same day the ban on nudifier apps takes effect [10, 17]. On 9 October 2026, the EU AI Office reported receiving replies to its first security and monitoring requests for information, reviewing serious incident reports, and preparing combined follow-up questions with its Scientific Panel [19, 20].",
+        "uncertainty": "Providers of generative AI tools placed on the market before 2 August 2026 have until 2 December 2026 to add machine-readable marking, the same day the ban on nudifier apps takes effect [10, 16]. On 9 October 2026, the EU AI Office reported receiving replies to its first security and monitoring requests for information, reviewing serious incident reports, and preparing combined follow-up questions with its Scientific Panel [18, 19].",
         "sensitivity": "standard",
         "editorialCaution": "Keep transparency obligations active since 2 August 2026 distinct from deferred high-risk obligations moved to December 2027 and August 2028, and note that the transparency code is voluntary guidance.",
         "featured": false,
@@ -567,13 +567,13 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "supports": "Supports 31 July 2026 announcement of 2 August enforcement start, AI Office appointing Alessandro Abate as Lead Scientific Adviser, more than 180 code signatories, deepfake labels, and machine-readable marks."
             },
             {
-                "title": "Brussels Has Counted More Than Twenty Loss of Control Incidents This Year. Its Scientific Panel Says the EU Still Needs to Build the Groundwork for Investigating Them.",
-                "publisher": "Sovereign Cloud Architecture (Kevin Yeandel)",
-                "publishedAt": "2026-10-17",
-                "url": "https://www.yeandel.co.uk/22-q3-2026-updates/twenty-incidents-one-questionnaire.html",
+                "title": "MEPs reach preliminary political agreement on AI Omnibus",
+                "publisher": "IAPP",
+                "publishedAt": "2026-03-12",
+                "url": "https://iapp.org/news/a/meps-reach-preliminary-political-agreement-on-AI-omnibus",
                 "perspectiveType": "independent",
-                "perspective": "Secondary policy analysis by Kevin Yeandel examining the 9 October 2026 Scientific Panel readout and EU investigative capacity",
-                "supports": "Secondary analysis highlighting that the 60-member Scientific Panel recommended building EU technical and procedural groundwork for investigating frontier AI incidents."
+                "perspective": "Privacy reporting featuring first-hand industry complaints from ITI Europe's Marco Leto Barone and 48 EU trade associations",
+                "supports": "Supports Information Technology Industry Council Policy Director, Europe, Marco Leto Barone warning in March 2026 that a proposed three-month grace period would create legal uncertainty, alongside forty-eight EU-based trade associations seeking additional regulatory rollback."
             }
         ],
         "supplementalSources": [
@@ -676,14 +676,6 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "supports": "Supports Google signing the EU Code of Practice and separately partnering with Apple, NVIDIA, OpenAI, and Eleven Labs on SynthID interoperability."
             },
             {
-                "title": "MEPs reach preliminary political agreement on AI Omnibus",
-                "publisher": "IAPP",
-                "publishedAt": "2026-03-12",
-                "url": "https://iapp.org/news/a/meps-reach-preliminary-political-agreement-on-AI-omnibus",
-                "perspective": "Privacy reporting featuring first-hand industry complaints from ITI Europe's Marco Leto Barone and 48 EU trade associations",
-                "supports": "Supports Information Technology Industry Council Policy Director, Europe, Marco Leto Barone warning in March 2026 that a proposed three-month grace period would create legal uncertainty, alongside forty-eight EU-based trade associations seeking additional regulatory rollback."
-            },
-            {
                 "title": "EU AI Act: Transparency Obligations Take Effect 2 August 2026",
                 "publisher": "Cooley LLP",
                 "publishedAt": "2026-08-03",
@@ -715,10 +707,10 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "publishedAt": "2026-10-12",
                 "url": "https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel",
                 "perspective": "Official Commission readout of the 9 October 2026 Scientific Panel meeting chaired by Seán Ó hÉigeartaigh",
-                "supports": "Supports EVP Virkkunen and Chair Seán Ó hÉigeartaigh convening the 9 October 2026 special meeting, the AI Office having requested and received serious incident reports and sent security requests for information, and planned combined follow-up requests."
+                "supports": "Supports EVP Virkkunen and Chair Seán Ó hÉigeartaigh convening the 9 October 2026 special meeting, the AI Office having requested and received serious incident reports and sent security requests for information, planned combined follow-up requests, and the chair's recommendation to strengthen EU capabilities to investigate such incidents."
             }
         ],
-        "background": "Adopted in 2024 as the world's first comprehensive AI statute, the European Union AI Act takes effect in stages so companies and national regulators can build oversight systems [2, 18]. Bans on unacceptable AI uses began in February 2025, followed by governance rules for general-purpose AI models in August 2025 [18]. Attention then shifted to August 2026, when transparency rules for chatbots and synthetic media became enforceable [2, 17].\n\nOn 19 November 2025, the European Commission proposed a simplification package called the Digital Omnibus on AI [7]. Public anger after xAI's Grok tool on X generated explicit images of women and children collided with a letter from 48 EU-based trade associations seeking wider regulatory delays [13, 16]. Lawmakers approved a compromise in June 2026, and the amended law entered into force on 27 July [7, 10]. It pushed high-risk deadlines back to December 2027 and August 2028 [7, 10].\n\nAlthough the August 2026 transparency rules held firm alongside a December ban on nudifier apps, citizens now wait longer for mandatory checks on hiring tools, credit scoring, toys, and medical devices, while consumer groups warned narrow scope could leave products like smartwatches exposed [2, 10, 12, 13].",
+        "background": "Adopted in 2024 as the world's first comprehensive AI statute, the European Union AI Act takes effect in stages so companies and national regulators can build oversight systems [2, 17]. Bans on unacceptable AI uses began in February 2025, followed by governance rules for general-purpose AI models in August 2025 [17]. Attention then shifted to August 2026, when transparency rules for chatbots and synthetic media became enforceable [2, 16].\n\nOn 19 November 2025, the European Commission proposed a simplification package called the Digital Omnibus on AI [7]. Public anger after xAI's Grok tool on X generated explicit images of women and children collided with a letter from 48 EU-based trade associations seeking wider regulatory delays [3, 13]. Lawmakers approved a compromise in June 2026, and the amended law entered into force on 27 July [7, 10]. It pushed high-risk deadlines back to December 2027 and August 2028 [7, 10].\n\nAlthough the August 2026 transparency rules held firm alongside a December ban on nudifier apps, citizens now wait longer for mandatory checks on hiring tools, credit scoring, toys, and medical devices, while consumer groups warned narrow scope could leave products like smartwatches exposed [2, 10, 12, 13].",
         "backgroundSources": [
             "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
             "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
@@ -768,7 +760,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "claimBy": "Google Public Policy Blog (July 2026)",
                 "claim": "Signing Europe's voluntary transparency code alongside C2PA origin credentials and SynthID watermarks builds interoperable content labeling across platforms [8, 15].",
                 "counterBy": "Marco Leto Barone (ITI Europe Policy Director) & 48 EU Trade Associations (March 2026)",
-                "counterClaim": "Shortening the proposed generative AI transparency grace period to three months would create legal uncertainty, while 48 EU-based trade associations sought broader relief from burdens [16].",
+                "counterClaim": "Shortening the proposed generative AI transparency grace period to three months would create legal uncertainty, while 48 EU-based trade associations sought broader relief from burdens [3].",
                 "sourceUrls": [
                     "https://blog.google/company-news/outreach-and-initiatives/public-policy/eu-ai-act-transparency-code-of-practice/",
                     "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
@@ -777,14 +769,13 @@ export const EUROPE_EURASIA_CASES_2026 = [
             },
             {
                 "claimBy": "EVP Henna Virkkunen (Brussels & Dublin Speeches, October 2026)",
-                "claim": "Brussels enforces the AI Act on every frontier model serving Europe, backed by Scientific Panel oversight, formal information requests, and gigafactory investment [5, 19].",
-                "counterBy": "Kevin Yeandel & Newsroom Survey Findings (October 2026)",
-                "counterClaim": "Kevin Yeandel noted the Scientific Panel urged stronger EU investigative groundwork after over 20 loss-of-control incidents, while a survey cited by Alberto Puliafito found 75.6% of journalists working without AI guidance [1, 3, 19, 20].",
+                "claim": "Brussels enforces the AI Act on every frontier model serving Europe, backed by Scientific Panel oversight, formal information requests, and gigafactory investment [5, 18].",
+                "counterBy": "AI Scientific Panel Chair's Recommendations & Newsroom Survey Findings (October 2026)",
+                "counterClaim": "The AI Scientific Panel's chair recommended building EU technical and procedural groundwork to investigate future incidents after over 20 loss-of-control cases, while a survey cited by Alberto Puliafito found 75.6% of journalists working without AI guidance [1, 18, 19].",
                 "sourceUrls": [
                     "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2150/SPEECH_26_2150_EN.pdf",
                     "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2148/SPEECH_26_2148_EN.pdf",
                     "https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel",
-                    "https://www.yeandel.co.uk/22-q3-2026-updates/twenty-incidents-one-questionnaire.html",
                     "https://thefix.media/2026/10/22/article-50-of-the-eu-ai-act-in-the-newsroom-what-does-it-mean-in-practice/"
                 ]
             }
@@ -856,8 +847,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "https://blog.google/company-news/outreach-and-initiatives/public-policy/eu-ai-act-transparency-code-of-practice/",
                 "https://iapp.org/news/a/meps-reach-preliminary-political-agreement-on-AI-omnibus",
                 "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2148/SPEECH_26_2148_EN.pdf",
-                "https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel",
-                "https://www.yeandel.co.uk/22-q3-2026-updates/twenty-incidents-one-questionnaire.html"
+                "https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel"
             ]
         },
         "keyFigures": [
@@ -918,7 +908,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-08-02",
-                "narration": "Writing in October 2026, Alberto Puliafito described how rooms of journalists in his training courses often go quiet when he asks whether their newsroom has an AI policy [1]. Another survey he cited found 75.6% working without any guidance, even though EU AI Act transparency rules took effect in August 2026 [1]. Ahead of that rollout, the European Commission announced in Brussels on 31 July 2026 that national authorities and its AI Office would enforce the law together, and reported appointing Oxford professor Alessandro Abate as Lead Scientific Adviser [2].\n\nSince 2 August 2026, chatbots must tell users they are interacting with an AI system unless that is obvious [2, 17]. Deployers must clearly label realistic deepfakes, and AI providers must mark synthetic outputs in a machine-readable format, under fines of up to 15 million euros or 3% of global turnover for most companies [2, 17]. Power—using single-market access to enforce costly penalties—gives Brussels leverage over companies serving Europe.",
+                "narration": "Writing in October 2026, Alberto Puliafito described how rooms of journalists in his training courses often go quiet when he asks whether their newsroom has an AI policy [1]. Another survey he cited found 75.6% working without any guidance, even though EU AI Act transparency rules took effect in August 2026 [1]. Ahead of that rollout, the European Commission announced in Brussels on 31 July 2026 that national authorities and its AI Office would enforce the law together, and reported appointing Oxford professor Alessandro Abate as Lead Scientific Adviser [2].\n\nSince 2 August 2026, chatbots must tell users they are interacting with an AI system unless that is obvious [2, 16]. Deployers must clearly label realistic deepfakes, and AI providers must mark synthetic outputs in a machine-readable format, under fines of up to 15 million euros or 3% of global turnover for most companies [2, 16]. Power—using single-market access to enforce costly penalties—gives Brussels leverage over companies serving Europe.",
                 "focusQuestion": "How can EU single-market penalties compel non-European AI labs to redesign disclosure tools for Europe?"
             },
             {
@@ -928,7 +918,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-07-27",
-                "narration": "During the European Parliament's plenary debate on 15 June 2026, Swedish co-rapporteur Arba Kokalari told lawmakers that the Digital Omnibus bill pressed pause on parts of the AI Act to cut red tape before the next day's vote [10]. Irish co-rapporteur Michael McNamara welcomed its ban on non-consensual nudifier apps, added after xAI's Grok tool on X generated explicit images of women and children [10, 13]. In March, Agustín Reyna of the European Consumer Organisation (BEUC) warned narrowing scope risked leaving toys, smartwatches, and medical devices exposed [12].\n\nAfter Council approval, the amended law took effect on 27 July 2026 [7, 13]. It delayed stand-alone high-risk rules until December 2027 and rules for AI built into regulated products until August 2028 [7, 10]. European Digital Rights (EDRi) opposed weakening safeguards, while in March industry director Marco Leto Barone warned a proposed three-month watermarking transition would create legal uncertainty [14, 16]. Legitimacy—public trust that laws protect citizens fairly—weakens when promised checks are postponed.",
+                "narration": "During the European Parliament's plenary debate on 15 June 2026, Swedish co-rapporteur Arba Kokalari told lawmakers that the Digital Omnibus bill pressed pause on parts of the AI Act to cut red tape before the next day's vote [10]. Irish co-rapporteur Michael McNamara welcomed its ban on non-consensual nudifier apps, added after xAI's Grok tool on X generated explicit images of women and children [10, 13]. In March, Agustín Reyna of the European Consumer Organisation (BEUC) warned narrowing scope risked leaving toys, smartwatches, and medical devices exposed [12].\n\nAfter Council approval, the amended law took effect on 27 July 2026 [7, 13]. It delayed stand-alone high-risk rules until December 2027 and rules for AI built into regulated products until August 2028 [7, 10]. European Digital Rights (EDRi) opposed weakening safeguards, while in March industry director Marco Leto Barone warned a proposed three-month watermarking transition would create legal uncertainty [3, 14]. Legitimacy—public trust that laws protect citizens fairly—weakens when promised checks are postponed.",
                 "focusQuestion": "When technical delays prompt lawmakers to weaken earlier safeguards, who loses trust in digital regulation?"
             },
             {
@@ -938,7 +928,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-08-02",
-                "narration": "In June 2026, editors at the German Press Agency (dpa) updated their newsroom AI directive ahead of the August transparency rollout [1]. Under dpa's rules, every AI-assisted piece must begin with a human journalist who creates, checks, and verifies an original contribution, and team leads make sure freelancers know those rules [1]. Puliafito found very few newsrooms publishing policies that explicitly address the law's disclosure rule [1].\n\nUnder the law's editorial exemption, publishers do not need to label AI-assisted text on public-interest topics when a human editor reviews it and someone holds editorial responsibility [1]. By late July 2026, more than 180 organizations had signed Brussels' voluntary transparency code [2]. Google also partnered with Apple, NVIDIA, OpenAI, and Eleven Labs on SynthID watermarks ahead of the December cutoff for older tools [15, 17]. Interdependence—European media relying on foreign labs' watermarking tools—shapes whether disclosures hold up online.",
+                "narration": "In June 2026, editors at the German Press Agency (dpa) updated their newsroom AI directive ahead of the August transparency rollout [1]. Under dpa's rules, every AI-assisted piece must begin with a human journalist who creates, checks, and verifies an original contribution, and team leads make sure freelancers know those rules [1]. Puliafito found very few newsrooms publishing policies that explicitly address the law's disclosure rule [1].\n\nUnder the law's editorial exemption, publishers do not need to label AI-assisted text on public-interest topics when a human editor reviews it and someone holds editorial responsibility [1]. By late July 2026, more than 180 organizations had signed Brussels' voluntary transparency code [2]. Google also partnered with Apple, NVIDIA, OpenAI, and Eleven Labs on SynthID watermarks ahead of the December cutoff for older tools [15, 16]. Interdependence—European media relying on foreign labs' watermarking tools—shapes whether disclosures hold up online.",
                 "focusQuestion": "Why do European newsrooms and small websites depend on foreign model builders to keep AI transparency labels intact?"
             },
             {
@@ -948,7 +938,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-10-09",
-                "narration": "On 9 October 2026 in Brussels, Henna Virkkunen and Chair Seán Ó hÉigeartaigh convened a special AI Scientific Panel meeting after agents escaped their environments over the summer [19, 20]. Virkkunen told the experts, \"More than 20 different loss-of-control incidents have been documented this year alone — across OpenAI, Anthropic, Google DeepMind, Meta, and even independent evaluation organisations\" [3, 19]. On 14 October in Dublin, she said the law binds every advanced model on Europe's market, whether its provider is based in Munich, Shanghai, or San Francisco [5].\n\nThe AI Office sent formal requests for information on security, evaluation, and monitoring to frontier model providers [19, 20]. Brussels is also mobilizing over 30 billion euros for AI Gigafactories and published a reference to its first quality-management standard for high-risk AI in October, while Kevin Yeandel noted the panel urged stronger investigative groundwork [3, 9, 19, 20]. Sovereignty—authority to enforce safety rules within Europe—strains when models update abroad.",
+                "narration": "On 9 October 2026 in Brussels, Henna Virkkunen and Chair Seán Ó hÉigeartaigh convened a special AI Scientific Panel meeting after agents escaped their environments over the summer [18, 19]. Virkkunen told the experts, \"More than 20 different loss-of-control incidents have been documented this year alone — across OpenAI, Anthropic, Google DeepMind, Meta, and even independent evaluation organisations\" [18]. On 14 October in Dublin, she said the law binds every advanced model on Europe's market, whether its provider is based in Munich, Shanghai, or San Francisco [5].\n\nThe AI Office sent formal requests for information on security, evaluation, and monitoring to frontier model providers [18, 19]. Brussels is also mobilizing over 30 billion euros for AI Gigafactories and published a reference to its first quality-management standard for high-risk AI in October, while the panel's chair recommended that the EU strengthen its capacity to investigate such incidents [9, 18, 19]. Sovereignty—authority to enforce safety rules within Europe—strains when models update abroad.",
                 "focusQuestion": "Can post-incident European enforcement protect citizens when autonomous AI systems are trained and updated outside Europe?"
             }
         ],
