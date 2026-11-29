@@ -458,8 +458,9 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
     {
         "id": "pacific-seabed-governance",
         "status": "active",
+        "briefingVersion": 2,
         "title": "Who Governs the Pacific Seabed?",
-        "subtitle": "Critical minerals, ocean stewardship, and rules for an uncertain industry",
+        "subtitle": "Critical minerals, ocean stewardship, and unilateral challenges to UN seabed rules",
         "coverageRegion": "Pacific Islands",
         "regionTags": [
             "Asia-Pacific",
@@ -474,28 +475,39 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
             "Marine biodiversity",
             "Small-state development"
         ],
+        "concepts": [
+            "Legitimacy",
+            "Interdependence",
+            "Sovereignty",
+            "Power"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "rights-and-justice"
+        ],
         "actors": [
-            "Pacific Island governments and communities",
-            "Nauru",
-            "International Seabed Authority",
-            "Mining contractors",
-            "Marine scientists"
+            "Pacific Island governments and Indigenous ocean collectives",
+            "Republic of Naoero (formerly Nauru) and Tonga",
+            "International Seabed Authority and ITLOS",
+            "United States agencies and mining contractors",
+            "Deep-sea marine scientists"
         ],
         "nexusNodeIds": [
             "AsiaPacific",
             "UN_OPEC",
+            "USA",
             "TechAIHub"
         ],
-        "statusSummary": "The International Seabed Authority concluded Part II of its 31st Session in Kingston (29 June – 31 July 2026), advancing consolidated draft exploitation regulations toward its 32nd Session while key outstanding issues and environmental thresholds remain under negotiation. Nauru continues to present sponsored seabed development as a route to participation in the energy transition and national benefit, while independent research finds that physical and biological effects remained visible decades after a historic collector test.",
-        "whyItMatters": "The case asks who should decide how minerals beyond national jurisdiction are used, how uncertain ecological losses should be valued, and whether small island states can gain development agency without carrying disproportionate ocean risk.",
-        "updatedAt": "2026-11-17",
+        "statusSummary": "On 31 July 2026, the International Seabed Authority ended its July session in Kingston without adopting a commercial mining code, scheduling further talks in 2027 [15]. By then, 46 countries backed a moratorium, precautionary pause, or ban [18]. Meanwhile, US regulators advanced review of a commercial seabed recovery bid from The Metals Company USA in August 2026, and in November the US held a US$6 million minerals lease auction near American Samoa [13, 16].",
+        "whyItMatters": "The Pacific seabed dispute tests whether minerals beyond national borders remain governed by collective UN consent or splinter under unilateral national permits and corporate pressure.",
+        "updatedAt": "2026-11-29",
         "confidence": "high",
-        "uncertainty": "The mining code remains under negotiation heading toward the 32nd Session, commercial authorization is not established by the cited session records, and evidence from historic or test-scale disturbance does not fully predict modern commercial-scale effects.",
+        "uncertainty": "No commercial deep-sea exploitation contract has been approved, and US review of The Metals Company USA's 65,000-square-kilometre Clarion–Clipperton Zone bid remains an interim step after public comments closed on 19 October 2026 [5, 13]. Meanwhile, Malta is facilitating talks on a possible international tribunal advisory opinion on unilateral mining [15].",
         "sensitivity": "high",
-        "editorialCaution": "The mining code is still under negotiation, commercial authorization is not established by the cited session record, and evidence from historic or test-scale disturbance does not fully predict modern commercial-scale effects.",
+        "editorialCaution": "Keep International Seabed Authority negotiations over areas beyond national jurisdiction distinct from Exclusive Economic Zone or US Outer Continental Shelf leasing, and use Republic of Nauru for 2025 events and Republic of Naoero from January 2026 onward.",
         "featured": true,
         "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-01",
+        "reviewBy": "2026-12-13",
         "coordinates": {
             "latitude": 12,
             "longitude": -135
@@ -504,49 +516,49 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
             "mode": "global",
             "locations": [
                 {
-                    "label": "Kingston — International Seabed Authority",
-                    "latitude": 17.9712,
-                    "longitude": -76.7936,
-                    "role": "Headquarters of the International Seabed Authority, where states negotiate draft exploitation regulations"
+                    "label": "Rarotonga, Cook Islands",
+                    "latitude": -21.2075,
+                    "longitude": -159.771,
+                    "role": "Port where Cook Islands activists in kayaks confronted the US-funded survey vessel Nautilus on 22 October 2025"
                 },
                 {
-                    "label": "Nauru",
+                    "label": "Republic of Naoero (Nauru)",
                     "latitude": -0.5228,
                     "longitude": 166.9315,
-                    "role": "Sponsoring Pacific island state framing deep-sea minerals as an energy-transition development opportunity"
-                },
-                {
-                    "label": "Suva — regional Pacific diplomacy",
-                    "latitude": -18.1248,
-                    "longitude": 178.4501,
-                    "role": "Pacific regional diplomatic hub where ocean-dependent communities and states debate precautionary safeguards"
+                    "role": "Sponsoring Pacific microstate that updated its agreement with The Metals Company in June 2025 and renamed itself Naoero in January 2026"
                 },
                 {
                     "label": "Clarion–Clipperton Zone",
                     "latitude": 12,
                     "longitude": -135,
-                    "role": "Abyssal Pacific polymetallic-nodule region regulated by the ISA and studied for long-term disturbance"
+                    "role": "Abyssal Pacific plain holding polymetallic nodules where scientists studied 1979 and 2022 collector tracks and TMC USA seeks a US permit"
+                },
+                {
+                    "label": "Kingston, Jamaica",
+                    "latitude": 17.9712,
+                    "longitude": -76.7936,
+                    "role": "Headquarters of the International Seabed Authority where states negotiated the draft Mining Code through July 2026"
                 }
             ]
         },
         "sources": [
             {
-                "title": "Nauru and TMC sign updated sponsorship agreement",
+                "title": "MEDIA RELEASE Nauru, TMC sign new agreement_6Jun2025",
                 "publisher": "Government of the Republic of Nauru",
                 "publishedAt": "2025-06-06",
                 "url": "https://www.nauru.gov.nr/government-information-office/media-release/media-release-nauru%2C-tmc-sign-new-agreement_6jun2025.aspx",
                 "perspectiveType": "local",
-                "perspective": "Official Nauruan development, stewardship, and sponsor-state position",
-                "supports": "Nauru's stated rationale for sponsored mineral development and expected national participation"
+                "perspective": "Official Nauruan sponsor-state account of updated financial and intergenerational trust-fund terms with The Metals Company",
+                "supports": "Supports 4 June 2025 signing (released 6 June) of the revised Sponsorship Agreement between the Republic of Nauru, Nauru Ocean Resources Inc. (NORI), and TMC channeling most proceeds into Nauru's Intergenerational Trust Fund."
             },
             {
-                "title": "31st Session of the Council, Part II: 13–24 July 2026",
+                "title": "31st Session of the Council, Part II: 13 – 24 July 2026",
                 "publisher": "International Seabed Authority",
-                "publishedAt": "2026-07-24",
+                "publishedAt": "2026-06-05",
                 "url": "https://isa.org.jm/session-31-council-part-2-july-2026/",
                 "perspectiveType": "institutional",
-                "perspective": "Multilateral negotiation record for rules governing mineral exploitation in the international seabed area",
-                "supports": "The revised regulatory text, environmental proposals, and issues still under negotiation"
+                "perspective": "Official multilateral negotiating record for the consolidated draft exploitation text and unresolved compliance rules",
+                "supports": "Supports 13–24 July 2026 Council negotiations on Revision 3 of the draft Exploitation Regulations, outstanding environmental issues, and proposed compliance mechanisms."
             },
             {
                 "title": "Long-term impact and biological recovery in a deep-sea mining track",
@@ -554,57 +566,388 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "publishedAt": "2025-03-26",
                 "url": "https://www.nature.com/articles/s41586-025-08921-3",
                 "perspectiveType": "independent",
-                "perspective": "Peer-reviewed independent evidence on ecological recovery after seabed disturbance",
-                "supports": "Persistent physical and biological effects, partial recolonization, and the limits of current evidence"
+                "perspective": "Peer-reviewed deep-sea study by Daniel O. B. Jones, Adrian G. Glover, and colleagues on 44-year impacts in a 1979 collector track",
+                "supports": "Supports February–March 2023 RRS James Cook ROV Isis survey at 4,700 metres in the Clarion–Clipperton Zone, visible furrows 44 years after the March 1979 test, partial mobile-animal return alongside scarce large attached fauna, and UK NERC SMARTEX funding with Loke Minerals plume-modelling contract and UK Seabed Resources 1970s photos."
             }
         ],
         "supplementalSources": [
+            {
+                "title": "Cook Islanders confront US-funded vessel over seabed mining threat",
+                "publisher": "PMN | Pacific Media Network",
+                "publishedAt": "2025-10-22",
+                "url": "https://pmn.co.nz/read/environment/don-t-mine-the-moana-cook-islanders-confront-us-vessel-over-seabed-mining-threat",
+                "perspective": "Pacific journalism reporting first-hand Cook Islands kayak protest and Ocean Ancestors critique in Rarotonga",
+                "supports": "Supports four Cook Islands activists in kayaks confronting the US/NOAA-funded research vessel Nautilus in Rarotonga on 22 October 2025 after a three-week seafloor survey, and Ocean Ancestors spokesperson Louisa Castledine calling it 'a corporate takeover of our ocean'."
+            },
+            {
+                "title": "US seabed mining bid raises concerns for Cook Islands",
+                "publisher": "Te Ipukarea Society",
+                "publishedAt": "2026-10-19",
+                "url": "https://tiscookislands.org/us-seabed-mining-bid-raises-concerns-for-cook-islands/",
+                "perspective": "First-hand Cook Islands environmental NGO objection opposing TMC USA's unilateral US permit application",
+                "supports": "Supports Te Ipukarea Society President June Hosking and Kelvin Passfield testifying at NOAA's 13 October 2026 hearing for Ocean Ancestors against TMC USA's roughly 65,000-square-kilometre bid, and Director Alanna Smith warning unilateral permits bypass small states' voice at the ISA."
+            },
+            {
+                "title": "The Council of the International Seabed Authority concludes Part I of its thirtieth session",
+                "publisher": "International Seabed Authority",
+                "publishedAt": "2025-03-28",
+                "url": "https://isa.org.jm/news/the-council-of-the-international-seabed-authority-concludes-part-i-of-its-thirtieth-session/",
+                "perspective": "Official ISA record of Secretary-General Leticia Carvalho's legal warning against unilateral US mining permits",
+                "supports": "Supports Secretary-General Leticia Carvalho formally warning the ISA Council on 28 March 2025 that unilateral actions outside UNCLOS and the 1994 Agreement violate international law."
+            },
+            {
+                "title": "Unleashing America's Offshore Critical Minerals and Resources (Executive Order 14285 of April 24, 2025)",
+                "publisher": "Executive Office of the President / Federal Register",
+                "publishedAt": "2025-04-29",
+                "url": "https://www.federalregister.gov/documents/2025/04/29/2025-07470/unleashing-americas-offshore-critical-minerals-and-resources",
+                "perspective": "Official US presidential order directing expedited seabed mineral permitting within and beyond national jurisdiction",
+                "supports": "Supports President Donald J. Trump signing Executive Order 14285 on 24 April 2025 directing NOAA and the Interior Department to expedite exploration licenses and commercial recovery permits under the 1980 Deep Seabed Hard Mineral Resources Act."
+            },
+            {
+                "title": "Joint Statement on Cook Islands – U.S Cooperation on Seabed Mineral Resources",
+                "publisher": "Office of the Prime Minister, Cook Islands",
+                "publishedAt": "2025-08-05",
+                "url": "https://www.pmoffice.gov.ck/2025/08/05/joint-statement-on-u-s-cook-islands-cooperation-on-seabed-mineral-resources/",
+                "perspective": "Official bilateral statement by the Cook Islands and US governments on seabed mineral research within the Cook Islands EEZ",
+                "supports": "Supports August 2025 announcement of Cook Islands–US cooperation to map and research seabed minerals in the Cook Islands Exclusive Economic Zone."
+            },
+            {
+                "title": "Status of contracts for exploration and related matters (ISBA/31/C/3)",
+                "publisher": "International Seabed Authority",
+                "publishedAt": "2026-02-09",
+                "url": "https://isa.org.jm/wp-content/uploads/2026/02/2601566E.pdf",
+                "perspective": "Official ISA Secretary-General report on the 31 active exploration contracts and Kiribati's terminated contractor deal",
+                "supports": "Supports 31 exploration contracts in force as of 31 January 2026 (including 19 for polymetallic nodules) and Kiribati state enterprise Marawa terminating its agreement with DeepGreen on 3 March 2025."
+            },
+            {
+                "title": "Part II of the 31st Session of the International Seabed Authority: Statement by His Excellency David Aingimea",
+                "publisher": "Republic of Naoero Delegation to the International Seabed Authority",
+                "publishedAt": "2026-07-13",
+                "url": "https://isa.org.jm/wp-content/uploads/2025/07/Republic_of_Naoero_Statement_13072026_Agenda_Item-21.pdf",
+                "perspective": "Official statement by the Republic of Naoero explaining its January 2026 country rename and due-process position before ITLOS",
+                "supports": "Supports Parliament voting unanimously in January 2026 to change the country's name from Nauru to Naoero, and Naoero defending due process in the ISA compliance inquiry."
+            },
+            {
+                "title": "Provisional measures orders prescribed by the Seabed Disputes Chamber of the International Tribunal for the Law of the Sea on 18 July 2026 in case No. 34 and case No. 35 (ISBA/31/A/11)",
+                "publisher": "International Seabed Authority",
+                "publishedAt": "2026-07-24",
+                "url": "https://isa.org.jm/wp-content/uploads/2026/07/2610966E.pdf",
+                "perspective": "Official ISA Secretariat record of the first contentious ITLOS Seabed Disputes Chamber orders and NORI's contract extension",
+                "supports": "Supports NORI and Tonga Offshore Mining Limited suing the ISA on 30 May 2026, the Chamber's unanimous 18 July 2026 provisional-measures orders requiring due process and clarified questions without halting the inquiry, and the 20 July 2026 five-year extension of NORI's exploration contract."
+            },
+            {
+                "title": "Official Address to the International Seabed Authority General Assembly",
+                "publisher": "Republic of Palau (Office of the President)",
+                "publishedAt": "2026-07-27",
+                "url": "https://isa.org.jm/wp-content/uploads/2025/07/Palau-National-Statement-2026-ISA-GA.pdf",
+                "perspective": "First-hand Pacific head-of-state address by Palau President Surangel S. Whipps Jr. defending a seabed mining moratorium",
+                "supports": "Supports President Surangel S. Whipps Jr. warning in Kingston on 27 July 2026 against unilateral mining and 'profit for the few' while backing a moratorium."
+            },
+            {
+                "title": "NOAA advances review of first-ever deep seabed mining commercial recovery application",
+                "publisher": "National Oceanic and Atmospheric Administration (NOAA)",
+                "publishedAt": "2026-08-19",
+                "url": "https://www.noaa.gov/news-release/noaa-advances-review-of-first-ever-deep-seabed-mining-commercial-recovery-application",
+                "perspective": "Official US government announcement advancing review of TMC USA's Clarion–Clipperton Zone commercial recovery application",
+                "supports": "Supports TMC USA filing on 6 February 2026, NOAA finding the application compliant with information requirements under the 1980 Deep Seabed Hard Mineral Resources Act on 19 August 2026, a virtual hearing on 13 October, and comments closing on 19 October 2026."
+            },
+            {
+                "title": "Fifty-Fifth Pacific Islands Forum: Forum Communiqué",
+                "publisher": "Pacific Islands Forum Secretariat",
+                "publishedAt": "2026-09-05",
+                "url": "https://forumsec.org/sites/default/files/2026-09/55th%20Pacific%20Islands%20Forum%20Leaders_Communique_0.pdf",
+                "perspective": "Regional communiqué adopted by Pacific Islands Forum Leaders meeting in Koror, Palau from 31 August to 3 September 2026",
+                "supports": "Supports Pacific leaders endorsing a Member-Led Regional Approach to Deep Sea Minerals respecting both sovereign rights within national jurisdiction and adherence to UNCLOS."
+            },
             {
                 "title": "From the 31st to the 32nd Session: advancing the Mining Code and strengthening the Common Heritage of Humankind",
                 "publisher": "International Seabed Authority",
                 "publishedAt": "2026-09-19",
                 "url": "https://isa.org.jm/news/from-the-31st-to-the-32nd-session-advancing-the-mining-code-and-strengthening-the-common-heritage-of-humankind/",
-                "perspective": "Official ISA post-session wrap-up summarizing 31st Session Part II outcomes and remaining Mining Code work toward the 32nd Session"
+                "perspective": "Official ISA summary of 31st Session Part II outcomes, 2027 session dates, and Malta-facilitated advisory-opinion talks",
+                "supports": "Supports Part II running 29 June to 31 July 2026, roadmap request for the 32nd Session (Council 8–19 March and 12–23 July 2027; Assembly 26–30 July 2027), US$30.7 million 2027–2028 budget, and Malta-led talks on an ITLOS advisory opinion concerning non-party activities."
+            },
+            {
+                "title": "Department of the Interior Completes First-Ever Offshore Critical Minerals Lease Sale",
+                "publisher": "U.S. Department of the Interior / Bureau of Ocean Energy Management",
+                "publishedAt": "2026-11-19",
+                "url": "https://www.boem.gov/newsroom/press-releases/department-interior-completes-first-ever-offshore-critical-minerals-lease",
+                "perspective": "Official US Interior Department announcement of the first Pacific Outer Continental Shelf critical-minerals lease auction",
+                "supports": "Supports Marine Minerals Administration holding Lease Sale PACM-1 on 19 November 2026 offshore American Samoa, generating US$6 million in high bids across roughly 31,503,235 acres."
+            },
+            {
+                "title": "Impacts of an industrial deep-sea mining trial on macrofaunal biodiversity",
+                "publisher": "Nature Ecology & Evolution",
+                "publishedAt": "2025-12-05",
+                "url": "https://www.nature.com/articles/s41559-025-02911-4",
+                "perspective": "Peer-reviewed assessment of NORI and Allseas' 2022 prototype collector test in the Clarion–Clipperton Zone",
+                "supports": "Supports funding by The Metals Company through subsidiary NORI alongside a UK NERC grant, recovery of over 3,000 tonnes of nodules at 4,280 metres in 2022, and a 37% drop in macrofaunal density plus a 32% drop in species richness inside collector tracks."
+            },
+            {
+                "title": "Governments fail to protect the global commons as ISA meeting ends without action, while calls for a deep-sea mining moratorium grow",
+                "publisher": "Deep Sea Conservation Coalition",
+                "publishedAt": "2026-07-31",
+                "url": "https://deep-sea-conservation.org/news/governments-fail-to-protect-the-global-commons-as-isa-meeting-ends-without-action-while-calls-for-a-deep-sea-mining-moratorium-grow/",
+                "perspective": "International civil-society alliance tracking moratorium support and criticising contract extensions without finished rules",
+                "supports": "Supports Mauritius, Mozambique, and the Republic of the Congo lifting the coalition supporting a moratorium, precautionary pause, or ban to 46 countries by 31 July 2026."
+            }
+        ],
+        "background": "Potato-sized polymetallic nodules rich in nickel, cobalt, copper, and manganese blanket abyssal plains such as the Clarion–Clipperton Zone between Hawaii and Mexico [3, 13]. Under the UN Convention on the Law of the Sea, international seabed minerals belong to the common heritage of humankind and fall under the International Seabed Authority in Kingston, Jamaica [6, 15].\n\nPacific island states hold sharply divided views on extraction. Sponsoring states led by Nauru—renamed the Republic of Naoero in January 2026—and Tonga partnered with The Metals Company to seek trust-fund revenue and battery-metal supply [1, 10]. By contrast, Kiribati ended its contractor deal in March 2025, and Palau championed a global moratorium [9, 12]. Meanwhile, the US, which never ratified the ocean treaty, moved in April 2025 to fast-track unilateral permits under a 1980 domestic statute [6, 7].\n\nAcross the Pacific, fishers, youth groups, and scientists warn that sediment plumes and seabed ploughing four kilometres underwater could permanently damage ecosystems that island cultures and food webs depend on [3, 4, 12, 17].",
+        "backgroundSources": [
+            "https://www.nauru.gov.nr/government-information-office/media-release/media-release-nauru%2C-tmc-sign-new-agreement_6jun2025.aspx",
+            "https://www.nature.com/articles/s41586-025-08921-3",
+            "https://pmn.co.nz/read/environment/don-t-mine-the-moana-cook-islanders-confront-us-vessel-over-seabed-mining-threat",
+            "https://isa.org.jm/news/the-council-of-the-international-seabed-authority-concludes-part-i-of-its-thirtieth-session/",
+            "https://www.federalregister.gov/documents/2025/04/29/2025-07470/unleashing-americas-offshore-critical-minerals-and-resources",
+            "https://isa.org.jm/wp-content/uploads/2026/02/2601566E.pdf",
+            "https://isa.org.jm/wp-content/uploads/2025/07/Republic_of_Naoero_Statement_13072026_Agenda_Item-21.pdf",
+            "https://isa.org.jm/wp-content/uploads/2025/07/Palau-National-Statement-2026-ISA-GA.pdf",
+            "https://www.noaa.gov/news-release/noaa-advances-review-of-first-ever-deep-seabed-mining-commercial-recovery-application",
+            "https://isa.org.jm/news/from-the-31st-to-the-32nd-session-advancing-the-mining-code-and-strengthening-the-common-heritage-of-humankind/",
+            "https://www.nature.com/articles/s41559-025-02911-4"
+        ],
+        "keyTerms": [
+            {
+                "term": "Common heritage of humankind",
+                "definition": "The ocean-law principle that the international seabed beyond national jurisdiction and its mineral resources belong collectively to humanity under International Seabed Authority oversight.",
+                "sourceUrl": "https://isa.org.jm/news/the-council-of-the-international-seabed-authority-concludes-part-i-of-its-thirtieth-session/"
+            },
+            {
+                "term": "Polymetallic nodules",
+                "definition": "Potato-sized rock concretions lying on deep abyssal plains that contain critical metals such as cobalt and nickel and form habitats for deep-sea organisms.",
+                "sourceUrl": "https://www.nature.com/articles/s41586-025-08921-3"
+            },
+            {
+                "term": "Mining Code",
+                "definition": "The unfinished set of rules, environmental thresholds, compliance checks, and benefit-sharing procedures negotiated at the International Seabed Authority to govern commercial seabed exploitation.",
+                "sourceUrl": "https://isa.org.jm/news/from-the-31st-to-the-32nd-session-advancing-the-mining-code-and-strengthening-the-common-heritage-of-humankind/"
+            },
+            {
+                "term": "Sponsoring state",
+                "definition": "A treaty member state—such as Naoero, Tonga, or the Cook Islands—that backs a seabed contractor's exploration plan before the International Seabed Authority.",
+                "sourceUrl": "https://isa.org.jm/wp-content/uploads/2026/02/2601566E.pdf"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "President David Adeang of Nauru (June 2025) & Naoero Delegation (July 2026)",
+                "claim": "Science-guided seabed mineral partnerships allow vulnerable small island nations to join the clean-energy transition and build long-term intergenerational trust-fund wealth [1, 10].",
+                "counterBy": "Palau President Surangel S. Whipps Jr. & Louisa Castledine of Ocean Ancestors (2025–2026)",
+                "counterClaim": "Deep-sea mining treats a sacred ocean as corporate property, socializing irreversible ecological risks across future Pacific generations for private profit [4, 12].",
+                "sourceUrls": [
+                    "https://www.nauru.gov.nr/government-information-office/media-release/media-release-nauru%2C-tmc-sign-new-agreement_6jun2025.aspx",
+                    "https://isa.org.jm/wp-content/uploads/2025/07/Republic_of_Naoero_Statement_13072026_Agenda_Item-21.pdf",
+                    "https://isa.org.jm/wp-content/uploads/2025/07/Palau-National-Statement-2026-ISA-GA.pdf",
+                    "https://pmn.co.nz/read/environment/don-t-mine-the-moana-cook-islanders-confront-us-vessel-over-seabed-mining-threat"
+                ]
+            },
+            {
+                "claimBy": "NOAA Administrator Neil Jacobs & US Secretary of the Interior Doug Burgum (August–November 2026)",
+                "claim": "Reviewing commercial recovery permits under US law and leasing Pacific federal waters strengthens supply-chain and mineral security under domestic environmental standards [13, 16].",
+                "counterBy": "ISA Secretary-General Leticia Carvalho & Te Ipukarea Society Director Alanna Smith (2025–2026)",
+                "counterClaim": "Unilateral permits in international waters violate international law and sideline small island states that rely on collective UN rules to protect shared oceans [5, 6].",
+                "sourceUrls": [
+                    "https://www.noaa.gov/news-release/noaa-advances-review-of-first-ever-deep-seabed-mining-commercial-recovery-application",
+                    "https://www.boem.gov/newsroom/press-releases/department-interior-completes-first-ever-offshore-critical-minerals-lease",
+                    "https://isa.org.jm/news/the-council-of-the-international-seabed-authority-concludes-part-i-of-its-thirtieth-session/",
+                    "https://tiscookislands.org/us-seabed-mining-bid-raises-concerns-for-cook-islands/"
+                ]
+            },
+            {
+                "claimBy": "ISA Council Leadership (September 2026)",
+                "claim": "Structured thematic talks, a five-year NORI exploration extension, and a 2027 roadmap preserve multilateral cooperation while unfinished exploitation rules are resolved [11, 15].",
+                "counterBy": "Deep Sea Conservation Coalition (July 2026)",
+                "counterClaim": "Extending contractor exploration contracts without a finished inquiry or pause shows weak oversight, reinforcing calls by 46 states for a moratorium [18].",
+                "sourceUrls": [
+                    "https://isa.org.jm/wp-content/uploads/2026/07/2610966E.pdf",
+                    "https://isa.org.jm/news/from-the-31st-to-the-32nd-session-advancing-the-mining-code-and-strengthening-the-common-heritage-of-humankind/",
+                    "https://deep-sea-conservation.org/news/governments-fail-to-protect-the-global-commons-as-isa-meeting-ends-without-action-while-calls-for-a-deep-sea-mining-moratorium-grow/"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "8–19 March 2027",
+                "indicator": "First 2027 meeting of the International Seabed Authority Council in Kingston to review the Secretariat's draft Mining Code roadmap and Malta-facilitated advisory-opinion talks.",
+                "sourceUrl": "https://isa.org.jm/news/from-the-31st-to-the-32nd-session-advancing-the-mining-code-and-strengthening-the-common-heritage-of-humankind/"
+            },
+            {
+                "date": "12–30 July 2027",
+                "indicator": "Second Council meeting (12–23 July) and Assembly session (26–30 July 2027) of the ISA's 32nd Session in Kingston.",
+                "sourceUrl": "https://isa.org.jm/news/from-the-31st-to-the-32nd-session-advancing-the-mining-code-and-strengthening-the-common-heritage-of-humankind/"
+            },
+            {
+                "date": "Following 19 October 2026 comment close",
+                "indicator": "Next NOAA environmental and regulatory decisions on The Metals Company USA's consolidated Clarion–Clipperton Zone recovery application.",
+                "sourceUrl": "https://www.noaa.gov/news-release/noaa-advances-review-of-first-ever-deep-seabed-mining-commercial-recovery-application"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate whether multilateral ocean institutions can govern shared seabed resources effectively when major powers act outside the treaty framework.",
+            "To what extent does sponsoring deep-sea mining strengthen or undermine the sovereignty and legitimacy of Pacific small island states?"
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Pacific moratorium campaigns, Indigenous protests, and peer-reviewed studies showing 44-year seabed scars pushed 46 states to back a pause or ban while slowing a rushed mining code.",
+                "sourceUrls": [
+                    "https://www.nature.com/articles/s41586-025-08921-3",
+                    "https://pmn.co.nz/read/environment/don-t-mine-the-moana-cook-islanders-confront-us-vessel-over-seabed-mining-threat",
+                    "https://deep-sea-conservation.org/news/governments-fail-to-protect-the-global-commons-as-isa-meeting-ends-without-action-while-calls-for-a-deep-sea-mining-moratorium-grow/"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "MIXED",
+                "evidence": "The International Seabed Authority closed its July 2026 session without adopting exploitation rules and ITLOS required due process in contractor inquiries, while Washington advanced domestic permit reviews.",
+                "sourceUrls": [
+                    "https://isa.org.jm/wp-content/uploads/2026/07/2610966E.pdf",
+                    "https://www.noaa.gov/news-release/noaa-advances-review-of-first-ever-deep-seabed-mining-commercial-recovery-application",
+                    "https://isa.org.jm/news/from-the-31st-to-the-32nd-session-advancing-the-mining-code-and-strengthening-the-common-heritage-of-humankind/"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "No commercial mining has begun on the international seabed and Kiribati ended its contractor deal, yet NORI won a five-year exploration extension and the US auctioned leases off American Samoa.",
+                "sourceUrls": [
+                    "https://isa.org.jm/wp-content/uploads/2026/02/2601566E.pdf",
+                    "https://isa.org.jm/wp-content/uploads/2026/07/2610966E.pdf",
+                    "https://www.boem.gov/newsroom/press-releases/department-interior-completes-first-ever-offshore-critical-minerals-lease"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "The US and mining firms use domestic 1980 permitting laws and capital to bypass deadlocked UN talks, while moratorium states use collective diplomacy to block premature rules.",
+            "sovereignty": "Pacific states assert sovereign control over minerals inside their own Exclusive Economic Zones while pooling legal authority through the International Seabed Authority beyond national waters.",
+            "legitimacy": "Sponsoring governments cite development needs and trust-fund revenue, whereas Indigenous activists and scientists argue extraction lacks social consent and ecological proof.",
+            "interdependence": "Deep-ocean currents, migratory fish, and slow-recovering abyssal habitats connect distant mining tracks to Pacific island livelihoods and global biodiversity."
+        },
+        "essayBuilder": {
+            "prompt": "Evaluate whether multilateral ocean institutions can govern shared seabed resources effectively when major powers act outside the treaty framework.",
+            "claim": "The International Seabed Authority has prevented premature commercial mining in international waters, yet unilateral US permitting under domestic law threatens its collective authority.",
+            "evidence": "Through July 2026, UN ocean rules kept exploitation on hold while 46 countries backed a pause or moratorium, and the ITLOS Seabed Disputes Chamber upheld the Authority's right to investigate contractors under due-process rules.",
+            "counterClaim": "However, after an April 2025 US executive order, The Metals Company USA sought a unilateral Clarion–Clipperton Zone permit under a 1980 US statute that NOAA advanced for public review in August 2026.",
+            "judgment": "On balance, multilateral rules still set the global benchmark for legal legitimacy and investor certainty, provided member states resolve regulatory deadlocks without sacrificing scientific safeguards.",
+            "sourceUrls": [
+                "https://isa.org.jm/news/the-council-of-the-international-seabed-authority-concludes-part-i-of-its-thirtieth-session/",
+                "https://www.federalregister.gov/documents/2025/04/29/2025-07470/unleashing-americas-offshore-critical-minerals-and-resources",
+                "https://isa.org.jm/wp-content/uploads/2026/07/2610966E.pdf",
+                "https://www.noaa.gov/news-release/noaa-advances-review-of-first-ever-deep-seabed-mining-commercial-recovery-application",
+                "https://isa.org.jm/news/from-the-31st-to-the-32nd-session-advancing-the-mining-code-and-strengthening-the-common-heritage-of-humankind/",
+                "https://deep-sea-conservation.org/news/governments-fail-to-protect-the-global-commons-as-isa-meeting-ends-without-action-while-calls-for-a-deep-sea-mining-moratorium-grow/"
+            ]
+        },
+        "keyFigures": [
+            {
+                "value": "46 countries",
+                "unit": "moratorium coalition",
+                "label": "States supporting a moratorium, precautionary pause, or ban on deep-sea mining by the close of the ISA's July 2026 session",
+                "asOf": "31 July 2026",
+                "sourceUrl": "https://deep-sea-conservation.org/news/governments-fail-to-protect-the-global-commons-as-isa-meeting-ends-without-action-while-calls-for-a-deep-sea-mining-moratorium-grow/"
+            },
+            {
+                "value": "65,000-square-kilometre",
+                "unit": "TMC USA bid area",
+                "label": "Approximate Clarion–Clipperton Zone area covered by TMC USA's unilateral US commercial recovery application reviewed by NOAA",
+                "asOf": "October 2026",
+                "sourceUrl": "https://tiscookislands.org/us-seabed-mining-bid-raises-concerns-for-cook-islands/"
+            },
+            {
+                "value": "US$6 million",
+                "unit": "American Samoa lease bids",
+                "label": "High bids generated in the first US Pacific Outer Continental Shelf critical-minerals lease sale offshore American Samoa",
+                "asOf": "19 November 2026",
+                "sourceUrl": "https://www.boem.gov/newsroom/press-releases/department-interior-completes-first-ever-offshore-critical-minerals-lease"
+            }
+        ],
+        "timeline": [
+            {
+                "date": "2025-03-26",
+                "label": "A Nature study reports visible seafloor tracks and altered deep-sea fauna 44 years after a 1979 Clarion–Clipperton Zone test.",
+                "sourceUrl": "https://www.nature.com/articles/s41586-025-08921-3"
+            },
+            {
+                "date": "2025-06-04",
+                "label": "The Republic of Nauru and Nauru Ocean Resources Inc. sign an updated sponsorship agreement with The Metals Company.",
+                "sourceUrl": "https://www.nauru.gov.nr/government-information-office/media-release/media-release-nauru%2C-tmc-sign-new-agreement_6jun2025.aspx"
+            },
+            {
+                "date": "2025-10-22",
+                "label": "Four Cook Islands activists in kayaks confront the US-funded exploration ship Nautilus on its return to Rarotonga port.",
+                "sourceUrl": "https://pmn.co.nz/read/environment/don-t-mine-the-moana-cook-islanders-confront-us-vessel-over-seabed-mining-threat"
+            },
+            {
+                "date": "2026-07-18",
+                "label": "The ITLOS Seabed Disputes Chamber issues unanimous due-process orders in the first contentious cases brought by NORI and Tonga Offshore Mining.",
+                "sourceUrl": "https://isa.org.jm/wp-content/uploads/2026/07/2610966E.pdf"
+            },
+            {
+                "date": "2026-07-31",
+                "label": "The International Seabed Authority concludes Part II of its 31st Session without adopting a Mining Code as 46 states back a pause or ban.",
+                "sourceUrl": "https://isa.org.jm/news/from-the-31st-to-the-32nd-session-advancing-the-mining-code-and-strengthening-the-common-heritage-of-humankind/"
+            },
+            {
+                "date": "2026-11-19",
+                "label": "Following NOAA's August advance of TMC USA's application, the US Interior Department holds its first Pacific offshore critical-minerals lease sale off American Samoa.",
+                "sourceUrl": "https://www.boem.gov/newsroom/press-releases/department-interior-completes-first-ever-offshore-critical-minerals-lease"
             }
         ],
         "waypoints": [
             {
                 "nodeId": "AsiaPacific",
-                "title": "A Small-State Development Claim",
-                "perspectiveLabel": "Nauruan sponsor-state position",
+                "title": "Kayaks Confront a Survey Ship",
+                "perspectiveLabel": "Rarotonga harbour protest and Pacific split",
                 "perspectiveType": "local",
-                "narration": "Nauru frames sponsored seabed development as a way for a small island state to participate in critical-mineral value chains while exercising ocean stewardship.",
-                "focusQuestion": "What safeguards and benefit terms would make that development claim credible to Nauruan and wider Pacific publics?"
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2025-10-22",
+                "narration": "On 22 October 2025 in Rarotonga port in the Cook Islands, four local activists in kayaks held a \"Don't Mine the Moana\" banner before the returning US-funded research ship Nautilus [4]. After the vessel spent three weeks surveying seafloor minerals, Louisa Castledine, a Cook Islands activist and spokesperson for the Ocean Ancestors collective, called the mission \"a corporate takeover of our ocean\" [4].\n\nIn August 2025, the Cook Islands and US governments had announced joint seabed mineral research within Cook Islands waters [8]. Across the region, the Republic of Nauru signed an updated sponsorship deal with The Metals Company on 4 June 2025 to direct future proceeds into an intergenerational trust fund [1]. After renaming itself the Republic of Naoero in January 2026, it defended regulated mining, whereas Palau backed a moratorium [10, 12]. Legitimacy—whether communities accept ocean rules as rightful—strains when Pacific neighbours split between revenue and precaution.",
+                "focusQuestion": "Why do Pacific governments and islanders disagree over whether seabed mineral partnerships represent self-determination or ocean dispossession?"
             },
             {
                 "nodeId": "AsiaPacific",
-                "title": "The Precautionary Pacific View",
-                "perspectiveLabel": "Ocean-dependent communities",
+                "title": "Decades-Old Scars on the Seafloor",
+                "perspectiveLabel": "Clarion–Clipperton Zone deep-sea science",
                 "perspectiveType": "independent",
-                "narration": "For communities whose economies, cultures, and security are tied to the ocean, scientific uncertainty can itself be a reason to demand caution and meaningful consent.",
-                "focusQuestion": "Who bears the burden of proof when damage may be difficult to observe, reverse, or compensate?"
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2025-03-26",
+                "narration": "In early 2023 in the Clarion–Clipperton Zone, expedition co-leaders Daniel Jones of the National Oceanography Centre and Adrian Glover of London's Natural History Museum surveyed an experimental March 1979 mining site [3]. Sending a robotic vehicle 4,700 metres down, they found seafloor furrows still visible 44 years later [3]. Reporting in Nature in March 2025, they noted UK Natural Environment Research Council grant funding, plume modelling contracted by Loke Minerals, and archival photos from UK Seabed Resources [3].\n\nAlthough small mobile creatures had begun returning, large attached animals remained scarce along the old tracks [3]. In December 2025, another study funded by The Metals Company through Nauru Ocean Resources Inc., alongside a UK research grant, examined a 2022 collector trial [17]. Inside fresh tracks, animal density fell by 37% and species richness dropped by 32% [17]. Interdependence—shared reliance on slow-healing ocean habitats—means deep-sea damage cannot be fenced off.",
+                "focusQuestion": "How do 44-year seafloor scars and biodiversity losses complicate promises that deep-sea mining can be safely managed?"
             },
             {
                 "nodeId": "UN_OPEC",
-                "title": "Rules for the Common Heritage",
-                "perspectiveLabel": "International Seabed Authority",
+                "title": "Deadlock and Lawsuits in Kingston",
+                "perspectiveLabel": "ITLOS tribunal orders and ISA talks",
                 "perspectiveType": "institutional",
-                "narration": "The ISA is still negotiating environmental management, compliance, payment, and other core rules rather than presenting a finished exploitation regime.",
-                "focusQuestion": "What must be resolved before a multilateral regulator can make a legitimate decision on commercial extraction?"
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-07-31",
+                "narration": "On 18 July 2026, the Seabed Disputes Chamber of the International Tribunal for the Law of the Sea issued unanimous orders in its first contentious cases [11]. Nauru Ocean Resources Inc. and Tonga Offshore Mining Limited had sued the International Seabed Authority over a compliance inquiry, and the judges ordered due process without halting it [11].\n\nMeeting in Kingston, Jamaica through 31 July 2026, the Authority approved a five-year extension for the Nauru-sponsored exploration contract [11, 15]. Yet member states closed the session without adopting a commercial mining code, requesting a roadmap for March and July 2027 while 46 countries backed a moratorium, precautionary pause, or ban [15, 18]. Meanwhile, Kiribati's state enterprise had ended its contractor agreement in March 2025 [9]. Sovereignty—states pooling legal authority to govern the seabed beyond national borders—stalls when members split over binding rules.",
+                "focusQuestion": "What happens to collective UN oversight of the global commons when member states cannot agree on a commercial mining code?"
             },
             {
-                "nodeId": "TechAIHub",
-                "title": "Mineral Demand Meets Ecological Uncertainty",
-                "perspectiveLabel": "Science and technology systems",
-                "perspectiveType": "independent",
-                "narration": "Critical-mineral demand creates pressure to expand supply, while peer-reviewed evidence shows that some disturbances remain visible and communities remain altered decades later.",
-                "focusQuestion": "Should uncertain seabed supply be compared with demand reduction, recycling, substitution, and improved land-mining standards?"
+                "nodeId": "USA",
+                "title": "Washington Moves Outside UN Rules",
+                "perspectiveLabel": "US domestic permitting and Pacific pushback",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-11-19",
+                "narration": "On 19 August 2026 in Washington, the US National Oceanic and Atmospheric Administration advanced a Clarion–Clipperton Zone recovery application from The Metals Company USA under a 1980 US seabed law [13]. Following an April 2025 US executive order expediting seabed permits, International Seabed Authority Secretary-General Leticia Carvalho had warned that unilateral actions outside the UN ocean treaty violate international law [6, 7].\n\nAt a virtual US hearing on 13 October 2026, Te Ipukarea Society President June Hosking and Kelvin Passfield opposed the roughly 65,000-square-kilometre bid for bypassing collective rules [5, 13]. On 19 November 2026, the US Interior Department also held its first Pacific offshore critical-minerals auction off American Samoa [16]. It drew US$6 million in high bids across about 31,503,235 acres [16]. Power—a major state using domestic permits and auctions outside deadlocked UN talks—strains multilateral ocean law.",
+                "focusQuestion": "How does unilateral US permitting under a 1980 domestic statute challenge the International Seabed Authority's mandate?"
             }
         ],
         "relatedCases": [
             {
                 "caseId": "vanuatu-pacific-icj-climate-opinion",
-                "note": "Compare deep-seabed regulatory oversight under ocean law with the ICJ's climate and marine-protection duties."
+                "note": "Compare Pacific divisions over deep-seabed mining with Vanuatu's united campaign for an ICJ climate opinion."
+            },
+            {
+                "caseId": "high-seas-bbnj-implementation",
+                "note": "Compare unfinished ISA seabed mining rules with the UN High Seas Treaty protecting marine life beyond national borders."
+            },
+            {
+                "caseId": "zambia-electricity-reset-climate-access",
+                "note": "Compare offshore Pacific battery-metal disputes with Zambia's effort to power onshore copper mining during drought."
             }
         ]
     },
