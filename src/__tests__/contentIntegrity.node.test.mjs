@@ -308,26 +308,24 @@ test('curated case studies remain balanced across 7 regions x 6 lenses, auditabl
     assert.throws(() => stalenessCli.parseCliArgs(['--as-of=not-a-date']), RangeError);
     assert.throws(() => stalenessCli.parseCliArgs(['--as-of=2026-02-30']), RangeError);
     const stalenessReport = stalenessCli.analyzeCaseStaleness(CASE_STUDIES_2026, [], '2026-11-20');
-    assert.equal(stalenessReport.overdueCount, 5, '5 remaining standard-sensitivity cases stay in Group 2 update-in-progress after Upgrade 1 renewal');
-    assert.equal(stalenessReport.dueWithin14DaysCount, 10);
-    assert.equal(stalenessReport.freshCount, 25);
+    assert.equal(stalenessReport.overdueCount, 3, '3 remaining standard-sensitivity cases stay in Group 2 update-in-progress after Upgrade 2 renewal');
+    assert.equal(stalenessReport.dueWithin14DaysCount, 8);
+    assert.equal(stalenessReport.freshCount, 29);
 
     const expectedGroup2Ids = [
         'amazon-indigenous-co-governance',
         'mekong-energy-food-bargain',
-        'moldova-transnistria-energy-eu-accession',
         'mongolia-coal-critical-minerals-transition',
-        'zambia-electricity-reset-climate-access',
     ];
     assert.deepEqual(
         stalenessReport.overdue.map(item => item.id).sort(),
         expectedGroup2Ids,
-        'overdue cases at 2026-11-20 must match the exact 5 remaining Group 2 cases',
+        'overdue cases at 2026-11-20 must match the exact 3 remaining Group 2 cases',
     );
     assert.deepEqual(
         CASE_STUDIES_2026.filter(item => item.reviewStatus === 'update-in-progress').map(item => item.id).sort(),
         expectedGroup2Ids,
-        'explicit reviewStatus: update-in-progress must be set on and only on the 5 remaining Group 2 cases',
+        'explicit reviewStatus: update-in-progress must be set on and only on the 3 remaining Group 2 cases',
     );
 
     for (const item of CASE_STUDIES_2026) {

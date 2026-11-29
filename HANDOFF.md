@@ -2,6 +2,14 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-11-29 — Antigravity — Briefings Upgrade Batch 2 (`feat/briefings-upgrade-2`; DO NOT MERGE)
+- **Upgraded to Full `briefingVersion: 2`:** Rebuilt four thin briefings in place under their original IDs to November 2026 Myanmar voice depth (`18` verified HTTP-200 original-publisher `https://` sources each; `139–160`w two-paragraph steps; `166–172`w three-paragraph backgrounds; three debate pairs; `actorMap` omitted):
+  - `zambia-electricity-reset-climate-access` (`src/cases/active/africa-2026.mjs`)
+  - `pacific-seabed-governance` (`src/cases/active/pacific-islands-2026.mjs`, using `Republic of Nauru` for 2025 events and `Republic of Naoero` from January 2026)
+  - `indus-water-regime-under-strain` (`src/cases/active/asia-pacific-2026.mjs`, citing Indian MEA, Pakistani MOFA, and primary PCA/Court of Arbitration texts)
+  - `moldova-transnistria-energy-eu-accession` (`src/cases/active/europe-eurasia-2026.mjs`, citing Chișinău, de facto Tiraspol authorities, and Russian MFA in their own words)
+- **Codex Fact Check, Reciprocal Links & Verification:** Resolved all findings from a read-only `codex exec` fact/citation/voice audit against verbatim research logs in `~/Documents/agent-prompts/reports/research/*.md`, added 5 reciprocal `relatedCases` links (`somaliland`, `south-china-sea`, `eu-ai-act`, `high-seas-bbnj`, `ottawa-mine-ban`) while keeping all other fields of the `36` sibling cases untouched, updated `src/__tests__/contentIntegrity.node.test.mjs` (`overdueCount: 3`, `dueWithin14DaysCount: 8`, `freshCount: 29`), `docs/KNOWN_ISSUES.md`, and `netlify/functions/source-health-targets.json` (`481` targets across `40` cases), and verified `0` preflight failures, `99/99` `npm test`, and `npm run build` (**do NOT merge**; PR #47 and PR #49 untouched).
+
 ## 2026-11-29 — Antigravity — PR #59 Merged & Live Production Verified
 - **Merged:** PR #59 (`feat/briefings-upgrade-1`, head `a5de3aa`) squash-merged into `main` as `377dd16` (`feat(briefings): upgrade batch 1 guided briefings to v2 standard`), and `feat/briefings-upgrade-1` deleted. Production Netlify deploy `6b0be86c9486b9c9e44095b2` (`ready`, `error_message: null`, `secretsScanMatches: []`). PR #47 and PR #49 left untouched.
 - **Live QA (`https://globalcommandcenter2026.netlify.app`):** Verified at `1440px` and `390px`: `40` briefings (`Showing 40 of 40 cases`), `usmca-2026-joint-review`, `high-seas-bbnj-implementation`, `eu-ai-act-transparency-implementation`, and `tuvalu-australia-falepili-union` open at `step=1` and `step=all` with the updated text, `0` horizontal overflow, and `0` console/page errors; all `16` bidirectional `relatedCases` transitions succeeded; `eu-ai-act-transparency-implementation` displays `19` sources with `IAPP` third (`[3]`) and no `Yeandel` entry.

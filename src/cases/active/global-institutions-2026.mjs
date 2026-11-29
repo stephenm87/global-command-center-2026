@@ -485,6 +485,10 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             {
                 "caseId": "tuvalu-australia-falepili-union",
                 "note": "Compare multilateral ocean rules protecting half the planet with a bilateral Pacific treaty guarding atoll statehood."
+            },
+            {
+                "caseId": "pacific-seabed-governance",
+                "note": "Compare UN High Seas Treaty marine protections with unfinished International Seabed Authority rules on deep-sea mining."
             }
         ]
     },
@@ -1413,6 +1417,10 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             {
                 "caseId": "sudan-displacement-regional-spillover",
                 "note": "Compare peacetime treaty withdrawal against acute civilian protection failures in internal war."
+            },
+            {
+                "caseId": "indus-water-regime-under-strain",
+                "note": "Compare wartime mine-ban treaty exits with India's security-based abeyance of the 1960 Indus Waters Treaty."
             }
         ]
     },

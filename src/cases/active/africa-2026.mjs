@@ -2034,7 +2034,13 @@ export const AFRICA_CASES_2026 = [
                     ]
                 }
             ]
-        }
+        },
+        "relatedCases": [
+            {
+                "caseId": "moldova-transnistria-energy-eu-accession",
+                "note": "Compare Somaliland's unrecognized de facto governance and port diplomacy with Transnistria's de facto rule during Moldova's EU accession."
+            }
+        ]
     },
     {
         "id": "zambia-electricity-reset-climate-access",
@@ -2079,11 +2085,11 @@ export const AFRICA_CASES_2026 = [
             "TechAIHub",
             "UN_OPEC"
         ],
-        "statusSummary": "Nationwide load-shedding ended in November 2025 [1]. By 27 October 2026, Zambia lifted installed electricity capacity to 4,722 MW [5]. It also reached its 1,000 MW solar target [5]. Even so, over 10 million Zambians still lacked electricity in May 2026 [3]. In October, river managers cut Kariba's 2027 water allocation to 23 billion cubic metres, and in November Lusaka warned of another El Niño drought [11, 18].",
+        "statusSummary": "Nationwide load-shedding ended in November 2025 [1]. By 27 October 2026, Zambia lifted installed electricity capacity to 4,722 MW [5]. It also achieved its 1,000 MW solar target [5]. Even so, the World Bank reported in May 2026 that over 10 million Zambians lacked electricity [3]. In October, river managers cut Kariba's 2027 water allocation to 23 billion cubic metres over forecast El Niño dryness [11]. On 24 November, Electricity Minister Peter Kapala stated Zambia was experiencing another El Niño drought [18].",
         "whyItMatters": "Zambia's grid reset tests whether adding solar power and regional transmission lines can end climate-driven blackouts fairly when export mines claim half of national electricity.",
         "updatedAt": "2026-11-29",
         "confidence": "high",
-        "uncertainty": "On 23 November 2026, Lake Kariba held 29.05% usable storage [2]. That beat the 7.13% recorded a year earlier, yet water levels were falling ahead of a forecast dry season [2, 11]. Meanwhile, Parliament is weighing a November 2026 budget proposal to remove solar tax exemptions even as rural access lags far behind cities [3, 17].",
+        "uncertainty": "On 23 November 2026, Lake Kariba held 29.05% usable storage [2]. That beat the 7.13% recorded a year earlier, yet water levels were receding ahead of a potentially dry season forecast under El Niño conditions [2, 11]. Meanwhile, Parliament is weighing a 6 November 2026 budget proposal to remove solar tax incentives even as rural distribution stood below 20% in World Bank reporting [3, 17].",
         "sensitivity": "standard",
         "editorialCaution": "Distinguish installed megawatt capacity from actual dry-season power output, and check government recovery claims against household outages, tariff tiers, and rural access gaps.",
         "featured": false,
@@ -2100,7 +2106,7 @@ export const AFRICA_CASES_2026 = [
                     "label": "Lusaka, Zambia",
                     "latitude": -15.3875,
                     "longitude": 28.3228,
-                    "role": "Capital where small firms endured 21-hour blackouts, regulators reset residential tariffs, and ministers warned of a new El Niño drought in November 2026"
+                    "role": "Capital where small firms endured 21-hour blackouts, regulators reset residential tariffs, and Electricity Minister Peter Kapala confirmed another El Niño drought on 24 November 2026"
                 },
                 {
                     "label": "Kariba North Bank, Zambia",
@@ -2112,13 +2118,13 @@ export const AFRICA_CASES_2026 = [
                     "label": "Kitwe, Zambia",
                     "latitude": -12.8024,
                     "longitude": 28.2132,
-                    "role": "Copperbelt mining hub where private solar plants and cross-border imports shielded industrial copper output"
+                    "role": "Copperbelt mining hub where a 60-megawatt solar plant and mine-backed import agreements supported industrial copper power supply"
                 },
                 {
                     "label": "Nakonde, Zambia",
                     "latitude": -9.3421,
                     "longitude": 32.755,
-                    "role": "Northern border terminus of Zambia's 613-kilometre corridor for the Zambia–Tanzania–Kenya power interconnector"
+                    "role": "Northern border terminus of Zambia's 613-kilometre corridor for the planned Zambia–Tanzania–Kenya power interconnector"
                 }
             ]
         },
@@ -2130,7 +2136,7 @@ export const AFRICA_CASES_2026 = [
                 "url": "https://www.moe.gov.zm/?p=6323",
                 "perspectiveType": "local",
                 "perspective": "Official Zambian government record of post-drought generation growth, solar additions, and subsidized ASCENT rural connections",
-                "supports": "Supports load-shedding dates from 8 March 2024 to November 2025, more than 300,000 new connections lifting national access from 34% to 56%, and ASCENT K300 connection fees."
+                "supports": "Supports load-shedding dates from 8 March 2024 to November 2025, more than 300,000 new connections lifting national access from 34% to 56%, net metering rules, and ASCENT K300 connection fees."
             },
             {
                 "title": "Lake Kariba Weekly Levels in Meters",
@@ -2151,7 +2157,7 @@ export const AFRICA_CASES_2026 = [
                 "url": "https://www.worldbank.org/en/country/zambia/publication/powering-zambia-s-transformation-from-electricity-crisis-to-catalyst-for-growth-and-jobs",
                 "perspectiveType": "independent",
                 "perspective": "External economic assessment of Zambia's hydropower dependence, shielded mining demand, ZESCO finances, and rural access gaps",
-                "supports": "Supports hydro making up over three-quarters of capacity, 2024 drought cutting available power by about one-third, mining taking half of electricity while shielded, rural distribution below 20%, and over 10 million Zambians lacking power."
+                "supports": "Supports hydro making up over three-quarters of capacity, 2024 drought cutting available power by about one-third, mining taking half of electricity while shielded, rural distribution below 20%, and over 10 million Zambians lacking electricity."
             }
         ],
         "supplementalSources": [
@@ -2168,8 +2174,8 @@ export const AFRICA_CASES_2026 = [
                 "publisher": "Ministry of Energy, Republic of Zambia",
                 "publishedAt": "2026-10-27",
                 "url": "https://www.moe.gov.zm/?p=6683",
-                "perspective": "Ministry of Energy statement at a Lusaka consultative meeting hosted by the Centre for Trade Policy and Development",
-                "supports": "Supports Permanent Secretary–Electricity Arnold Simwaba reporting installed capacity rising from 3,777 MW in 2024 to 4,722 MW by 27 October 2026, net metering exceeding 33 MW, and reaching the 1,000 MW solar milestone."
+                "perspective": "Ministry of Energy statement at a Lusaka consultative meeting organised by the Centre for Trade Policy and Development",
+                "supports": "Supports Permanent Secretary–Electricity Eng. Arnold Simwaba reporting installed capacity rising from 3,777 MW in 2024 to 4,722 MW by 27 October 2026, net metering contributing more than 33 MW, and reaching the 1,000 MW solar target."
             },
             {
                 "title": "PRESS STATEMENT: BOARD'S DECISION ON ZESCO'S APPLICATION TO REVISE ELECTRICITY TARIFFS FOR THE PERIOD 1ST NOVEMBER 2025 TO 31ST OCTOBER 2027",
@@ -2177,7 +2183,7 @@ export const AFRICA_CASES_2026 = [
                 "publishedAt": "2025-10-31",
                 "url": "https://www.erb.org.zm/wp-content/uploads/PressStatements/Press-Statement_ZESCO_2025-10-31.pdf",
                 "perspective": "Independent Zambian energy regulator order discontinuing six-tier emergency tariffs and rejecting geographic lifeline limits",
-                "supports": "Supports 31 October 2025 decision ending emergency tariffs from 1 November 2025, cutting the highest residential rate by 46% from K6.39/kWh to K3.45/kWh, protecting the first 200 units, and rejecting ZESCO's geographical lifeline rule."
+                "supports": "Supports 31 October 2025 decision approving the end of emergency tariffs effective 1 November 2025, cutting the highest residential rate by 46% from K6.39/kWh to K3.45/kWh, protecting the first 200 monthly units, and rejecting ZESCO's geographical lifeline rule."
             },
             {
                 "title": "PRESS STATEMENT: UPDATE ON THE HYDROLOGICAL OUTLOOK AT THE KARIBA DAM",
@@ -2192,16 +2198,16 @@ export const AFRICA_CASES_2026 = [
                 "publisher": "Government of the Republic of Zambia / Mission 300 (World Bank Group)",
                 "publishedAt": "2025-01-27",
                 "url": "https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/m300-energy-compacts/Zambia-M300-AES-Compact.pdf",
-                "perspective": "Presidential energy compact setting 2030 universal access, copper expansion, and private-financing targets",
-                "supports": "Supports US$11.9 billion investment target (US$9.5 billion private), goal to lift copper output from 800,000 metric tonnes to 3 million tonnes, and target to raise non-hydro renewables from 3% to 33% by 2030."
+                "perspective": "Presidential energy compact dated January 2025 presented at the Mission 300 Africa Energy Summit setting access, copper, and private-financing targets",
+                "supports": "Supports more than 80% hydro share, US$11.9 billion investment target (US$9.5 billion private), goal to lift copper output from 800,000 metric tonnes to 3 million tonnes, and target to raise non-hydro renewables from 3% to 33% by 2030."
             },
             {
                 "title": "Drought is parching the world's largest man-made lake, stripping Zambia of its electricity",
                 "publisher": "Associated Press",
                 "publishedAt": "2024-10-11",
                 "url": "https://apnews.com/article/climate-power-electricity-drought-environment-6e3e746566b0831491e72de380f4079d",
-                "perspective": "On-the-ground reporting from Lusaka and Lake Kariba funded in part by philanthropic development and climate journalism grants",
-                "supports": "Supports Lusaka welder Tindor Sikunyongana on 16 September 2024 whose diesel generator spluttered out mid-sentence, Kariba operating one of six Zambian turbines, and Zambia Association of Manufacturers president Ashu Sagar's warning."
+                "perspective": "On-the-ground reporting from Lusaka and Lake Kariba; AP receives Gates Foundation support for Africa health and development coverage and private-foundation grants for climate coverage",
+                "supports": "Supports Lusaka welder Tindor Sikunyongana on 16 September 2024 whose diesel generator spluttered to a halt as he spoke, Kariba operating one of six Zambian turbines, and Zambia Association of Manufacturers president Ashu Sagar's warning."
             },
             {
                 "title": "As Drought Shrivels Hydro, This African Nation Pivots to Solar",
@@ -2209,7 +2215,7 @@ export const AFRICA_CASES_2026 = [
                 "publishedAt": "2024-11-21",
                 "url": "https://e360.yale.edu/features/zambia-drought-hydro-solar-power",
                 "perspective": "Environmental journalism examining Lusaka small-business losses, charcoal deforestation, and Kitwe solar supply for mines",
-                "supports": "Supports 21-hour daily outages, 83% hydropower reliance before the drought, commissioning of a 60 MW solar plant in Kitwe for copper mines, and rising charcoal demand."
+                "supports": "Supports 21-hour daily outages, 83% hydropower reliance, Kariba ordinarily producing about one-third of national electricity, commissioning of a 60 MW solar plant in Kitwe for copper mines, and rising charcoal demand."
             },
             {
                 "title": "Kariba power water allocation slashed to 23 billion cubic metres for 2027",
@@ -2217,7 +2223,7 @@ export const AFRICA_CASES_2026 = [
                 "publishedAt": "2026-10-15",
                 "url": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/",
                 "perspective": "Regional reporting from the Zimbabwean side of the shared Zambezi basin on ZRA's 2027 water-allocation cut",
-                "supports": "Supports ZRA Acting CEO Peter Kapinga announcing on 14 October 2026 that 2027 Kariba water allocations will drop from 36 BCM to 23 BCM (11.5 BCM each for ZESCO and ZPC) after SARCOF-33 El Niño forecasts in Swakopmund."
+                "supports": "Supports ZRA Acting CEO Peter Kapinga announcing on 14 October 2026 that 2027 Kariba water allocations will drop from 36 BCM to 23 BCM (11.5 BCM each for ZESCO and ZPC) on SARCOF-33 El Niño forecasts in Swakopmund."
             },
             {
                 "title": "A Silent Struggle for Small Businesses Amidst Zambia's Power Crisis",
@@ -2233,7 +2239,7 @@ export const AFRICA_CASES_2026 = [
                 "publishedAt": "2024-10-10",
                 "url": "https://www.zambiamonitor.com/zesco-secures-50-million-power-imports-deal-with-greenco-fqm/",
                 "perspective": "Local Zambian reporting on mine-backed emergency power imports through the Southern African Power Pool",
-                "supports": "Supports 10 October 2024 Lusaka agreement backed by Africa GreenCo and First Quantum Minerals for US$50 million in South African power imports, splitting an initial 125 MW into 85 MW for the grid and 40 MW for First Quantum."
+                "supports": "Supports 10 October 2024 Lusaka agreement backed by GreenCo and First Quantum Minerals for approximately US$50 million in South African power imports, allocating 85 MW of an initial 125 MW to the national grid and 40 MW to First Quantum."
             },
             {
                 "title": "Party president, Mwanza, accuses minister Chikote of misleading Zambians on electricity imports",
@@ -2241,7 +2247,7 @@ export const AFRICA_CASES_2026 = [
                 "publishedAt": "2025-09-25",
                 "url": "https://www.zambiamonitor.com/party-president-mwanza-accuses-minister-chikote-of-misleading-zambians-on-electricity-imports/",
                 "perspective": "First-hand Zambian opposition critique by Democratic Progressive Party leader Antonio Mwanza",
-                "supports": "Supports Antonio Mwanza criticising 2024 Open Access rules for letting private traders supply mines while leaving ZESCO with only wheeling fees and demanding public disclosure of import contracts."
+                "supports": "Supports Antonio Mwanza criticising 2024 Open Access rules for letting private traders such as Africa GreenCo supply mines while leaving ZESCO with only wheeling fees and demanding public disclosure of import contracts."
             },
             {
                 "title": "Lusaka family's basic needs basket rises to K11,079.23, spurred by charcoal price hikes",
@@ -2249,7 +2255,7 @@ export const AFRICA_CASES_2026 = [
                 "publishedAt": "2025-12-01",
                 "url": "https://www.zambiamonitor.com/lusaka-familys-basic-needs-basket-rises-to-k11079-23-spurred-by-charcoal-price-hikes/",
                 "perspective": "First-hand Zambian civil-society critique by the Jesuit Centre for Theological Reflection (JCTR)",
-                "supports": "Supports JCTR Programme Officer Lukwesa Musonda reporting three-hour daily power, urban outages and low voltage, rising charcoal prices, and water-pump disruptions linked to cholera."
+                "supports": "Supports JCTR Social and Economic Development Programme Officer Lukwesa Musonda reporting three-hour daily power, urban outages and low voltage, rising charcoal prices, and water-pump disruptions."
             },
             {
                 "title": "Zambia-Tanzania power interconnector to be commissioned by 2029, Parliament told",
@@ -2257,7 +2263,7 @@ export const AFRICA_CASES_2026 = [
                 "publishedAt": "2026-11-05",
                 "url": "https://www.zambiamonitor.com/zambia-tanzania-power-interconnector-to-be-commissioned-by-2029-parliament-told/",
                 "perspective": "Parliamentary reporting on grant financing and construction timeline for the Zambia–Tanzania–Kenya transmission line",
-                "supports": "Supports Minister Peter Kapala telling Parliament on 5 November 2026 that the 2,300 km, US$1.2 billion line (including 613 km in Zambia backed by US$292 million in World Bank, EU, and UK grants) targets Q2 2029 commissioning to trade up to 500 MW."
+                "supports": "Supports Minister Peter Kapala telling Parliament on 5 November 2026 that the about 2,300 km, US$1.2 billion regional line (including 613 km in Zambia backed by US$292 million in World Bank, EU, and UK grants) targets Q2 2029 commissioning to trade up to 500 MW."
             },
             {
                 "title": "Solar industry warns proposed tax changes could raise costs for Zambians",
@@ -2265,7 +2271,7 @@ export const AFRICA_CASES_2026 = [
                 "publishedAt": "2026-11-23",
                 "url": "https://www.zambiamonitor.com/solar-industry-warns-proposed-tax-changes-could-raise-costs-for-zambians/",
                 "perspective": "First-hand critique by Solar Industry Association of Zambia president Matanda Mwewa opposing the 2027 budget's solar tax proposal",
-                "supports": "Supports Matanda Mwewa warning on 23 November 2026 against the 6 November 2026 budget proposal to remove customs-duty exemptions and VAT zero-rating on solar panels, inverters, and batteries."
+                "supports": "Supports Matanda Mwewa's interview published 23 November 2026 opposing the 6 November 2026 budget proposal to remove customs-duty exemptions and VAT zero-rating on solar panels, inverters, and batteries."
             },
             {
                 "title": "Zambia calls for timely updates on Kariba water levels as drought threatens power supply",
@@ -2276,7 +2282,7 @@ export const AFRICA_CASES_2026 = [
                 "supports": "Supports Electricity Minister Peter Kapala stating on 24 November 2026 in Lusaka that Zambia is experiencing another El Niño drought and urging regular Kariba hydrological updates."
             }
         ],
-        "background": "Before 2024, hydropower supplied more than 80% of Zambia's electricity, led by the Kariba Dam on the Zambezi River border with Zimbabwe [8, 9, 10]. When severe drought struck, low water left only one of the six turbines on Zambia's side of the dam able to operate [9]. Available power nationwide fell by about one-third [3]. Rolling blackouts began on 8 March 2024 and peaked at 21 hours a day [1, 12].\n\nTo rebuild supply, Lusaka opened ZESCO's transmission lines to private electricity traders, expanded rooftop net metering, and accelerated utility-scale solar and coal plants [1, 4, 14]. Under its January 2025 energy compact, Zambia sought US$11.9 billion in largely private investment to achieve universal electricity access [8]. The compact also aims to lift annual copper output toward 3 million tonnes [8].\n\nAlthough officials declared sustained load-shedding over in November 2025, recovery remains uneven [1, 3]. Copper mines consume half of national electricity, over 10 million citizens lacked grid access in May 2026, and households relied heavily on charcoal [3, 10, 15].",
+        "background": "Hydropower supplies more than 80% of Zambia's power generation, while the Kariba Dam on the Zambezi River border with Zimbabwe ordinarily produces about a third of national electricity [8, 10]. When severe drought struck, low water left only one of the six turbines on Zambia's side of Kariba able to operate [9]. Available power nationwide fell by about one-third [3]. Rolling blackouts ran from 8 March 2024 to November 2025 [1]. At their peak, daily cuts lasted 21 hours [10, 12].\n\nTo rebuild supply, Lusaka opened ZESCO's transmission lines to private electricity traders, expanded rooftop net metering, and accelerated utility-scale solar and coal plants [1, 4, 14]. Under its January 2025 energy compact, Zambia sought US$11.9 billion in largely private investment to achieve universal electricity access [8]. The compact also aims to lift annual copper output toward 3 million tonnes [8].\n\nAlthough officials declared nationwide load-shedding over in November 2025, recovery remains uneven [1, 3]. In May 2026, the World Bank reported that mining accounted for half of national electricity use while over 10 million Zambians lacked electricity [3]. Many households continued relying on charcoal for cooking [10, 15].",
         "backgroundSources": [
             "https://www.moe.gov.zm/?p=6323",
             "https://www.worldbank.org/en/country/zambia/publication/powering-zambia-s-transformation-from-electricity-crisis-to-catalyst-for-growth-and-jobs",
@@ -2301,8 +2307,8 @@ export const AFRICA_CASES_2026 = [
             },
             {
                 "term": "Net metering",
-                "definition": "A billing system allowing households and businesses with solar panels to feed surplus electricity into the national grid, contributing more than 33 MW by October 2026.",
-                "sourceUrl": "https://www.moe.gov.zm/?p=6683"
+                "definition": "A billing programme enabling households and businesses with solar panels to sell excess electricity into Zambia's national grid.",
+                "sourceUrl": "https://www.moe.gov.zm/?p=6323"
             },
             {
                 "term": "Zambezi River Authority",
@@ -2312,10 +2318,10 @@ export const AFRICA_CASES_2026 = [
         ],
         "debate": [
             {
-                "claimBy": "Ministry of Energy Permanent Secretary Arnold Simwaba (October 2026)",
-                "claim": "Market reforms, private investment, and net metering lifted installed capacity to 4,722 MW and achieved Zambia's 1,000 MW solar milestone [5].",
-                "counterBy": "DPP Leader Antonio Mwanza & JCTR Officer Lukwesa Musonda (September–December 2025)",
-                "counterClaim": "Open-access rules let private middlemen profit from mine imports while ZESCO collects only wheeling fees, and urban families still face low voltage, outages, and costly charcoal [14, 15].",
+                "claimBy": "Ministry of Energy Permanent Secretary–Electricity Eng. Arnold Simwaba (27 October 2026)",
+                "claim": "Electricity reforms, private participation, and net metering raised installed capacity to 4,722 MW and achieved Zambia's 1,000 MW solar target [5].",
+                "counterBy": "Democratic Progressive Party Leader Antonio Mwanza (September 2025) & Jesuit Centre for Theological Reflection Officer Lukwesa Musonda (December 2025)",
+                "counterClaim": "Mwanza argued that open-access rules let private traders profit from mine imports while ZESCO earns only wheeling fees [14]. Musonda, JCTR's Social and Economic Development Programme Officer, reported urban outages, low voltage, and rising charcoal prices [15].",
                 "sourceUrls": [
                     "https://www.moe.gov.zm/?p=6683",
                     "https://www.zambiamonitor.com/party-president-mwanza-accuses-minister-chikote-of-misleading-zambians-on-electricity-imports/",
@@ -2323,20 +2329,20 @@ export const AFRICA_CASES_2026 = [
                 ]
             },
             {
-                "claimBy": "Africa GreenCo & First Quantum Minerals (October 2024)",
-                "claim": "Private financing for US$50 million in South African power imports kept copper mines running while also supplying 85 MW to households, hospitals, and businesses [13].",
+                "claimBy": "GreenCo & First Quantum Minerals Executives (10 October 2024)",
+                "claim": "Private backing secured an approximately US$50 million deal to import emergency South African power [13]. The plan allocated 85 MW to households, hospitals, and businesses alongside 40 MW for First Quantum's mines [13].",
                 "counterBy": "World Bank Zambia Economic Update (May 2026)",
-                "counterClaim": "While mining consumes half of national electricity and stayed shielded through grid priority and backup power, households and small businesses bore the brunt as over 10 million Zambians lacked electricity [3].",
+                "counterClaim": "While mining accounts for half of national electricity use and was shielded by grid priority and backup power, households and small businesses suffered and over 10 million Zambians lacked electricity [3].",
                 "sourceUrls": [
                     "https://www.zambiamonitor.com/zesco-secures-50-million-power-imports-deal-with-greenco-fqm/",
                     "https://www.worldbank.org/en/country/zambia/publication/powering-zambia-s-transformation-from-electricity-crisis-to-catalyst-for-growth-and-jobs"
                 ]
             },
             {
-                "claimBy": "Zambian Government 2027 Budget Proposal (as reported November 2026)",
-                "claim": "Removing customs-duty exemptions and VAT zero-rating on solar gear is warranted because equipment traders did not pass earlier tax savings on to consumers [17].",
-                "counterBy": "Solar Industry Association of Zambia President Matanda Mwewa (November 2026)",
-                "counterClaim": "Scrapping tax relief in place since 2008 would raise prices on panels, inverters, and batteries for families and rural farmers rather than fixing customs checks [17].",
+                "claimBy": "Zambian Government 2027 Budget Rationale (as recounted by Matanda Mwewa, November 2026)",
+                "claim": "According to solar association president Matanda Mwewa, the government argued that drought-era solar tax incentives fell short because equipment traders did not pass savings on to consumers [17].",
+                "counterBy": "Solar Industry Association of Zambia President Matanda Mwewa (published 23 November 2026)",
+                "counterClaim": "Removing customs-duty exemptions and VAT zero-rating in place since 2008 would raise prices on solar panels, inverters, and batteries for families and rural farmers rather than tightening customs checks [17].",
                 "sourceUrls": [
                     "https://www.zambiamonitor.com/solar-industry-warns-proposed-tax-changes-could-raise-costs-for-zambians/"
                 ]
@@ -2350,7 +2356,7 @@ export const AFRICA_CASES_2026 = [
             },
             {
                 "date": "January–December 2027",
-                "indicator": "Monthly Lake Kariba storage and ZESCO generation under the Zambezi River Authority's reduced 23 billion cubic metre water allocation amid El Niño conditions.",
+                "indicator": "Monthly Lake Kariba storage and utility generation under the Zambezi River Authority's reduced 23 billion cubic metre 2027 water allocation following El Niño forecasts.",
                 "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/"
             },
             {
@@ -2367,7 +2373,7 @@ export const AFRICA_CASES_2026 = [
             {
                 "stage": "Setting the agenda",
                 "rating": "STRONG",
-                "evidence": "Severe 2024 drought blackouts and export-mine power needs pushed Lusaka to prioritize solar diversification, open-access grid trading, and a US$11.9 billion Mission 300 energy compact.",
+                "evidence": "Severe 2024 drought blackouts exposed Zambia's heavy reliance on hydropower, prompting open-access grid reforms, solar diversification, and a January 2025 energy compact seeking US$11.9 billion in largely private investment.",
                 "sourceUrls": [
                     "https://www.moe.gov.zm/?p=6323",
                     "https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/m300-energy-compacts/Zambia-M300-AES-Compact.pdf",
@@ -2377,7 +2383,7 @@ export const AFRICA_CASES_2026 = [
             {
                 "stage": "The formal decision",
                 "rating": "STRONG",
-                "evidence": "Regulators ended six-tier emergency tariffs on 31 October 2025 while cutting the top residential rate by 46%, and bilateral water managers cut Kariba's 2027 water allocation to 23 billion cubic metres.",
+                "evidence": "On 31 October 2025, regulators approved ending six-tier emergency tariffs from 1 November—cutting the top residential rate by 46%—and on 14 October 2026 river managers cut Kariba's 2027 water allocation to 23 billion cubic metres.",
                 "sourceUrls": [
                     "https://www.erb.org.zm/wp-content/uploads/PressStatements/Press-Statement_ZESCO_2025-10-31.pdf",
                     "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/"
@@ -2386,8 +2392,9 @@ export const AFRICA_CASES_2026 = [
             {
                 "stage": "What changed in practice",
                 "rating": "MIXED",
-                "evidence": "Installed capacity reached 4,722 MW with 1,000 MW of solar by October 2026 and sustained load-shedding ended, yet over 10 million Zambians remained off-grid and a new El Niño drought arrived in November 2026.",
+                "evidence": "Nationwide load-shedding ended in November 2025, and installed capacity reached 4,722 MW with 1,000 MW of solar by October 2026. Yet the World Bank reported over 10 million Zambians without electricity, and Kapala confirmed another El Niño drought in November 2026.",
                 "sourceUrls": [
+                    "https://www.moe.gov.zm/?p=6323",
                     "https://www.moe.gov.zm/?p=6683",
                     "https://www.worldbank.org/en/country/zambia/publication/powering-zambia-s-transformation-from-electricity-crisis-to-catalyst-for-growth-and-jobs",
                     "https://www.zambiamonitor.com/zambia-calls-for-timely-updates-on-kariba-water-levels-as-drought-threatens-power-supply/"
@@ -2395,18 +2402,19 @@ export const AFRICA_CASES_2026 = [
             }
         ],
         "conceptLens": {
-            "power": "Foreign-owned copper mines and private traders used hard currency and open-access rules to secure imported electricity while small workshops struggled to buy diesel.",
-            "sovereignty": "Lusaka sets domestic grid rules, connection subsidies, and solar import taxes, yet utility debts and reliance on private capital constrain state choices.",
-            "legitimacy": "Regulators protected lifeline rates and rejected geographic tariff limits to preserve fairness, while critics judge the reset by everyday voltage and charcoal costs.",
-            "interdependence": "Zambia shares Lake Kariba's water equally with Zimbabwe and relies on Southern and Eastern African interconnectors to balance weather-driven shortfalls."
+            "power": "Copper mines benefited from grid priority, backup generation, and privately backed import agreements while small Lusaka workshops struggled to afford diesel.",
+            "sovereignty": "Lusaka sets grid-access rules, subsidized connection fees, and solar import taxes, yet utility arrears and reliance on private capital constrain state choices.",
+            "legitimacy": "Regulators safeguarded protected household tariff tiers and rejected geographic lifeline limits for fairness, while civil-society critics judge recovery by everyday voltage and charcoal prices.",
+            "interdependence": "Zambia shares Lake Kariba's water equally with Zimbabwe, imports emergency power from Southern Africa, and is building a grant-backed transmission corridor toward Tanzania and Kenya."
         },
         "essayBuilder": {
             "prompt": "Evaluate how far private investment and regional electricity trade can deliver equitable energy security in a climate-vulnerable developing economy.",
-            "claim": "Private solar generation and cross-border power trade helped Zambia end marathon drought blackouts, yet market-led solutions privilege industrial buyers unless regulators protect underserved households.",
-            "evidence": "Opening grid access and commissioning private and public plants lifted installed capacity to 4,722 MW and reached 1,000 MW of solar by October 2026, while US$292 million in grants backs a 500 MW link to Tanzania.",
+            "claim": "Government reforms, new generation, and cross-border power deals expanded Zambia's grid options after severe drought blackouts, yet market-led arrangements shield industrial buyers first unless regulators protect underserved households.",
+            "evidence": "Permanent Secretary–Electricity Arnold Simwaba reported that reforms raised installed capacity to 4,722 MW and achieved Zambia's 1,000 MW solar target by October 2026. Separately, Zambia secured US$292 million in grants for its corridor of a planned Tanzania link expected to trade up to 500 MW.",
             "counterClaim": "However, World Bank data show mining consumed half of national power under grid priority while over 10 million Zambians lacked electricity, and opposition critics warn private import deals leave ZESCO with thin wheeling fees.",
             "judgment": "On balance, private capital and regional grids build resilience against recurring El Niño droughts only when paired with lifeline tariffs, rural connection subsidies, and affordable household solar.",
             "sourceUrls": [
+                "https://www.moe.gov.zm/?p=6323",
                 "https://www.moe.gov.zm/?p=6683",
                 "https://www.worldbank.org/en/country/zambia/publication/powering-zambia-s-transformation-from-electricity-crisis-to-catalyst-for-growth-and-jobs",
                 "https://www.erb.org.zm/wp-content/uploads/PressStatements/Press-Statement_ZESCO_2025-10-31.pdf",
@@ -2426,32 +2434,32 @@ export const AFRICA_CASES_2026 = [
             {
                 "value": "over 10 million",
                 "unit": "people without power",
-                "label": "Zambians still lacking electricity access as rural distribution remained below 20%",
-                "asOf": "May 2026",
+                "label": "Zambians lacking electricity as rural power distribution stood below 20% in World Bank reporting",
+                "asOf": "Reported May 2026",
                 "sourceUrl": "https://www.worldbank.org/en/country/zambia/publication/powering-zambia-s-transformation-from-electricity-crisis-to-catalyst-for-growth-and-jobs"
             },
             {
                 "value": "23 billion cubic metres",
                 "unit": "2027 Kariba water cap",
                 "label": "Combined 2027 hydropower water allocation shared equally by Zambia and Zimbabwe, down from 36 billion cubic metres in 2026",
-                "asOf": "Announced October 2026",
+                "asOf": "Announced 14 October 2026",
                 "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/"
             }
         ],
         "timeline": [
             {
                 "date": "2024-10-10",
-                "label": "ZESCO signs a US$50 million emergency South African power import agreement in Lusaka backed by Africa GreenCo and First Quantum Minerals.",
+                "label": "ZESCO signs an approximately US$50 million emergency South African power import agreement in Lusaka backed by GreenCo and First Quantum Minerals.",
                 "sourceUrl": "https://www.zambiamonitor.com/zesco-secures-50-million-power-imports-deal-with-greenco-fqm/"
             },
             {
                 "date": "2025-10-31",
-                "label": "The Energy Regulation Board ends ZESCO's six-tier emergency tariffs from 1 November 2025, cutting the top residential rate by 46%.",
+                "label": "The Energy Regulation Board approves ending ZESCO's six-tier emergency tariffs effective 1 November 2025, cutting the top residential rate by 46%.",
                 "sourceUrl": "https://www.erb.org.zm/wp-content/uploads/PressStatements/Press-Statement_ZESCO_2025-10-31.pdf"
             },
             {
-                "date": "2026-10-15",
-                "label": "The Zambezi River Authority cuts Lake Kariba's combined 2027 power water allocation from 36 billion to 23 billion cubic metres on El Niño forecasts.",
+                "date": "2026-10-14",
+                "label": "The Zambezi River Authority announces it is cutting Lake Kariba's combined 2027 power water allocation from 36 billion to 23 billion cubic metres on El Niño forecasts.",
                 "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/"
             },
             {
@@ -2461,7 +2469,7 @@ export const AFRICA_CASES_2026 = [
             },
             {
                 "date": "2026-11-24",
-                "label": "Visiting Zambezi River Authority headquarters in Lusaka, Electricity Minister Peter Kapala confirms Zambia is experiencing another El Niño drought.",
+                "label": "Visiting Zambezi River Authority headquarters in Lusaka, Electricity Minister Peter Kapala states Zambia is experiencing another El Niño drought.",
                 "sourceUrl": "https://www.zambiamonitor.com/zambia-calls-for-timely-updates-on-kariba-water-levels-as-drought-threatens-power-supply/"
             }
         ],
@@ -2473,7 +2481,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2025-10-31",
-                "narration": "On 16 September 2024 in Lusaka, small welding-business owner Tindor Sikunyongana worked off a diesel generator with costly fuel during drought blackouts [9]. \"Only God knows when this crisis will end,\" he said, just as his generator ran out of diesel and spluttered to a halt [9]. Across Zambia, daily power cuts reached 21 hours [10, 12].\n\nNationwide load-shedding lasted from 8 March 2024 until November 2025 [1]. On 31 October 2025, the Energy Regulation Board ended emergency tariffs, cut the highest residential rate by 46%, and rejected a ZESCO plan to tie lifeline rates to neighbourhood location as unfair [6]. Yet in December 2025, Lukwesa Musonda, Social and Economic Development Programme Officer at the Jesuit Centre for Theological Reflection, reported continuing urban outages, low voltage, and rising charcoal prices [15]. Legitimacy—public acceptance that utility rules are fair—depends on dependable power reaching homes and workshops.",
+                "narration": "On 16 September 2024 in Lusaka, small welding-business owner Tindor Sikunyongana worked off a diesel generator with costly fuel during drought blackouts [9]. \"Only God knows when this crisis will end,\" he said, as his generator ran out of diesel and spluttered to a halt [9]. Across Zambia, daily power cuts reached 21 hours [10, 12].\n\nNationwide load-shedding lasted from 8 March 2024 until November 2025 [1]. On 31 October 2025, the Energy Regulation Board approved ending emergency tariffs effective the next day [6]. Its order cut the highest residential rate by 46% while keeping protected lifeline rates for low-use households, and rejected ZESCO's plan to tie lifeline eligibility to neighbourhood location as unfair [6]. Yet in December 2025, Lukwesa Musonda, Social and Economic Development Programme Officer at the Jesuit Centre for Theological Reflection, reported urban outages, low voltage, and rising charcoal prices [15]. Legitimacy—public acceptance that utility rules are fair—depends on dependable power reaching homes and workshops.",
                 "focusQuestion": "Why did ending official load-shedding and emergency tariffs still leave urban families and small workshops questioning electricity reliability?"
             },
             {
@@ -2483,8 +2491,8 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2024-10-10",
-                "narration": "On 10 October 2024 in Lusaka, state utility ZESCO signed a US$50 million agreement backed by Africa GreenCo and First Quantum Minerals to import emergency electricity from South Africa [13]. Under the deal, 40 megawatts of the initial 125 megawatts went directly to First Quantum's mining operations while the rest supplied the national grid [13]. Earlier in 2024, President Hakainde Hichilema had also opened a solar plant in Kitwe serving nearby copper mines [10].\n\nIn May 2026, a World Bank economic update noted that mining consumes half of Zambia's electricity and stayed shielded through grid priority and backup supplies while small firms and public services suffered [3]. Democratic Progressive Party leader Antonio Mwanza argued in September 2025 that 2024 open-access rules let private traders supply mines while leaving ZESCO with thin transmission fees [14]. Power—export industries using hard currency and grid priority to secure scarce energy—insulated mining first.",
-                "focusQuestion": "How do export revenues and private import financing give copper mines stronger claim to scarce electricity than small businesses?"
+                "narration": "On 10 October 2024 in Lusaka, state utility ZESCO signed an approximately US$50 million agreement backed by GreenCo and First Quantum Minerals to import emergency electricity from South Africa [13]. Under the agreement, 40 megawatts of an initial 125 megawatts would go to First Quantum's mining operations, with the remaining supply entering the national grid [13]. Earlier in 2024, President Hakainde Hichilema had also opened a solar plant in Kitwe serving nearby copper mines [10].\n\nIn May 2026, a World Bank economic update reported that mining consumes half of Zambia's electricity and stayed shielded through grid priority and backup supplies while small firms and public services suffered [3]. Democratic Progressive Party leader Antonio Mwanza argued in September 2025 that 2024 open-access rules let private traders supply mines while leaving ZESCO with thin transmission fees [14]. Power—industrial buyers using grid priority, backup plants, and private import financing to secure scarce electricity—shielded mining before small workshops.",
+                "focusQuestion": "What gave copper mines better access to scarce electricity during the drought than small businesses and households?"
             },
             {
                 "nodeId": "Africa",
@@ -2493,8 +2501,8 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-10-27",
-                "narration": "On 27 October 2026 in Lusaka, Ministry of Energy Permanent Secretary for Electricity Arnold Simwaba addressed a meeting hosted by the Centre for Trade Policy and Development [5]. He reported that reforms had lifted installed capacity to 4,722 megawatts and met Zambia's 1,000-megawatt solar target [5]. Rooftop net metering, which lets homes and firms sell surplus solar power into the grid, added more than 33 megawatts [1, 5].\n\nDespite subsidized rural connections, the World Bank reported in May 2026 that over 10 million Zambians still lacked electricity [1, 3]. On 23 November 2026, Solar Industry Association of Zambia president Matanda Mwewa opposed a November budget proposal to scrap import-duty and value-added-tax exemptions on solar panels, inverters, and batteries [17]. He warned that taxing solar gear would hurt families and farmers [17]. Sovereignty—a state's authority to tax imports and steer development—strains when revenue needs clash with household energy access.",
-                "focusQuestion": "Why did Zambia's solar association warn that removing equipment tax exemptions could slow rural electrification?"
+                "narration": "On 27 October 2026 in Lusaka, Ministry of Energy Permanent Secretary–Electricity Engineer Arnold Simwaba addressed a consultative meeting organised by the Centre for Trade Policy and Development [5]. He reported that reforms had lifted installed capacity to 4,722 megawatts and met Zambia's 1,000-megawatt solar target [5]. Rooftop net metering, which lets homes and businesses sell excess electricity into the grid, also expanded nationwide [1, 5].\n\nDespite subsidized rural connections, the World Bank reported in May 2026 that over 10 million Zambians lacked electricity [1, 3]. In an interview published on 23 November 2026, Solar Industry Association of Zambia president Matanda Mwewa opposed a 6 November budget proposal [17]. The proposal would remove customs-duty exemptions and value-added-tax zero-rating on solar panels, inverters, and batteries, which Mwewa warned would hurt families and farmers [17]. Sovereignty—a state's authority to tax imports and steer development—strains when revenue proposals clash with household energy access.",
+                "focusQuestion": "Why did Zambia's solar association warn that removing equipment tax incentives could slow rural electrification?"
             },
             {
                 "nodeId": "Africa",
@@ -2503,7 +2511,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-11-24",
-                "narration": "On 24 November 2026 at the Zambezi River Authority headquarters in Lusaka, Electricity Minister Peter Kapala told officials, \"As was forecasted in July and August, Zambia is experiencing another El Nino drought\" [18]. A day earlier, usable water storage in Lake Kariba—regulated jointly by Zambia and Zimbabwe—had receded to 29.05% [2, 7].\n\nFollowing August 2026 climate forecasts in Swakopmund, Namibia, the bilateral authority cut Kariba's combined 2027 power water allocation [11]. It lowered the cap from 36 billion cubic metres to 23 billion cubic metres, split equally between both utilities [11]. Meanwhile, on 5 November 2026, Kapala told Parliament that a grant-backed transmission line to Tanzania and Kenya will enable Zambia to trade up to 500 megawatts once completed [16]. Interdependence—relying on shared river basins and cross-border power lines—ties Zambia's energy security to regional weather and neighbours' grids.",
+                "narration": "On 24 November 2026 at the Zambezi River Authority headquarters in Lusaka, Electricity Minister Peter Kapala told officials, \"As was forecasted in July and August, Zambia is experiencing another El Nino drought\" [18]. A day earlier, usable water storage in Lake Kariba—regulated jointly by Zambia and Zimbabwe—had receded to 29.05% [2, 7].\n\nOn 14 October 2026, citing August regional climate forecasts in Swakopmund, Namibia, the bilateral authority announced a cut to Kariba's combined 2027 power water allocation [11]. It lowered the cap from 36 billion cubic metres to 23 billion cubic metres, split equally between both utilities [11]. Meanwhile, on 5 November 2026, Kapala told Parliament that a grant-backed transmission line to Tanzania and Kenya will enable Zambia to trade up to 500 megawatts once completed [16]. Interdependence—relying on shared river basins and cross-border power lines—ties Zambia's energy security to regional weather and neighbours' grids.",
                 "focusQuestion": "How do shared Kariba water caps and regional transmission lines make Zambia's electricity recovery a cross-border test?"
             }
         ],
