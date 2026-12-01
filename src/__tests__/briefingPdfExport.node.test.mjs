@@ -411,15 +411,13 @@ test('Print Where section includes actor connections table only for cases with a
     const { GUIDED_TOURS } = await vite.ssrLoadModule('/src/nexusTours.js');
     const { collectActorMapConnections } = await vite.ssrLoadModule('/src/utils/briefingPrint.mjs');
 
-    const expectedCounts = {
-        'myanmar-fragmented-sovereignty': 8,
-        'somaliland-recognition-red-sea-order': 9,
-    };
+    const actorMapTours = GUIDED_TOURS.filter(item => Array.isArray(item.actorMap?.connections) && item.actorMap.connections.length > 0);
+    assert.equal(actorMapTours.length, 6, 'Expected all 6 actorMap briefings to render Actor connections in print');
 
-    for (const [id, count] of Object.entries(expectedCounts)) {
-        const tour = GUIDED_TOURS.find(item => item.id === id);
+    for (const tour of actorMapTours) {
+        const id = tour.id;
         const rows = collectActorMapConnections(tour);
-        assert.equal(rows.length, count, `${id} should collect all actorMap connections`);
+        assert.equal(rows.length, tour.actorMap.connections.length, `${id} should collect all actorMap connections`);
         const markup = renderToStaticMarkup(React.createElement(CaseBriefingPrintContent, {
             tour,
             exportedAt: '24 November 2026',
@@ -440,14 +438,14 @@ test('Print Where section includes actor connections table only for cases with a
         }
     }
 
-    const pilotIds = new Set(Object.keys(expectedCounts));
-    const nonPilotTours = GUIDED_TOURS.filter(item => !pilotIds.has(item.id));
+    const actorMapIds = new Set(actorMapTours.map(item => item.id));
+    const nonActorMapTours = GUIDED_TOURS.filter(item => !actorMapIds.has(item.id));
     assert.equal(
-        nonPilotTours.length,
-        GUIDED_TOURS.length - pilotIds.size,
-        'Expected every remaining briefing outside the two pilot cases to be checked',
+        nonActorMapTours.length,
+        34,
+        'Expected all 34 remaining briefings without actorMap to omit Actor connections',
     );
-    for (const tour of nonPilotTours) {
+    for (const tour of nonActorMapTours) {
         assert.deepEqual(collectActorMapConnections(tour), []);
         const markup = renderToStaticMarkup(React.createElement(CaseBriefingPrintContent, {
             tour,

@@ -832,8 +832,8 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
         }
     }
 
-    // Verify 3D actor map pilot SSR-renders flat fallback, All step button, connections, and mapped places on pilot cases only
-    for (const actorPilotId of ['myanmar-fragmented-sovereignty', 'somaliland-recognition-red-sea-order']) {
+    // Verify 3D actor map SSR-renders flat fallback, All step button, connections, and mapped places on every actorMap case only
+    for (const actorPilotId of GUIDED_TOURS.filter(item => item.actorMap).map(item => item.id)) {
         const html = renderToStaticMarkup(React.createElement(GuidedBriefings, {
             initialTourId: actorPilotId,
             initialStep: 1,

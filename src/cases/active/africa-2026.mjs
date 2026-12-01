@@ -2473,6 +2473,607 @@ export const AFRICA_CASES_2026 = [
                 "sourceUrl": "https://www.zambiamonitor.com/zambia-calls-for-timely-updates-on-kariba-water-levels-as-drought-threatens-power-supply/"
             }
         ],
+        "actorMap": {
+            "focusCountry": "Zambia",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/zambia-region.jpg",
+                    "bounds": [
+                        14,
+                        -36,
+                        46,
+                        6
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/zambia-local.jpg",
+                    "bounds": [
+                        21,
+                        -20,
+                        35,
+                        -7
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Zambia",
+                    "latitude": -14.33333,
+                    "longitude": 28.5,
+                    "gazetteer": "GeoNames 895949 (Zambia)"
+                },
+                {
+                    "name": "Zimbabwe",
+                    "latitude": -19,
+                    "longitude": 29.75,
+                    "gazetteer": "GeoNames 878675 (Zimbabwe)"
+                },
+                {
+                    "name": "Tanzania",
+                    "latitude": -6,
+                    "longitude": 35,
+                    "gazetteer": "GeoNames 149590 (Tanzania)"
+                },
+                {
+                    "name": "South Africa",
+                    "latitude": -29,
+                    "longitude": 24,
+                    "gazetteer": "GeoNames 953987 (South Africa)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "zambia-households",
+                    "name": "Households & small firms",
+                    "level": "local",
+                    "role": "Households and businesses in Zambia facing power outages lasting 21 hours, or even days at a time, after drought reduced available hydropower from 3,777 megawatts to 1,040 megawatts in 2024.",
+                    "sourceUrl": "https://e360.yale.edu/features/zambia-drought-hydro-solar-power",
+                    "location": {
+                        "kind": "area",
+                        "label": "Zambia (residential & small-business users)",
+                        "countries": [
+                            "Zambia"
+                        ],
+                        "anchor": {
+                            "latitude": -14.33333,
+                            "longitude": 28.5,
+                            "gazetteer": "GeoNames 895949 (Zambia)"
+                        }
+                    }
+                },
+                {
+                    "id": "erb-regulator",
+                    "name": "Energy Regulation Board",
+                    "level": "state",
+                    "role": "Regulator that on 31 October 2025 approved ending ZESCO's emergency tariffs, cutting the top residential rate by 46% while rejecting geographical limits on the lifeline tier.",
+                    "sourceUrl": "https://www.erb.org.zm/wp-content/uploads/PressStatements/Press-Statement_ZESCO_2025-10-31.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Lusaka",
+                        "latitude": -15.40669,
+                        "longitude": 28.28713,
+                        "gazetteer": "GeoNames 909137 (Lusaka)"
+                    }
+                },
+                {
+                    "id": "ministry-of-energy",
+                    "name": "Ministry of Energy",
+                    "level": "state",
+                    "role": "Reports on Zambia's electricity reforms, subsidized rural and peri-urban connections, net metering, and generation expansion.",
+                    "sourceUrl": "https://www.moe.gov.zm/?p=6323",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Lusaka",
+                        "latitude": -15.40669,
+                        "longitude": 28.28713,
+                        "gazetteer": "GeoNames 909137 (Lusaka)"
+                    }
+                },
+                {
+                    "id": "zesco-grid",
+                    "name": "ZESCO Limited",
+                    "level": "state",
+                    "role": "Zambian utility receiving the Kariba North Bank water allocation from the Zambezi River Authority.",
+                    "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Siavonga town anchor (Kariba North Bank)",
+                        "anchor": {
+                            "latitude": -16.53818,
+                            "longitude": 28.70876,
+                            "gazetteer": "GeoNames 898188 (Siavonga, town anchor for Kariba North Bank)"
+                        }
+                    }
+                },
+                {
+                    "id": "copperbelt-mines",
+                    "name": "First Quantum mining",
+                    "level": "local",
+                    "role": "First Quantum Minerals mining operations, allocated 40 megawatts under the approximately US$50 million power import agreement signed by ZESCO with support from GreenCo and First Quantum.",
+                    "sourceUrl": "https://www.zambiamonitor.com/zesco-secures-50-million-power-imports-deal-with-greenco-fqm/",
+                    "location": {
+                        "kind": "area",
+                        "label": "First Quantum mining operations in Zambia",
+                        "countries": [
+                            "Zambia"
+                        ],
+                        "anchor": {
+                            "latitude": -14.33333,
+                            "longitude": 28.5,
+                            "gazetteer": "GeoNames 895949 (Zambia)"
+                        }
+                    }
+                },
+                {
+                    "id": "south-africa-power",
+                    "name": "Power imports (South Africa)",
+                    "level": "state",
+                    "role": "Power imports from South Africa under ZESCO's approximately US$50 million agreement for an initial 125 megawatts, with Eskom providing support.",
+                    "sourceUrl": "https://www.zambiamonitor.com/zesco-secures-50-million-power-imports-deal-with-greenco-fqm/",
+                    "location": {
+                        "kind": "area",
+                        "label": "South Africa",
+                        "countries": [
+                            "South Africa"
+                        ],
+                        "anchor": {
+                            "latitude": -29,
+                            "longitude": 24,
+                            "gazetteer": "GeoNames 953987 (South Africa)"
+                        }
+                    }
+                },
+                {
+                    "id": "solar-association",
+                    "name": "Solar Industry Association",
+                    "level": "local",
+                    "role": "Industry association led by president Matanda Mwewa warning in November 2026 that the 2027 budget proposal to remove customs-duty exemptions and VAT zero-rating could raise solar equipment costs.",
+                    "sourceUrl": "https://www.zambiamonitor.com/solar-industry-warns-proposed-tax-changes-could-raise-costs-for-zambians/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Lusaka",
+                        "latitude": -15.40669,
+                        "longitude": 28.28713,
+                        "gazetteer": "GeoNames 909137 (Lusaka)"
+                    }
+                },
+                {
+                    "id": "zambezi-river-authority",
+                    "name": "Zambezi River Authority",
+                    "level": "regional",
+                    "role": "Bilateral authority that set Lake Kariba's combined 2027 power water allocation at 23 billion cubic metres, down from 36 billion cubic metres in 2026.",
+                    "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Kariba reservoir (Zambia–Zimbabwe)",
+                        "countries": [
+                            "Zimbabwe"
+                        ],
+                        "anchor": {
+                            "latitude": -16.51667,
+                            "longitude": 28.8,
+                            "gazetteer": "GeoNames 889215 (Kariba)"
+                        }
+                    }
+                },
+                {
+                    "id": "tanzania-kenya-corridor",
+                    "name": "Zambia–Tanzania interconnector",
+                    "level": "regional",
+                    "role": "High-voltage regional transmission project linking Zambia, Tanzania, and Kenya, with Zambia's 613-kilometre section to Nakonde backed by US$292 million in grants for 2029 commissioning.",
+                    "sourceUrl": "https://www.zambiamonitor.com/zambia-tanzania-power-interconnector-to-be-commissioned-by-2029-parliament-told/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Nakonde border corridor",
+                        "countries": [
+                            "Tanzania",
+                            "Kenya"
+                        ],
+                        "anchor": {
+                            "latitude": -9.34213,
+                            "longitude": 32.745,
+                            "gazetteer": "GeoNames 175555 (Nakonde)"
+                        }
+                    }
+                },
+                {
+                    "id": "world-bank",
+                    "name": "World Bank",
+                    "level": "global",
+                    "role": "Multilateral lender whose May 2026 assessment reported that mining used half of Zambia's electricity under grid priority while over 10 million Zambians lacked electricity.",
+                    "sourceUrl": "https://www.worldbank.org/en/country/zambia/publication/powering-zambia-s-transformation-from-electricity-crisis-to-catalyst-for-growth-and-jobs",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "erb-tariff-relief",
+                    "from": "erb-regulator",
+                    "to": "zambia-households",
+                    "label": "Approves ending emergency tariffs",
+                    "type": "support",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "On 31 October 2025, the Energy Regulation Board approved ending ZESCO's emergency tariffs effective 1 November 2025, cutting the highest residential rate by 46%.",
+                    "sourceUrl": "https://www.erb.org.zm/wp-content/uploads/PressStatements/Press-Statement_ZESCO_2025-10-31.pdf",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "erb-rejects-zesco-rule",
+                    "from": "erb-regulator",
+                    "to": "zesco-grid",
+                    "label": "Rejects location lifeline rule",
+                    "type": "pressure",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "On 31 October 2025, the Energy Regulation Board rejected ZESCO's proposed geographical lifeline mechanism as failing to ensure fairness or equality.",
+                    "sourceUrl": "https://www.erb.org.zm/wp-content/uploads/PressStatements/Press-Statement_ZESCO_2025-10-31.pdf",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "sa-emergency-imports",
+                    "from": "south-africa-power",
+                    "to": "zesco-grid",
+                    "label": "US$50M power imports",
+                    "type": "support",
+                    "side": 0.16,
+                    "text": "On 10 October 2024, Zambia Monitor reported that ZESCO had signed an approximately US$50 million deal backed by GreenCo and First Quantum Minerals to import an initial 125 megawatts from South Africa.",
+                    "sourceUrl": "https://www.zambiamonitor.com/zesco-secures-50-million-power-imports-deal-with-greenco-fqm/",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "imports-allocate-mines",
+                    "from": "zesco-grid",
+                    "to": "copperbelt-mines",
+                    "label": "Allocates 40 MW",
+                    "type": "support",
+                    "side": -0.18,
+                    "text": "The deal allocated 40 megawatts of the initial 125 megawatts to First Quantum's mining operations and 85 megawatts to the national grid.",
+                    "sourceUrl": "https://www.zambiamonitor.com/zesco-secures-50-million-power-imports-deal-with-greenco-fqm/",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "ministry-subsidized-access",
+                    "from": "ministry-of-energy",
+                    "to": "zambia-households",
+                    "label": "Reports subsidized fees",
+                    "type": "support",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "The Ministry of Energy reported that through the ASCENT Programme, eligible rural and peri-urban households pay K300 instead of K4,846 for a standard electricity connection.",
+                    "sourceUrl": "https://www.moe.gov.zm/?p=6323",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "world-bank-access-gap",
+                    "from": "world-bank",
+                    "to": "zambia-households",
+                    "label": "Flags 10M without power",
+                    "type": "pressure",
+                    "text": "In May 2026, the World Bank reported that rural electricity distribution stood below 20%, leaving over 10 million Zambians without electricity.",
+                    "sourceUrl": "https://www.worldbank.org/en/country/zambia/publication/powering-zambia-s-transformation-from-electricity-crisis-to-catalyst-for-growth-and-jobs",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "zra-cuts-kariba-cap",
+                    "from": "zambezi-river-authority",
+                    "to": "zesco-grid",
+                    "label": "Allocates 11.5 billion m³",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "The Zambezi River Authority set the combined 2027 Kariba water allocation at 23 billion cubic metres—giving ZESCO 11.5 billion cubic metres—down from 36 billion combined in 2026.",
+                    "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "interconnector-corridor",
+                    "from": "ministry-of-energy",
+                    "to": "tanzania-kenya-corridor",
+                    "label": "Reports planned trade capacity",
+                    "type": "support",
+                    "side": -0.18,
+                    "text": "On 5 November 2026, Minister Peter Kapala told Parliament that the grant-backed Zambia–Tanzania interconnector linking onward to Kenya will enable Zambia to trade up to 500 megawatts once completed.",
+                    "sourceUrl": "https://www.zambiamonitor.com/zambia-tanzania-power-interconnector-to-be-commissioned-by-2029-parliament-told/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Blackouts & tariffs",
+                    "note": "Not drawn: Lusaka welder Tindor Sikunyongana's generator ran out of fuel on 16 September 2024 (AP), drought outages lasted 21 hours and sometimes longer (Yale E360), nationwide load-shedding ran from 8 March 2024 to November 2025 (Ministry of Energy), and JCTR reported continuing urban outages in December 2025 (Zambia Monitor).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -15.45,
+                        "lng": 28.55,
+                        "dist": 0.085,
+                        "tilt": 32
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "zambia-households",
+                            "preferredSide": "t",
+                            "note": "46% top tariff cut"
+                        },
+                        {
+                            "id": "erb-regulator",
+                            "preferredSide": "l",
+                            "note": "31 Oct 2025 order"
+                        },
+                        {
+                            "id": "zesco-grid",
+                            "preferredSide": "b"
+                        }
+                    ],
+                    "connections": [
+                        "erb-tariff-relief",
+                        "erb-rejects-zesco-rule"
+                    ]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Mines & imports",
+                    "note": "Not drawn: In May 2026, the World Bank reported mining used half of national electricity under grid priority while small firms suffered. Earlier, a 60 MW solar plant opened in Kitwe (Yale E360), and opposition leader Antonio Mwanza criticised 2024 open-access rules (Zambia Monitor).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": -21.5,
+                        "lng": 26.6,
+                        "dist": 0.48,
+                        "tilt": 20
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "world-bank"
+                        },
+                        {
+                            "id": "copperbelt-mines",
+                            "preferredSide": "t",
+                            "note": "40 MW allocated"
+                        },
+                        {
+                            "id": "zesco-grid",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "south-africa-power",
+                            "preferredSide": "b",
+                            "note": "125 MW initial deal"
+                        }
+                    ],
+                    "connections": [
+                        "sa-emergency-imports",
+                        "imports-allocate-mines"
+                    ]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Solar & tax row",
+                    "note": "Not drawn: On 27 October 2026, Ministry official Arnold Simwaba reported capacity reached 4,722 MW and met the 1,000 MW solar target (Ministry of Energy). Solar Industry Association president Matanda Mwewa opposed the 6 November budget proposal to end solar duty and VAT relief (Zambia Monitor).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": -14.9,
+                        "lng": 28.4,
+                        "dist": 0.068,
+                        "tilt": 36
+                    },
+                    "bloc": false,
+                    "clusters": [
+                        {
+                            "id": "lusaka-step3-actors",
+                            "name": "Lusaka: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -15.40669,
+                            "lng": 28.28713,
+                            "preferredSide": "b",
+                            "memberIds": [
+                                "ministry-of-energy",
+                                "solar-association"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "world-bank"
+                        },
+                        {
+                            "id": "zambia-households",
+                            "preferredSide": "t",
+                            "note": ">10M lack electricity"
+                        },
+                        {
+                            "id": "ministry-of-energy"
+                        },
+                        {
+                            "id": "solar-association"
+                        }
+                    ],
+                    "connections": [
+                        "ministry-subsidized-access",
+                        "world-bank-access-gap"
+                    ]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Kariba & East link",
+                    "note": "Not drawn: Usable storage in Lake Kariba dropped to 29.05% by 23 November 2026 (ZRA), and Electricity Minister Peter Kapala confirmed another El Niño drought on 24 November (Zambia Monitor).",
+                    "levels": [
+                        "state",
+                        "regional"
+                    ],
+                    "cam": {
+                        "lat": -13.2,
+                        "lng": 30.6,
+                        "dist": 0.25,
+                        "tilt": 28
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "ministry-of-energy",
+                            "preferredSide": "l",
+                            "note": "El Niño confirmed 24 Nov"
+                        },
+                        {
+                            "id": "zesco-grid",
+                            "preferredSide": "bl"
+                        },
+                        {
+                            "id": "zambezi-river-authority",
+                            "preferredSide": "r",
+                            "note": "23 BCM cap for 2027"
+                        },
+                        {
+                            "id": "tanzania-kenya-corridor",
+                            "preferredSide": "r",
+                            "note": "2029 commissioning target"
+                        }
+                    ],
+                    "connections": [
+                        "zra-cuts-kariba-cap",
+                        "interconnector-corridor"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Zambian households, Lusaka regulators and solar associations, Kariba hydropower, mining operations, South African imports, the Zambia–Tanzania interconnector, and the World Bank.",
+                    "levels": [
+                        "local",
+                        "state",
+                        "regional",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": -18.5,
+                        "lng": 28.2,
+                        "dist": 0.56,
+                        "tilt": 16
+                    },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "zambia-central-actors",
+                            "name": "Zambia & Lusaka: 5 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -14.8,
+                            "lng": 28.4,
+                            "preferredSide": "l",
+                            "memberIds": [
+                                "zambia-households",
+                                "erb-regulator",
+                                "ministry-of-energy",
+                                "solar-association",
+                                "copperbelt-mines"
+                            ]
+                        },
+                        {
+                            "id": "kariba-actors",
+                            "name": "Kariba dam: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "regional",
+                            "lat": -16.527,
+                            "lng": 28.754,
+                            "preferredSide": "r",
+                            "memberIds": [
+                                "zesco-grid",
+                                "zambezi-river-authority"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "zambia-households"
+                        },
+                        {
+                            "id": "erb-regulator"
+                        },
+                        {
+                            "id": "ministry-of-energy"
+                        },
+                        {
+                            "id": "zesco-grid"
+                        },
+                        {
+                            "id": "copperbelt-mines"
+                        },
+                        {
+                            "id": "south-africa-power",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "solar-association"
+                        },
+                        {
+                            "id": "zambezi-river-authority"
+                        },
+                        {
+                            "id": "tanzania-kenya-corridor",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "world-bank"
+                        }
+                    ],
+                    "connections": [
+                        "erb-tariff-relief",
+                        "erb-rejects-zesco-rule",
+                        "sa-emergency-imports",
+                        "imports-allocate-mines",
+                        "ministry-subsidized-access",
+                        "world-bank-access-gap",
+                        "zra-cuts-kariba-cap",
+                        "interconnector-corridor"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "Africa",
