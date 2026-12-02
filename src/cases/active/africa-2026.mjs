@@ -2634,11 +2634,16 @@ export const AFRICA_CASES_2026 = [
                     "role": "Industry association led by president Matanda Mwewa warning in November 2026 that the 2027 budget proposal to remove customs-duty exemptions and VAT zero-rating could raise solar equipment costs.",
                     "sourceUrl": "https://www.zambiamonitor.com/solar-industry-warns-proposed-tax-changes-could-raise-costs-for-zambians/",
                     "location": {
-                        "kind": "pin",
-                        "place": "Lusaka",
-                        "latitude": -15.40669,
-                        "longitude": 28.28713,
-                        "gazetteer": "GeoNames 909137 (Lusaka)"
+                        "kind": "area",
+                        "label": "Zambia",
+                        "countries": [
+                            "Zambia"
+                        ],
+                        "anchor": {
+                            "latitude": -14.33333,
+                            "longitude": 28.5,
+                            "gazetteer": "GeoNames 895949 (Zambia)"
+                        }
                     }
                 },
                 {
@@ -2649,14 +2654,14 @@ export const AFRICA_CASES_2026 = [
                     "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/",
                     "location": {
                         "kind": "area",
-                        "label": "Kariba reservoir (Zambia–Zimbabwe)",
+                        "label": "Kariba town anchor (Zambia–Zimbabwe)",
                         "countries": [
                             "Zimbabwe"
                         ],
                         "anchor": {
                             "latitude": -16.51667,
                             "longitude": 28.8,
-                            "gazetteer": "GeoNames 889215 (Kariba)"
+                            "gazetteer": "GeoNames 889215 (Kariba, town anchor for Lake Kariba)"
                         }
                     }
                 },
@@ -2903,15 +2908,15 @@ export const AFRICA_CASES_2026 = [
                     "bloc": false,
                     "clusters": [
                         {
-                            "id": "lusaka-step3-actors",
-                            "name": "Lusaka: 2 actors",
+                            "id": "zambia-step3-actors",
+                            "name": "Zambia: 2 actors",
                             "note": "Tap or hover to list",
-                            "level": "state",
-                            "lat": -15.40669,
-                            "lng": 28.28713,
-                            "preferredSide": "b",
+                            "level": "local",
+                            "lat": -14.33333,
+                            "lng": 28.5,
+                            "preferredSide": "t",
                             "memberIds": [
-                                "ministry-of-energy",
+                                "zambia-households",
                                 "solar-association"
                             ]
                         }
@@ -2921,12 +2926,12 @@ export const AFRICA_CASES_2026 = [
                             "id": "world-bank"
                         },
                         {
-                            "id": "zambia-households",
-                            "preferredSide": "t",
-                            "note": ">10M lack electricity"
+                            "id": "zambia-households"
                         },
                         {
-                            "id": "ministry-of-energy"
+                            "id": "ministry-of-energy",
+                            "preferredSide": "b",
+                            "note": "K300 subsidized fee"
                         },
                         {
                             "id": "solar-association"
@@ -2956,7 +2961,7 @@ export const AFRICA_CASES_2026 = [
                         {
                             "id": "ministry-of-energy",
                             "preferredSide": "l",
-                            "note": "El Niño confirmed 24 Nov"
+                            "note": "5 Nov Parliament briefing"
                         },
                         {
                             "id": "zesco-grid",
@@ -2981,7 +2986,7 @@ export const AFRICA_CASES_2026 = [
                 {
                     "key": "all",
                     "shortLabel": "All",
-                    "summary": "Every sourced actor and connection linking Zambian households, Lusaka regulators and solar associations, Kariba hydropower, mining operations, South African imports, the Zambia–Tanzania interconnector, and the World Bank.",
+                    "summary": "Every sourced actor and connection linking Zambian households, Lusaka regulators, the Solar Industry Association, Kariba hydropower, mining operations, South African imports, the Zambia–Tanzania interconnector, and the World Bank.",
                     "levels": [
                         "local",
                         "state",

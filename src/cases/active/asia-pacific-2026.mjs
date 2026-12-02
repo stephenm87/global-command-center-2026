@@ -1906,7 +1906,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 {
                     "key": "2",
                     "shortLabel": "Chenab dam gates",
-                    "note": "Not drawn: India kept the Indus Waters Treaty on hold after a 10 May 2025 ceasefire ended four days of military conflict (Chatham House).",
+                    "note": "Not drawn: Four days of India–Pakistan military conflict ended in a 10 May 2025 ceasefire without restoring the treaty (Chatham House).",
                     "levels": [
                         "local",
                         "state"
@@ -1967,7 +1967,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                         {
                             "id": "india-gov",
                             "preferredSide": "b",
-                            "note": "rejects ruling; continues projects"
+                            "note": "31 Aug 2026 rejection"
                         },
                         {
                             "id": "pakistan-gov",

@@ -1772,7 +1772,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                     "id": "eu-opens-clusters",
                     "from": "eu-institutions",
                     "to": "moldova-gov",
-                    "label": "Backs early-2028 closure",
+                    "label": "Conditional 2028 closure",
                     "type": "support",
                     "text": "After four negotiation clusters opened in June, July, and October 2026, the Commission supported Moldova's aim of provisional closure by early 2028 if it maintained the pace of reform.",
                     "sourceUrl": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf",
@@ -1927,7 +1927,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 {
                     "key": "4",
                     "shortLabel": "New power line",
-                    "note": "Not drawn: Between June and October 2026 Moldova and the EU opened four negotiation clusters (Council of the EU). On 15 November, Moldovagaz drew on reserves while Cuciurgan switched to coal until 20 November, and Moldova extended a 30-day energy alert on 25 November (Moldova 1).",
+                    "note": "Not drawn: Between June and October 2026 Moldova and the EU opened four negotiation clusters (Council of the EU). On 15 November Moldovagaz drew on reserves during a temporary left-bank gas disruption, and Moldova extended a 30-day energy alert on 25 November (Moldova 1).",
                     "levels": [
                         "local",
                         "state",
