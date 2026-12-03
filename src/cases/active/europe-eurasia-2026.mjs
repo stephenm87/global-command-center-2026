@@ -1616,7 +1616,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 },
                 {
                     "id": "eu-institutions",
-                    "name": "European Commission",
+                    "name": "EU Commission",
                     "level": "regional",
                     "role": "The European Commission announced 30 million euros in emergency support on 27 January 2025 and on 4 February offered 60 million euros in conditional support for the Transnistrian region.",
                     "sourceUrl": "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
@@ -1645,7 +1645,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 },
                 {
                     "id": "election-observers",
-                    "name": "OSCE & PACE observers",
+                    "name": "Election monitors",
                     "level": "global",
                     "role": "Joint international observation mission whose OSCE and Council of Europe Parliamentary Assembly leaders assessed Moldova's 28 September 2025 parliamentary elections.",
                     "sourceUrl": "https://odihr.osce.org/odihr/598219",
@@ -1934,10 +1934,10 @@ export const EUROPE_EURASIA_CASES_2026 = [
                         "regional"
                     ],
                     "cam": {
-                        "lat": 46.35,
-                        "lng": 29.1,
-                        "dist": 0.085,
-                        "tilt": 24
+                        "lat": 46.8,
+                        "lng": 29,
+                        "dist": 0.22,
+                        "tilt": 18
                     },
                     "bloc": true,
                     "clusters": [

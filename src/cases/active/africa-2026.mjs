@@ -2902,8 +2902,8 @@ export const AFRICA_CASES_2026 = [
                     "cam": {
                         "lat": -14.9,
                         "lng": 28.4,
-                        "dist": 0.068,
-                        "tilt": 36
+                        "dist": 0.22,
+                        "tilt": 20
                     },
                     "bloc": false,
                     "clusters": [

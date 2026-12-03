@@ -83,6 +83,8 @@ test('fitCameraToActors frames every actor in all actorMap steps across 390px-19
 
     const viewports = [
         [358, 440],
+        [362, 440],
+        [534, 540],
         [700, 520],
         [840, 580],
         [1200, 620],
@@ -91,15 +93,23 @@ test('fitCameraToActors frames every actor in all actorMap steps across 390px-19
     for (const cs of actorMapCases) {
         const actorById = new Map(cs.actorMap.actors.map(a => [a.id, a]));
         for (const step of cs.actorMap.steps) {
-            const surface = step.actors
+            const { clusters, actorToCluster } = buildStepClusterIndex(step);
+            const surface = [
+                ...step.actors
+                    .filter(entry => !actorToCluster.has(entry.id))
+                    .map(entry => actorById.get(entry.id))
+                    .filter(actor => actor && actor.location.kind !== 'noSinglePlace')
+                    .map(actor => (
+                        actor.location.kind === 'pin'
+                            ? { lat: actor.location.latitude, lng: actor.location.longitude }
+                            : { lat: actor.location.anchor.latitude, lng: actor.location.anchor.longitude }
+                    )),
+                ...clusters.map(c => ({ lat: c.lat, lng: c.lng })),
+            ];
+            const floatingActors = step.actors
                 .map(entry => actorById.get(entry.id))
-                .filter(actor => actor && actor.location.kind !== 'noSinglePlace')
-                .map(actor => (
-                    actor.location.kind === 'pin'
-                        ? { lat: actor.location.latitude, lng: actor.location.longitude }
-                        : { lat: actor.location.anchor.latitude, lng: actor.location.anchor.longitude }
-                ));
-            const hasFloating = step.actors.some(entry => actorById.get(entry.id)?.location.kind === 'noSinglePlace');
+                .filter(actor => actor?.location.kind === 'noSinglePlace');
+            const hasFloating = floatingActors.length > 0;
 
             for (const [w, h] of viewports) {
                 const fitted = fitCameraToActors(step.cam, surface, w, h, { hasFloatingBadges: hasFloating });
@@ -109,6 +119,25 @@ test('fitCameraToActors frames every actor in all actorMap steps across 390px-19
                     assert.ok(proj.visibleOnHorizon, `${cs.id} step ${step.key} at ${w}x${h}: actor behind horizon`);
                     assert.ok(proj.x >= 18 && proj.x <= w - 18, `${cs.id} step ${step.key} at ${w}x${h}: x=${proj.x} out of margins`);
                     assert.ok(proj.y >= 18 && proj.y <= h - 18, `${cs.id} step ${step.key} at ${w}x${h}: y=${proj.y} out of margins`);
+                }
+                const slots = computeFloatingBadgeScreenSlots(floatingActors, w, h);
+                for (let i = 0; i < slots.length; i += 1) {
+                    const s = slots[i];
+                    const geo = unprojectScreenToGlobeSpace(s.cx, s.cy, pose, w, h, 50, GLOBE_RADIUS);
+                    const back = projectPointWithPose(latLngAltToVec3(geo.lat, geo.lng, geo.alt, GLOBE_RADIUS), pose, w, h, 50);
+                    assert.ok(
+                        back.x >= 10 && back.x <= w - 10 && back.y >= 10 && back.y <= h - 10,
+                        `${cs.id} step ${step.key} at ${w}x${h}: floating actor ${s.id} projected out of 3D frame (${back.x.toFixed(1)}, ${back.y.toFixed(1)})`,
+                    );
+                    for (let j = i + 1; j < slots.length; j += 1) {
+                        const b = slots[j];
+                        const ox = Math.min(s.cx + s.w / 2, b.cx + b.w / 2) - Math.max(s.cx - s.w / 2, b.cx - b.w / 2);
+                        const oy = Math.min(s.cy + 35, b.cy + 35) - Math.max(s.cy - 19, b.cy - 19);
+                        assert.ok(
+                            !(ox > 0 && oy > 0),
+                            `${cs.id} step ${step.key} at ${w}x${h}: floating badge overlap ${s.id} <-> ${b.id}`,
+                        );
+                    }
                 }
             }
         }
