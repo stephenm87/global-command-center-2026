@@ -76,29 +76,40 @@ test('latLngAltToVec3 and vec3ToLatLngAlt invert accurately and camera flights n
     }
 });
 
-test('fitCameraToActors frames every actor in Myanmar and Somaliland steps across 390px-1900px', () => {
-    const pilots = CASE_STUDIES_2026.filter(c => c.actorMap);
-    assert.equal(pilots.length, 2);
+test('fitCameraToActors frames every actor in all actorMap steps across 390px-1900px', () => {
+    const actorMapCases = CASE_STUDIES_2026.filter(c => c.actorMap);
+    assert.equal(actorMapCases.length, 6);
+    assert.equal(CASE_STUDIES_2026.filter(c => !c.actorMap).length, 34);
 
     const viewports = [
         [358, 440],
+        [362, 440],
+        [534, 540],
         [700, 520],
         [840, 580],
         [1200, 620],
     ];
 
-    for (const cs of pilots) {
+    for (const cs of actorMapCases) {
         const actorById = new Map(cs.actorMap.actors.map(a => [a.id, a]));
         for (const step of cs.actorMap.steps) {
-            const surface = step.actors
+            const { clusters, actorToCluster } = buildStepClusterIndex(step);
+            const surface = [
+                ...step.actors
+                    .filter(entry => !actorToCluster.has(entry.id))
+                    .map(entry => actorById.get(entry.id))
+                    .filter(actor => actor && actor.location.kind !== 'noSinglePlace')
+                    .map(actor => (
+                        actor.location.kind === 'pin'
+                            ? { lat: actor.location.latitude, lng: actor.location.longitude }
+                            : { lat: actor.location.anchor.latitude, lng: actor.location.anchor.longitude }
+                    )),
+                ...clusters.map(c => ({ lat: c.lat, lng: c.lng })),
+            ];
+            const floatingActors = step.actors
                 .map(entry => actorById.get(entry.id))
-                .filter(actor => actor && actor.location.kind !== 'noSinglePlace')
-                .map(actor => (
-                    actor.location.kind === 'pin'
-                        ? { lat: actor.location.latitude, lng: actor.location.longitude }
-                        : { lat: actor.location.anchor.latitude, lng: actor.location.anchor.longitude }
-                ));
-            const hasFloating = step.actors.some(entry => actorById.get(entry.id)?.location.kind === 'noSinglePlace');
+                .filter(actor => actor?.location.kind === 'noSinglePlace');
+            const hasFloating = floatingActors.length > 0;
 
             for (const [w, h] of viewports) {
                 const fitted = fitCameraToActors(step.cam, surface, w, h, { hasFloatingBadges: hasFloating });
@@ -108,6 +119,25 @@ test('fitCameraToActors frames every actor in Myanmar and Somaliland steps acros
                     assert.ok(proj.visibleOnHorizon, `${cs.id} step ${step.key} at ${w}x${h}: actor behind horizon`);
                     assert.ok(proj.x >= 18 && proj.x <= w - 18, `${cs.id} step ${step.key} at ${w}x${h}: x=${proj.x} out of margins`);
                     assert.ok(proj.y >= 18 && proj.y <= h - 18, `${cs.id} step ${step.key} at ${w}x${h}: y=${proj.y} out of margins`);
+                }
+                const slots = computeFloatingBadgeScreenSlots(floatingActors, w, h);
+                for (let i = 0; i < slots.length; i += 1) {
+                    const s = slots[i];
+                    const geo = unprojectScreenToGlobeSpace(s.cx, s.cy, pose, w, h, 50, GLOBE_RADIUS);
+                    const back = projectPointWithPose(latLngAltToVec3(geo.lat, geo.lng, geo.alt, GLOBE_RADIUS), pose, w, h, 50);
+                    assert.ok(
+                        back.x >= 10 && back.x <= w - 10 && back.y >= 10 && back.y <= h - 10,
+                        `${cs.id} step ${step.key} at ${w}x${h}: floating actor ${s.id} projected out of 3D frame (${back.x.toFixed(1)}, ${back.y.toFixed(1)})`,
+                    );
+                    for (let j = i + 1; j < slots.length; j += 1) {
+                        const b = slots[j];
+                        const ox = Math.min(s.cx + s.w / 2, b.cx + b.w / 2) - Math.max(s.cx - s.w / 2, b.cx - b.w / 2);
+                        const oy = Math.min(s.cy + 35, b.cy + 35) - Math.max(s.cy - 19, b.cy - 19);
+                        assert.ok(
+                            !(ox > 0 && oy > 0),
+                            `${cs.id} step ${step.key} at ${w}x${h}: floating badge overlap ${s.id} <-> ${b.id}`,
+                        );
+                    }
                 }
             }
         }
@@ -282,7 +312,14 @@ test('Slow-connection gating, WebP preference with JPG fallback, honest loading 
     assert.equal(preferWebpUrl('/assets/actor-map/myanmar-region.jpg'), '/assets/actor-map/myanmar-region.webp');
 
     const assetDir = path.resolve('public/assets/actor-map');
-    for (const jpg of ['blue-marble-base.jpg', 'myanmar-region.jpg', 'myanmar-local.jpg', 'somaliland-region.jpg', 'somaliland-local.jpg']) {
+    const actorMapCases = CASE_STUDIES_2026.filter(c => c.actorMap);
+    const expectedJpgs = new Set(['blue-marble-base.jpg']);
+    for (const cs of actorMapCases) {
+        for (const patch of cs.actorMap.terrainPatches || []) {
+            expectedJpgs.add(path.basename(patch.url));
+        }
+    }
+    for (const jpg of expectedJpgs) {
         assert.equal(fs.existsSync(path.join(assetDir, jpg)), true, `missing fallback ${jpg}`);
         assert.equal(fs.existsSync(path.join(assetDir, jpg.replace(/\.jpg$/, '.webp'))), true, `missing WebP ${jpg}`);
     }
@@ -290,16 +327,25 @@ test('Slow-connection gating, WebP preference with JPG fallback, honest loading 
     const topo = JSON.parse(fs.readFileSync(path.join(assetDir, 'countries-50m.json'), 'utf8'));
     assert.deepEqual(Object.keys(topo.objects), ['countries']);
     const names = new Set(topo.objects.countries.geometries.map(g => g.properties?.name).filter(Boolean));
-    for (const required of ['Myanmar', 'India', 'Philippines', 'Somalia', 'Somaliland', 'Ethiopia', 'Kenya', 'Djibouti', 'Israel']) {
+    const requiredCountries = new Set(['Somaliland']);
+    for (const cs of actorMapCases) {
+        requiredCountries.add(cs.actorMap.focusCountry);
+        for (const m of cs.actorMap.bloc?.members || []) requiredCountries.add(m);
+        for (const a of cs.actorMap.actors || []) {
+            for (const c of a.location?.countries || []) requiredCountries.add(c);
+        }
+    }
+    for (const required of requiredCountries) {
         assert.ok(names.has(required), `trimmed countries-50m.json missing required country "${required}"`);
     }
 });
 
-test('Rule 4d.6 geometry: all pilot steps keep markers inside frame, non-overlapping at 1440px, and clear of crossing arcs/IGAD-AU collision', () => {
+test('Rule 4d.6 geometry: all actorMap steps keep markers inside frame, non-overlapping at 1440px, and clear of crossing arcs/IGAD-AU collision', () => {
     const W = 533;
     const H = 540;
     const fovDeg = 50;
-    const pilotIds = ['myanmar-fragmented-sovereignty', 'somaliland-recognition-red-sea-order'];
+    const actorMapCases = CASE_STUDIES_2026.filter(item => item.actorMap);
+    assert.equal(actorMapCases.length, 6);
     const coordOf = actor => (
         actor?.location?.kind === 'pin'
             ? { lat: actor.location.latitude, lng: actor.location.longitude }
@@ -309,9 +355,9 @@ test('Rule 4d.6 geometry: all pilot steps keep markers inside frame, non-overlap
     );
     const dotR = (actor, entry) => (entry.small ? 5 : actor.level === 'regional' ? 10.5 : actor.level === 'state' ? 8.5 : 7);
 
-    for (const id of pilotIds) {
-        const c = CASE_STUDIES_2026.find(item => item.id === id);
-        assert.ok(c?.actorMap, `missing pilot case ${id}`);
+    for (const c of actorMapCases) {
+        const id = c.id;
+        assert.ok(c?.actorMap, `missing actorMap case ${id}`);
         const byId = new Map(c.actorMap.actors.map(a => [a.id, a]));
         const connsById = new Map(c.actorMap.connections.map(x => [x.id, x]));
 
@@ -582,10 +628,9 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
     ];
     const fovDeg = 50;
 
-    for (const cs of [
-        CASE_STUDIES_2026.find(c => c.id === 'myanmar-fragmented-sovereignty'),
-        CASE_STUDIES_2026.find(c => c.id === 'somaliland-recognition-red-sea-order'),
-    ]) {
+    const allActorMapCases = CASE_STUDIES_2026.filter(c => c.actorMap);
+    assert.equal(allActorMapCases.length, 6);
+    for (const cs of allActorMapCases) {
         const byId = new Map(cs.actorMap.actors.map(a => [a.id, a]));
         const connsById = new Map(cs.actorMap.connections.map(x => [x.id, x]));
 

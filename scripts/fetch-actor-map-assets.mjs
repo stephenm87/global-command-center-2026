@@ -8,11 +8,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import * as topojson from 'topojson-client';
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = path.join(REPO_ROOT, 'public/assets/actor-map');
 const WMS_BASE = 'https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi';
 const WORLD_ATLAS_50M_URL = 'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json';
+const WORLD_ATLAS_10M_URL = 'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-10m.json';
 
 const TEXTURES = [
     {
@@ -48,6 +50,62 @@ const TEXTURES = [
         bbox: [38, 0, 53, 15],
         width: 2400,
         height: 2400,
+        quality: 78,
+    },
+    {
+        file: 'indus-region.jpg',
+        bbox: [56, 12, 96, 46],
+        width: 1920,
+        height: 1632,
+        quality: 75,
+    },
+    {
+        file: 'indus-local.jpg',
+        bbox: [67, 25, 81, 38],
+        width: 1610,
+        height: 1495,
+        quality: 74,
+    },
+    {
+        file: 'moldova-region.jpg',
+        bbox: [8, 36, 48, 62],
+        width: 2400,
+        height: 1560,
+        quality: 78,
+    },
+    {
+        file: 'moldova-local.jpg',
+        bbox: [24, 43, 34, 51],
+        width: 2400,
+        height: 1920,
+        quality: 76,
+    },
+    {
+        file: 'zambia-region.jpg',
+        bbox: [14, -36, 46, 6],
+        width: 1920,
+        height: 2520,
+        quality: 78,
+    },
+    {
+        file: 'zambia-local.jpg',
+        bbox: [21, -20, 35, -7],
+        width: 2240,
+        height: 2080,
+        quality: 76,
+    },
+    {
+        file: 'tuvalu-region.jpg',
+        bbox: [130, -45, 180, 3],
+        width: 2300,
+        height: 2208,
+        quality: 78,
+    },
+    {
+        file: 'tuvalu-local.jpg',
+        bbox: [172, -14, 180, -3],
+        width: 1800,
+        height: 2475,
         quality: 78,
     },
 ];
@@ -108,10 +166,72 @@ function buildWmsUrl({ bbox, width, height }) {
     return `${WMS_BASE}?${params.toString()}`;
 }
 
+function quantizeRingToArc(ring, [sx, sy], [tx, ty]) {
+    const arc = [];
+    let prevX = 0;
+    let prevY = 0;
+    for (const [lng, lat] of ring) {
+        const qx = Math.round((lng - tx) / sx);
+        const qy = Math.round((lat - ty) / sy);
+        if (arc.length === 0) {
+            arc.push([qx, qy]);
+            prevX = qx;
+            prevY = qy;
+        } else if (qx !== prevX || qy !== prevY) {
+            arc.push([qx - prevX, qy - prevY]);
+            prevX = qx;
+            prevY = qy;
+        }
+    }
+    return arc.length >= 2 ? arc : null;
+}
+
+async function appendMicrostatesFrom10m(topo) {
+    const existingNames = new Set(topo.objects.countries.geometries.map(g => g.properties?.name).filter(Boolean));
+    if (existingNames.has('Tuvalu')) return;
+    if (!topo.transform?.scale || !topo.transform?.translate) return;
+
+    console.log('Appending Tuvalu (10m) polygon into countries-50m.json...');
+    const { buf: buf10 } = await downloadBuffer(WORLD_ATLAS_10M_URL);
+    const topo10 = JSON.parse(buf10.toString('utf8'));
+    const tuvaluGeom = topo10.objects?.countries?.geometries?.find(
+        g => String(g.id) === '798' || g.properties?.name === 'Tuvalu',
+    );
+    if (!tuvaluGeom) throw new Error('Tuvalu (798) missing from countries-10m.json');
+    const feat = topojson.feature(topo10, tuvaluGeom);
+    const polys = feat.geometry.type === 'Polygon' ? [feat.geometry.coordinates] : feat.geometry.coordinates;
+    const polyArcs = [];
+    for (const poly of polys) {
+        const rings = [];
+        for (const ring of poly) {
+            const arc = quantizeRingToArc(ring, topo.transform.scale, topo.transform.translate);
+            if (arc) {
+                const idx = topo.arcs.length;
+                topo.arcs.push(arc);
+                rings.push([idx]);
+            }
+        }
+        if (rings.length > 0) polyArcs.push(rings);
+    }
+    topo.objects.countries.geometries.push({
+        type: 'MultiPolygon',
+        arcs: polyArcs,
+        id: '798',
+        properties: { name: 'Tuvalu' },
+    });
+}
+
 async function main() {
     fs.mkdirSync(OUT_DIR, { recursive: true });
+    const onlyArg = process.argv.find(a => a.startsWith('--only='));
+    const onlyPrefixes = onlyArg
+        ? onlyArg.slice('--only='.length).split(',').map(s => s.trim()).filter(Boolean)
+        : null;
 
     for (const spec of TEXTURES) {
+        if (onlyPrefixes && !onlyPrefixes.some(prefix => spec.file.startsWith(prefix))) {
+            continue;
+        }
         if (Math.max(spec.width, spec.height) > 4096) {
             throw new RangeError(`${spec.file} exceeds 4096px max dimension`);
         }
@@ -129,17 +249,24 @@ async function main() {
         } finally {
             if (fs.existsSync(tmpRaw)) fs.unlinkSync(tmpRaw);
         }
-        const stat = fs.statSync(outPath);
-        console.log(`  Saved ${spec.file}: ${Math.round(stat.size / 1024)} KB`);
+        const jpgKb = Math.round(fs.statSync(outPath).size / 1024);
+        const webpPath = outPath.replace(/\.jpg$/, '.webp');
+        const webpKb = fs.existsSync(webpPath) ? Math.round(fs.statSync(webpPath).size / 1024) : 0;
+        console.log(`  Saved ${spec.file}: ${jpgKb} KB (.webp: ${webpKb} KB)`);
     }
 
-    console.log('Fetching countries-50m.json...');
-    const { buf: topoBuf } = await downloadBuffer(WORLD_ATLAS_50M_URL);
-    const topo = JSON.parse(topoBuf.toString('utf8'));
+    const topoPath = path.join(OUT_DIR, 'countries-50m.json');
+    const topo = onlyPrefixes && fs.existsSync(topoPath)
+        ? JSON.parse(fs.readFileSync(topoPath, 'utf8'))
+        : await (async () => {
+            console.log('Fetching countries-50m.json...');
+            const { buf: topoBuf } = await downloadBuffer(WORLD_ATLAS_50M_URL);
+            return JSON.parse(topoBuf.toString('utf8'));
+        })();
     if (!topo?.objects?.countries?.geometries?.length) {
         throw new Error('Invalid countries-50m.json structure');
     }
-    const topoPath = path.join(OUT_DIR, 'countries-50m.json');
+    await appendMicrostatesFrom10m(topo);
     fs.writeFileSync(topoPath, `${JSON.stringify(topo)}\n`);
     console.log(`  Saved countries-50m.json: ${topo.objects.countries.geometries.length} countries (${Math.round(fs.statSync(topoPath).size / 1024)} KB)`);
 }

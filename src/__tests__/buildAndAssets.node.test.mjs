@@ -20,6 +20,14 @@ test('index.html and App workspace modules use self-hosted assets and favicon, a
         'myanmar-local.jpg',
         'somaliland-region.jpg',
         'somaliland-local.jpg',
+        'indus-region.jpg',
+        'indus-local.jpg',
+        'moldova-region.jpg',
+        'moldova-local.jpg',
+        'zambia-region.jpg',
+        'zambia-local.jpg',
+        'tuvalu-region.jpg',
+        'tuvalu-local.jpg',
     ]) {
         const texPath = path.join(REPO_ROOT, 'public/assets/actor-map', texFile);
         assert.ok(fs.existsSync(texPath), `public/assets/actor-map/${texFile} must exist`);

@@ -398,6 +398,520 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "sourceUrl": "https://www.dfat.gov.au/geo/tuvalu/tuvalu-country-brief"
             }
         ],
+        "actorMap": {
+            "focusCountry": "Tuvalu",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/tuvalu-region.jpg",
+                    "bounds": [
+                        130,
+                        -45,
+                        180,
+                        3
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/tuvalu-local.jpg",
+                    "bounds": [
+                        172,
+                        -14,
+                        180,
+                        -3
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Tuvalu",
+                    "latitude": -8.51719,
+                    "longitude": 179.14478,
+                    "gazetteer": "GeoNames 2110297 (Tuvalu)"
+                },
+                {
+                    "name": "Australia",
+                    "latitude": -25,
+                    "longitude": 135,
+                    "gazetteer": "GeoNames 2077456 (Australia)"
+                },
+                {
+                    "name": "Fiji",
+                    "latitude": -18,
+                    "longitude": 178,
+                    "gazetteer": "GeoNames 2205218 (Fiji)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "tuvalu-families",
+                    "name": "Tuvaluan households",
+                    "level": "local",
+                    "role": "Households in Tuvalu where seawater seeps in from the ground at high tide and Falepili visa recipient Tevaogali Elisala prepared to leave for Australia.",
+                    "sourceUrl": "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
+                    "location": {
+                        "kind": "area",
+                        "label": "Tuvaluan households",
+                        "countries": [
+                            "Tuvalu"
+                        ],
+                        "anchor": {
+                            "latitude": -8.51719,
+                            "longitude": 179.14478,
+                            "gazetteer": "GeoNames 2110297 (Tuvalu)"
+                        }
+                    }
+                },
+                {
+                    "id": "tuvalu-gov",
+                    "name": "Tuvalu government",
+                    "level": "state",
+                    "role": "Prime Minister Kausea Natano proposed the union in August 2023. In October 2023, Tuvalu amended its constitution to preserve its statehood and maritime baselines.",
+                    "sourceUrl": "https://carnegieendowment.org/research/2025/09/australia-tuvalu-falepili-union-the-first-bilateral-climate-mobility-treaty",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Funafuti",
+                        "latitude": -8.52425,
+                        "longitude": 179.19417,
+                        "gazetteer": "GeoNames 2110394 (Funafuti)"
+                    }
+                },
+                {
+                    "id": "australia-gov",
+                    "name": "Australian government",
+                    "level": "state",
+                    "role": "Treaty partner under the Falepili Union, in force since 28 August 2024, offering permanent residence by an annually agreed ballot and sharing mutual consent over outside security partnerships in Tuvalu.",
+                    "sourceUrl": "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty",
+                    "location": {
+                        "kind": "area",
+                        "label": "Canberra",
+                        "countries": [
+                            "Australia"
+                        ],
+                        "anchor": {
+                            "latitude": -35.28346,
+                            "longitude": 149.12807,
+                            "gazetteer": "GeoNames 2172517 (Canberra)"
+                        }
+                    }
+                },
+                {
+                    "id": "victoria-diaspora",
+                    "name": "Stella Futiga's destination",
+                    "level": "local",
+                    "role": "Stella Futiga's planned destination in regional Victoria, Australia, where the Tuvaluan camera operator planned to settle and work in aged care.",
+                    "sourceUrl": "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
+                    "location": {
+                        "kind": "area",
+                        "label": "Regional Victoria, Australia",
+                        "countries": [
+                            "Australia"
+                        ],
+                        "anchor": {
+                            "latitude": -37,
+                            "longitude": 145,
+                            "gazetteer": "GeoNames 2145234 (Victoria)"
+                        }
+                    }
+                },
+                {
+                    "id": "undp-coastal-project",
+                    "name": "UN-backed coastal adaptation",
+                    "level": "global",
+                    "role": "The UN-backed Tuvalu Coastal Adaptation Project has cost close to US$55 million so far and uses dredged sand to raise coastal land across three islands, including Funafuti.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/04/1167353",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "australia-recognizes-statehood",
+                    "from": "australia-gov",
+                    "to": "tuvalu-gov",
+                    "label": "Recognizes enduring statehood",
+                    "type": "support",
+                    "side": 0.16,
+                    "text": "Prime Minister Feleti Teo praised the Falepili Union for making Australia the first country legally committed to recognize Tuvalu's future statehood and sovereignty despite sea-level rise.",
+                    "sourceUrl": "https://www.bbc.com/news/articles/cvg9750vvwxo",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "australia-visa-ballot",
+                    "from": "australia-gov",
+                    "to": "tuvalu-families",
+                    "label": "Offers residency by ballot",
+                    "type": "support",
+                    "side": -0.18,
+                    "text": "Under the Falepili mobility pathway, Australia offers permanent residence by annual ballot, with the annual allocation agreed by both countries.",
+                    "sourceUrl": "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "australia-2026-ballot",
+                    "from": "australia-gov",
+                    "to": "tuvalu-families",
+                    "label": "Up to 280 places",
+                    "type": "support",
+                    "side": -0.24,
+                    "text": "Registration for the second ballot ran from 1 May to 1 June 2026, with up to 280 places available.",
+                    "sourceUrl": "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "australia-110m-commitments",
+                    "from": "australia-gov",
+                    "to": "tuvalu-gov",
+                    "label": "Pledges over A$110M",
+                    "type": "support",
+                    "side": 0,
+                    "text": "Australia announced more than A$110 million in commitments in 2024. The package included coastal adaptation, budget support, an undersea cable, and a security coordination centre.",
+                    "sourceUrl": "https://www.uts.edu.au/news/2026/10/whose-security-counts-in-the-pacific",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "mutual-security-consent",
+                    "from": "australia-gov",
+                    "to": "tuvalu-gov",
+                    "label": "Requires security consent",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "text": "Under the treaty, Tuvalu and Australia must mutually agree on any future partnership on security or defence matters in Tuvalu with another state or entity.",
+                    "sourceUrl": "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "workers-move-victoria",
+                    "from": "tuvalu-families",
+                    "to": "victoria-diaspora",
+                    "label": "Plans aged-care work",
+                    "type": "movement",
+                    "side": 0.16,
+                    "text": "Tuvaluan camera operator Stella Futiga planned to settle in regional Victoria and work in aged care.",
+                    "sourceUrl": "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "undp-reclaims-land",
+                    "from": "undp-coastal-project",
+                    "to": "tuvalu-gov",
+                    "label": "Creates elevated coastal land",
+                    "type": "support",
+                    "text": "The project has cost close to US$55 million so far and uses dredged sand to raise land on three islands, including Funafuti.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/04/1167353",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "albanese-precop-visit",
+                    "from": "australia-gov",
+                    "to": "tuvalu-gov",
+                    "label": "October leaders' visit",
+                    "type": "support",
+                    "side": -0.22,
+                    "text": "In October 2026, Australian Prime Minister Anthony Albanese and Climate Change and Energy Minister Chris Bowen visited Tuvalu for the Pre-COP Leaders' Event.",
+                    "sourceUrl": "https://www.dfat.gov.au/geo/tuvalu/tuvalu-country-brief",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "australia-oda-budget",
+                    "from": "australia-gov",
+                    "to": "tuvalu-gov",
+                    "label": "Budgets A$46M 2026–27 aid",
+                    "type": "support",
+                    "side": 0.22,
+                    "text": "Australia budgeted an estimated A$46.0 million in total official development assistance to Tuvalu for 2026–27.",
+                    "sourceUrl": "https://www.dfat.gov.au/sites/default/files/development-cooperation-fact-sheet-tuvalu.pdf",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Tides & statehood",
+                    "note": "Not drawn: Devpolicy reported 8,750 registrants—more than half of Tuvalu's citizens—in the first 2025 visa ballot, reflecting families keeping future options open rather than immediate departure by all.",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -18.5,
+                        "lng": 165.5,
+                        "dist": 0.96,
+                        "tilt": 14
+                    },
+                    "bloc": false,
+                    "clusters": [
+                        {
+                            "id": "tuvalu-step1-actors",
+                            "name": "Tuvalu: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -8.5207,
+                            "lng": 179.1695,
+                            "preferredSide": "l",
+                            "memberIds": [
+                                "tuvalu-gov",
+                                "tuvalu-families"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "tuvalu-families"
+                        },
+                        {
+                            "id": "tuvalu-gov"
+                        },
+                        {
+                            "id": "australia-gov",
+                            "preferredSide": "t",
+                            "note": "annual visa ballot"
+                        }
+                    ],
+                    "connections": [
+                        "australia-recognizes-statehood",
+                        "australia-visa-ballot"
+                    ]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Security strings",
+                    "note": "Not drawn: Former Prime Minister Enele Sopoaga condemned the pact as interventionist over Australia's emissions stance, while Tuvalu retains diplomatic ties with Taiwan (ABC).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -18.5,
+                        "lng": 165.5,
+                        "dist": 0.96,
+                        "tilt": 14
+                    },
+                    "bloc": false,
+                    "clusters": [
+                        {
+                            "id": "tuvalu-step2-actors",
+                            "name": "Tuvalu: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -8.5207,
+                            "lng": 179.1695,
+                            "preferredSide": "l",
+                            "memberIds": [
+                                "tuvalu-gov",
+                                "tuvalu-families"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "tuvalu-families"
+                        },
+                        {
+                            "id": "tuvalu-gov"
+                        },
+                        {
+                            "id": "australia-gov",
+                            "preferredSide": "t",
+                            "note": ">A$110M pledged"
+                        }
+                    ],
+                    "connections": [
+                        "australia-2026-ballot",
+                        "australia-110m-commitments",
+                        "mutual-security-consent"
+                    ]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Land & departures",
+                    "note": "Not drawn: Visa holders in Australia can send remittances to Tuvalu (DFAT). Engineer James Lewis said dredging expanded landmass by over 10%, while Enele Sopoaga warned departures aged 18 to 45 drain the active workforce (ABC).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": -19.5,
+                        "lng": 165,
+                        "dist": 1.08,
+                        "tilt": 12
+                    },
+                    "bloc": false,
+                    "clusters": [
+                        {
+                            "id": "tuvalu-step3-actors",
+                            "name": "Tuvalu: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -8.5207,
+                            "lng": 179.1695,
+                            "preferredSide": "l",
+                            "memberIds": [
+                                "tuvalu-gov",
+                                "tuvalu-families"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "undp-coastal-project"
+                        },
+                        {
+                            "id": "tuvalu-families"
+                        },
+                        {
+                            "id": "tuvalu-gov"
+                        },
+                        {
+                            "id": "victoria-diaspora",
+                            "preferredSide": "t",
+                            "note": "aged-care plan"
+                        }
+                    ],
+                    "connections": [
+                        "workers-move-victoria",
+                        "undp-reclaims-land"
+                    ]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Pre-COP & limits",
+                    "note": "Not drawn: Australian opposition spokesman Dan Tehan called the about A$20 million Fiji–Tuvalu pre-COP meeting a farce; analysts note ~US$1,600 return airfares and no sudden post-disaster mobility provision (UTS, Devpolicy).",
+                    "levels": [
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -18.5,
+                        "lng": 165.5,
+                        "dist": 0.96,
+                        "tilt": 14
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "tuvalu-gov",
+                            "preferredSide": "l",
+                            "note": "Oct 2026 pre-COP"
+                        },
+                        {
+                            "id": "australia-gov",
+                            "preferredSide": "t",
+                            "note": "A$46M 2026–27 ODA"
+                        }
+                    ],
+                    "connections": [
+                        "albanese-precop-visit",
+                        "australia-oda-budget"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Tuvaluan households, Funafuti, Canberra, regional Victoria, and UN-backed coastal reclamation.",
+                    "note": "Not drawn: Remittance eligibility, high round-trip airfares (~US$1,600), workforce-drain warnings, and the absence of sudden post-disaster provisions are noted in text.",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": -20.5,
+                        "lng": 161.5,
+                        "dist": 1.08,
+                        "tilt": 12
+                    },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "tuvalu-actors-cluster",
+                            "name": "Tuvalu: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -8.5207,
+                            "lng": 179.1695,
+                            "preferredSide": "l",
+                            "memberIds": [
+                                "tuvalu-gov",
+                                "tuvalu-families"
+                            ]
+                        },
+                        {
+                            "id": "australia-actors-cluster",
+                            "name": "Australia: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -36.14,
+                            "lng": 147.06,
+                            "preferredSide": "t",
+                            "memberIds": [
+                                "australia-gov",
+                                "victoria-diaspora"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "tuvalu-families"
+                        },
+                        {
+                            "id": "tuvalu-gov"
+                        },
+                        {
+                            "id": "australia-gov"
+                        },
+                        {
+                            "id": "victoria-diaspora"
+                        },
+                        {
+                            "id": "undp-coastal-project"
+                        }
+                    ],
+                    "connections": [
+                        "australia-recognizes-statehood",
+                        "australia-visa-ballot",
+                        "australia-2026-ballot",
+                        "australia-110m-commitments",
+                        "mutual-security-consent",
+                        "workers-move-victoria",
+                        "undp-reclaims-land",
+                        "albanese-precop-visit",
+                        "australia-oda-budget"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "AsiaPacific",
