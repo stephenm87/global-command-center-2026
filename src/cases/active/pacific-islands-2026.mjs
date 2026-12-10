@@ -664,8 +664,8 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                         "state"
                     ],
                     "cam": {
-                        "lat": -18.5,
-                        "lng": 165.5,
+                        "lat": -26,
+                        "lng": 158,
                         "dist": 0.96,
                         "tilt": 14
                     },
@@ -712,8 +712,8 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                         "state"
                     ],
                     "cam": {
-                        "lat": -18.5,
-                        "lng": 165.5,
+                        "lat": -26,
+                        "lng": 158,
                         "dist": 0.96,
                         "tilt": 14
                     },
@@ -762,10 +762,10 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                         "global"
                     ],
                     "cam": {
-                        "lat": -19.5,
-                        "lng": 165,
-                        "dist": 1.08,
-                        "tilt": 12
+                        "lat": -28,
+                        "lng": 153,
+                        "dist": 0.96,
+                        "tilt": 14
                     },
                     "bloc": false,
                     "clusters": [
@@ -812,8 +812,8 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                         "state"
                     ],
                     "cam": {
-                        "lat": -18.5,
-                        "lng": 165.5,
+                        "lat": -26,
+                        "lng": 158,
                         "dist": 0.96,
                         "tilt": 14
                     },
@@ -846,9 +846,9 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                         "global"
                     ],
                     "cam": {
-                        "lat": -20.5,
-                        "lng": 161.5,
-                        "dist": 1.08,
+                        "lat": -30,
+                        "lng": 156,
+                        "dist": 1.25,
                         "tilt": 12
                     },
                     "bloc": false,
