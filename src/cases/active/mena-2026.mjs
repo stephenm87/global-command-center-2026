@@ -1745,6 +1745,609 @@ export const MENA_CASES_2026 = [
                 "supports": "Supports the figure of 112,845 displaced people still living in camps alongside out-of-camp populations and nearly 610,000 returnees facing severe living conditions."
             }
         ],
+        "actorMap": {
+            "focusCountry": "Iraq",
+            "boundaryNote": "International borders shown come from the Natural Earth dataset. The autonomous Kurdistan Region and internal territories disputed under Article 140 of Iraq’s constitution—such as Tuz Khurmatu—are not drawn as separate borders.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/iraq-region.jpg",
+                    "bounds": [
+                        30,
+                        22,
+                        58,
+                        42
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/iraq-local.jpg",
+                    "bounds": [
+                        38,
+                        28,
+                        50,
+                        38
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Iraq",
+                    "latitude": 33,
+                    "longitude": 44,
+                    "gazetteer": "GeoNames 99237 (Iraq)"
+                },
+                {
+                    "name": "Jordan",
+                    "latitude": 31,
+                    "longitude": 36,
+                    "gazetteer": "GeoNames 248816 (Jordan)"
+                },
+                {
+                    "name": "Syria",
+                    "latitude": 35,
+                    "longitude": 38,
+                    "gazetteer": "GeoNames 163843 (Syria)"
+                },
+                {
+                    "name": "Iran",
+                    "latitude": 32,
+                    "longitude": 53,
+                    "gazetteer": "GeoNames 130758 (Iran)"
+                },
+                {
+                    "name": "Turkey",
+                    "latitude": 39,
+                    "longitude": 35,
+                    "gazetteer": "GeoNames 298795 (Turkey)"
+                },
+                {
+                    "name": "Saudi Arabia",
+                    "latitude": 25,
+                    "longitude": 45,
+                    "gazetteer": "GeoNames 102358 (Saudi Arabia)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "iraq-gov",
+                    "name": "Iraqi federal government",
+                    "level": "state",
+                    "role": "Federal authorities in Baghdad led by Prime Minister Ali al-Zaidi, who negotiated the 19 November 2026 Jurf al-Sakhar compromise as the deadline for bringing militia weapons under state control was extended to June 2027.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/11/22/what-next-for-iraqs-push-against-militias-following-jurf-al-sakhar-deal",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Baghdad",
+                        "latitude": 33.34058,
+                        "longitude": 44.40088,
+                        "gazetteer": "GeoNames 98182 (Baghdad)"
+                    }
+                },
+                {
+                    "id": "isil-mosul",
+                    "name": "ISIL militants",
+                    "level": "local",
+                    "role": "Extremist group that seized Mosul in June 2014 before Iraqi forces backed by coalition airstrikes retook the city in July 2017 after fighting that displaced over 800,000 civilians.",
+                    "sourceUrl": "https://www.bbc.com/news/world-middle-east-37702442",
+                    "location": {
+                        "kind": "area",
+                        "label": "Mosul (2014–2017 battle)",
+                        "anchor": {
+                            "latitude": 36.335,
+                            "longitude": 43.11889,
+                            "gazetteer": "GeoNames 99072 (Mosul)"
+                        }
+                    }
+                },
+                {
+                    "id": "mosul-ninewa",
+                    "name": "Ninewa university & residents",
+                    "level": "local",
+                    "role": "Engineering students in Ninewa using Northern Technical University laboratories rehabilitated under UNDP’s Funding Facility for Stabilization.",
+                    "sourceUrl": "https://www.undp.org/sites/g/files/zskgke326/files/2025-07/ffs_annual_progress_report_2024_final.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Mosul",
+                        "latitude": 36.335,
+                        "longitude": 43.11889,
+                        "gazetteer": "GeoNames 99072 (Mosul)"
+                    }
+                },
+                {
+                    "id": "amriyat-returnees",
+                    "name": "Amriyat Al-Fallujah community",
+                    "level": "local",
+                    "role": "Anbar town where returnee Waiza moved back into a rebuilt house and community leader Hussein noted unemployment and climate strain after IOM restored 64 houses, three electricity grids, water treatment, and a health centre.",
+                    "sourceUrl": "https://iraq.iom.int/stories/returning-home-only-beginning",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Amriyat Al-Fallujah",
+                        "latitude": 33.17184,
+                        "longitude": 43.86031,
+                        "gazetteer": "GeoNames 6782272 (Nāḩiyat al ‘Āmirīyah)"
+                    }
+                },
+                {
+                    "id": "tuz-khurmatu-displaced",
+                    "name": "Tuz Khurmatu displaced",
+                    "level": "local",
+                    "role": "Displaced Kurdish, Sunni Arab, and Sunni Turkmen residents—33,856 from Tuz Khurmatu district in the December 2024 study—facing missing civil IDs, compensation backlogs, and 18 zero-return rural locations.",
+                    "sourceUrl": "https://iraqdtm.iom.int/files/DurableSolutions/202412233553183_PROSPECTS%20FOR%20RESOLVING%20DISPLACEMENT%20IN%20AREAS%20IF%20LIMITED%20AND%20NO%20RETURN%20IN%20TUZ%20KHURMATU.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Tuz Khurmatu",
+                        "latitude": 34.88808,
+                        "longitude": 44.63256,
+                        "gazetteer": "GeoNames 90026 (Tuz Khurmatu)"
+                    }
+                },
+                {
+                    "id": "erbil-air-base",
+                    "name": "Erbil Air Base",
+                    "level": "regional",
+                    "role": "Northern Iraqi base that hosted most of roughly 1,500 U.S. and Coalition forces before U.S. forces completed their departure on 30 September 2026.",
+                    "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4614532/us-forces-end-operation-inherent-resolve-mission-in-iraq/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Erbil",
+                        "latitude": 36.19117,
+                        "longitude": 44.00943,
+                        "gazetteer": "GeoNames 95446 (Erbil)"
+                    }
+                },
+                {
+                    "id": "kurdistan-region",
+                    "name": "Kurdistan Region",
+                    "level": "local",
+                    "role": "Autonomous region whose Ministry of Peshmerga Affairs reported more than 1,000 drone and missile strikes since February 2026 as U.S. air defenses withdrew from Erbil.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/9/30/how-does-iraqs-security-change-after-us-forces-withdraw",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Erbil",
+                        "latitude": 36.19117,
+                        "longitude": 44.00943,
+                        "gazetteer": "GeoNames 95446 (Erbil)"
+                    }
+                },
+                {
+                    "id": "kataib-hezbollah",
+                    "name": "Kataib Hezbollah",
+                    "level": "local",
+                    "role": "Iran-aligned militia that held Jurf al-Sakhar for 12 years after 2014 and barred regular state troops until the 19 November 2026 deployment compromise.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/11/22/what-next-for-iraqs-push-against-militias-following-jurf-al-sakhar-deal",
+                    "location": {
+                        "kind": "area",
+                        "label": "Jurf al-Sakhar",
+                        "anchor": {
+                            "latitude": 32.87293,
+                            "longitude": 44.2193,
+                            "gazetteer": "GeoNames 95069 (Nāḩiyat Jurf aş Şakhr)"
+                        }
+                    }
+                },
+                {
+                    "id": "coalition-jordan",
+                    "name": "US-led Coalition (Jordan)",
+                    "level": "regional",
+                    "role": "Operation Inherent Resolve mission whose headquarters relocated to Jordan for Syria counter-ISIL operations after U.S. forces departed Erbil Air Base on 30 September 2026.",
+                    "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4614532/us-forces-end-operation-inherent-resolve-mission-in-iraq/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Jordan (relocated HQ)",
+                        "countries": [
+                            "Jordan"
+                        ],
+                        "anchor": {
+                            "latitude": 31,
+                            "longitude": 36,
+                            "gazetteer": "GeoNames 248816 (Jordan)"
+                        }
+                    }
+                },
+                {
+                    "id": "undp-stabilization",
+                    "name": "UNDP & donors",
+                    "level": "global",
+                    "role": "UN Development Programme Funding Facility for Stabilization, funded with US$1.52 billion cumulative revenue from international donors and Iraq, rehabilitating 38,138 housing units nationwide ahead of a planned December 2026 transition end.",
+                    "sourceUrl": "https://www.undp.org/sites/g/files/zskgke326/files/2025-07/ffs_annual_progress_report_2024_final.pdf",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "iom-iraq",
+                    "name": "IOM Iraq",
+                    "level": "global",
+                    "role": "International Organization for Migration mission that restored 64 houses, three electricity grids, water treatment, and a primary health centre in Amriyat Al-Fallujah.",
+                    "sourceUrl": "https://iraq.iom.int/stories/returning-home-only-beginning",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "iraq-retakes-mosul",
+                    "from": "iraq-gov",
+                    "to": "isil-mosul",
+                    "label": "Retakes Mosul from ISIL",
+                    "type": "conflict",
+                    "side": 0.18,
+                    "text": "In July 2017, Iraqi forces backed by coalition airstrikes retook Mosul from ISIL after urban combat that displaced over 800,000 residents and left over US$1 billion in basic rebuild needs.",
+                    "sourceUrl": "https://www.bbc.com/news/world-middle-east-37702442",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "iom-rebuilds-amriyat",
+                    "from": "iom-iraq",
+                    "to": "amriyat-returnees",
+                    "label": "Restores water, health services",
+                    "type": "support",
+                    "side": -0.18,
+                    "text": "In Amriyat Al-Fallujah, IOM Iraq restored 64 houses, three electricity grids, a water treatment plant, and a primary health centre.",
+                    "sourceUrl": "https://iraq.iom.int/stories/returning-home-only-beginning",
+                    "steps": [
+                        1,
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "undp-repairs-ninewa",
+                    "from": "undp-stabilization",
+                    "to": "mosul-ninewa",
+                    "label": "Rehabilitates university labs",
+                    "type": "support",
+                    "side": -0.18,
+                    "text": "Through UNDP’s multi-donor stabilization facility—backed by US$1.52 billion cumulative revenue from international donors and Iraq—Northern Technical University laboratories in Ninewa were rehabilitated alongside 38,138 housing units facility-wide.",
+                    "sourceUrl": "https://www.undp.org/sites/g/files/zskgke326/files/2025-07/ffs_annual_progress_report_2024_final.pdf",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "undp-handover-baghdad",
+                    "from": "undp-stabilization",
+                    "to": "iraq-gov",
+                    "label": "Completes 3,447 projects",
+                    "type": "support",
+                    "side": 0.18,
+                    "text": "By Q3 2025, UNDP’s stabilization facility had cumulatively completed 3,447 infrastructure projects across five liberated governorates ahead of its planned December 2026 transition end.",
+                    "sourceUrl": "https://www.undp.org/iraq/publications/funding-facility-stabilization-2025-quarter-three-report",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "coalition-exits-erbil",
+                    "from": "erbil-air-base",
+                    "to": "coalition-jordan",
+                    "label": "HQ moves to Jordan",
+                    "type": "movement",
+                    "side": -0.18,
+                    "text": "On 30 September 2026, U.S. forces completed departing Erbil Air Base—which hosted most of roughly 1,500 coalition personnel—and relocated the Coalition headquarters to Jordan for Syria operations.",
+                    "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4614532/us-forces-end-operation-inherent-resolve-mission-in-iraq/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "coalition-handover-iraq",
+                    "from": "coalition-jordan",
+                    "to": "iraq-gov",
+                    "label": "Hands over security mission",
+                    "type": "support",
+                    "side": 0.2,
+                    "text": "Ending Operation Inherent Resolve inside Iraq on 30 September 2026, U.S. Central Command handed primary security responsibility to Baghdad and Iraqi and Kurdistan security forces.",
+                    "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4614532/us-forces-end-operation-inherent-resolve-mission-in-iraq/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "baghdad-deploys-jurf",
+                    "from": "iraq-gov",
+                    "to": "kataib-hezbollah",
+                    "label": "Enters Jurf al-Sakhar",
+                    "type": "movement",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Federal forces entered Jurf al-Sakhar under the 19 November 2026 deal, which provided for phased deployment of Iraqi army, federal police, and Popular Mobilization Forces brigades.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/11/22/what-next-for-iraqs-push-against-militias-following-jurf-al-sakhar-deal",
+                    "steps": [
+                        5,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Mosul & Anbar",
+                    "note": "Not drawn: ISIL seized Mosul and wide parts of Iraq in June 2014 before Iraqi forces and coalition airstrikes retook the city in July 2017, displacing over 800,000 Mosul residents (BBC).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 34.4,
+                        "lng": 43.4,
+                        "dist": 0.2,
+                        "tilt": 20
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "iom-iraq"
+                        },
+                        {
+                            "id": "isil-mosul",
+                            "preferredSide": "t",
+                            "note": "retaken Jul 2017"
+                        },
+                        {
+                            "id": "amriyat-returnees",
+                            "preferredSide": "l",
+                            "note": "Waiza returns (Oct 2026)"
+                        },
+                        {
+                            "id": "iraq-gov",
+                            "preferredSide": "r",
+                            "note": "federal capital"
+                        }
+                    ],
+                    "connections": [
+                        "iraq-retakes-mosul",
+                        "iom-rebuilds-amriyat"
+                    ]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Pooled UN aid",
+                    "note": "Not drawn: Across Iraq, UN agencies recorded more than 4.9 million Iraqis returning or relocating as UNDP stabilization grants approach their planned December 2026 transition end (UN Iraq, UNDP).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 34.5,
+                        "lng": 43.5,
+                        "dist": 0.2,
+                        "tilt": 20
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "undp-stabilization"
+                        },
+                        {
+                            "id": "mosul-ninewa",
+                            "preferredSide": "l",
+                            "note": "Ninewa university labs"
+                        },
+                        {
+                            "id": "iraq-gov",
+                            "preferredSide": "r",
+                            "note": "planned Dec 2026 handover"
+                        }
+                    ],
+                    "connections": [
+                        "undp-repairs-ninewa",
+                        "undp-handover-baghdad"
+                    ]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Return barriers",
+                    "note": "Not drawn: Roughly 1.03 million citizens remained internally displaced nationwide (IOM DTM, Jan 2025); in Tuz Khurmatu, missing civil IDs, stalled war-compensation claims, destroyed homes, and armed groups blocking 18 rural villages kept 33,856 displaced in the December 2024 study (IOM & Social Inquiry), while community leader Hussein noted scarce work and climate strain in Anbar (IOM).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 33.9,
+                        "lng": 43.9,
+                        "dist": 0.2,
+                        "tilt": 20
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "iom-iraq"
+                        },
+                        {
+                            "id": "tuz-khurmatu-displaced",
+                            "preferredSide": "t",
+                            "note": "33,856 displaced (2024 study)"
+                        },
+                        {
+                            "id": "amriyat-returnees",
+                            "preferredSide": "l",
+                            "note": "water & clinic rebuilt"
+                        },
+                        {
+                            "id": "iraq-gov",
+                            "preferredSide": "r",
+                            "note": "civil registries & claims"
+                        }
+                    ],
+                    "connections": [
+                        "iom-rebuilds-amriyat"
+                    ]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "US & UN exits",
+                    "note": "Not drawn: The UN Assistance Mission for Iraq (UNAMI) concluded its two-decade political mandate on 31 December 2025 (UN Iraq), while Kurdistan officials reported over 1,000 strikes on northern Iraq since February 2026 (Al Jazeera).",
+                    "levels": [
+                        "state",
+                        "regional"
+                    ],
+                    "cam": {
+                        "lat": 33.2,
+                        "lng": 39.8,
+                        "dist": 0.28,
+                        "tilt": 16
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "erbil-air-base",
+                            "preferredSide": "t",
+                            "note": "30 Sep U.S. exit"
+                        },
+                        {
+                            "id": "coalition-jordan",
+                            "preferredSide": "l",
+                            "note": "HQ now in Jordan"
+                        },
+                        {
+                            "id": "iraq-gov",
+                            "preferredSide": "r",
+                            "note": "Sovereignty Days parade"
+                        }
+                    ],
+                    "connections": [
+                        "coalition-exits-erbil",
+                        "coalition-handover-iraq"
+                    ]
+                },
+                {
+                    "key": "5",
+                    "shortLabel": "Jurf al-Sakhar deal",
+                    "note": "Not drawn: Prime Minister Ali al-Zaidi reportedly reached the 19 November 2026 compromise with Iranian mediation, while the deadline for bringing militia weapons under state control was extended to June 2027 (Al Jazeera).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 34.4,
+                        "lng": 43.8,
+                        "dist": 0.14,
+                        "tilt": 22
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "kurdistan-region",
+                            "preferredSide": "t",
+                            "note": "northern security forces"
+                        },
+                        {
+                            "id": "iraq-gov",
+                            "preferredSide": "r",
+                            "note": "Joint deployment agreed"
+                        },
+                        {
+                            "id": "kataib-hezbollah",
+                            "preferredSide": "l",
+                            "note": "held town 12 years"
+                        }
+                    ],
+                    "connections": [
+                        "baghdad-deploys-jurf"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Baghdad, Mosul, Erbil, Tuz Khurmatu, Amriyat Al-Fallujah, Jurf al-Sakhar, Jordan, UNDP donors, and IOM Iraq.",
+                    "note": "Not drawn: UNAMI’s December 2025 closure, 1.03 million nationwide IDPs (Jan 2025), Tuz Khurmatu’s 18 blocked villages and civil-ID/compensation barriers (Dec 2024), reported Iranian mediation, and the June 2027 militia arms-control deadline are noted in text.",
+                    "levels": [
+                        "local",
+                        "state",
+                        "regional",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 33.6,
+                        "lng": 40.6,
+                        "dist": 0.34,
+                        "tilt": 14
+                    },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "iraq-all-actors",
+                            "name": "Iraq: 8 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 34.1,
+                            "lng": 44.1,
+                            "preferredSide": "r",
+                            "memberIds": [
+                                "iraq-gov",
+                                "isil-mosul",
+                                "mosul-ninewa",
+                                "amriyat-returnees",
+                                "tuz-khurmatu-displaced",
+                                "erbil-air-base",
+                                "kurdistan-region",
+                                "kataib-hezbollah"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "iraq-gov"
+                        },
+                        {
+                            "id": "isil-mosul"
+                        },
+                        {
+                            "id": "mosul-ninewa"
+                        },
+                        {
+                            "id": "amriyat-returnees"
+                        },
+                        {
+                            "id": "tuz-khurmatu-displaced"
+                        },
+                        {
+                            "id": "erbil-air-base"
+                        },
+                        {
+                            "id": "kurdistan-region"
+                        },
+                        {
+                            "id": "kataib-hezbollah"
+                        },
+                        {
+                            "id": "coalition-jordan",
+                            "preferredSide": "l"
+                        },
+                        {
+                            "id": "undp-stabilization"
+                        },
+                        {
+                            "id": "iom-iraq"
+                        }
+                    ],
+                    "connections": [
+                        "iraq-retakes-mosul",
+                        "iom-rebuilds-amriyat",
+                        "undp-repairs-ninewa",
+                        "undp-handover-baghdad",
+                        "coalition-exits-erbil",
+                        "coalition-handover-iraq",
+                        "baghdad-deploys-jurf"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "MiddleEast",

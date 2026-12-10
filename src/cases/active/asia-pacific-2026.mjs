@@ -3096,6 +3096,491 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "supports": "Supports Parliament passing the 2027 Budget second reading 157–60 on 20 November 2026 after seven days of debate, ahead of a 14 December 2026 final vote."
             }
         ],
+        "actorMap": {
+            "focusCountry": "Sri Lanka",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/sri-lanka-region.jpg",
+                    "bounds": [
+                        64,
+                        -4,
+                        96,
+                        24
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/sri-lanka-local.jpg",
+                    "bounds": [
+                        77,
+                        4,
+                        84,
+                        11
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Sri Lanka",
+                    "latitude": 7.75,
+                    "longitude": 80.75,
+                    "gazetteer": "GeoNames 1227603 (Sri Lanka)"
+                },
+                {
+                    "name": "India",
+                    "latitude": 22,
+                    "longitude": 79,
+                    "gazetteer": "GeoNames 1269750 (India)"
+                },
+                {
+                    "name": "Maldives",
+                    "latitude": 3.2,
+                    "longitude": 73,
+                    "gazetteer": "GeoNames 1282028 (Maldives)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "sri-lanka-gov",
+                    "name": "Sri Lankan government",
+                    "level": "state",
+                    "role": "Parliament passed the second reading of Budget 2027 by 157 votes to 60 on 20 November 2026 after seven days of debate, ahead of a 14 December final vote.",
+                    "sourceUrl": "https://www.newswire.lk/2026/11/20/second-reading-of-budget-2027-passed-by-majority-of-97-votes/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Colombo",
+                        "latitude": 6.93548,
+                        "longitude": 79.84868,
+                        "gazetteer": "GeoNames 1248991 (Colombo)"
+                    }
+                },
+                {
+                    "id": "kurunegala-households",
+                    "name": "Households & commuters",
+                    "level": "local",
+                    "role": "Sri Lankan families and commuters—including Kurunegala NGO director Sumika Perera, whose son waited five days for diesel, and Colombo taxi driver Chandana Vijith Kumara—hit by 2022 fuel limits.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2022/7/27/how-can-we-cope-ask-sri-lankans-as-govt-limits-fuel-imports",
+                    "location": {
+                        "kind": "area",
+                        "label": "Sri Lanka (Kurunegala & metro)",
+                        "anchor": {
+                            "latitude": 7.4839,
+                            "longitude": 80.3683,
+                            "gazetteer": "GeoNames 1237980 (Kurunegala)"
+                        }
+                    }
+                },
+                {
+                    "id": "sri-lanka-protesters",
+                    "name": "Mass protesters",
+                    "level": "local",
+                    "role": "Nationwide demonstrators in 2022 whose mass street protests over shortages of fuel, food, and medicine forced President Gotabaya Rajapaksa from office.",
+                    "sourceUrl": "https://www.reuters.com/world/asia-pacific/sri-lanka-budget-faces-post-imf-test-energy-costs-bite-2026-11-06/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Sri Lanka (nationwide)",
+                        "anchor": {
+                            "latitude": 7.75,
+                            "longitude": 80.75,
+                            "gazetteer": "GeoNames 1227603 (Sri Lanka)"
+                        }
+                    }
+                },
+                {
+                    "id": "kandy-badulla-displaced",
+                    "name": "Cyclone Ditwah survivors",
+                    "level": "local",
+                    "role": "Nationwide, more than 153,000 people remained displaced on 6 March 2026. As of 29 December 2025, officials had recorded 646 deaths and 173 missing.",
+                    "sourceUrl": "https://www.unocha.org/publications/report/sri-lanka/sri-lanka-cyclone-ditwah-situation-report-no-09-06-march-2026",
+                    "location": {
+                        "kind": "area",
+                        "label": "Kandy & Badulla highlands",
+                        "anchor": {
+                            "latitude": 7.2906,
+                            "longitude": 80.6336,
+                            "gazetteer": "GeoNames 1241622 (Kandy)"
+                        }
+                    }
+                },
+                {
+                    "id": "imf-program",
+                    "name": "IMF",
+                    "level": "global",
+                    "role": "International Monetary Fund overseeing Sri Lanka’s 2023 US$3 billion Extended Fund Facility, tying loan tranches to fiscal targets and cost-recovery energy pricing.",
+                    "sourceUrl": "https://www.imf.org/en/news/articles/2026/10/04/pr26318-sri-lanka-imf-reaches-sla-on-7th-review-under-the-eff",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "international-bondholders",
+                    "name": "Global bondholders",
+                    "level": "global",
+                    "role": "Commercial sovereign creditors who reached an agreement in principle in September 2024 to rework US$12.5 billion in international bonds with a 27% nominal haircut.",
+                    "sourceUrl": "https://www.reuters.com/markets/asia/sri-lanka-clinches-125-bln-bond-rework-deal-pre-election-dash-2024-09-19/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "fuel-quotas-squeeze",
+                    "from": "sri-lanka-gov",
+                    "to": "kurunegala-households",
+                    "label": "Rations weekly petrol",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Limiting fuel imports in July 2022, authorities imposed a 16-litre weekly petrol quota for small cars—later raised to 20 litres—leaving families and taxi drivers waiting days in fuel queues.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2022/7/27/how-can-we-cope-ask-sri-lankans-as-govt-limits-fuel-imports",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "protests-oust-rajapaksa",
+                    "from": "sri-lanka-protesters",
+                    "to": "sri-lanka-gov",
+                    "label": "Protests oust president",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "After Sri Lanka defaulted on foreign debt in 2022 amid shortages of fuel, food, and medicine, mass street protests forced President Gotabaya Rajapaksa from office.",
+                    "sourceUrl": "https://www.reuters.com/world/asia-pacific/sri-lanka-budget-faces-post-imf-test-energy-costs-bite-2026-11-06/",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "imf-tranche-conditions",
+                    "from": "imf-program",
+                    "to": "sri-lanka-gov",
+                    "label": "Requires cost-recovery tariffs",
+                    "type": "pressure",
+                    "side": -0.18,
+                    "text": "Under the Fourth Review of the Extended Fund Facility, Sri Lanka met IMF prior actions restoring cost-recovery electricity pricing and automatic tariff adjustments.",
+                    "sourceUrl": "https://www.imf.org/en/news/articles/2025/07/02/pr24235-sri-lanka-imf-executive-board-completes-the-fourth-review-under-the-eff",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "vat-hike-households",
+                    "from": "sri-lanka-gov",
+                    "to": "kurunegala-households",
+                    "label": "Approves 18% VAT hike",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "In October 2023, cabinet approved an 18% Value Added Tax rate and proposed extending VAT coverage from January 2024 to meet IMF targets.",
+                    "sourceUrl": "https://asia.nikkei.com/economy/sri-lanka-approves-vat-hike-to-18-in-push-for-imf-targets",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "bondholders-rework-deal",
+                    "from": "international-bondholders",
+                    "to": "sri-lanka-gov",
+                    "label": "Reworks US$12.5B bonds",
+                    "type": "support",
+                    "side": -0.16,
+                    "text": "On 19 September 2024, international bondholders reached an agreement in principle to rework US$12.5 billion in sovereign bonds with a 27% nominal haircut.",
+                    "sourceUrl": "https://www.reuters.com/markets/asia/sri-lanka-clinches-125-bln-bond-rework-deal-pre-election-dash-2024-09-19/",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "cyclone-relief-grants",
+                    "from": "sri-lanka-gov",
+                    "to": "kandy-badulla-displaced",
+                    "label": "Slowed cyclone relief grants",
+                    "type": "support",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "After Cyclone Ditwah displaced over 153,000 Sri Lankans nationwide as of 6 March 2026, UN OCHA reported that damaged roads and missing land titles slowed relief grants and risked excluding informal households.",
+                    "sourceUrl": "https://www.unocha.org/publications/report/sri-lanka/sri-lanka-cyclone-ditwah-situation-report-no-09-06-march-2026",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "imf-7th-review-sla",
+                    "from": "imf-program",
+                    "to": "sri-lanka-gov",
+                    "label": "Staff agree 7th review",
+                    "type": "support",
+                    "side": 0.16,
+                    "text": "On 4 October 2026, IMF staff reached agreement on Sri Lanka’s seventh review—unlocking about US$345 million upon Board approval—as end-August gross reserves reached US$6.9 billion.",
+                    "sourceUrl": "https://www.imf.org/en/news/articles/2026/10/04/pr26318-sri-lanka-imf-reaches-sla-on-7th-review-under-the-eff",
+                    "steps": [
+                        "all"
+                    ]
+                },
+                {
+                    "id": "targeted-fuel-subsidies",
+                    "from": "sri-lanka-gov",
+                    "to": "kurunegala-households",
+                    "label": "Funds fuel, power subsidies",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Amid war-driven energy costs and 8.3% Colombo inflation in October 2026, the government maintained fuel and electricity subsidies.",
+                    "sourceUrl": "https://www.reuters.com/world/asia-pacific/sri-lanka-budget-faces-post-imf-test-energy-costs-bite-2026-11-06/",
+                    "steps": [
+                        5,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Default & queues",
+                    "note": "Not drawn: Sri Lanka defaulted on foreign debt in May 2022 after exhausting dollars for fuel, food, and medicine (Reuters).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 7.3,
+                        "lng": 80.3,
+                        "dist": 0.1,
+                        "tilt": 22
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "sri-lanka-gov",
+                            "preferredSide": "l",
+                            "note": "2022 debt default"
+                        },
+                        {
+                            "id": "kurunegala-households",
+                            "preferredSide": "l",
+                            "note": "Son waited 5 days for diesel"
+                        },
+                        {
+                            "id": "sri-lanka-protesters",
+                            "preferredSide": "r",
+                            "note": "2022 mass protests"
+                        }
+                    ],
+                    "connections": [
+                        "fuel-quotas-squeeze",
+                        "protests-oust-rajapaksa"
+                    ]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "IMF loan rules",
+                    "note": "Not drawn: Indirect taxes on goods and services supply more than half of Sri Lanka’s state revenue (Daily Mirror, Nikkei Asia).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 7,
+                        "lng": 80,
+                        "dist": 0.18,
+                        "tilt": 18
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "imf-program"
+                        },
+                        {
+                            "id": "sri-lanka-gov",
+                            "preferredSide": "l",
+                            "note": "US$3B EFF (Mar 2023)"
+                        },
+                        {
+                            "id": "kurunegala-households",
+                            "preferredSide": "r",
+                            "note": "18% VAT from Jan 2024"
+                        }
+                    ],
+                    "connections": [
+                        "imf-tranche-conditions",
+                        "vat-hike-households"
+                    ]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Voters & creditors",
+                    "note": "Not drawn: On 14 November 2024, President Anura Kumara Dissanayake’s coalition won 159 of 225 parliamentary seats while the Rajapaksa coalition fell to three (Reuters), and Colombo completed the bond exchange under Dissanayake (IMF). On 23 June 2026, the government withdrew a proposal to lower the business VAT registration threshold from LKR 60 million to LKR 36 million (PublicFinance.lk).",
+                    "levels": [
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 7,
+                        "lng": 80,
+                        "dist": 0.18,
+                        "tilt": 18
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "international-bondholders"
+                        },
+                        {
+                            "id": "sri-lanka-gov",
+                            "preferredSide": "r",
+                            "note": "Keeps LKR 60M VAT threshold"
+                        }
+                    ],
+                    "connections": [
+                        "bondholders-rework-deal"
+                    ]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Cyclone & poverty",
+                    "note": "Not drawn: Nationwide, Cyclone Ditwah caused 646 confirmed fatalities and 173 missing as of 29 December 2025 (OCHA) and US$4.1 billion in estimated direct damage, including US$689 million in Kandy (World Bank); revised World Bank figures put 2025 poverty at 16.9% (World Bank).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 7.1,
+                        "lng": 80.2,
+                        "dist": 0.1,
+                        "tilt": 22
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "sri-lanka-gov",
+                            "preferredSide": "l",
+                            "note": "US$6.9B end-Aug reserves"
+                        },
+                        {
+                            "id": "kandy-badulla-displaced",
+                            "preferredSide": "r",
+                            "note": "153k+ displaced nationwide"
+                        }
+                    ],
+                    "connections": [
+                        "cyclone-relief-grants"
+                    ]
+                },
+                {
+                    "key": "5",
+                    "shortLabel": "Budget 2027 test",
+                    "note": "Not drawn: Parliament passed Budget 2027’s second reading 157–60 on 20 November 2026 ahead of the IMF program’s scheduled March 2027 end, with debt interest taking Rs. 2,643 billion (~43% of projected revenue); former deputy governor W. A. Wijewardena warned commercial bonds could cost 11%–12% (Daily Mirror, Reuters, Newswire).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 7,
+                        "lng": 80,
+                        "dist": 0.18,
+                        "tilt": 18
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "imf-program"
+                        },
+                        {
+                            "id": "sri-lanka-gov",
+                            "preferredSide": "l",
+                            "note": "Budget 2027 157–60"
+                        },
+                        {
+                            "id": "kurunegala-households",
+                            "preferredSide": "r",
+                            "note": "8.3% Oct inflation"
+                        }
+                    ],
+                    "connections": [
+                        "targeted-fuel-subsidies"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Colombo, Kurunegala households, nationwide protesters, Cyclone Ditwah survivors, the IMF, and international bondholders.",
+                    "note": "Not drawn: The 159-seat 2024 election result, 646 Cyclone Ditwah fatalities, US$4.1 billion estimated storm damage, 16.9% 2025 poverty estimate, LKR 60M business VAT threshold, and 43% debt-interest share of Budget 2027 revenue are noted in text.",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 7.2,
+                        "lng": 80.2,
+                        "dist": 0.18,
+                        "tilt": 18
+                    },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "sri-lanka-all-actors",
+                            "name": "Sri Lanka: 4 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 7.24,
+                            "lng": 80.28,
+                            "preferredSide": "r",
+                            "memberIds": [
+                                "sri-lanka-gov",
+                                "kurunegala-households",
+                                "sri-lanka-protesters",
+                                "kandy-badulla-displaced"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "sri-lanka-gov"
+                        },
+                        {
+                            "id": "kurunegala-households"
+                        },
+                        {
+                            "id": "sri-lanka-protesters"
+                        },
+                        {
+                            "id": "kandy-badulla-displaced"
+                        },
+                        {
+                            "id": "imf-program"
+                        },
+                        {
+                            "id": "international-bondholders"
+                        }
+                    ],
+                    "connections": [
+                        "fuel-quotas-squeeze",
+                        "protests-oust-rajapaksa",
+                        "imf-tranche-conditions",
+                        "vat-hike-households",
+                        "bondholders-rework-deal",
+                        "cyclone-relief-grants",
+                        "imf-7th-review-sla",
+                        "targeted-fuel-subsidies"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "AsiaPacific",

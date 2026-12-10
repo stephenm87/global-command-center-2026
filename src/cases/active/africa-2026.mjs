@@ -3356,6 +3356,514 @@ export const AFRICA_CASES_2026 = [
                 "perspective": "Monetary reporting confirming World Bank (~$400M expected) and AfDB financing talks plus an IMF Article IV visit scheduled for December 2026"
             }
         ],
+        "actorMap": {
+            "focusCountry": "Kenya",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on sovereignty, including the Ilemi Triangle along the Kenya–South Sudan frontier.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/kenya-region.jpg",
+                    "bounds": [
+                        24,
+                        -14,
+                        52,
+                        14
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/kenya-local.jpg",
+                    "bounds": [
+                        33,
+                        -6,
+                        43,
+                        6
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Kenya",
+                    "latitude": 1,
+                    "longitude": 38,
+                    "gazetteer": "GeoNames 192950 (Kenya)"
+                },
+                {
+                    "name": "Uganda",
+                    "latitude": 1.25,
+                    "longitude": 32.5,
+                    "gazetteer": "GeoNames 226074 (Uganda)"
+                },
+                {
+                    "name": "Tanzania",
+                    "latitude": -6,
+                    "longitude": 35,
+                    "gazetteer": "GeoNames 149590 (Tanzania)"
+                },
+                {
+                    "name": "Somalia",
+                    "latitude": 6,
+                    "longitude": 48,
+                    "gazetteer": "GeoNames 51537 (Somalia)"
+                },
+                {
+                    "name": "Ethiopia",
+                    "latitude": 9,
+                    "longitude": 39.5,
+                    "gazetteer": "GeoNames 337996 (Ethiopia)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "kenya-gov",
+                    "name": "Kenyan government",
+                    "level": "state",
+                    "role": "Executive and National Assembly in Nairobi; on 25 July 2024, lawmakers voted by simple majority to delete every clause of Finance Bill 2024 after the president withheld assent.",
+                    "sourceUrl": "https://www.parliament.go.ke/index.php/node/22244",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Nairobi",
+                        "latitude": -1.28333,
+                        "longitude": 36.81667,
+                        "gazetteer": "GeoNames 184745 (Nairobi)"
+                    }
+                },
+                {
+                    "id": "gen-z-protesters",
+                    "name": "Kenyan protesters",
+                    "level": "local",
+                    "role": "Residents, workers, students, and civic groups across Kenya who held 839 documented protests in 2025 and 453 in the first half of 2026—a 29% year-on-year rise.",
+                    "sourceUrl": "https://www.amnestykenya.org/odipodev-and-aik-release-the-freedom-index-half-year-2026-report-exposing-rising-protests-in-kenya-and-continued-use-of-lethal-force-and-deepening-rights-crisis/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Kenya (nationwide protests)",
+                        "countries": [
+                            "Kenya"
+                        ],
+                        "anchor": {
+                            "latitude": 1,
+                            "longitude": 38,
+                            "gazetteer": "GeoNames 192950 (Kenya)"
+                        }
+                    }
+                },
+                {
+                    "id": "transport-operators",
+                    "name": "Public transport operators",
+                    "level": "local",
+                    "role": "Kenyan public transport operators who called off a planned strike resumption in May 2026 after President Ruto announced a diesel price cut of more than 4%.",
+                    "sourceUrl": "https://www.reuters.com/world/africa/kenya-cut-diesel-price-after-protests-against-soaring-energy-costs-2026-05-22/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Mombasa & transport routes",
+                        "anchor": {
+                            "latitude": -4.05466,
+                            "longitude": 39.66359,
+                            "gazetteer": "GeoNames 186301 (Mombasa)"
+                        }
+                    }
+                },
+                {
+                    "id": "kerugoya-high-court",
+                    "name": "Kerugoya High Court",
+                    "level": "state",
+                    "role": "Kenyan court that quashed President Ruto’s victim compensation panel and assigned compensation administration to the Kenya National Commission on Human Rights.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/kenya",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Kerugoya",
+                        "latitude": -0.49887,
+                        "longitude": 37.28031,
+                        "gazetteer": "GeoNames 192859 (Kerugoya)"
+                    }
+                },
+                {
+                    "id": "imf-kenya",
+                    "name": "IMF",
+                    "level": "global",
+                    "role": "International Monetary Fund whose negotiators and Kenya abandoned the ninth review (~US$480 million) of an expiring US$3.6 billion program in March 2025 after Kenya requested a new facility.",
+                    "sourceUrl": "https://www.reuters.com/world/africa/imf-has-received-formal-request-new-kenya-funding-programme-2025-03-17/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "un-ohchr",
+                    "name": "UN Human Rights",
+                    "level": "global",
+                    "role": "Office of the UN High Commissioner for Human Rights (OHCHR), which pressed Kenyan authorities on 26 June 2025 for prompt, independent investigations into protest deaths.",
+                    "sourceUrl": "https://www.ohchr.org/en/press-releases/2025/06/kenya-deaths-during-protests-deeply-concerning",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "protesters-block-bill",
+                    "from": "gen-z-protesters",
+                    "to": "kenya-gov",
+                    "label": "Forces Finance Bill withdrawal",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "After demonstrators protested US$2.7 billion in proposed taxes—including bread, cooking oil, and 2.5% car levies—and breached Parliament on 25 June 2024, President William Ruto declined to sign the bill.",
+                    "sourceUrl": "https://www.reuters.com/world/africa/kenyas-finance-bill-why-has-it-triggered-protests-2024-06-25/",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "security-lethal-force",
+                    "from": "kenya-gov",
+                    "to": "gen-z-protesters",
+                    "label": "60+ deaths in 2024",
+                    "type": "conflict",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "The Kenya National Commission on Human Rights counted at least 60 deaths in the 2024 crackdown.",
+                    "sourceUrl": "https://www.reuters.com/world/africa/kenyans-march-mark-anniversary-deadly-2024-anti-government-protests-2026-06-25/",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "protests-force-cabinet-sack",
+                    "from": "gen-z-protesters",
+                    "to": "kenya-gov",
+                    "label": "Pressures cabinet dismissal",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "On 11 July 2024, bowing to pressure from weeks of deadly street protests, President William Ruto dismissed nearly his entire cabinet on television.",
+                    "sourceUrl": "https://www.reuters.com/world/africa/kenyan-president-ruto-address-nation-later-thursday-2024-07-11/",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "imf-drops-ninth-review",
+                    "from": "imf-kenya",
+                    "to": "kenya-gov",
+                    "label": "Agrees to drop review",
+                    "type": "support",
+                    "side": -0.18,
+                    "text": "In March 2025, Kenyan Treasury and IMF negotiators agreed to drop the ninth review (~US$480 million undisbursed) of the expiring US$3.6 billion program after Kenya requested a new facility.",
+                    "sourceUrl": "https://www.reuters.com/world/africa/imf-has-received-formal-request-new-kenya-funding-programme-2025-03-17/",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "kerugoya-quashes-panel",
+                    "from": "kerugoya-high-court",
+                    "to": "kenya-gov",
+                    "label": "Quashes compensation panel",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "The Kerugoya High Court quashed President Ruto’s victim compensation panel and assigned compensation administration to the Kenya National Commission on Human Rights.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/kenya",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "police-2025-crackdown",
+                    "from": "kenya-gov",
+                    "to": "gen-z-protesters",
+                    "label": "65 deaths in 2025",
+                    "type": "conflict",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "During the June and July 2025 protests, the Independent Policing Oversight Authority logged 65 deaths.",
+                    "sourceUrl": "https://www.amnestykenya.org/odipodev-and-aik-release-the-freedom-index-half-year-2026-report-exposing-rising-protests-in-kenya-and-continued-use-of-lethal-force-and-deepening-rights-crisis/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "strike-wins-diesel-cut",
+                    "from": "transport-operators",
+                    "to": "kenya-gov",
+                    "label": "Wins >4% diesel cut",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "In May 2026, Kenyan public transport operators called off a planned strike resumption after President Ruto announced a diesel price cut of more than 4%.",
+                    "sourceUrl": "https://www.reuters.com/world/africa/kenya-cut-diesel-price-after-protests-against-soaring-energy-costs-2026-05-22/",
+                    "steps": [
+                        5,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "police-anniversary-arrests",
+                    "from": "kenya-gov",
+                    "to": "gen-z-protesters",
+                    "label": "Arrests 355 on anniversary",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "On 25 June 2026, police set up razor-wire roadblocks around Parliament and arrested 355 people nationwide during second-anniversary protest events.",
+                    "sourceUrl": "https://www.reuters.com/world/africa/kenyans-march-mark-anniversary-deadly-2024-anti-government-protests-2026-06-25/",
+                    "steps": [
+                        5,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Finance Bill veto",
+                    "note": "Not drawn: Dropping bread and car levies on 18 June 2024 failed to quiet protests over US$2.7 billion in proposed taxes while reports put public debt at 68% of GDP (Reuters). Parliament deleted every clause under Article 115 on 25 July (Parliament of Kenya).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -1.5,
+                        "lng": 37,
+                        "dist": 0.14,
+                        "tilt": 26
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "gen-z-protesters",
+                            "preferredSide": "t",
+                            "note": "Gen Z Parliament breach"
+                        },
+                        {
+                            "id": "kenya-gov",
+                            "preferredSide": "b",
+                            "note": "25 Jul bill deleted"
+                        }
+                    ],
+                    "connections": [
+                        "protesters-block-bill",
+                        "security-lethal-force"
+                    ]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Cabinet bargain",
+                    "note": "Not drawn: On 24 July 2024, Ruto nominated four Raila Odinga ODM allies—including John Mbadi for finance—which activist Boniface Mwangi dismissed as co-optation (Reuters). The Court of Appeal voided the 2023 Finance Act over procedural flaws (BBC).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -1.5,
+                        "lng": 37,
+                        "dist": 0.14,
+                        "tilt": 26
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "gen-z-protesters",
+                            "preferredSide": "t",
+                            "note": "Gen Z online mobilization"
+                        },
+                        {
+                            "id": "kenya-gov",
+                            "preferredSide": "b",
+                            "note": "11 Jul cabinet sacked"
+                        }
+                    ],
+                    "connections": [
+                        "protests-force-cabinet-sack"
+                    ]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "IMF & tax rewrite",
+                    "note": "Not drawn: In December 2024, Kenya enacted the Tax Laws (Amendment) Act, making health and housing levies tax-deductible, replacing earlier digital rules, and adding a minimum top-up tax for covered multinationals whose effective rate falls below 15% (EY). In October 2026, officials reported talks seeking around US$400 million from the World Bank alongside African Development Bank discussions (Reuters).",
+                    "levels": [
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": -1.3,
+                        "lng": 36.8,
+                        "dist": 0.2,
+                        "tilt": 20
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "imf-kenya"
+                        },
+                        {
+                            "id": "kenya-gov",
+                            "preferredSide": "r",
+                            "note": "Dec 2024 Tax Laws Act"
+                        }
+                    ],
+                    "connections": [
+                        "imf-drops-ninth-review"
+                    ]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Policing & courts",
+                    "note": "Not drawn: UN Human Rights Office monitors pressed for independent probes into protest deaths (OHCHR); HRW noted broadcast blackouts, just two of 60 earlier 2024 IPOA killings in court by April 2025, and at least 26 missing (HRW); KNCHR logged 53 anti-abduction arrests in December 2024 (KNCHR).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": -1.3,
+                        "lng": 37.2,
+                        "dist": 0.2,
+                        "tilt": 20
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "un-ohchr"
+                        },
+                        {
+                            "id": "gen-z-protesters",
+                            "preferredSide": "r",
+                            "note": "Jun 2025 Ojwang rallies"
+                        },
+                        {
+                            "id": "kerugoya-high-court",
+                            "preferredSide": "r",
+                            "note": "moves redress to KNCHR"
+                        },
+                        {
+                            "id": "kenya-gov",
+                            "preferredSide": "b",
+                            "note": "live TV cut in Jun 2025"
+                        }
+                    ],
+                    "connections": [
+                        "kerugoya-quashes-panel",
+                        "police-2025-crackdown"
+                    ]
+                },
+                {
+                    "key": "5",
+                    "shortLabel": "Fuel strikes & IMF",
+                    "note": "Not drawn: Four people died in May 2026 fuel-price rallies (Reuters); across 2025 and H1 2026, Amnesty Kenya and Odipo Dev documented 1,292 protests (+29% in H1 2026), with live ammunition trailing only tear gas in recorded police weapons use (Amnesty Kenya); IMF staff urged cutting tax exemptions rather than raising rates, while IEA Kenya urged multi-year tax laws (IMF, IEA Kenya).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": -1.8,
+                        "lng": 38,
+                        "dist": 0.26,
+                        "tilt": 18
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "imf-kenya"
+                        },
+                        {
+                            "id": "gen-z-protesters",
+                            "preferredSide": "r",
+                            "note": "1,292 protests logged"
+                        },
+                        {
+                            "id": "kenya-gov",
+                            "preferredSide": "l",
+                            "note": "May 2026 diesel cut"
+                        },
+                        {
+                            "id": "transport-operators",
+                            "preferredSide": "r",
+                            "note": "called off May strike"
+                        }
+                    ],
+                    "connections": [
+                        "strike-wins-diesel-cut",
+                        "police-anniversary-arrests"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Nairobi, Kerugoya High Court, nationwide protesters, public transport operators, the IMF, and the UN Human Rights Office.",
+                    "note": "Not drawn: ODM cabinet nominations, the 2023 Finance Act appellate ruling, the December 2024 Tax Laws (Amendment) Act, abandoned March 2025 IMF review talks, October 2026 World Bank/AfDB financing talks, OHCHR’s call for independent probes, and 1,292 documented protests are noted in text.",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": -1.5,
+                        "lng": 38,
+                        "dist": 0.28,
+                        "tilt": 16
+                    },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "kenya-central-actors",
+                            "name": "Nairobi & Kerugoya: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -0.9,
+                            "lng": 37.05,
+                            "preferredSide": "l",
+                            "memberIds": [
+                                "kenya-gov",
+                                "kerugoya-high-court"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "kenya-gov"
+                        },
+                        {
+                            "id": "kerugoya-high-court"
+                        },
+                        {
+                            "id": "gen-z-protesters",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "transport-operators",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "imf-kenya"
+                        },
+                        {
+                            "id": "un-ohchr"
+                        }
+                    ],
+                    "connections": [
+                        "protesters-block-bill",
+                        "security-lethal-force",
+                        "protests-force-cabinet-sack",
+                        "imf-drops-ninth-review",
+                        "kerugoya-quashes-panel",
+                        "police-2025-crackdown",
+                        "strike-wins-diesel-cut",
+                        "police-anniversary-arrests"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "Africa",
