@@ -2,6 +2,10 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-12-10 — Antigravity — PR #63 Final Polish, Merged & Live Production Verified
+- **Final Polish & Merge:** Adjusted `step.cam` data only (`f86141c`, `0` component changes) on Moldova step `2` and Tuvalu steps `1`–`4` and `"all"`, proved `0` of `30` views (`6` maps x `5` steps) intersect `.actor-levels-key` at `390px` flat (minimum circle clearance `21.0px`; `0` place-pin overlaps) and `12/12` `1440px` `3D`/`flat` checks pass (`npm run sources:manifest`, `npm test` `99/99`, `npm run build`, CI green), squash-merged PR #63 into `main` as `e8cfe93` (`feat(briefings): roll out actor maps to Indus, Moldova, Zambia, and Tuvalu`), and deleted `feat/actor-map-rollout-1`. PR #47 and PR #49 left untouched.
+- **Production Deploy & Live QA (`https://globalcommandcenter2026.netlify.app`):** Confirmed Netlify production deploy `6b1a23d067e257a741c2c1c8` (`ready`, `error_message: null`, `secretsScanMatches: []`). Live checks passed with `0` errors: `Showing 40 of 40 cases` (`40` cards, `0` overflow) at `1440px` and `390px`; all four new maps (`indus`, `moldova`, `zambia`, `tuvalu`) open cleanly at `step=1` and `step=all` at `1440px` (`3D`) and `390px` (`flat`); `myanmar` and `somaliland` unchanged; Kashmir `boundaryNote` verified visibly on the live Indus map.
+
 ## 2026-12-10 — Antigravity — PR #63 Reviewer Fix Round (`feat/actor-map-rollout-1`; DO NOT MERGE)
 - **Data & Test Fixes Only (`0` map component changes; Myanmar, Somaliland, and the `34` non-map briefings untouched):**
   1. **Indus (`indus-water-regime-under-strain`):** Added Kashmir `boundaryNote` (`"Borders in Kashmir are disputed. The lines shown come from the Natural Earth dataset and do not imply a position on any claim."`) and retyped `india-flood-notices` from `"pressure"` to `"support"` (`label`: `"Shares flood warnings"`, keeping `"none contained detailed hydrological data"` in `text`).
