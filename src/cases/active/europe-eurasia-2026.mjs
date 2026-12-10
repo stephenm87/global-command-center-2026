@@ -1404,6 +1404,663 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "sourceUrl": "https://moldova1.md/p/91127"
             }
         ],
+        "actorMap": {
+            "focusCountry": "Moldova",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/moldova-region.jpg",
+                    "bounds": [
+                        8,
+                        36,
+                        48,
+                        62
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/moldova-local.jpg",
+                    "bounds": [
+                        24,
+                        43,
+                        34,
+                        51
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "bloc": {
+                "name": "European Union member states",
+                "members": [
+                    "Austria",
+                    "Belgium",
+                    "Bulgaria",
+                    "Croatia",
+                    "Cyprus",
+                    "Czechia",
+                    "Denmark",
+                    "Estonia",
+                    "Finland",
+                    "France",
+                    "Germany",
+                    "Greece",
+                    "Hungary",
+                    "Ireland",
+                    "Italy",
+                    "Latvia",
+                    "Lithuania",
+                    "Luxembourg",
+                    "Malta",
+                    "Netherlands",
+                    "Poland",
+                    "Portugal",
+                    "Romania",
+                    "Slovakia",
+                    "Slovenia",
+                    "Spain",
+                    "Sweden"
+                ]
+            },
+            "contextLabels": [
+                {
+                    "name": "Moldova",
+                    "latitude": 47.25,
+                    "longitude": 28.58333,
+                    "gazetteer": "GeoNames 617790 (Moldova)"
+                },
+                {
+                    "name": "Romania",
+                    "latitude": 46,
+                    "longitude": 25,
+                    "gazetteer": "GeoNames 798549 (Romania)"
+                },
+                {
+                    "name": "Ukraine",
+                    "latitude": 49,
+                    "longitude": 32,
+                    "gazetteer": "GeoNames 690791 (Ukraine)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "copanca-residents",
+                    "name": "Copanca residents",
+                    "level": "local",
+                    "role": "Residents of Moldovan-administered Copanca wired into Transnistria's Soviet-era energy infrastructure, where 73-year-old retired teacher Vasili Donici reported an eight-hour outage on 7 January 2025.",
+                    "sourceUrl": "https://apnews.com/article/moldova-gas-energy-transnistria-russia-crisis-42014b507406da842778b076289e646b",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Copanca",
+                        "latitude": 46.71924,
+                        "longitude": 29.6197,
+                        "gazetteer": "GeoNames 618029 (Copanca)"
+                    }
+                },
+                {
+                    "id": "cuciurgan-plant",
+                    "name": "Cuciurgan power plant",
+                    "level": "local",
+                    "role": "Left-bank thermal power plant that provided much of right-bank Moldova's electricity consumption until 31 December 2024 before the January 2025 gas cutoff.",
+                    "sourceUrl": "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                    "location": {
+                        "kind": "area",
+                        "label": "Dnestrovsc (Cuciurgan plant)",
+                        "anchor": {
+                            "latitude": 46.624,
+                            "longitude": 29.906,
+                            "gazetteer": "GeoNames 618387 (Dnestrovsc)"
+                        }
+                    }
+                },
+                {
+                    "id": "tiraspol-authorities",
+                    "name": "Tiraspol authorities",
+                    "level": "local",
+                    "role": "De facto authorities on the left bank of the Dniester that refused the European Union's 60 million euro energy offer before Moldova authorized prepaid gas transit on 10 February 2025.",
+                    "sourceUrl": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Tiraspol",
+                        "latitude": 46.84275,
+                        "longitude": 29.6284,
+                        "gazetteer": "GeoNames 617239 (Tiraspol)"
+                    }
+                },
+                {
+                    "id": "vulcanesti-corridor",
+                    "name": "Vulcănești substation",
+                    "level": "local",
+                    "role": "Vulcănești substation in southern Moldova, connected to the Chișinău substation by the 157-kilometre, 400-kilovolt overhead transmission line inaugurated on 8 November 2026.",
+                    "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                    "location": {
+                        "kind": "area",
+                        "label": "Vulcănești, southern Moldova",
+                        "anchor": {
+                            "latitude": 45.68492,
+                            "longitude": 28.40613,
+                            "gazetteer": "GeoNames 617096 (Vulcăneşti)"
+                        }
+                    }
+                },
+                {
+                    "id": "right-bank-grid",
+                    "name": "Right-bank grid",
+                    "level": "local",
+                    "role": "Right-bank Moldova's electricity system and the Chișinău substation connected to the 157-kilometre Vulcănești–Chișinău high-voltage transmission line inaugurated on 8 November 2026.",
+                    "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                    "location": {
+                        "kind": "area",
+                        "label": "Right-bank Moldova and Chișinău substation",
+                        "countries": [
+                            "Moldova"
+                        ],
+                        "anchor": {
+                            "latitude": 47.00902,
+                            "longitude": 28.85938,
+                            "gazetteer": "GeoNames 618426 (Chisinau)"
+                        }
+                    }
+                },
+                {
+                    "id": "moldova-gov",
+                    "name": "Moldovan government",
+                    "level": "state",
+                    "role": "Moldovan government in Chișinău whose Commission for Emergency Situations on 10 February 2025 allowed gas transit to Transnistria with transit costs paid in advance.",
+                    "sourceUrl": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Chișinău",
+                        "latitude": 47.00902,
+                        "longitude": 28.85938,
+                        "gazetteer": "GeoNames 618426 (Chisinau)"
+                    }
+                },
+                {
+                    "id": "moldova-election",
+                    "name": "Moldova 2025 election",
+                    "level": "state",
+                    "role": "Moldova's 28 September 2025 parliamentary elections, assessed by a joint international observation mission of 415 observers from 50 countries.",
+                    "sourceUrl": "https://odihr.osce.org/odihr/598219",
+                    "location": {
+                        "kind": "area",
+                        "label": "Moldova",
+                        "countries": [
+                            "Moldova"
+                        ],
+                        "anchor": {
+                            "latitude": 47.00902,
+                            "longitude": 28.85938,
+                            "gazetteer": "GeoNames 618426 (Chisinau)"
+                        }
+                    }
+                },
+                {
+                    "id": "romania-grid",
+                    "name": "Romania",
+                    "level": "state",
+                    "role": "Romania supplied half the electricity bought by Moldova proper in January 2025 after normal electricity supplies from Transnistria stopped.",
+                    "sourceUrl": "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Romania",
+                        "countries": [
+                            "Romania"
+                        ],
+                        "anchor": {
+                            "latitude": 46,
+                            "longitude": 25,
+                            "gazetteer": "GeoNames 798549 (Romania)"
+                        }
+                    }
+                },
+                {
+                    "id": "eu-institutions",
+                    "name": "EU Commission",
+                    "level": "regional",
+                    "role": "The European Commission announced 30 million euros in emergency support on 27 January 2025 and on 4 February offered 60 million euros in conditional support for the Transnistrian region.",
+                    "sourceUrl": "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "russia",
+                    "name": "Russia",
+                    "level": "state",
+                    "role": "State from which OSCE Special Coordinator Paula Cardoso reported unprecedented hybrid threats came during Moldova's September 2025 parliamentary election campaign.",
+                    "sourceUrl": "https://odihr.osce.org/odihr/598219",
+                    "location": {
+                        "kind": "area",
+                        "label": "Russia",
+                        "countries": [
+                            "Russia"
+                        ],
+                        "anchor": {
+                            "latitude": 55.75204,
+                            "longitude": 37.61781,
+                            "gazetteer": "GeoNames 524901 (Moscow)"
+                        }
+                    }
+                },
+                {
+                    "id": "election-observers",
+                    "name": "Election monitors",
+                    "level": "global",
+                    "role": "Joint international observation mission whose OSCE and Council of Europe Parliamentary Assembly leaders assessed Moldova's 28 September 2025 parliamentary elections.",
+                    "sourceUrl": "https://odihr.osce.org/odihr/598219",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "cuciurgan-ends-sales",
+                    "from": "cuciurgan-plant",
+                    "to": "right-bank-grid",
+                    "label": "Ends right-bank power sales",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "Moldovan authorities reported that until 31 December 2024 the Cuciurgan plant supplied much of right-bank consumption, and the gas cutoff created an approximately 600-megawatt deficit while halting right-bank sales.",
+                    "sourceUrl": "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "romania-supplies-power",
+                    "from": "romania-grid",
+                    "to": "right-bank-grid",
+                    "label": "Supplies half of power",
+                    "type": "support",
+                    "side": 0.2,
+                    "noShadow": true,
+                    "text": "With normal electricity supplies from Transnistria cut off in January 2025, Moldova proper bought half its electricity from Romania as tariffs doubled.",
+                    "sourceUrl": "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "eu-emergency-aid",
+                    "from": "eu-institutions",
+                    "to": "moldova-gov",
+                    "label": "Announces €30M emergency support",
+                    "type": "support",
+                    "side": -0.28,
+                    "text": "The European Commission announced 30 million euros in emergency energy support on 27 January 2025 and had provided that first-step package by 4 February 2025.",
+                    "sourceUrl": "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "moldova-allows-transit",
+                    "from": "moldova-gov",
+                    "to": "tiraspol-authorities",
+                    "label": "Allows prepaid gas transit",
+                    "type": "support",
+                    "side": 0.24,
+                    "text": "After the left bank refused the European Union's 60 million euro offer, Moldova's emergency commission on 10 February 2025 allowed gas transit to Transnistria with transit costs paid in advance.",
+                    "sourceUrl": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "russia-credit-gas",
+                    "from": "russia",
+                    "to": "tiraspol-authorities",
+                    "label": "Credit financing reported",
+                    "type": "support",
+                    "side": 0.24,
+                    "text": "According to de facto president Vadim Krasnoselsky, gas supplies based on Russian credit financing began flowing to Transnistria on 14 February 2025.",
+                    "sourceUrl": "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "russia-hybrid-threats",
+                    "from": "russia",
+                    "to": "moldova-election",
+                    "label": "Observers report Russian threats",
+                    "type": "pressure",
+                    "side": 0.16,
+                    "text": "OSCE Special Coordinator Paula Cardoso reported that Moldova's September 2025 parliamentary elections took place amid unprecedented hybrid threats coming from Russia.",
+                    "sourceUrl": "https://odihr.osce.org/odihr/598219",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "observers-assess-vote",
+                    "from": "election-observers",
+                    "to": "moldova-election",
+                    "label": "Urges pluralism safeguards",
+                    "type": "pressure",
+                    "text": "Citing last-minute candidate deregistration and persistent obstacles for left-bank voters, Council of Europe observer head Chris Said urged all institutions to safeguard pluralism and equal participation.",
+                    "sourceUrl": "https://odihr.osce.org/odihr/598219",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "vulcanesti-bypass-line",
+                    "from": "vulcanesti-corridor",
+                    "to": "right-bank-grid",
+                    "label": "Bypasses Cuciurgan hub",
+                    "type": "support",
+                    "side": -0.18,
+                    "noShadow": true,
+                    "text": "Inaugurated on 8 November 2026, the 157-kilometre, 400-kilovolt Vulcănești–Chișinău line connects the Vulcănești and Chișinău substations, bypassing Cuciurgan with capacity for over 50% of peak demand.",
+                    "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "eu-opens-clusters",
+                    "from": "eu-institutions",
+                    "to": "moldova-gov",
+                    "label": "Conditional 2028 closure",
+                    "type": "support",
+                    "text": "After four negotiation clusters opened in June, July, and October 2026, the Commission supported Moldova's aim of provisional closure by early 2028 if it maintained the pace of reform.",
+                    "sourceUrl": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "January gas shock",
+                    "note": "Not drawn: On 1 January 2025, Russian gas transit across Ukraine expired and Gazprom, the Russian gas supplier, halted Moldovan deliveries citing US$709 million in debt disputed by Chișinău near US$8.6 million (Reuters, AP).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 46.55,
+                        "lng": 28,
+                        "dist": 0.11,
+                        "tilt": 22
+                    },
+                    "bloc": false,
+                    "clusters": [
+                        {
+                            "id": "dniester-step1-actors",
+                            "name": "Dniester grid: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": 46.65,
+                            "lng": 29.82,
+                            "preferredSide": "b",
+                            "memberIds": [
+                                "copanca-residents",
+                                "cuciurgan-plant"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "copanca-residents"
+                        },
+                        {
+                            "id": "cuciurgan-plant"
+                        },
+                        {
+                            "id": "right-bank-grid",
+                            "preferredSide": "t",
+                            "note": "tariffs doubled"
+                        },
+                        {
+                            "id": "romania-grid",
+                            "preferredSide": "t",
+                            "note": "50% of power"
+                        }
+                    ],
+                    "connections": [
+                        "cuciurgan-ends-sales",
+                        "romania-supplies-power"
+                    ]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Rival bailouts",
+                    "note": "Not drawn: Krasnoselsky said Moldova's prime minister had demanded an industrial gas cutoff and higher prices on 3 February 2025 (Novosti Pridnestrovya). On 30 January, Russian spokeswoman Maria Zakharova accused Chișinău of obstructing aid (Russian MFA).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "regional"
+                    ],
+                    "cam": {
+                        "lat": 50.5,
+                        "lng": 29.5,
+                        "dist": 0.28,
+                        "tilt": 10
+                    },
+                    "bloc": true,
+                    "actors": [
+                        {
+                            "id": "eu-institutions"
+                        },
+                        {
+                            "id": "moldova-gov",
+                            "preferredSide": "l",
+                            "note": "Chișinău"
+                        },
+                        {
+                            "id": "tiraspol-authorities",
+                            "preferredSide": "r",
+                            "note": "refused €60M offer"
+                        },
+                        {
+                            "id": "russia",
+                            "preferredSide": "r",
+                            "note": "credit financing"
+                        }
+                    ],
+                    "connections": [
+                        "eu-emergency-aid",
+                        "moldova-allows-transit",
+                        "russia-credit-gas"
+                    ]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Election queues",
+                    "note": "Not drawn: BBC reported that the pro-EU Party of Action and Solidarity won 50.2%, observed a long car queue at one crossing from Transnistria, and noted just over 12,000 left-bank residents voted; Kremlin spokesman Dmitry Peskov criticized opening only two polling stations in Russia.",
+                    "levels": [
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 51.2,
+                        "lng": 33.2,
+                        "dist": 0.36,
+                        "tilt": 14
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "election-observers"
+                        },
+                        {
+                            "id": "moldova-election",
+                            "preferredSide": "l",
+                            "note": "28 Sep 2025 vote"
+                        },
+                        {
+                            "id": "russia",
+                            "preferredSide": "r",
+                            "note": "hybrid threats cited"
+                        }
+                    ],
+                    "connections": [
+                        "russia-hybrid-threats",
+                        "observers-assess-vote"
+                    ]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "New power line",
+                    "note": "Not drawn: Between June and October 2026 Moldova and the EU opened four negotiation clusters (Council of the EU). On 15 November Moldovagaz drew on reserves during a temporary left-bank gas disruption, and Moldova extended a 30-day energy alert on 25 November (Moldova 1).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "regional"
+                    ],
+                    "cam": {
+                        "lat": 46.8,
+                        "lng": 29,
+                        "dist": 0.22,
+                        "tilt": 18
+                    },
+                    "bloc": true,
+                    "clusters": [
+                        {
+                            "id": "chisinau-step4-actors",
+                            "name": "Chișinău: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 47.00902,
+                            "lng": 28.85938,
+                            "preferredSide": "l",
+                            "memberIds": [
+                                "moldova-gov",
+                                "right-bank-grid"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "eu-institutions"
+                        },
+                        {
+                            "id": "vulcanesti-corridor",
+                            "preferredSide": "b",
+                            "note": "157-km 400 kV line"
+                        },
+                        {
+                            "id": "right-bank-grid"
+                        },
+                        {
+                            "id": "moldova-gov"
+                        },
+                        {
+                            "id": "cuciurgan-plant",
+                            "preferredSide": "r",
+                            "note": "15–20 Nov coal switch"
+                        }
+                    ],
+                    "connections": [
+                        "vulcanesti-bypass-line",
+                        "eu-opens-clusters"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Copanca, Cuciurgan, Tiraspol, Vulcănești, right-bank Moldova and Chișinău, Romania, the European Commission, Russia, and international election observers.",
+                    "note": "Not drawn: Expired Ukraine gas transit, Gazprom's January 2025 cutoff over disputed audit totals, and party vote shares are noted in text.",
+                    "levels": [
+                        "local",
+                        "state",
+                        "regional",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 50.2,
+                        "lng": 31,
+                        "dist": 0.48,
+                        "tilt": 16
+                    },
+                    "bloc": true,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "moldova-local-actors",
+                            "name": "Moldova & Dniester: 7 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 46.84275,
+                            "lng": 29.1,
+                            "preferredSide": "b",
+                            "memberIds": [
+                                "moldova-gov",
+                                "right-bank-grid",
+                                "moldova-election",
+                                "tiraspol-authorities",
+                                "cuciurgan-plant",
+                                "copanca-residents",
+                                "vulcanesti-corridor"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "copanca-residents"
+                        },
+                        {
+                            "id": "cuciurgan-plant"
+                        },
+                        {
+                            "id": "tiraspol-authorities"
+                        },
+                        {
+                            "id": "vulcanesti-corridor"
+                        },
+                        {
+                            "id": "right-bank-grid"
+                        },
+                        {
+                            "id": "moldova-gov"
+                        },
+                        {
+                            "id": "moldova-election"
+                        },
+                        {
+                            "id": "romania-grid",
+                            "preferredSide": "t"
+                        },
+                        {
+                            "id": "eu-institutions"
+                        },
+                        {
+                            "id": "russia",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "election-observers"
+                        }
+                    ],
+                    "connections": [
+                        "cuciurgan-ends-sales",
+                        "romania-supplies-power",
+                        "eu-emergency-aid",
+                        "moldova-allows-transit",
+                        "russia-credit-gas",
+                        "russia-hybrid-threats",
+                        "observers-assess-vote",
+                        "vulcanesti-bypass-line",
+                        "eu-opens-clusters"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "Europe",

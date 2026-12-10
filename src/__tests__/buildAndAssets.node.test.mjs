@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { REPO_ROOT, readAppWorkspaceSource } from './_helpers/readAppSources.mjs';
+import { EXPECTED_ACTOR_MAP_ID_SET } from './_helpers/expectedActorMaps.mjs';
+import { CASE_STUDIES_2026 } from '../cases/index.mjs';
 
 test('index.html and App workspace modules use self-hosted assets and favicon, and remove the Nexus workspace and 3D bundles', () => {
     const indexHtml = fs.readFileSync(path.join(REPO_ROOT, 'index.html'), 'utf8');
@@ -14,13 +16,10 @@ test('index.html and App workspace modules use self-hosted assets and favicon, a
     assert.ok(fs.existsSync(path.join(REPO_ROOT, 'public/assets/globe/earth-night.jpg')), 'earth-night.jpg must be self-hosted');
     assert.ok(fs.existsSync(path.join(REPO_ROOT, 'public/assets/globe/night-sky.jpg')), 'night-sky.jpg must be self-hosted');
     assert.ok(fs.existsSync(path.join(REPO_ROOT, 'public/assets/actor-map/countries-50m.json')), 'countries-50m.json must be self-hosted');
-    for (const texFile of [
-        'blue-marble-base.jpg',
-        'myanmar-region.jpg',
-        'myanmar-local.jpg',
-        'somaliland-region.jpg',
-        'somaliland-local.jpg',
-    ]) {
+    const expectedPatchFiles = CASE_STUDIES_2026
+        .filter(item => EXPECTED_ACTOR_MAP_ID_SET.has(item.id))
+        .flatMap(item => (item.actorMap?.terrainPatches || []).map(patch => path.basename(patch.url)));
+    for (const texFile of ['blue-marble-base.jpg', ...new Set(expectedPatchFiles)]) {
         const texPath = path.join(REPO_ROOT, 'public/assets/actor-map', texFile);
         assert.ok(fs.existsSync(texPath), `public/assets/actor-map/${texFile} must exist`);
         const buf = fs.readFileSync(texPath);

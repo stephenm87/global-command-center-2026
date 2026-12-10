@@ -1582,6 +1582,511 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "sourceUrl": "https://indianexpress.com/article/india/river-sharing-bilateral-ties-indus-waters-treaty-cop31-conference-antalya-bhupender-yadav-10968924/"
             }
         ],
+        "actorMap": {
+            "focusCountry": "Pakistan",
+            "boundaryNote": "Borders in Kashmir are disputed. The lines shown come from the Natural Earth dataset and do not imply a position on any claim.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/indus-region.jpg",
+                    "bounds": [
+                        56,
+                        12,
+                        96,
+                        46
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/indus-local.jpg",
+                    "bounds": [
+                        67,
+                        25,
+                        81,
+                        38
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Pakistan",
+                    "latitude": 30,
+                    "longitude": 70,
+                    "gazetteer": "GeoNames 1168579 (Pakistan)"
+                },
+                {
+                    "name": "India",
+                    "latitude": 22,
+                    "longitude": 79,
+                    "gazetteer": "GeoNames 1269750 (India)"
+                },
+                {
+                    "name": "Afghanistan",
+                    "latitude": 33,
+                    "longitude": 66,
+                    "gazetteer": "GeoNames 1149361 (Afghanistan)"
+                },
+                {
+                    "name": "China",
+                    "latitude": 35,
+                    "longitude": 105,
+                    "gazetteer": "GeoNames 1814991 (China)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "punjab-farmers",
+                    "name": "Khanewal farmers",
+                    "level": "local",
+                    "role": "Punjab wheat growers in Khanewal, including Ameer Langra, who bought water from tubewell owners when the Marala-Ravi link and other canals ran dry as Marala inflows fell from 10,100 to 1,800 cusecs in December 2025.",
+                    "sourceUrl": "https://www.dawn.com/news/1961937",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Khanewal",
+                        "latitude": 30.30173,
+                        "longitude": 71.93212,
+                        "gazetteer": "GeoNames 1174220 (Khanewal)"
+                    }
+                },
+                {
+                    "id": "akhnoor-residents",
+                    "name": "Akhnoor residents",
+                    "level": "local",
+                    "role": "Hundreds of villagers and local journalist Mohan Singh Jamwal in Jammu's Akhnoor area where Chenab water fell below waist level on 5 May 2025 before police cleared the riverbed.",
+                    "sourceUrl": "https://indianexpress.com/article/india/chenab-river-pakistan-sala-baglihar-dam-closed-pahalgam-terror-attack-9984171/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Akhnoor",
+                        "latitude": 32.8955,
+                        "longitude": 74.73486,
+                        "gazetteer": "GeoNames 1279126 (Akhnūr / Akhnoor)"
+                    }
+                },
+                {
+                    "id": "salal-baglihar-dams",
+                    "name": "Salal & Baglihar dams",
+                    "level": "local",
+                    "role": "Run-of-the-river hydropower dams on the Chenab River in Reasi and Ramban districts whose sluice gates unofficial sources said were closed on 4 May 2025 after weekend desiltation.",
+                    "sourceUrl": "https://indianexpress.com/article/india/chenab-river-pakistan-sala-baglihar-dam-closed-pahalgam-terror-attack-9984171/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Reasi & Ramban districts",
+                        "anchor": {
+                            "latitude": 33.32301,
+                            "longitude": 75.1861,
+                            "gazetteer": "GeoNames 9747994 (Ramban district)"
+                        }
+                    }
+                },
+                {
+                    "id": "chenab-hydro-projects",
+                    "name": "Four expedited dams",
+                    "level": "local",
+                    "role": "Four hydropower projects in the Chenab basin—Pakal Dul, Kiru, Kwar, and the 850-megawatt Ratle project—with a combined capacity of 3,014 megawatts.",
+                    "sourceUrl": "https://www.reuters.com/world/asia-pacific/india-advances-kashmir-hydro-projects-after-suspending-pact-with-pakistan-2025-05-06/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Kishtwar & Chenab basin",
+                        "anchor": {
+                            "latitude": 33.31346,
+                            "longitude": 75.76726,
+                            "gazetteer": "GeoNames 1266475 (Kishtwār, Chenab basin anchor)"
+                        }
+                    }
+                },
+                {
+                    "id": "india-gov",
+                    "name": "Indian government",
+                    "level": "state",
+                    "role": "India's Cabinet Committee on Security decided on 23 April 2025 that the 1960 Indus Waters Treaty would be held in abeyance with immediate effect.",
+                    "sourceUrl": "https://www.mea.gov.in/speeches-statements?dtl/39442",
+                    "location": {
+                        "kind": "area",
+                        "label": "New Delhi",
+                        "countries": [
+                            "India"
+                        ],
+                        "anchor": {
+                            "latitude": 28.62137,
+                            "longitude": 77.2148,
+                            "gazetteer": "GeoNames 1261481 (New Delhi)"
+                        }
+                    }
+                },
+                {
+                    "id": "pakistan-gov",
+                    "name": "Pakistani government",
+                    "level": "state",
+                    "role": "Pakistan's Foreign Ministry welcomed the unanimous arbitral award and Ratle interim order on 2 September 2026 and stated that India's rejection cannot extinguish binding treaty obligations.",
+                    "sourceUrl": "https://mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-wednesday-02nd-september-2026",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Islamabad",
+                        "latitude": 33.72148,
+                        "longitude": 73.04329,
+                        "gazetteer": "GeoNames 1176615 (Islamabad)"
+                    }
+                },
+                {
+                    "id": "court-of-arbitration",
+                    "name": "Court of Arbitration",
+                    "level": "global",
+                    "role": "Court constituted under the 1960 Indus Waters Treaty that issued an Award on Treaty Status and an Order on Interim Measures on 31 August 2026.",
+                    "sourceUrl": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-6/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "india-holds-abeyance",
+                    "from": "india-gov",
+                    "to": "pakistan-gov",
+                    "label": "Holds treaty in abeyance",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "text": "On 23 April 2025, India's Cabinet Committee on Security decided that the 1960 Indus Waters Treaty would be held in abeyance with immediate effect until Pakistan credibly and irrevocably abjures support for cross-border terrorism.",
+                    "sourceUrl": "https://www.mea.gov.in/speeches-statements?dtl/39442",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "pakistan-urges-steady-flows",
+                    "from": "pakistan-gov",
+                    "to": "india-gov",
+                    "label": "Opposes flow manipulation",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "text": "Alarmed by abrupt December 2025 variations in Chenab River flow, Pakistan asked India to refrain from any unilateral manipulation of the river flow and fulfil its treaty obligations.",
+                    "sourceUrl": "https://www.dawn.com/news/1961937",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "gates-drop-akhnoor",
+                    "from": "salal-baglihar-dams",
+                    "to": "akhnoor-residents",
+                    "label": "Reported gate closures",
+                    "type": "pressure",
+                    "side": -0.25,
+                    "noShadow": true,
+                    "text": "Water fell below waist height at Akhnoor on 5 May 2025. Unofficial sources told The Indian Express that the fall followed closing all sluice gates at the Salal and Baglihar dams the previous day.",
+                    "sourceUrl": "https://indianexpress.com/article/india/chenab-river-pakistan-sala-baglihar-dam-closed-pahalgam-terror-attack-9984171/",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "india-speeds-chenab-dams",
+                    "from": "india-gov",
+                    "to": "chenab-hydro-projects",
+                    "label": "Speeds four hydro projects",
+                    "type": "support",
+                    "side": 0.05,
+                    "text": "India sought to speed four Chenab-basin hydropower projects with a combined capacity of 3,014 megawatts, including the 850-megawatt Ratle project.",
+                    "sourceUrl": "https://www.reuters.com/world/asia-pacific/india-advances-kashmir-hydro-projects-after-suspending-pact-with-pakistan-2025-05-06/",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "court-rules-treaty-valid",
+                    "from": "court-of-arbitration",
+                    "to": "india-gov",
+                    "label": "Rules abeyance invalid",
+                    "type": "pressure",
+                    "text": "On 31 August 2026, the Court of Arbitration unanimously found that India's abeyance decision has no meaning under the treaty or international law and declared that the 1960 treaty remains fully in force.",
+                    "sourceUrl": "https://pcacases.com/web/sendAttach/106086",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "court-caps-ratle",
+                    "from": "court-of-arbitration",
+                    "to": "india-gov",
+                    "label": "Caps Ratle concreting",
+                    "type": "pressure",
+                    "text": "In its unanimous 31 August 2026 order, the Court prohibited India from concreting the Ratle dam wall and power intake structure above set elevations until 90 days after the Neutral Expert renders his final decision.",
+                    "sourceUrl": "https://pcacases.com/web/sendAttach/109631",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "pakistan-insists-duties",
+                    "from": "pakistan-gov",
+                    "to": "india-gov",
+                    "label": "Insists duties stay binding",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "text": "On 2 September 2026 in Islamabad, Pakistan's Foreign Ministry welcomed the unanimous award and stated that India's rejection cannot extinguish or alter India's binding treaty obligations.",
+                    "sourceUrl": "https://mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-wednesday-02nd-september-2026",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "india-flood-notices",
+                    "from": "india-gov",
+                    "to": "pakistan-gov",
+                    "label": "Shares flood warnings",
+                    "type": "support",
+                    "side": 0.28,
+                    "text": "In late August and early September 2025, India's High Commission in Islamabad shared four warnings of possible cross-border flooding on humanitarian grounds, but none contained detailed hydrological data.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2025/9/5/has-india-weaponised-water-to-deliberately-flood-pakistan",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "india-cop31-response",
+                    "from": "india-gov",
+                    "to": "pakistan-gov",
+                    "label": "Responds at COP31",
+                    "type": "pressure",
+                    "side": -0.28,
+                    "text": "The Indian Express reported Indian Environment Minister Bhupender Yadav's 18 November 2026 COP31 remarks against resting cooperation on archaic mechanisms as a response after Pakistani Prime Minister Shehbaz Sharif urged states never to weaponise water.",
+                    "sourceUrl": "https://indianexpress.com/article/india/river-sharing-bilateral-ties-indus-waters-treaty-cop31-conference-antalya-bhupender-yadav-10968924/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Dry Punjab canals",
+                    "note": "Not drawn: Dawn reported December 2025 Chenab inflow drops at Marala without establishing a specific upstream dam operation as the cause. India said two Pahalgam attackers were from Pakistan; Islamabad denied any role in the attack (Reuters).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 31.1,
+                        "lng": 74.6,
+                        "dist": 0.17,
+                        "tilt": 36
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "punjab-farmers",
+                            "preferredSide": "l",
+                            "note": "Khanewal canals dry"
+                        },
+                        {
+                            "id": "pakistan-gov",
+                            "preferredSide": "t"
+                        },
+                        {
+                            "id": "india-gov",
+                            "preferredSide": "b",
+                            "note": "23 Apr 2025 abeyance"
+                        }
+                    ],
+                    "connections": [
+                        "india-holds-abeyance",
+                        "pakistan-urges-steady-flows"
+                    ]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Chenab dam gates",
+                    "note": "Not drawn: Four days of India–Pakistan military conflict ended in a 10 May 2025 ceasefire without restoring the treaty (Chatham House).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 31.1,
+                        "lng": 74.8,
+                        "dist": 0.14,
+                        "tilt": 30
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "akhnoor-residents",
+                            "preferredSide": "b",
+                            "note": "5 May low water"
+                        },
+                        {
+                            "id": "salal-baglihar-dams",
+                            "preferredSide": "tl",
+                            "note": "reported 4 May closures"
+                        },
+                        {
+                            "id": "chenab-hydro-projects",
+                            "preferredSide": "r",
+                            "note": "4 expedited projects"
+                        },
+                        {
+                            "id": "india-gov",
+                            "preferredSide": "b",
+                            "note": "keeps pact on hold"
+                        }
+                    ],
+                    "connections": [
+                        "gates-drop-akhnoor",
+                        "india-speeds-chenab-dams"
+                    ]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Hague rulings",
+                    "note": "Not drawn: India boycotted the Peace Palace hearings and stated on 31 August 2026 in Bishkek that the Court lacked jurisdiction, abeyance remained in force, and Indian projects would continue unaffected (PCA, India MEA).",
+                    "levels": [
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 31.2,
+                        "lng": 75.1,
+                        "dist": 0.18,
+                        "tilt": 32
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "court-of-arbitration"
+                        },
+                        {
+                            "id": "india-gov",
+                            "preferredSide": "b",
+                            "note": "31 Aug 2026 rejection"
+                        },
+                        {
+                            "id": "pakistan-gov",
+                            "preferredSide": "l",
+                            "note": "welcomes 2 Sep"
+                        }
+                    ],
+                    "connections": [
+                        "court-rules-treaty-valid",
+                        "court-caps-ratle",
+                        "pakistan-insists-duties"
+                    ]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Floods & COP31",
+                    "note": "Not drawn: Flooding killed at least 884 people in Pakistan and over 100 in India. Geography professor Daanish Mustafa said Indian dam releases did not cause flooding in Pakistan, and former commissioner Shiraz Memon called Pakistan's flooding natural (Al Jazeera).",
+                    "levels": [
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 31.2,
+                        "lng": 75.1,
+                        "dist": 0.17,
+                        "tilt": 34
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "india-gov",
+                            "preferredSide": "b",
+                            "note": "Yadav COP31 statement"
+                        },
+                        {
+                            "id": "pakistan-gov",
+                            "preferredSide": "t",
+                            "note": "Sharif COP31 appeal"
+                        }
+                    ],
+                    "connections": [
+                        "india-flood-notices",
+                        "india-cop31-response"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Khanewal wheat farms, Akhnoor, Salal and Baglihar, the four expedited Chenab projects, Islamabad, New Delhi, and the Court of Arbitration.",
+                    "note": "Not drawn: Unverified causal claims over the December 2025 Marala flow drop and natural 2025 monsoon flooding in Pakistan are omitted.",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 31.2,
+                        "lng": 74.6,
+                        "dist": 0.22,
+                        "tilt": 22
+                    },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "upper-indus-actors",
+                            "name": "Islamabad & Chenab: 4 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 33.4,
+                            "lng": 74.6,
+                            "preferredSide": "t",
+                            "memberIds": [
+                                "pakistan-gov",
+                                "akhnoor-residents",
+                                "salal-baglihar-dams",
+                                "chenab-hydro-projects"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "punjab-farmers",
+                            "preferredSide": "l"
+                        },
+                        {
+                            "id": "akhnoor-residents"
+                        },
+                        {
+                            "id": "salal-baglihar-dams"
+                        },
+                        {
+                            "id": "chenab-hydro-projects"
+                        },
+                        {
+                            "id": "pakistan-gov"
+                        },
+                        {
+                            "id": "india-gov",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "court-of-arbitration"
+                        }
+                    ],
+                    "connections": [
+                        "india-holds-abeyance",
+                        "pakistan-urges-steady-flows",
+                        "gates-drop-akhnoor",
+                        "india-speeds-chenab-dams",
+                        "court-rules-treaty-valid",
+                        "court-caps-ratle",
+                        "pakistan-insists-duties",
+                        "india-flood-notices",
+                        "india-cop31-response"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "AsiaPacific",
