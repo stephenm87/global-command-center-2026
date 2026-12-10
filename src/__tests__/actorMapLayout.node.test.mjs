@@ -45,6 +45,7 @@ import {
 import { parseBriefingEntryFromSearch } from '../navigationState.mjs';
 import { normalizeCaseStudy } from '../cases/schema.mjs';
 import { CASE_STUDIES_2026 } from '../cases/index.mjs';
+import { EXPECTED_ACTOR_MAP_IDS } from './_helpers/expectedActorMaps.mjs';
 
 test('latLngAltToVec3 and vec3ToLatLngAlt invert accurately and camera flights never enter the globe', () => {
     for (const [lat, lng, alt] of [[21.3349, 95.0844, 0], [9.5611, 44.0667, 0.04], [-12.5, -75.2, 0.25], [31.5, 34.75, 0]]) {
@@ -78,8 +79,11 @@ test('latLngAltToVec3 and vec3ToLatLngAlt invert accurately and camera flights n
 
 test('fitCameraToActors frames every actor in all actorMap steps across 390px-1900px', () => {
     const actorMapCases = CASE_STUDIES_2026.filter(c => c.actorMap);
-    assert.equal(actorMapCases.length, 6);
-    assert.equal(CASE_STUDIES_2026.filter(c => !c.actorMap).length, 34);
+    assert.equal(actorMapCases.length, EXPECTED_ACTOR_MAP_IDS.length);
+    assert.equal(
+        CASE_STUDIES_2026.filter(c => !c.actorMap).length,
+        CASE_STUDIES_2026.length - EXPECTED_ACTOR_MAP_IDS.length,
+    );
 
     const viewports = [
         [358, 440],
@@ -345,7 +349,7 @@ test('Rule 4d.6 geometry: all actorMap steps keep markers inside frame, non-over
     const H = 540;
     const fovDeg = 50;
     const actorMapCases = CASE_STUDIES_2026.filter(item => item.actorMap);
-    assert.equal(actorMapCases.length, 6);
+    assert.equal(actorMapCases.length, EXPECTED_ACTOR_MAP_IDS.length);
     const coordOf = actor => (
         actor?.location?.kind === 'pin'
             ? { lat: actor.location.latitude, lng: actor.location.longitude }
@@ -629,7 +633,7 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
     const fovDeg = 50;
 
     const allActorMapCases = CASE_STUDIES_2026.filter(c => c.actorMap);
-    assert.equal(allActorMapCases.length, 6);
+    assert.equal(allActorMapCases.length, EXPECTED_ACTOR_MAP_IDS.length);
     for (const cs of allActorMapCases) {
         const byId = new Map(cs.actorMap.actors.map(a => [a.id, a]));
         const connsById = new Map(cs.actorMap.connections.map(x => [x.id, x]));

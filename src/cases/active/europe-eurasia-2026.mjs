@@ -1529,13 +1529,13 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 },
                 {
                     "id": "vulcanesti-corridor",
-                    "name": "Vulcănești line end",
+                    "name": "Vulcănești substation",
                     "level": "local",
-                    "role": "Southern Moldovan end of the 157-kilometre, 400-kilovolt overhead transmission line to the Chișinău substation inaugurated on 8 November 2026.",
+                    "role": "Vulcănești substation in southern Moldova, connected to the Chișinău substation by the 157-kilometre, 400-kilovolt overhead transmission line inaugurated on 8 November 2026.",
                     "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
                     "location": {
                         "kind": "area",
-                        "label": "Vulcănești end of the transmission line",
+                        "label": "Vulcănești, southern Moldova",
                         "anchor": {
                             "latitude": 45.68492,
                             "longitude": 28.40613,
@@ -1547,11 +1547,11 @@ export const EUROPE_EURASIA_CASES_2026 = [
                     "id": "right-bank-grid",
                     "name": "Right-bank grid",
                     "level": "local",
-                    "role": "Right-bank Moldova's electricity system and the Chișinău substation end of the 157-kilometre Vulcănești–Chișinău high-voltage transmission line inaugurated on 8 November 2026.",
+                    "role": "Right-bank Moldova's electricity system and the Chișinău substation connected to the 157-kilometre Vulcănești–Chișinău high-voltage transmission line inaugurated on 8 November 2026.",
                     "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
                     "location": {
                         "kind": "area",
-                        "label": "Right-bank Moldova (Chișinău grid end)",
+                        "label": "Right-bank Moldova and Chișinău substation",
                         "countries": [
                             "Moldova"
                         ],
@@ -1691,6 +1691,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                     "to": "moldova-gov",
                     "label": "Announces €30M emergency support",
                     "type": "support",
+                    "side": -0.28,
                     "text": "The European Commission announced 30 million euros in emergency energy support on 27 January 2025 and had provided that first-step package by 4 February 2025.",
                     "sourceUrl": "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
                     "steps": [
@@ -1718,7 +1719,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                     "to": "tiraspol-authorities",
                     "label": "Credit financing reported",
                     "type": "support",
-                    "side": -0.16,
+                    "side": 0.24,
                     "text": "According to de facto president Vadim Krasnoselsky, gas supplies based on Russian credit financing began flowing to Transnistria on 14 February 2025.",
                     "sourceUrl": "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0",
                     "steps": [
@@ -1744,9 +1745,9 @@ export const EUROPE_EURASIA_CASES_2026 = [
                     "id": "observers-assess-vote",
                     "from": "election-observers",
                     "to": "moldova-election",
-                    "label": "Notes resilience and hurdles",
+                    "label": "Urges pluralism safeguards",
                     "type": "pressure",
-                    "text": "OSCE and Council of Europe observers praised Moldova's democratic commitment while noting last-minute candidate deregistration and persistent left-bank voter obstacles.",
+                    "text": "Citing last-minute candidate deregistration and persistent obstacles for left-bank voters, Council of Europe observer head Chris Said urged all institutions to safeguard pluralism and equal participation.",
                     "sourceUrl": "https://odihr.osce.org/odihr/598219",
                     "steps": [
                         3,
@@ -1846,36 +1847,25 @@ export const EUROPE_EURASIA_CASES_2026 = [
                         "regional"
                     ],
                     "cam": {
-                        "lat": 51,
-                        "lng": 33.2,
-                        "dist": 0.34,
-                        "tilt": 14
+                        "lat": 50.8,
+                        "lng": 33,
+                        "dist": 0.22,
+                        "tilt": 10
                     },
                     "bloc": true,
-                    "clusters": [
-                        {
-                            "id": "moldova-step2-actors",
-                            "name": "Chișinău & Tiraspol: 2 actors",
-                            "note": "Tap or hover to list",
-                            "level": "state",
-                            "lat": 46.93,
-                            "lng": 29.24,
-                            "preferredSide": "l",
-                            "memberIds": [
-                                "moldova-gov",
-                                "tiraspol-authorities"
-                            ]
-                        }
-                    ],
                     "actors": [
                         {
                             "id": "eu-institutions"
                         },
                         {
-                            "id": "moldova-gov"
+                            "id": "moldova-gov",
+                            "preferredSide": "l",
+                            "note": "Chișinău"
                         },
                         {
-                            "id": "tiraspol-authorities"
+                            "id": "tiraspol-authorities",
+                            "preferredSide": "r",
+                            "note": "refused €60M offer"
                         },
                         {
                             "id": "russia",

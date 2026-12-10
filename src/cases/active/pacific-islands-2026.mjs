@@ -499,9 +499,9 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 },
                 {
                     "id": "victoria-diaspora",
-                    "name": "Stella Futiga's destination",
+                    "name": "Regional Victoria",
                     "level": "local",
-                    "role": "Stella Futiga's planned destination in regional Victoria, Australia, where the Tuvaluan camera operator planned to settle and work in aged care.",
+                    "role": "Regional Victoria, Australia, where Tuvaluan camera operator Stella Futiga planned to settle and work in aged care.",
                     "sourceUrl": "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
                     "location": {
                         "kind": "area",
@@ -796,7 +796,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                         {
                             "id": "victoria-diaspora",
                             "preferredSide": "t",
-                            "note": "aged-care plan"
+                            "note": "Stella Futiga's plan"
                         }
                     ],
                     "connections": [

@@ -1584,6 +1584,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
         ],
         "actorMap": {
             "focusCountry": "Pakistan",
+            "boundaryNote": "Borders in Kashmir are disputed. The lines shown come from the Natural Earth dataset and do not imply a position on any claim.",
             "terrainPatches": [
                 {
                     "url": "/assets/actor-map/indus-region.jpg",
@@ -1841,10 +1842,10 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "id": "india-flood-notices",
                     "from": "india-gov",
                     "to": "pakistan-gov",
-                    "label": "Sends brief flood notices",
-                    "type": "pressure",
+                    "label": "Shares flood warnings",
+                    "type": "support",
                     "side": 0.28,
-                    "text": "In late August and early September 2025, India's High Commission in Islamabad shared four warnings of possible cross-border flooding on humanitarian grounds, none containing detailed hydrological data.",
+                    "text": "In late August and early September 2025, India's High Commission in Islamabad shared four warnings of possible cross-border flooding on humanitarian grounds, but none contained detailed hydrological data.",
                     "sourceUrl": "https://www.aljazeera.com/news/2025/9/5/has-india-weaponised-water-to-deliberately-flood-pakistan",
                     "steps": [
                         4,

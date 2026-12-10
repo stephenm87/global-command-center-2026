@@ -2581,7 +2581,7 @@ export const AFRICA_CASES_2026 = [
                     "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/",
                     "location": {
                         "kind": "area",
-                        "label": "Siavonga town anchor (Kariba North Bank)",
+                        "label": "Kariba North Bank, Siavonga",
                         "anchor": {
                             "latitude": -16.53818,
                             "longitude": 28.70876,
@@ -2654,7 +2654,7 @@ export const AFRICA_CASES_2026 = [
                     "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/",
                     "location": {
                         "kind": "area",
-                        "label": "Kariba town anchor (Zambia–Zimbabwe)",
+                        "label": "Kariba, Zambia–Zimbabwe border",
                         "countries": [
                             "Zimbabwe"
                         ],
@@ -2771,23 +2771,10 @@ export const AFRICA_CASES_2026 = [
                     ]
                 },
                 {
-                    "id": "world-bank-access-gap",
-                    "from": "world-bank",
-                    "to": "zambia-households",
-                    "label": "Flags 10M without power",
-                    "type": "pressure",
-                    "text": "In May 2026, the World Bank reported that rural electricity distribution stood below 20%, leaving over 10 million Zambians without electricity.",
-                    "sourceUrl": "https://www.worldbank.org/en/country/zambia/publication/powering-zambia-s-transformation-from-electricity-crisis-to-catalyst-for-growth-and-jobs",
-                    "steps": [
-                        3,
-                        "all"
-                    ]
-                },
-                {
                     "id": "zra-cuts-kariba-cap",
                     "from": "zambezi-river-authority",
                     "to": "zesco-grid",
-                    "label": "Allocates 11.5 billion m³",
+                    "label": "Cuts 2027 water cap",
                     "type": "pressure",
                     "side": 0.24,
                     "noShadow": true,
@@ -2893,7 +2880,7 @@ export const AFRICA_CASES_2026 = [
                 {
                     "key": "3",
                     "shortLabel": "Solar & tax row",
-                    "note": "Not drawn: On 27 October 2026, Ministry official Arnold Simwaba reported capacity reached 4,722 MW and met the 1,000 MW solar target (Ministry of Energy). Solar Industry Association president Matanda Mwewa opposed the 6 November budget proposal to end solar duty and VAT relief (Zambia Monitor).",
+                    "note": "Not drawn: In May 2026, the World Bank reported rural distribution below 20%, leaving over 10 million Zambians without electricity. On 27 October 2026, Ministry official Arnold Simwaba reported capacity reached 4,722 MW and met the 1,000 MW solar target (Ministry of Energy). Solar Industry Association president Matanda Mwewa opposed the 6 November budget proposal to end solar duty and VAT relief (Zambia Monitor).",
                     "levels": [
                         "local",
                         "state",
@@ -2908,15 +2895,15 @@ export const AFRICA_CASES_2026 = [
                     "bloc": false,
                     "clusters": [
                         {
-                            "id": "zambia-step3-actors",
-                            "name": "Zambia: 2 actors",
+                            "id": "lusaka-step3-actors",
+                            "name": "Lusaka & solar sector: 2 actors",
                             "note": "Tap or hover to list",
-                            "level": "local",
-                            "lat": -14.33333,
-                            "lng": 28.5,
-                            "preferredSide": "t",
+                            "level": "state",
+                            "lat": -15.40669,
+                            "lng": 28.28713,
+                            "preferredSide": "b",
                             "memberIds": [
-                                "zambia-households",
+                                "ministry-of-energy",
                                 "solar-association"
                             ]
                         }
@@ -2926,20 +2913,19 @@ export const AFRICA_CASES_2026 = [
                             "id": "world-bank"
                         },
                         {
-                            "id": "zambia-households"
+                            "id": "zambia-households",
+                            "preferredSide": "t",
+                            "note": "over 10M lack power"
                         },
                         {
-                            "id": "ministry-of-energy",
-                            "preferredSide": "b",
-                            "note": "K300 subsidized fee"
+                            "id": "ministry-of-energy"
                         },
                         {
                             "id": "solar-association"
                         }
                     ],
                     "connections": [
-                        "ministry-subsidized-access",
-                        "world-bank-access-gap"
+                        "ministry-subsidized-access"
                     ]
                 },
                 {
@@ -2987,6 +2973,7 @@ export const AFRICA_CASES_2026 = [
                     "key": "all",
                     "shortLabel": "All",
                     "summary": "Every sourced actor and connection linking Zambian households, Lusaka regulators, the Solar Industry Association, Kariba hydropower, mining operations, South African imports, the Zambia–Tanzania interconnector, and the World Bank.",
+                    "note": "Not drawn: In May 2026, the World Bank reported rural distribution below 20%, leaving over 10 million Zambians without electricity, while mining used half of national electricity under grid priority.",
                     "levels": [
                         "local",
                         "state",
@@ -3072,7 +3059,6 @@ export const AFRICA_CASES_2026 = [
                         "sa-emergency-imports",
                         "imports-allocate-mines",
                         "ministry-subsidized-access",
-                        "world-bank-access-gap",
                         "zra-cuts-kariba-cap",
                         "interconnector-corridor"
                     ]

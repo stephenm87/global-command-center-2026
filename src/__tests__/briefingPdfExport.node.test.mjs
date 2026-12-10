@@ -6,6 +6,7 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { createServer } from 'vite';
 import { REPO_ROOT } from './_helpers/readAppSources.mjs';
+import { EXPECTED_ACTOR_MAP_IDS } from './_helpers/expectedActorMaps.mjs';
 
 async function createTestViteServer(t) {
     const vite = await createServer({
@@ -411,8 +412,19 @@ test('Print Where section includes actor connections table only for cases with a
     const { GUIDED_TOURS } = await vite.ssrLoadModule('/src/nexusTours.js');
     const { collectActorMapConnections } = await vite.ssrLoadModule('/src/utils/briefingPrint.mjs');
 
+    const expectedActorMapCount = EXPECTED_ACTOR_MAP_IDS.length;
+    const expectedNonActorMapCount = GUIDED_TOURS.length - expectedActorMapCount;
     const actorMapTours = GUIDED_TOURS.filter(item => Array.isArray(item.actorMap?.connections) && item.actorMap.connections.length > 0);
-    assert.equal(actorMapTours.length, 6, 'Expected all 6 actorMap briefings to render Actor connections in print');
+    assert.equal(
+        actorMapTours.length,
+        expectedActorMapCount,
+        `Expected all ${expectedActorMapCount} actorMap briefings to render Actor connections in print`,
+    );
+    assert.deepEqual(
+        actorMapTours.map(item => item.id).sort(),
+        [...EXPECTED_ACTOR_MAP_IDS].sort(),
+        'actorMap print briefings must match EXPECTED_ACTOR_MAP_IDS',
+    );
 
     for (const tour of actorMapTours) {
         const id = tour.id;
@@ -442,8 +454,8 @@ test('Print Where section includes actor connections table only for cases with a
     const nonActorMapTours = GUIDED_TOURS.filter(item => !actorMapIds.has(item.id));
     assert.equal(
         nonActorMapTours.length,
-        34,
-        'Expected all 34 remaining briefings without actorMap to omit Actor connections',
+        expectedNonActorMapCount,
+        `Expected all ${expectedNonActorMapCount} remaining briefings without actorMap to omit Actor connections`,
     );
     for (const tour of nonActorMapTours) {
         assert.deepEqual(collectActorMapConnections(tour), []);

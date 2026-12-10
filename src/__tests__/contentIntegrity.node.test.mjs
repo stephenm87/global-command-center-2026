@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
+import { EXPECTED_ACTOR_MAP_IDS, EXPECTED_ACTOR_MAP_ID_SET } from './_helpers/expectedActorMaps.mjs';
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const EDITORIAL_SNAPSHOT_DATE = '2026-08-10';
@@ -648,15 +649,7 @@ test('curated case studies remain balanced across 7 regions x 6 lenses, auditabl
         assert.ok(times.fullMinutes >= times.quickMinutes && times.quickMinutes >= 1);
     }
 
-    // Actor map validation across every case defining actorMap (6 rollout cases; remaining 34 active briefings have no actorMap)
-    const EXPECTED_ACTOR_MAP_IDS = new Set([
-        'myanmar-fragmented-sovereignty',
-        'somaliland-recognition-red-sea-order',
-        'indus-water-regime-under-strain',
-        'moldova-transnistria-energy-eu-accession',
-        'zambia-electricity-reset-climate-access',
-        'tuvalu-australia-falepili-union',
-    ]);
+    // Actor map validation across every case defining actorMap (counts derived from EXPECTED_ACTOR_MAP_IDS)
     const actorLevelSet = new Set(ACTOR_MAP_LEVELS);
     const connTypeSet = new Set(ACTOR_MAP_CONNECTION_TYPES);
     const locationKindSet = new Set(ACTOR_MAP_LOCATION_KINDS);
@@ -667,12 +660,22 @@ test('curated case studies remain balanced across 7 regions x 6 lenses, auditabl
     );
     const globalHqCitiesRegex = /\b(?:new york|geneva|brussels|washington|vienna|the hague|nairobi|strasbourg)\b/i;
 
+    const expectedActorMapCount = EXPECTED_ACTOR_MAP_IDS.length;
+    const expectedWithoutActorMapCount = CASE_STUDIES_2026.length - expectedActorMapCount;
     const activeActorMapCases = CASE_STUDIES_2026.filter(item => item.actorMap !== undefined);
     const activeWithoutActorMap = CASE_STUDIES_2026.filter(item => item.actorMap === undefined);
-    assert.equal(activeActorMapCases.length, EXPECTED_ACTOR_MAP_IDS.size, 'Expected 6 active briefings with actorMap');
-    assert.equal(activeWithoutActorMap.length, 34, 'The other 34 active briefings must still have no actorMap');
+    assert.equal(
+        activeActorMapCases.length,
+        expectedActorMapCount,
+        `Expected ${expectedActorMapCount} active briefings with actorMap`,
+    );
+    assert.equal(
+        activeWithoutActorMap.length,
+        expectedWithoutActorMapCount,
+        `The other ${expectedWithoutActorMapCount} active briefings must still have no actorMap`,
+    );
     for (const item of ALL_CASE_STUDIES_2026) {
-        if (EXPECTED_ACTOR_MAP_IDS.has(item.id)) {
+        if (EXPECTED_ACTOR_MAP_ID_SET.has(item.id)) {
             assert.ok(item.actorMap && typeof item.actorMap === 'object', `Case ${item.id} must define actorMap`);
         } else {
             assert.equal(item.actorMap, undefined, `Case ${item.id} must have no actorMap`);
