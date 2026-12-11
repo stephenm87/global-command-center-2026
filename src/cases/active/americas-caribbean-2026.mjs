@@ -2450,6 +2450,526 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "supports": "Supports diplomatic calls linking rural reform and state presence to lasting peace alongside mid-year land-formalization figures."
             }
         ],
+        "actorMap": {
+            "focusCountry": "Colombia",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on sovereignty, including at Santa Rosa island near Leticia where Colombia and Peru maintain different positions.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/colombia-region.jpg",
+                    "bounds": [
+                        -92,
+                        -10,
+                        -56,
+                        20
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/colombia-local.jpg",
+                    "bounds": [
+                        -80,
+                        -4,
+                        -66,
+                        13
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Colombia",
+                    "latitude": 4,
+                    "longitude": -73.25,
+                    "gazetteer": "GeoNames 3686110 (Colombia)"
+                },
+                {
+                    "name": "Venezuela",
+                    "latitude": 8,
+                    "longitude": -66,
+                    "gazetteer": "GeoNames 3625428 (Venezuela)"
+                },
+                {
+                    "name": "Ecuador",
+                    "latitude": -1.25,
+                    "longitude": -78.25,
+                    "gazetteer": "GeoNames 3658394 (Ecuador)"
+                },
+                {
+                    "name": "Panama",
+                    "latitude": 9,
+                    "longitude": -80,
+                    "gazetteer": "GeoNames 3703430 (Panama)"
+                },
+                {
+                    "name": "Peru",
+                    "latitude": -10,
+                    "longitude": -75.25,
+                    "gazetteer": "GeoNames 3932488 (Peru)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "colombia-gov",
+                    "name": "Colombian government",
+                    "level": "state",
+                    "role": "After taking office on 7 August 2026, President Abelardo de la Espriella replaced the Office of the High Commissioner for Peace with the Office of the National Commissioner for Security, cut reintegration agency funding by 37%, and initiated a 90-day land review.",
+                    "sourceUrl": "https://www.abcolombia.org.uk/colombia-the-first-ten-weeks-of-the-de-la-espriella-government/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Bogotá",
+                        "latitude": 4.60971,
+                        "longitude": -74.08175,
+                        "gazetteer": "GeoNames 3688689 (Bogotá)"
+                    }
+                },
+                {
+                    "id": "farc-signatories",
+                    "name": "Disarmed FARC & signatories",
+                    "level": "local",
+                    "role": "The dissolved FARC organization and more than 13,600 fighters—including Osvaldo Mendoza, who organized disarmament in a village in Cauca department—who laid down weapons after the 24 November 2016 accord.",
+                    "sourceUrl": "https://en.mercopress.com/2026/11/24/colombia-s-peace-deal-turns-ten-with-36-of-its-commitments-fulfilled",
+                    "location": {
+                        "kind": "area",
+                        "label": "Cauca & nationwide signatories",
+                        "countries": [
+                            "Colombia"
+                        ],
+                        "anchor": {
+                            "latitude": 2.5,
+                            "longitude": -76.83333,
+                            "gazetteer": "GeoNames 3687029 (Departamento del Cauca)"
+                        }
+                    }
+                },
+                {
+                    "id": "rural-beneficiaries",
+                    "name": "Rural land beneficiaries",
+                    "level": "local",
+                    "role": "More than 10 million Colombian peasants living in rural areas covered by Comprehensive Rural Reform; former interior minister Juan Fernando Cristo cited regions such as Catatumbo, Cauca, and Nariño as damaged by implementation failures.",
+                    "sourceUrl": "https://justiceforcolombia.org/the-goverment-wants-to-dismantle-the-peace-agreement-former-foreign-minister-juan-fernando-cristo/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Nariño & rural Colombia",
+                        "countries": [
+                            "Colombia"
+                        ],
+                        "anchor": {
+                            "latitude": 1.5,
+                            "longitude": -78,
+                            "gazetteer": "GeoNames 3674021 (Departamento de Nariño)"
+                        }
+                    }
+                },
+                {
+                    "id": "miravalle-signatories",
+                    "name": "Miravalle peace signatories",
+                    "level": "local",
+                    "role": "Forty-two former-combatant households who abandoned the Miravalle reintegration settlement in Caquetá in August 2024 following threats from FARC dissidents.",
+                    "sourceUrl": "https://www.elcolombiano.com/colombia/firmantes-de-paz-ya-abandonaron-miravalle-caqueta-por-amenza-disidencias-HA25253206",
+                    "location": {
+                        "kind": "area",
+                        "label": "San Vicente del Caguán, Caquetá",
+                        "anchor": {
+                            "latitude": 1.578,
+                            "longitude": -74.51784,
+                            "gazetteer": "GeoNames 3668291 (San Vicente del Caguán)"
+                        }
+                    }
+                },
+                {
+                    "id": "calarca-dissidents",
+                    "name": "FARC dissidents (Calarcá)",
+                    "level": "local",
+                    "role": "FARC dissident faction led by \"Calarcá\" whose threats in Caquetá forced 42 peace-signatory families to evacuate the Miravalle reintegration site in August 2024.",
+                    "sourceUrl": "https://www.elcolombiano.com/colombia/firmantes-de-paz-ya-abandonaron-miravalle-caqueta-por-amenza-disidencias-HA25253206",
+                    "location": {
+                        "kind": "area",
+                        "label": "Caquetá department",
+                        "countries": [
+                            "Colombia"
+                        ],
+                        "anchor": {
+                            "latitude": 0.75,
+                            "longitude": -74,
+                            "gazetteer": "GeoNames 3687479 (Departamento del Caquetá)"
+                        }
+                    }
+                },
+                {
+                    "id": "dissidents-fto",
+                    "name": "FARC-EP & Segunda Marquetalia",
+                    "level": "local",
+                    "role": "Active breakaway FARC dissident factions designated as Foreign Terrorist Organizations by the U.S. Department of State on 30 November 2021.",
+                    "sourceUrl": "https://2021-2025.state.gov/revocation-of-the-terrorist-designations-of-the-revolutionary-armed-forces-of-colombia-farc-and-additional-terrorist-designations/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Colombia (breakaway factions)",
+                        "anchor": {
+                            "latitude": 0.75,
+                            "longitude": -74,
+                            "gazetteer": "GeoNames 3687479 (Departamento del Caquetá)"
+                        }
+                    }
+                },
+                {
+                    "id": "us-gov",
+                    "name": "United States",
+                    "level": "state",
+                    "role": "Revoked the Foreign Terrorist Organization designation of the dissolved FARC on 30 November 2021 while simultaneously blacklisting active breakaway factions Segunda Marquetalia and FARC-EP.",
+                    "sourceUrl": "https://2021-2025.state.gov/revocation-of-the-terrorist-designations-of-the-revolutionary-armed-forces-of-colombia-farc-and-additional-terrorist-designations/",
+                    "location": {
+                        "kind": "area",
+                        "label": "United States",
+                        "countries": [
+                            "United States of America"
+                        ],
+                        "anchor": {
+                            "latitude": 38.89511,
+                            "longitude": -77.03637,
+                            "gazetteer": "GeoNames 4140963 (Washington)"
+                        }
+                    }
+                },
+                {
+                    "id": "un-verification-mission",
+                    "name": "UN Verification Mission",
+                    "level": "global",
+                    "role": "United Nations mission unanimously renewed by the Security Council on 30 October 2026 through 31 October 2027, focusing on ex-combatant reintegration and security guarantees without rural-reform monitoring.",
+                    "sourceUrl": "https://colombia.unmissions.org/en/press-releases/el-consejo-de-seguridad-de-las-naciones-unidas-renueva-el-mandato-de-la",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "accord-land-seats",
+                    "from": "colombia-gov",
+                    "to": "farc-signatories",
+                    "label": "Signs 2016 peace accord",
+                    "type": "support",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "The Colombian government and FARC signed the revised accord at Bogotá’s Teatro Colón on 24 November 2016, leading to disarmament by more than 13,600 fighters.",
+                    "sourceUrl": "https://en.mercopress.com/2026/11/24/colombia-s-peace-deal-turns-ten-with-36-of-its-commitments-fulfilled",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "dissidents-force-evacuation",
+                    "from": "calarca-dissidents",
+                    "to": "miravalle-signatories",
+                    "label": "Threats force Miravalle exit",
+                    "type": "conflict",
+                    "side": -0.34,
+                    "noShadow": true,
+                    "text": "In August 2024, 42 former-combatant households evacuated the Miravalle reintegration settlement in Caquetá after receiving threats from FARC dissidents under Calarcá.",
+                    "sourceUrl": "https://www.elcolombiano.com/colombia/firmantes-de-paz-ya-abandonaron-miravalle-caqueta-por-amenza-disidencias-HA25253206",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "colombia-land-delivery",
+                    "from": "colombia-gov",
+                    "to": "rural-beneficiaries",
+                    "label": "Delivers nearly 370,000 ha",
+                    "type": "support",
+                    "side": -0.28,
+                    "noShadow": true,
+                    "text": "By October 2026, Colombia’s outgoing Petro administration had delivered nearly 370,000 hectares to peasants, rural women, and victims toward the 3-million-hectare pledge before an August 90-day land-reform pause.",
+                    "sourceUrl": "https://www.securitycouncilreport.org/whatsinblue/2026/10/colombia-vote-on-verification-mission-mandate-renewal-5.php",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "espriella-cuts-reintegration",
+                    "from": "colombia-gov",
+                    "to": "farc-signatories",
+                    "label": "Cuts peace agency funds",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "After taking office on 7 August 2026, President Abelardo de la Espriella replaced the Office of the High Commissioner for Peace with the Office of the National Commissioner for Security, cut reintegration agency funding by 37%, and initiated a 90-day land review.",
+                    "sourceUrl": "https://www.abcolombia.org.uk/colombia-the-first-ten-weeks-of-the-de-la-espriella-government/",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "un-monitors-reintegration",
+                    "from": "un-verification-mission",
+                    "to": "farc-signatories",
+                    "label": "Monitors fighter reintegration",
+                    "type": "support",
+                    "side": 0.24,
+                    "text": "The UN Verification Mission reported more than 11,000 former fighters remaining in active reintegration and individually verified 501 signatory killings through late September 2026.",
+                    "sourceUrl": "https://colombia.unmissions.org/en/news/secretario-general-de-la-onu-destaca-la-resiliencia-de-las-instituciones-y-la",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "us-lifts-farc-sanctions",
+                    "from": "us-gov",
+                    "to": "farc-signatories",
+                    "label": "Delists dissolved FARC org",
+                    "type": "support",
+                    "side": 0.22,
+                    "text": "On 30 November 2021, the U.S. Department of State revoked the Foreign Terrorist Organization designation of the dissolved FARC organization.",
+                    "sourceUrl": "https://2021-2025.state.gov/revocation-of-the-terrorist-designations-of-the-revolutionary-armed-forces-of-colombia-farc-and-additional-terrorist-designations/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "us-blacklists-dissidents",
+                    "from": "us-gov",
+                    "to": "dissidents-fto",
+                    "label": "Blacklists active dissidents",
+                    "type": "pressure",
+                    "side": -0.12,
+                    "text": "On 30 November 2021, the U.S. Department of State designated breakaway factions Segunda Marquetalia and FARC-EP as Foreign Terrorist Organizations.",
+                    "sourceUrl": "https://2021-2025.state.gov/revocation-of-the-terrorist-designations-of-the-revolutionary-armed-forces-of-colombia-farc-and-additional-terrorist-designations/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "2016 peace deal",
+                    "note": "Not drawn: Colombian voters narrowly rejected an initial peace text in an earlier referendum before the Colombian government and FARC signed the revised accord at Teatro Colón on 24 November 2016 (MercoPress).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 3.6,
+                        "lng": -75.4,
+                        "dist": 0.13,
+                        "tilt": 22
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "colombia-gov",
+                            "preferredSide": "r",
+                            "note": "24 Nov 2016 signing"
+                        },
+                        {
+                            "id": "farc-signatories",
+                            "preferredSide": "b",
+                            "note": "Cauca & nationwide (>13,600)"
+                        }
+                    ],
+                    "connections": [
+                        "accord-land-seats"
+                    ]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Miravalle & gaps",
+                    "note": "Not drawn: Nationwide, armed groups including former paramilitaries, the ELN, and dissidents grew from around 15,000 in 2022 to 28,000 by 2026 (Al Jazeera); Colombia’s Ombudsman recorded 521 murdered peace signatories through November 2026 (MercoPress), while humanitarian needs rose from 5.8 million to 8.1 million civilians (NRC).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 2.7,
+                        "lng": -75,
+                        "dist": 0.13,
+                        "tilt": 20
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "colombia-gov",
+                            "preferredSide": "r",
+                            "note": "90-day land pause (Aug 2026)"
+                        },
+                        {
+                            "id": "rural-beneficiaries",
+                            "preferredSide": "t",
+                            "note": "Nariño & rural Colombia"
+                        },
+                        {
+                            "id": "miravalle-signatories",
+                            "preferredSide": "r",
+                            "note": "42 families fled (Aug 2024)"
+                        },
+                        {
+                            "id": "calarca-dissidents",
+                            "preferredSide": "r",
+                            "note": "Caquetá dissidents"
+                        }
+                    ],
+                    "connections": [
+                        "dissidents-force-evacuation",
+                        "colombia-land-delivery"
+                    ]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Lost seats & cuts",
+                    "note": "Not drawn: After its transitional quota expired, Comunes won roughly 114,000 Senate votes in March 2026—below the 3% threshold—losing all seats in Congress before electoral regulators canceled its legal party status under Resolution 4006 in October (City Paper Bogotá, ABColombia).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 3.6,
+                        "lng": -75.4,
+                        "dist": 0.13,
+                        "tilt": 22
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "colombia-gov",
+                            "preferredSide": "r",
+                            "note": "37% ARN cut, 90-day review"
+                        },
+                        {
+                            "id": "farc-signatories",
+                            "preferredSide": "b",
+                            "note": "Comunes lost seats"
+                        }
+                    ],
+                    "connections": [
+                        "espriella-cuts-reintegration"
+                    ]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Narrowed UN check",
+                    "note": "Not drawn: On 30 October 2026, the UN Security Council unanimously renewed the UN Verification Mission through 31 October 2027 while discontinuing Comprehensive Rural Reform monitoring at Bogotá’s request (UNVMC); only 36% of accord commitments were fulfilled and UN Secretary-General António Guterres warned that five years remained (MercoPress, UN).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 20,
+                        "lng": -84,
+                        "dist": 0.82,
+                        "tilt": 12
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "un-verification-mission"
+                        },
+                        {
+                            "id": "us-gov",
+                            "preferredSide": "l",
+                            "note": "2021 sanctions split"
+                        },
+                        {
+                            "id": "farc-signatories",
+                            "preferredSide": "l",
+                            "note": "FARC org delisted"
+                        },
+                        {
+                            "id": "dissidents-fto",
+                            "preferredSide": "r",
+                            "note": "FTO blacklisted"
+                        }
+                    ],
+                    "connections": [
+                        "un-monitors-reintegration",
+                        "us-lifts-farc-sanctions",
+                        "us-blacklists-dissidents"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Actors and links across Bogotá, Cauca, Nariño, Miravalle, Caquetá, Washington, and the UN Verification Mission.",
+                    "note": "Not drawn: The earlier referendum rejection, Security Council renewal of UNVMC’s narrowed mandate, Comunes’s 2026 seat loss and party deregistration, 28,000 nationwide armed fighters, 521 Ombudsman-recorded signatory killings, and the 36% Kroc implementation score are noted in text.",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 18,
+                        "lng": -79,
+                        "dist": 0.96,
+                        "tilt": 12
+                    },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "colombia-all-actors",
+                            "name": "Colombia: 6 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 4,
+                            "lng": -74.5,
+                            "preferredSide": "r",
+                            "memberIds": [
+                                "colombia-gov",
+                                "farc-signatories",
+                                "rural-beneficiaries",
+                                "miravalle-signatories",
+                                "calarca-dissidents",
+                                "dissidents-fto"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "colombia-gov"
+                        },
+                        {
+                            "id": "farc-signatories"
+                        },
+                        {
+                            "id": "rural-beneficiaries"
+                        },
+                        {
+                            "id": "miravalle-signatories"
+                        },
+                        {
+                            "id": "calarca-dissidents"
+                        },
+                        {
+                            "id": "dissidents-fto"
+                        },
+                        {
+                            "id": "us-gov",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "un-verification-mission"
+                        }
+                    ],
+                    "connections": [
+                        "accord-land-seats",
+                        "dissidents-force-evacuation",
+                        "colombia-land-delivery",
+                        "espriella-cuts-reintegration",
+                        "un-monitors-reintegration",
+                        "us-lifts-farc-sanctions",
+                        "us-blacklists-dissidents"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "LatinAmerica",
