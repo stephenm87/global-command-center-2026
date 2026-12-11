@@ -2528,18 +2528,18 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "id": "farc-signatories",
                     "name": "Disarmed FARC & signatories",
                     "level": "local",
-                    "role": "The dissolved FARC organization and more than 13,000 fighters, including Jorge Suarez, who agreed to the 2016 peace treaty and disarmed.",
-                    "sourceUrl": "https://www.aljazeera.com/news/longform/2026/11/24/ten-years-after-its-2016-peace-deal-colombia-faces-a-return-to-conflict",
+                    "role": "The dissolved FARC organization and more than 13,600 fighters—including Osvaldo Mendoza, who organized disarmament in a village in Cauca department—who laid down weapons after the 24 November 2016 accord.",
+                    "sourceUrl": "https://en.mercopress.com/2026/11/24/colombia-s-peace-deal-turns-ten-with-36-of-its-commitments-fulfilled",
                     "location": {
                         "kind": "area",
-                        "label": "Colombia (reintegration sites)",
+                        "label": "Cauca & nationwide signatories",
                         "countries": [
                             "Colombia"
                         ],
                         "anchor": {
-                            "latitude": 4,
-                            "longitude": -73.25,
-                            "gazetteer": "GeoNames 3686110 (Colombia)"
+                            "latitude": 2.5,
+                            "longitude": -76.83333,
+                            "gazetteer": "GeoNames 3687029 (Departamento del Cauca)"
                         }
                     }
                 },
@@ -2547,18 +2547,18 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "id": "rural-beneficiaries",
                     "name": "Rural land beneficiaries",
                     "level": "local",
-                    "role": "Peasants, rural women, and victims who received nearly 370,000 hectares of farmland under the outgoing Petro administration toward the accord’s 3-million-hectare pledge.",
-                    "sourceUrl": "https://www.securitycouncilreport.org/whatsinblue/2026/10/colombia-vote-on-verification-mission-mandate-renewal-5.php",
+                    "role": "More than 10 million Colombian peasants living in rural areas covered by Comprehensive Rural Reform; former interior minister Juan Fernando Cristo cited regions such as Catatumbo, Cauca, and Nariño as damaged by implementation failures.",
+                    "sourceUrl": "https://justiceforcolombia.org/the-goverment-wants-to-dismantle-the-peace-agreement-former-foreign-minister-juan-fernando-cristo/",
                     "location": {
                         "kind": "area",
-                        "label": "Colombia (rural farmland)",
+                        "label": "Nariño & rural Colombia",
                         "countries": [
                             "Colombia"
                         ],
                         "anchor": {
-                            "latitude": 4,
-                            "longitude": -73.25,
-                            "gazetteer": "GeoNames 3686110 (Colombia)"
+                            "latitude": 1.5,
+                            "longitude": -78,
+                            "gazetteer": "GeoNames 3674021 (Departamento de Nariño)"
                         }
                     }
                 },
@@ -2582,11 +2582,14 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "id": "calarca-dissidents",
                     "name": "FARC dissidents (Calarcá)",
                     "level": "local",
-                    "role": "FARC dissident faction under Calarcá whose threats led 42 peace-signatory families to evacuate the Miravalle settlement in Caquetá in August 2024.",
+                    "role": "FARC dissident faction led by \"Calarcá\" whose threats in Caquetá forced 42 peace-signatory families to evacuate the Miravalle reintegration site in August 2024.",
                     "sourceUrl": "https://www.elcolombiano.com/colombia/firmantes-de-paz-ya-abandonaron-miravalle-caqueta-por-amenza-disidencias-HA25253206",
                     "location": {
                         "kind": "area",
-                        "label": "Caquetá",
+                        "label": "Caquetá department",
+                        "countries": [
+                            "Colombia"
+                        ],
                         "anchor": {
                             "latitude": 0.75,
                             "longitude": -74,
@@ -2662,7 +2665,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "to": "miravalle-signatories",
                     "label": "Threats force Miravalle exit",
                     "type": "conflict",
-                    "side": -0.22,
+                    "side": -0.34,
                     "noShadow": true,
                     "text": "In August 2024, 42 former-combatant households evacuated the Miravalle reintegration settlement in Caquetá after receiving threats from FARC dissidents under Calarcá.",
                     "sourceUrl": "https://www.elcolombiano.com/colombia/firmantes-de-paz-ya-abandonaron-miravalle-caqueta-por-amenza-disidencias-HA25253206",
@@ -2677,7 +2680,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "to": "rural-beneficiaries",
                     "label": "Delivers nearly 370,000 ha",
                     "type": "support",
-                    "side": 0.22,
+                    "side": -0.28,
                     "noShadow": true,
                     "text": "By October 2026, Colombia’s outgoing Petro administration had delivered nearly 370,000 hectares to peasants, rural women, and victims toward the 3-million-hectare pledge before an August 90-day land-reform pause.",
                     "sourceUrl": "https://www.securitycouncilreport.org/whatsinblue/2026/10/colombia-vote-on-verification-mission-mandate-renewal-5.php",
@@ -2707,7 +2710,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "to": "farc-signatories",
                     "label": "Monitors fighter reintegration",
                     "type": "support",
-                    "side": -0.14,
+                    "side": 0.24,
                     "text": "The UN Verification Mission reported more than 11,000 former fighters remaining in active reintegration and individually verified 501 signatory killings through late September 2026.",
                     "sourceUrl": "https://colombia.unmissions.org/en/news/secretario-general-de-la-onu-destaca-la-resiliencia-de-las-instituciones-y-la",
                     "steps": [
@@ -2721,7 +2724,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "to": "farc-signatories",
                     "label": "Delists dissolved FARC org",
                     "type": "support",
-                    "side": -0.2,
+                    "side": 0.22,
                     "text": "On 30 November 2021, the U.S. Department of State revoked the Foreign Terrorist Organization designation of the dissolved FARC organization.",
                     "sourceUrl": "https://2021-2025.state.gov/revocation-of-the-terrorist-designations-of-the-revolutionary-armed-forces-of-colombia-farc-and-additional-terrorist-designations/",
                     "steps": [
@@ -2735,7 +2738,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "to": "dissidents-fto",
                     "label": "Blacklists active dissidents",
                     "type": "pressure",
-                    "side": 0.2,
+                    "side": -0.12,
                     "text": "On 30 November 2021, the U.S. Department of State designated breakaway factions Segunda Marquetalia and FARC-EP as Foreign Terrorist Organizations.",
                     "sourceUrl": "https://2021-2025.state.gov/revocation-of-the-terrorist-designations-of-the-revolutionary-armed-forces-of-colombia-farc-and-additional-terrorist-designations/",
                     "steps": [
@@ -2754,22 +2757,22 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                         "state"
                     ],
                     "cam": {
-                        "lat": 4.5,
-                        "lng": -73.8,
-                        "dist": 0.16,
-                        "tilt": 24
+                        "lat": 3.6,
+                        "lng": -75.4,
+                        "dist": 0.13,
+                        "tilt": 22
                     },
                     "bloc": false,
                     "actors": [
                         {
                             "id": "colombia-gov",
-                            "preferredSide": "l",
+                            "preferredSide": "r",
                             "note": "24 Nov 2016 signing"
                         },
                         {
                             "id": "farc-signatories",
-                            "preferredSide": "r",
-                            "note": ">13,000 disarmed"
+                            "preferredSide": "b",
+                            "note": "Cauca & nationwide (>13,600)"
                         }
                     ],
                     "connections": [
@@ -2785,32 +2788,32 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                         "state"
                     ],
                     "cam": {
-                        "lat": 2.8,
-                        "lng": -74,
-                        "dist": 0.22,
-                        "tilt": 24
+                        "lat": 2.7,
+                        "lng": -75,
+                        "dist": 0.13,
+                        "tilt": 20
                     },
                     "bloc": false,
                     "actors": [
                         {
                             "id": "colombia-gov",
-                            "preferredSide": "l",
-                            "note": "370k of 3M ha"
+                            "preferredSide": "r",
+                            "note": "90-day land pause (Aug 2026)"
                         },
                         {
                             "id": "rural-beneficiaries",
-                            "preferredSide": "r",
-                            "note": "peasants, women & victims"
+                            "preferredSide": "t",
+                            "note": "Nariño & rural Colombia"
                         },
                         {
                             "id": "miravalle-signatories",
-                            "preferredSide": "l",
-                            "note": "42 families fled"
+                            "preferredSide": "r",
+                            "note": "42 families fled (Aug 2024)"
                         },
                         {
                             "id": "calarca-dissidents",
                             "preferredSide": "r",
-                            "note": "Aug 2024 threats"
+                            "note": "Caquetá dissidents"
                         }
                     ],
                     "connections": [
@@ -2827,21 +2830,21 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                         "state"
                     ],
                     "cam": {
-                        "lat": 4.4,
-                        "lng": -73.7,
-                        "dist": 0.14,
+                        "lat": 3.6,
+                        "lng": -75.4,
+                        "dist": 0.13,
                         "tilt": 22
                     },
                     "bloc": false,
                     "actors": [
                         {
                             "id": "colombia-gov",
-                            "preferredSide": "l",
+                            "preferredSide": "r",
                             "note": "37% ARN cut, 90-day review"
                         },
                         {
                             "id": "farc-signatories",
-                            "preferredSide": "r",
+                            "preferredSide": "b",
                             "note": "Comunes lost seats"
                         }
                     ],
@@ -2860,7 +2863,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     ],
                     "cam": {
                         "lat": 20,
-                        "lng": -77.5,
+                        "lng": -84,
                         "dist": 0.82,
                         "tilt": 12
                     },
@@ -2871,17 +2874,17 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                         },
                         {
                             "id": "us-gov",
-                            "preferredSide": "r",
+                            "preferredSide": "l",
                             "note": "2021 sanctions split"
                         },
                         {
                             "id": "farc-signatories",
-                            "preferredSide": "r",
+                            "preferredSide": "l",
                             "note": "FARC org delisted"
                         },
                         {
                             "id": "dissidents-fto",
-                            "preferredSide": "b",
+                            "preferredSide": "r",
                             "note": "FTO blacklisted"
                         }
                     ],
@@ -2894,7 +2897,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 {
                     "key": "all",
                     "shortLabel": "All",
-                    "summary": "Every sourced actor and connection linking Bogotá, the dissolved FARC and signatories, rural land beneficiaries, Miravalle, Caquetá dissidents, FARC-EP and Segunda Marquetalia, the United States, and the UN Verification Mission.",
+                    "summary": "Actors and links across Bogotá, Cauca, Nariño, Miravalle, Caquetá, Washington, and the UN Verification Mission.",
                     "note": "Not drawn: The earlier referendum rejection, Security Council renewal of UNVMC’s narrowed mandate, Comunes’s 2026 seat loss and party deregistration, 28,000 nationwide armed fighters, 521 Ombudsman-recorded signatory killings, and the 36% Kroc implementation score are noted in text.",
                     "levels": [
                         "local",
@@ -2916,7 +2919,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                             "note": "Tap or hover to list",
                             "level": "state",
                             "lat": 4,
-                            "lng": -73.8,
+                            "lng": -74.5,
                             "preferredSide": "r",
                             "memberIds": [
                                 "colombia-gov",

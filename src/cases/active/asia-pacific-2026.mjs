@@ -3161,15 +3161,15 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "id": "kurunegala-households",
                     "name": "Households & commuters",
                     "level": "local",
-                    "role": "Sri Lankan families and commuters—including Kurunegala NGO director Sumika Perera, whose son waited five days for diesel, and Colombo taxi driver Chandana Vijith Kumara—hit by 2022 fuel limits.",
+                    "role": "Sri Lankan families and commuters—including Kurunegala NGO director Sumika Perera, whose son waited five days for diesel, and Colombo taxi driver Chandana Vijith Kumara, kept from his trip home to Mahiyangana—hit by 2022 fuel limits.",
                     "sourceUrl": "https://www.aljazeera.com/news/2022/7/27/how-can-we-cope-ask-sri-lankans-as-govt-limits-fuel-imports",
                     "location": {
                         "kind": "area",
-                        "label": "Sri Lanka (Kurunegala & metro)",
+                        "label": "Mahiyangana & Kurunegala",
                         "anchor": {
-                            "latitude": 7.4839,
-                            "longitude": 80.3683,
-                            "gazetteer": "GeoNames 1237980 (Kurunegala)"
+                            "latitude": 7.31667,
+                            "longitude": 80.98333,
+                            "gazetteer": "GeoNames 1236696 (Mahiyangana)"
                         }
                     }
                 },
@@ -3197,11 +3197,11 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "sourceUrl": "https://www.unocha.org/publications/report/sri-lanka/sri-lanka-cyclone-ditwah-situation-report-no-09-06-march-2026",
                     "location": {
                         "kind": "area",
-                        "label": "Kandy & Badulla highlands",
+                        "label": "Badulla & Kandy highlands",
                         "anchor": {
-                            "latitude": 7.2906,
-                            "longitude": 80.6336,
-                            "gazetteer": "GeoNames 1241622 (Kandy)"
+                            "latitude": 6.9802,
+                            "longitude": 81.0577,
+                            "gazetteer": "GeoNames 1250615 (Badulla)"
                         }
                     }
                 },
@@ -3233,7 +3233,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "to": "kurunegala-households",
                     "label": "Rations weekly petrol",
                     "type": "pressure",
-                    "side": -0.24,
+                    "side": 0.24,
                     "noShadow": true,
                     "text": "Limiting fuel imports in July 2022, authorities imposed a 16-litre weekly petrol quota for small cars—later raised to 20 litres—leaving families and taxi drivers waiting days in fuel queues.",
                     "sourceUrl": "https://www.aljazeera.com/news/2022/7/27/how-can-we-cope-ask-sri-lankans-as-govt-limits-fuel-imports",
@@ -3248,7 +3248,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "to": "sri-lanka-gov",
                     "label": "Protests oust president",
                     "type": "pressure",
-                    "side": 0.24,
+                    "side": -0.24,
                     "noShadow": true,
                     "text": "After Sri Lanka defaulted on foreign debt in 2022 amid shortages of fuel, food, and medicine, mass street protests forced President Gotabaya Rajapaksa from office.",
                     "sourceUrl": "https://www.reuters.com/world/asia-pacific/sri-lanka-budget-faces-post-imf-test-energy-costs-bite-2026-11-06/",
@@ -3304,27 +3304,14 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "id": "cyclone-relief-grants",
                     "from": "sri-lanka-gov",
                     "to": "kandy-badulla-displaced",
-                    "label": "Slowed cyclone relief grants",
+                    "label": "Pays cyclone relief grants",
                     "type": "support",
-                    "side": 0.22,
+                    "side": -0.34,
                     "noShadow": true,
-                    "text": "After Cyclone Ditwah displaced over 153,000 Sri Lankans nationwide as of 6 March 2026, UN OCHA reported that damaged roads and missing land titles slowed relief grants and risked excluding informal households.",
+                    "text": "Sri Lanka paid cash relief after Cyclone Ditwah killed 646 people and left 173 missing, though UN OCHA reported some payments awaited beneficiary-list verification and households lacking land documentation faced barriers to reconstruction grants.",
                     "sourceUrl": "https://www.unocha.org/publications/report/sri-lanka/sri-lanka-cyclone-ditwah-situation-report-no-09-06-march-2026",
                     "steps": [
                         4,
-                        "all"
-                    ]
-                },
-                {
-                    "id": "imf-7th-review-sla",
-                    "from": "imf-program",
-                    "to": "sri-lanka-gov",
-                    "label": "Staff agree 7th review",
-                    "type": "support",
-                    "side": 0.16,
-                    "text": "On 4 October 2026, IMF staff reached agreement on Sri Lanka’s seventh review—unlocking about US$345 million upon Board approval—as end-August gross reserves reached US$6.9 billion.",
-                    "sourceUrl": "https://www.imf.org/en/news/articles/2026/10/04/pr26318-sri-lanka-imf-reaches-sla-on-7th-review-under-the-eff",
-                    "steps": [
                         "all"
                     ]
                 },
@@ -3334,7 +3321,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "to": "kurunegala-households",
                     "label": "Funds fuel, power subsidies",
                     "type": "support",
-                    "side": 0.24,
+                    "side": -0.34,
                     "noShadow": true,
                     "text": "Amid war-driven energy costs and 8.3% Colombo inflation in October 2026, the government maintained fuel and electricity subsidies.",
                     "sourceUrl": "https://www.reuters.com/world/asia-pacific/sri-lanka-budget-faces-post-imf-test-energy-costs-bite-2026-11-06/",
@@ -3355,8 +3342,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     ],
                     "cam": {
                         "lat": 7.3,
-                        "lng": 80.3,
-                        "dist": 0.1,
+                        "lng": 80.4,
+                        "dist": 0.09,
                         "tilt": 22
                     },
                     "bloc": false,
@@ -3368,12 +3355,12 @@ export const ASIA_PACIFIC_CASES_2026 = [
                         },
                         {
                             "id": "kurunegala-households",
-                            "preferredSide": "l",
-                            "note": "Son waited 5 days for diesel"
+                            "preferredSide": "b",
+                            "note": "missed Mahiyangana visits"
                         },
                         {
                             "id": "sri-lanka-protesters",
-                            "preferredSide": "r",
+                            "preferredSide": "t",
                             "note": "2022 mass protests"
                         }
                     ],
@@ -3392,9 +3379,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                         "global"
                     ],
                     "cam": {
-                        "lat": 7,
-                        "lng": 80,
-                        "dist": 0.18,
+                        "lat": 7.1,
+                        "lng": 80.4,
+                        "dist": 0.13,
                         "tilt": 18
                     },
                     "bloc": false,
@@ -3450,15 +3437,15 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 {
                     "key": "4",
                     "shortLabel": "Cyclone & poverty",
-                    "note": "Not drawn: Nationwide, Cyclone Ditwah caused 646 confirmed fatalities and 173 missing as of 29 December 2025 (OCHA) and US$4.1 billion in estimated direct damage, including US$689 million in Kandy (World Bank); revised World Bank figures put 2025 poverty at 16.9% (World Bank).",
+                    "note": "Not drawn: Nationwide, Cyclone Ditwah caused 646 confirmed fatalities and 173 missing as of 29 December 2025 (OCHA) and US$4.1 billion in estimated direct damage, including US$689 million in Kandy (World Bank); OCHA noted damaged roads disrupted access and services, while revised World Bank figures put 2025 poverty at 16.9% (OCHA, World Bank).",
                     "levels": [
                         "local",
                         "state"
                     ],
                     "cam": {
-                        "lat": 7.1,
-                        "lng": 80.2,
-                        "dist": 0.1,
+                        "lat": 7,
+                        "lng": 80.5,
+                        "dist": 0.09,
                         "tilt": 22
                     },
                     "bloc": false,
@@ -3470,7 +3457,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                         },
                         {
                             "id": "kandy-badulla-displaced",
-                            "preferredSide": "r",
+                            "preferredSide": "b",
                             "note": "153k+ displaced nationwide"
                         }
                     ],
@@ -3488,9 +3475,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                         "global"
                     ],
                     "cam": {
-                        "lat": 7,
-                        "lng": 80,
-                        "dist": 0.18,
+                        "lat": 7.1,
+                        "lng": 80.4,
+                        "dist": 0.13,
                         "tilt": 18
                     },
                     "bloc": false,
@@ -3500,12 +3487,12 @@ export const ASIA_PACIFIC_CASES_2026 = [
                         },
                         {
                             "id": "sri-lanka-gov",
-                            "preferredSide": "l",
+                            "preferredSide": "b",
                             "note": "Budget 2027 157–60"
                         },
                         {
                             "id": "kurunegala-households",
-                            "preferredSide": "r",
+                            "preferredSide": "t",
                             "note": "8.3% Oct inflation"
                         }
                     ],
@@ -3516,8 +3503,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 {
                     "key": "all",
                     "shortLabel": "All",
-                    "summary": "Every sourced actor and connection linking Colombo, Kurunegala households, nationwide protesters, Cyclone Ditwah survivors, the IMF, and international bondholders.",
-                    "note": "Not drawn: The 159-seat 2024 election result, 646 Cyclone Ditwah fatalities, US$4.1 billion estimated storm damage, 16.9% 2025 poverty estimate, LKR 60M business VAT threshold, and 43% debt-interest share of Budget 2027 revenue are noted in text.",
+                    "summary": "Actors and links across Colombo, Mahiyangana, Kandy, Badulla, international bondholders, and the IMF.",
+                    "note": "Not drawn: the 4 October 2026 IMF seventh-review staff-level agreement (~US$345 million pending Executive Board approval, US$6.9 billion end-August reserves), World Bank poverty estimates (11.5% in 2019 to 20.7% in 2023 and 15.8% projected for 2026), Colombo’s 8.3% October 2026 inflation, and Parliament’s 157–60 second-reading vote on Budget 2027.",
                     "levels": [
                         "local",
                         "state",
@@ -3525,7 +3512,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     ],
                     "cam": {
                         "lat": 7.2,
-                        "lng": 80.2,
+                        "lng": 80.4,
                         "dist": 0.18,
                         "tilt": 18
                     },
@@ -3538,7 +3525,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                             "note": "Tap or hover to list",
                             "level": "state",
                             "lat": 7.24,
-                            "lng": 80.28,
+                            "lng": 80.45,
                             "preferredSide": "r",
                             "memberIds": [
                                 "sri-lanka-gov",
@@ -3575,7 +3562,6 @@ export const ASIA_PACIFIC_CASES_2026 = [
                         "vat-hike-households",
                         "bondholders-rework-deal",
                         "cyclone-relief-grants",
-                        "imf-7th-review-sla",
                         "targeted-fuel-subsidies"
                     ]
                 }

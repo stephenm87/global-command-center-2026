@@ -1847,9 +1847,9 @@ export const EUROPE_EURASIA_CASES_2026 = [
                         "regional"
                     ],
                     "cam": {
-                        "lat": 50.2,
+                        "lat": 50.5,
                         "lng": 29.5,
-                        "dist": 0.26,
+                        "dist": 0.28,
                         "tilt": 10
                     },
                     "bloc": true,

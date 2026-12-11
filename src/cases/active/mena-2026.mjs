@@ -1885,24 +1885,10 @@ export const MENA_CASES_2026 = [
                 },
                 {
                     "id": "erbil-air-base",
-                    "name": "Erbil Air Base",
+                    "name": "Coalition forces, Erbil Air Base",
                     "level": "regional",
-                    "role": "Northern Iraqi base that hosted most of roughly 1,500 U.S. and Coalition forces before U.S. forces completed their departure on 30 September 2026.",
+                    "role": "U.S. and coalition personnel who completed their Operation Inherent Resolve departure from Erbil Air Base by 30 September 2026 under the bilateral transition plan.",
                     "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4614532/us-forces-end-operation-inherent-resolve-mission-in-iraq/",
-                    "location": {
-                        "kind": "pin",
-                        "place": "Erbil",
-                        "latitude": 36.19117,
-                        "longitude": 44.00943,
-                        "gazetteer": "GeoNames 95446 (Erbil)"
-                    }
-                },
-                {
-                    "id": "kurdistan-region",
-                    "name": "Kurdistan Region",
-                    "level": "local",
-                    "role": "Autonomous region whose Ministry of Peshmerga Affairs reported more than 1,000 drone and missile strikes since February 2026 as U.S. air defenses withdrew from Erbil.",
-                    "sourceUrl": "https://www.aljazeera.com/news/2026/9/30/how-does-iraqs-security-change-after-us-forces-withdraw",
                     "location": {
                         "kind": "pin",
                         "place": "Erbil",
@@ -1974,7 +1960,7 @@ export const MENA_CASES_2026 = [
                     "to": "isil-mosul",
                     "label": "Retakes Mosul from ISIL",
                     "type": "conflict",
-                    "side": 0.18,
+                    "side": 0.2,
                     "text": "In July 2017, Iraqi forces backed by coalition airstrikes retook Mosul from ISIL after urban combat that displaced over 800,000 residents and left over US$1 billion in basic rebuild needs.",
                     "sourceUrl": "https://www.bbc.com/news/world-middle-east-37702442",
                     "steps": [
@@ -1988,7 +1974,7 @@ export const MENA_CASES_2026 = [
                     "to": "amriyat-returnees",
                     "label": "Restores water, health services",
                     "type": "support",
-                    "side": -0.18,
+                    "side": 0.28,
                     "text": "In Amriyat Al-Fallujah, IOM Iraq restored 64 houses, three electricity grids, a water treatment plant, and a primary health centre.",
                     "sourceUrl": "https://iraq.iom.int/stories/returning-home-only-beginning",
                     "steps": [
@@ -2059,7 +2045,7 @@ export const MENA_CASES_2026 = [
                     "to": "kataib-hezbollah",
                     "label": "Enters Jurf al-Sakhar",
                     "type": "movement",
-                    "side": 0.24,
+                    "side": 0.34,
                     "noShadow": true,
                     "text": "Federal forces entered Jurf al-Sakhar under the 19 November 2026 deal, which provided for phased deployment of Iraqi army, federal police, and Popular Mobilization Forces brigades.",
                     "sourceUrl": "https://www.aljazeera.com/news/2026/11/22/what-next-for-iraqs-push-against-militias-following-jurf-al-sakhar-deal",
@@ -2081,7 +2067,7 @@ export const MENA_CASES_2026 = [
                     ],
                     "cam": {
                         "lat": 34.4,
-                        "lng": 43.4,
+                        "lng": 44.6,
                         "dist": 0.2,
                         "tilt": 20
                     },
@@ -2092,7 +2078,7 @@ export const MENA_CASES_2026 = [
                         },
                         {
                             "id": "isil-mosul",
-                            "preferredSide": "t",
+                            "preferredSide": "l",
                             "note": "retaken Jul 2017"
                         },
                         {
@@ -2158,7 +2144,7 @@ export const MENA_CASES_2026 = [
                     ],
                     "cam": {
                         "lat": 33.9,
-                        "lng": 43.9,
+                        "lng": 42.5,
                         "dist": 0.2,
                         "tilt": 20
                     },
@@ -2227,24 +2213,19 @@ export const MENA_CASES_2026 = [
                 {
                     "key": "5",
                     "shortLabel": "Jurf al-Sakhar deal",
-                    "note": "Not drawn: Prime Minister Ali al-Zaidi reportedly reached the 19 November 2026 compromise with Iranian mediation, while the deadline for bringing militia weapons under state control was extended to June 2027 (Al Jazeera).",
+                    "note": "Not drawn: Prime Minister Ali al-Zaidi reportedly reached the 19 November 2026 compromise with Iranian mediation, while security authority remains split among Baghdad commanders, Kurdistan Region forces, and militias facing a June 2027 state arms-control deadline (Al Jazeera).",
                     "levels": [
                         "local",
                         "state"
                     ],
                     "cam": {
-                        "lat": 34.4,
-                        "lng": 43.8,
-                        "dist": 0.14,
+                        "lat": 33.1,
+                        "lng": 44.3,
+                        "dist": 0.06,
                         "tilt": 22
                     },
                     "bloc": false,
                     "actors": [
-                        {
-                            "id": "kurdistan-region",
-                            "preferredSide": "t",
-                            "note": "northern security forces"
-                        },
                         {
                             "id": "iraq-gov",
                             "preferredSide": "r",
@@ -2263,8 +2244,8 @@ export const MENA_CASES_2026 = [
                 {
                     "key": "all",
                     "shortLabel": "All",
-                    "summary": "Every sourced actor and connection linking Baghdad, Mosul, Erbil, Tuz Khurmatu, Amriyat Al-Fallujah, Jurf al-Sakhar, Jordan, UNDP donors, and IOM Iraq.",
-                    "note": "Not drawn: UNAMI’s December 2025 closure, 1.03 million nationwide IDPs (Jan 2025), Tuz Khurmatu’s 18 blocked villages and civil-ID/compensation barriers (Dec 2024), reported Iranian mediation, and the June 2027 militia arms-control deadline are noted in text.",
+                    "summary": "Actors and links across Baghdad, Mosul, Erbil, Tuz Khurmatu, Amriyat Al-Fallujah, Jurf al-Sakhar, Jordan, UNDP donors, and IOM Iraq.",
+                    "note": "Not drawn: UNAMI’s December 2025 closure, 1.03 million nationwide IDPs (Jan 2025), Tuz Khurmatu’s 18 blocked villages and civil-ID/compensation barriers (Dec 2024), Kurdistan Region air-defense warnings, reported Iranian mediation, and the June 2027 militia arms-control deadline.",
                     "levels": [
                         "local",
                         "state",
@@ -2282,7 +2263,7 @@ export const MENA_CASES_2026 = [
                     "clusters": [
                         {
                             "id": "iraq-all-actors",
-                            "name": "Iraq: 8 actors",
+                            "name": "Iraq: 7 actors",
                             "note": "Tap or hover to list",
                             "level": "state",
                             "lat": 34.1,
@@ -2295,7 +2276,6 @@ export const MENA_CASES_2026 = [
                                 "amriyat-returnees",
                                 "tuz-khurmatu-displaced",
                                 "erbil-air-base",
-                                "kurdistan-region",
                                 "kataib-hezbollah"
                             ]
                         }
@@ -2318,9 +2298,6 @@ export const MENA_CASES_2026 = [
                         },
                         {
                             "id": "erbil-air-base"
-                        },
-                        {
-                            "id": "kurdistan-region"
                         },
                         {
                             "id": "kataib-hezbollah"

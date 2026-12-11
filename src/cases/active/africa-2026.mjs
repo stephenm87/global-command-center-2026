@@ -3434,18 +3434,18 @@ export const AFRICA_CASES_2026 = [
                     "id": "gen-z-protesters",
                     "name": "Kenyan protesters",
                     "level": "local",
-                    "role": "Residents, workers, students, and civic groups across Kenya who held 839 documented protests in 2025 and 453 in the first half of 2026—a 29% year-on-year rise.",
-                    "sourceUrl": "https://www.amnestykenya.org/odipodev-and-aik-release-the-freedom-index-half-year-2026-report-exposing-rising-protests-in-kenya-and-continued-use-of-lethal-force-and-deepening-rights-crisis/",
+                    "role": "Demonstrators across Nairobi, Eldoret, Mombasa, and other towns—including December 2024 anti-abduction marches in which KNCHR logged 53 arrests nationwide, with 16 in Eldoret.",
+                    "sourceUrl": "https://www.knchr.org/Articles/ArtMID/2432/ArticleID/1214/Statement-on-the-Protests-against-Abductions-and-Enforced-Disappearances-in-Kenya",
                     "location": {
                         "kind": "area",
-                        "label": "Kenya (nationwide protests)",
+                        "label": "Eldoret & nationwide protests",
                         "countries": [
                             "Kenya"
                         ],
                         "anchor": {
-                            "latitude": 1,
-                            "longitude": 38,
-                            "gazetteer": "GeoNames 192950 (Kenya)"
+                            "latitude": 0.52036,
+                            "longitude": 35.26993,
+                            "gazetteer": "GeoNames 198629 (Eldoret)"
                         }
                     }
                 },
@@ -3453,15 +3453,18 @@ export const AFRICA_CASES_2026 = [
                     "id": "transport-operators",
                     "name": "Public transport operators",
                     "level": "local",
-                    "role": "Kenyan public transport operators who called off a planned strike resumption in May 2026 after President Ruto announced a diesel price cut of more than 4%.",
-                    "sourceUrl": "https://www.reuters.com/world/africa/kenya-cut-diesel-price-after-protests-against-soaring-energy-costs-2026-05-22/",
+                    "role": "Kenyan public transport operators whose nationwide May 2026 matatu strike blocked roads in Nairobi and stranded commuters over fuel price hikes.",
+                    "sourceUrl": "https://www.reuters.com/world/africa/protests-erupt-over-kenya-fuel-price-hikes-strike-strands-commuters-2026-05-18/",
                     "location": {
                         "kind": "area",
-                        "label": "Mombasa & transport routes",
+                        "label": "Nairobi roads & nationwide",
+                        "countries": [
+                            "Kenya"
+                        ],
                         "anchor": {
-                            "latitude": -4.05466,
-                            "longitude": 39.66359,
-                            "gazetteer": "GeoNames 186301 (Mombasa)"
+                            "latitude": 1,
+                            "longitude": 38,
+                            "gazetteer": "GeoNames 192950 (Kenya)"
                         }
                     }
                 },
@@ -3507,7 +3510,7 @@ export const AFRICA_CASES_2026 = [
                     "to": "kenya-gov",
                     "label": "Forces Finance Bill withdrawal",
                     "type": "pressure",
-                    "side": -0.22,
+                    "side": -0.24,
                     "noShadow": true,
                     "text": "After demonstrators protested US$2.7 billion in proposed taxes—including bread, cooking oil, and 2.5% car levies—and breached Parliament on 25 June 2024, President William Ruto declined to sign the bill.",
                     "sourceUrl": "https://www.reuters.com/world/africa/kenyas-finance-bill-why-has-it-triggered-protests-2024-06-25/",
@@ -3522,7 +3525,7 @@ export const AFRICA_CASES_2026 = [
                     "to": "gen-z-protesters",
                     "label": "60+ deaths in 2024",
                     "type": "conflict",
-                    "side": -0.22,
+                    "side": -0.24,
                     "noShadow": true,
                     "text": "The Kenya National Commission on Human Rights counted at least 60 deaths in the 2024 crackdown.",
                     "sourceUrl": "https://www.reuters.com/world/africa/kenyans-march-mark-anniversary-deadly-2024-anti-government-protests-2026-06-25/",
@@ -3550,8 +3553,8 @@ export const AFRICA_CASES_2026 = [
                     "id": "imf-drops-ninth-review",
                     "from": "imf-kenya",
                     "to": "kenya-gov",
-                    "label": "Agrees to drop review",
-                    "type": "support",
+                    "label": "Final loan review dropped",
+                    "type": "pressure",
                     "side": -0.18,
                     "text": "In March 2025, Kenyan Treasury and IMF negotiators agreed to drop the ninth review (~US$480 million undisbursed) of the expiring US$3.6 billion program after Kenya requested a new facility.",
                     "sourceUrl": "https://www.reuters.com/world/africa/imf-has-received-formal-request-new-kenya-funding-programme-2025-03-17/",
@@ -3566,7 +3569,7 @@ export const AFRICA_CASES_2026 = [
                     "to": "kenya-gov",
                     "label": "Quashes compensation panel",
                     "type": "pressure",
-                    "side": 0.24,
+                    "side": 0.48,
                     "noShadow": true,
                     "text": "The Kerugoya High Court quashed President Ruto’s victim compensation panel and assigned compensation administration to the Kenya National Commission on Human Rights.",
                     "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/kenya",
@@ -3631,10 +3634,10 @@ export const AFRICA_CASES_2026 = [
                         "state"
                     ],
                     "cam": {
-                        "lat": -1.5,
-                        "lng": 37,
-                        "dist": 0.14,
-                        "tilt": 26
+                        "lat": -0.5,
+                        "lng": 36.2,
+                        "dist": 0.13,
+                        "tilt": 22
                     },
                     "bloc": false,
                     "actors": [
@@ -3663,10 +3666,10 @@ export const AFRICA_CASES_2026 = [
                         "state"
                     ],
                     "cam": {
-                        "lat": -1.5,
-                        "lng": 37,
-                        "dist": 0.14,
-                        "tilt": 26
+                        "lat": -0.5,
+                        "lng": 36.2,
+                        "dist": 0.13,
+                        "tilt": 22
                     },
                     "bloc": false,
                     "actors": [
@@ -3724,10 +3727,10 @@ export const AFRICA_CASES_2026 = [
                         "global"
                     ],
                     "cam": {
-                        "lat": -1.3,
-                        "lng": 37.2,
-                        "dist": 0.2,
-                        "tilt": 20
+                        "lat": -0.4,
+                        "lng": 36.4,
+                        "dist": 0.135,
+                        "tilt": 18
                     },
                     "bloc": false,
                     "actors": [
@@ -3736,7 +3739,7 @@ export const AFRICA_CASES_2026 = [
                         },
                         {
                             "id": "gen-z-protesters",
-                            "preferredSide": "r",
+                            "preferredSide": "l",
                             "note": "Jun 2025 Ojwang rallies"
                         },
                         {
@@ -3765,9 +3768,9 @@ export const AFRICA_CASES_2026 = [
                         "global"
                     ],
                     "cam": {
-                        "lat": -1.8,
-                        "lng": 38,
-                        "dist": 0.26,
+                        "lat": -0.2,
+                        "lng": 36.8,
+                        "dist": 0.22,
                         "tilt": 18
                     },
                     "bloc": false,
@@ -3777,12 +3780,12 @@ export const AFRICA_CASES_2026 = [
                         },
                         {
                             "id": "gen-z-protesters",
-                            "preferredSide": "r",
+                            "preferredSide": "l",
                             "note": "1,292 protests logged"
                         },
                         {
                             "id": "kenya-gov",
-                            "preferredSide": "l",
+                            "preferredSide": "b",
                             "note": "May 2026 diesel cut"
                         },
                         {
@@ -3800,16 +3803,16 @@ export const AFRICA_CASES_2026 = [
                     "key": "all",
                     "shortLabel": "All",
                     "summary": "Every sourced actor and connection linking Nairobi, Kerugoya High Court, nationwide protesters, public transport operators, the IMF, and the UN Human Rights Office.",
-                    "note": "Not drawn: ODM cabinet nominations, the 2023 Finance Act appellate ruling, the December 2024 Tax Laws (Amendment) Act, abandoned March 2025 IMF review talks, October 2026 World Bank/AfDB financing talks, OHCHR’s call for independent probes, and 1,292 documented protests are noted in text.",
+                    "note": "Not drawn: the December 2024 Tax Laws (Amendment) Act, the 15% minimum top-up tax, the June 2025 death of Albert Ojwang, and Amnesty Kenya / Odipo Dev’s January 2025–June 2026 tally of 1,292 protest events (839 in 2025 and 453 in the first half of 2026).",
                     "levels": [
                         "local",
                         "state",
                         "global"
                     ],
                     "cam": {
-                        "lat": -1.5,
-                        "lng": 38,
-                        "dist": 0.28,
+                        "lat": -0.4,
+                        "lng": 36.8,
+                        "dist": 0.24,
                         "tilt": 16
                     },
                     "bloc": false,
@@ -3822,7 +3825,7 @@ export const AFRICA_CASES_2026 = [
                             "level": "state",
                             "lat": -0.9,
                             "lng": 37.05,
-                            "preferredSide": "l",
+                            "preferredSide": "b",
                             "memberIds": [
                                 "kenya-gov",
                                 "kerugoya-high-court"
@@ -3838,7 +3841,7 @@ export const AFRICA_CASES_2026 = [
                         },
                         {
                             "id": "gen-z-protesters",
-                            "preferredSide": "r"
+                            "preferredSide": "l"
                         },
                         {
                             "id": "transport-operators",
