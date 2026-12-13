@@ -9,7 +9,9 @@ import { geoDistance, geoOrthographic } from 'd3-geo';
 import { REPO_ROOT } from './_helpers/readAppSources.mjs';
 import {
     GLOBE_RADIUS,
+    MIN_3D_VISIBLE_ARROW_PX,
     computeArcProfile,
+    computeArcScreenMetrics,
     computeCameraPose,
     computeFlatTargetView,
     computeFloatingBadgeScreenSlots,
@@ -820,6 +822,7 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
 
                 const arcPoints = [];
                 const linkLabels = [];
+                const markerCircleById = new Map(resolvedList.map(m => [m.id, { x: m.x, y: m.y, r: m.r + 2 }]));
                 for (const cid of step.connections || []) {
                     const conn = connsById.get(cid);
                     if (!conn || !isStepConnectionVisible(conn, actorToCluster)) continue;
@@ -833,7 +836,7 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
                         const { len, drawnLen, quadAt, samplePts } = buildFlatArcGeometry(pF, pT, {
                             padA: endpointPad(conn.from, false),
                             padB: endpointPad(conn.to, true),
-                            side: conn.side || 0.16,
+                            side: (conn.sideFlat ?? conn.side) || 0.16,
                             fromFloating: fromFloat,
                             minLength: step.key === 'all' ? 0 : undefined,
                             bounds: { width: W, height: H, padding: 6 },
@@ -858,6 +861,11 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
                             ],
                         });
                     } else {
+                        const fromKey = clFrom ? clFrom.id : conn.from;
+                        const toKey = clTo ? clTo.id : conn.to;
+                        const fromCircle = !pF.isFloating ? markerCircleById.get(fromKey) : null;
+                        const toCircle = !pT.isFloating ? markerCircleById.get(toKey) : null;
+                        const allowBow = String(step.key) !== 'all' && !pF.isFloating && !pT.isFloating && Boolean(fromCircle && toCircle);
                         const prof = computeArcProfile([pF.lng, pF.lat], [pT.lng, pT.lat], {
                             camDist: cam.dist,
                             visBase: pose.visBase,
@@ -865,6 +873,16 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
                             isDrop: Boolean(pF.isFloating),
                             fromAlt: pF.alt,
                             toAlt: pT.alt,
+                            type: conn.type,
+                            bow3D: allowBow ? {
+                                pose,
+                                width: W,
+                                height: H,
+                                fovDeg,
+                                fromCircle,
+                                toCircle,
+                                minVisiblePx: MIN_3D_VISIBLE_ARROW_PX,
+                            } : null,
                         });
                         const pts = [];
                         const lastSampleIdx = Math.max(1, prof.pts.length - 2);
@@ -1185,7 +1203,7 @@ test('Phone flat maps draw every arrow between two placed actors at least 24px l
                 const geom = buildFlatArcGeometry(pF, pT, {
                     padA: endpointPad(conn.from, false),
                     padB: endpointPad(conn.to, true),
-                    side: conn.side || 0.16,
+                    side: (conn.sideFlat ?? conn.side) || 0.16,
                     fromFloating: false,
                     bounds: { width: W, height: H, padding: 6 },
                 });
@@ -1280,6 +1298,7 @@ test('Flat actor maps never render out-of-frame, marker-overlapping, or >14px-sh
     const byCaseId = new Map(CASE_STUDIES_2026.map(cs => [cs.id, cs]));
     const failures = [];
     let renderedPlaceCount = 0;
+    let clusterCircleCount = 0;
     const hadWindow = Object.prototype.hasOwnProperty.call(globalThis, 'window');
     const prevWindow = globalThis.window;
 
@@ -1336,20 +1355,33 @@ test('Flat actor maps never render out-of-frame, marker-overlapping, or >14px-sh
                         .rotate([-view.lng, -view.lat])
                         .scale(radius);
 
-                    // Collect rendered actor/cluster marker circles from SVG markup
+                    // Collect rendered actor and cluster marker circles from SVG markup
                     const actorCircles = [];
                     const nodeRe = /<g\b[^>]*class="[^"]*\bflat-node\b[^"]*"[^>]*>[\s\S]*?<\/g>/g;
                     let nm;
                     while ((nm = nodeRe.exec(markup)) !== null) {
                         const block = nm[0];
                         const tr = block.match(/transform="translate\(([-\d.]+),([-\d.]+)\)"/);
-                        const core = block.match(/<circle[^>]*r="([-\d.]+)"[^>]*class="flat-node-core"/);
+                        const circleTags = [...block.matchAll(/<circle\b([^>]*)>/g)];
+                        let coreRadius = null;
+                        let isClusterCircle = false;
+                        for (const [, attrs] of circleTags) {
+                            const clsMatch = attrs.match(/class="([^"]+)"/);
+                            if (!clsMatch || !/\bflat-node-core\b/.test(clsMatch[1])) continue;
+                            const rMatch = attrs.match(/\br="([-\d.]+)"/);
+                            if (!rMatch) continue;
+                            coreRadius = Number(rMatch[1]);
+                            isClusterCircle = /\bflat-cluster-core\b/.test(clsMatch[1]);
+                            break;
+                        }
                         const al = block.match(/aria-label="([^"]+)"/);
-                        if (tr && core) {
+                        if (tr && coreRadius != null) {
+                            if (isClusterCircle) clusterCircleCount += 1;
                             actorCircles.push({
                                 x: Number(tr[1]),
                                 y: Number(tr[2]),
-                                r: Number(core[1]),
+                                r: coreRadius,
+                                isCluster: isClusterCircle,
                                 label: al ? decodeXml(al[1]) : 'marker',
                             });
                         }
@@ -1396,5 +1428,178 @@ test('Flat actor maps never render out-of-frame, marker-overlapping, or >14px-sh
     }
 
     assert.ok(renderedPlaceCount > 100, `Expected >100 rendered place diamonds across phone+desktop views, got ${renderedPlaceCount}`);
+    assert.ok(clusterCircleCount >= 1, `Expected at least one cluster marker circle to be checked against place diamonds, got ${clusterCircleCount}`);
     assert.deepEqual(failures, [], `Flat place-diamond violations:\n${failures.join('\n')}`);
+});
+
+test('Desktop 3D maps draw every arrow between two placed actors with at least 24px visible outside both marker circles across all numbered steps', () => {
+    const W = 532;
+    const H = 538;
+    const fovDeg = 50;
+    const MIN_VISIBLE_PX = 24;
+    const coordOf = actor => (
+        actor?.location?.kind === 'pin'
+            ? { lat: actor.location.latitude, lng: actor.location.longitude }
+            : actor?.location?.kind === 'area' && actor.location.anchor
+                ? { lat: actor.location.anchor.latitude, lng: actor.location.anchor.longitude }
+                : null
+    );
+    const measureVisibleOutsideCircles = (pts, pose, fromCircle, toCircle) => {
+        const proj = pts
+            .map(p => projectPointWithPose(latLngAltToVec3(p[1], p[0], p[2], GLOBE_RADIUS), pose, W, H, fovDeg))
+            .filter(p => p.visibleOnHorizon);
+        let vis = 0;
+        const sub = 8;
+        for (let i = 0; i < proj.length - 1; i += 1) {
+            const a = proj[i];
+            const b = proj[i + 1];
+            const seg = Math.hypot(b.x - a.x, b.y - a.y);
+            for (let s = 0; s < sub; s += 1) {
+                const frac = (s + 0.5) / sub;
+                const mx = a.x + (b.x - a.x) * frac;
+                const my = a.y + (b.y - a.y) * frac;
+                if (
+                    Math.hypot(mx - fromCircle.x, my - fromCircle.y) >= fromCircle.r
+                    && Math.hypot(mx - toCircle.x, my - toCircle.y) >= toCircle.r
+                ) {
+                    vis += seg / sub;
+                }
+            }
+        }
+        return vis;
+    };
+
+    const failures = [];
+    const hitFailures = [];
+    let checkedLinks = 0;
+
+    for (const caseId of EXPECTED_ACTOR_MAP_IDS) {
+        const cs = CASE_STUDIES_2026.find(c => c.id === caseId);
+        assert.ok(cs?.actorMap, `Expected actorMap on ${caseId}`);
+        const byId = new Map(cs.actorMap.actors.map(a => [a.id, a]));
+        const connsById = new Map(cs.actorMap.connections.map(c => [c.id, c]));
+
+        for (const step of cs.actorMap.steps) {
+            const isAll = String(step.key) === 'all';
+            const { clusters, actorToCluster } = buildStepClusterIndex(step);
+            const entries = step.actors || [];
+            const floating = entries.map(e => byId.get(e.id)).filter(a => a?.location?.kind === 'noSinglePlace');
+            const surf = [
+                ...entries.filter(e => !actorToCluster.has(e.id)).map(e => coordOf(byId.get(e.id))).filter(Boolean),
+                ...clusters.map(cl => ({ lat: cl.lat, lng: cl.lng })),
+            ];
+            const cam = fitCameraToActors(step.cam, surf, W, H, { fovDeg, hasFloatingBadges: floating.length > 0 });
+            const pose = computeCameraPose(cam, { h: 0, t: 0 }, 0, GLOBE_RADIUS);
+            const slots = computeFloatingBadgeScreenSlots(floating, W, H);
+            const posMap = new Map();
+            const markers = [];
+
+            for (const entry of entries) {
+                if (actorToCluster.has(entry.id)) continue;
+                const actor = byId.get(entry.id);
+                if (actor.location.kind === 'noSinglePlace') {
+                    const sl = slots.find(s => s.id === actor.id);
+                    posMap.set(actor.id, { ...unprojectScreenToGlobeSpace(sl.cx, sl.cy, pose, W, H, fovDeg, GLOBE_RADIUS), isFloating: true });
+                    continue;
+                }
+                const co = coordOf(actor);
+                posMap.set(actor.id, { lat: co.lat, lng: co.lng, alt: pose.visBase, isFloating: false });
+                const pr = projectPointWithPose(latLngAltToVec3(co.lat, co.lng, pose.visBase, GLOBE_RADIUS), pose, W, H, fovDeg);
+                const r = entry.small ? 5 : actor.level === 'regional' ? 10.5 : actor.level === 'state' ? 8.5 : 7;
+                assert.ok(pr.visibleOnHorizon && pr.x >= 8 && pr.x <= W - 8 && pr.y >= 8 && pr.y <= H - 8, `${caseId} step ${step.key} actor ${actor.id} projected outside frame`);
+                markers.push({ id: actor.id, x: pr.x, y: pr.y, r, isPlace: false });
+            }
+            for (const cl of clusters) {
+                posMap.set(cl.id, { lat: cl.lat, lng: cl.lng, alt: pose.visBase, isFloating: false });
+                const pr = projectPointWithPose(latLngAltToVec3(cl.lat, cl.lng, pose.visBase, GLOBE_RADIUS), pose, W, H, fovDeg);
+                assert.ok(pr.visibleOnHorizon && pr.x >= 8 && pr.x <= W - 8 && pr.y >= 8 && pr.y <= H - 8, `${caseId} step ${step.key} cluster ${cl.id} projected outside frame`);
+                markers.push({ id: cl.id, x: pr.x, y: pr.y, r: CLUSTER_DOT_RADIUS, isPlace: false });
+            }
+            for (const loc of cs.map?.locations || []) {
+                const lat = Number(loc.latitude);
+                const lng = Number(loc.longitude);
+                const matched = entries.some(e => {
+                    const co = coordOf(byId.get(e.id));
+                    return co && Math.hypot(co.lat - lat, co.lng - lng) < 0.08;
+                });
+                if (matched) continue;
+                const pr = projectPointWithPose(latLngAltToVec3(lat, lng, pose.visBase, GLOBE_RADIUS), pose, W, H, fovDeg);
+                if (!pr.visibleOnHorizon || pr.x < 12 || pr.x > W - 12 || pr.y < 12 || pr.y > H - 12) continue;
+                markers.push({ id: `place:${loc.label}`, x: pr.x, y: pr.y, r: 5.5, isPlace: true });
+            }
+
+            const res = resolveMarkerCollisions(markers, { width: W, height: H, padding: 10, minGap: 2 });
+            const resolved = markers.map(m => ({ ...m, ...(res.get(m.id) || {}) }));
+            const circleById = new Map(resolved.map(m => [m.id, { x: m.x, y: m.y, r: m.r + 2 }]));
+
+            for (const cid of step.connections || []) {
+                const conn = connsById.get(cid);
+                if (!conn || !isStepConnectionVisible(conn, actorToCluster)) continue;
+                const fromKey = actorToCluster.get(conn.from)?.id || conn.from;
+                const toKey = actorToCluster.get(conn.to)?.id || conn.to;
+                const pF = posMap.get(fromKey);
+                const pT = posMap.get(toKey);
+                if (!pF || !pT) continue;
+                const fromCircle = !pF.isFloating ? circleById.get(fromKey) : null;
+                const toCircle = !pT.isFloating ? circleById.get(toKey) : null;
+                const allowBow = !isAll && !pF.isFloating && !pT.isFloating && Boolean(fromCircle && toCircle);
+
+                const prof = computeArcProfile([pF.lng, pF.lat], [pT.lng, pT.lat], {
+                    camDist: cam.dist,
+                    visBase: pose.visBase,
+                    side: conn.side || 0,
+                    isDrop: Boolean(pF.isFloating),
+                    fromAlt: pF.alt,
+                    toAlt: pT.alt,
+                    type: conn.type,
+                    bow3D: allowBow ? {
+                        pose,
+                        width: W,
+                        height: H,
+                        fovDeg,
+                        fromCircle,
+                        toCircle,
+                        minVisiblePx: MIN_3D_VISIBLE_ARROW_PX,
+                    } : null,
+                });
+
+                if (allowBow) {
+                    checkedLinks += 1;
+                    const visPx = measureVisibleOutsideCircles(prof.pts, pose, fromCircle, toCircle);
+                    if (visPx < MIN_VISIBLE_PX) {
+                        failures.push(`${caseId} step ${step.key} ${conn.id}: ${visPx.toFixed(1)}px (< ${MIN_VISIBLE_PX}px outside visual circles)`);
+                    }
+                    const tip = prof.arrowTip || computeArcScreenMetrics(prof.pts, pose, W, H, fovDeg, fromCircle, toCircle).arrowTip;
+                    assert.ok(tip && Number.isFinite(tip.angleDeg), `${caseId} step ${step.key} ${conn.id}: missing readable arrowhead tip`);
+                    if (prof.bowed && conn.type !== 'conflict') {
+                        assert.ok(prof.dash < 0.6, `${caseId} step ${step.key} ${conn.id}: bowed dash fraction too large (${prof.dash.toFixed(2)})`);
+                    }
+                }
+
+                const pts = prof.pts
+                    .map(p => projectPointWithPose(latLngAltToVec3(p[1], p[0], p[2], GLOBE_RADIUS), pose, W, H, fovDeg))
+                    .filter(p => p.visibleOnHorizon);
+                for (const m of resolved) {
+                    if (m.id === fromKey || m.id === toKey) continue;
+                    let md = Infinity;
+                    for (let k = 1; k < pts.length - 1; k += 1) {
+                        md = Math.min(md, Math.hypot(pts[k].x - m.x, pts[k].y - m.y) - m.r);
+                    }
+                    if (md < 0) {
+                        hitFailures.push(`${caseId} step ${step.key} ${conn.id} -> ${m.id} (${md.toFixed(1)}px)`);
+                    }
+                }
+            }
+        }
+    }
+
+    assert.ok(checkedLinks >= 60, `Expected >=60 placed 3D arrows checked, got ${checkedLinks}`);
+    assert.deepEqual(failures, [], `Short 1440px 3D arrows found:\n${failures.join('\n')}`);
+    assert.deepEqual(hitFailures, [], `1440px 3D arcs crossing unrelated markers or place diamonds:\n${hitFailures.join('\n')}`);
+
+    // Somaliland sideFlat keeps 0.54 for flat while 3D uses 0.16
+    const som = CASE_STUDIES_2026.find(c => c.id === 'somaliland-recognition-red-sea-order');
+    const rej = som.actorMap.connections.find(c => c.id === 'somalia-rejects-israel');
+    assert.equal(rej.side, 0.16);
+    assert.equal(rej.sideFlat, 0.54);
 });

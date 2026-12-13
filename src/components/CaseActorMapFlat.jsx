@@ -473,7 +473,7 @@ export default function CaseActorMapFlat({
             const { d, len, drawnLen, quadAt, samplePts } = buildFlatArcGeometry(a, b, {
                 padA,
                 padB,
-                side: conn.side || 0.16,
+                side: (conn.sideFlat ?? conn.side) || 0.16,
                 fromFloating,
                 minLength: step.key === 'all' ? 0 : undefined,
                 bounds: { width, height, padding: 6 },

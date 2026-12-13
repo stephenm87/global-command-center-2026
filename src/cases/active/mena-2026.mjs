@@ -2003,7 +2003,8 @@ export const MENA_CASES_2026 = [
                     "to": "iraq-gov",
                     "label": "Completes 3,447 projects",
                     "type": "support",
-                    "side": 0.18,
+                    "side": 0.28,
+                    "sideFlat": 0.18,
                     "text": "By Q3 2025, UNDP’s stabilization facility had cumulatively completed 3,447 infrastructure projects across five liberated governorates ahead of its planned December 2026 transition end.",
                     "sourceUrl": "https://www.undp.org/iraq/publications/funding-facility-stabilization-2025-quarter-three-report",
                     "steps": [
@@ -2017,7 +2018,8 @@ export const MENA_CASES_2026 = [
                     "to": "coalition-jordan",
                     "label": "HQ moves to Jordan",
                     "type": "movement",
-                    "side": -0.18,
+                    "side": -0.08,
+                    "sideFlat": -0.18,
                     "text": "On 30 September 2026, U.S. forces completed departing Erbil Air Base—which hosted most of roughly 1,500 coalition personnel—and relocated the Coalition headquarters to Jordan for Syria operations.",
                     "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4614532/us-forces-end-operation-inherent-resolve-mission-in-iraq/",
                     "steps": [
