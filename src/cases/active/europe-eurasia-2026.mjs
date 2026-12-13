@@ -1859,12 +1859,12 @@ export const EUROPE_EURASIA_CASES_2026 = [
                         },
                         {
                             "id": "moldova-gov",
-                            "preferredSide": "l",
+                            "preferredSide": "tl",
                             "note": "Chișinău"
                         },
                         {
                             "id": "tiraspol-authorities",
-                            "preferredSide": "r",
+                            "preferredSide": "br",
                             "note": "refused €60M offer"
                         },
                         {

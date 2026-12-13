@@ -1892,7 +1892,7 @@ export const AFRICA_CASES_2026 = [
                     "to": "israel",
                     "label": "Calls visit incursion",
                     "type": "pressure",
-                    "side": 0.16,
+                    "side": -0.22,
                     "text": "Somalia's foreign ministry condemned Israeli Foreign Minister Gideon Sa'ar's 6 January 2026 visit to Hargeisa as an \"unauthorized incursion\" into Somali territory.",
                     "sourceUrl": "https://www.aljazeera.com/news/2026/1/6/israeli-fm-visits-somaliland-after-world-first-recognition-storm",
                     "steps": [3, "all"]
