@@ -2025,7 +2025,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     ],
                     "cam": {
                         "lat": 31.2,
-                        "lng": 74.6,
+                        "lng": 76.2,
                         "dist": 0.22,
                         "tilt": 22
                     },

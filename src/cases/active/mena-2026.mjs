@@ -2066,10 +2066,10 @@ export const MENA_CASES_2026 = [
                         "global"
                     ],
                     "cam": {
-                        "lat": 34.4,
-                        "lng": 44.6,
-                        "dist": 0.2,
-                        "tilt": 20
+                        "lat": 34.7,
+                        "lng": 43.6,
+                        "dist": 0.13,
+                        "tilt": 16
                     },
                     "bloc": false,
                     "actors": [
