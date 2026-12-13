@@ -70,7 +70,7 @@ export function boxIntersectsArcs(box, arcPoints = [], { excludeArcId = null, pa
 }
 
 export const FLAT_MIN_ARROW_LENGTH_PX = 32;
-export const FLAT_PLACE_FRAME_MARGIN = 12;
+export const FLAT_PLACE_FRAME_MARGIN = 16;
 
 export function isFlatPlaceInFrame(pt, width, height, margin = FLAT_PLACE_FRAME_MARGIN) {
     return Boolean(

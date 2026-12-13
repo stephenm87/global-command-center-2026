@@ -781,7 +781,8 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
                             const pr = projectPointWithPose(latLngAltToVec3(lat, lng, pose.visBase, GLOBE_RADIUS), pose, W, H, fovDeg);
                             return pr.visibleOnHorizon ? [pr.x, pr.y] : null;
                         })();
-                    if (!pt || pt[0] < 12 || pt[0] > W - 12 || pt[1] < 12 || pt[1] > H - 12) continue;
+                    const margin = mode === 'flat' ? 16 : 12;
+                    if (!pt || pt[0] < margin || pt[0] > W - margin || pt[1] < margin || pt[1] > H - margin) continue;
                     markers.push({ id: `place:${loc.label}`, x: pt[0], y: pt[1], r: 5.5 });
                     actorLabels.push({
                         id: `place:${loc.label}`,
@@ -796,10 +797,7 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
                     });
                 }
 
-                const collisionInput = mode === 'flat'
-                    ? markers.filter(m => !String(m.id).startsWith('place:'))
-                    : markers;
-                const resolved = resolveMarkerCollisions(collisionInput, { width: W, height: H, padding: 10, minGap: 2 });
+                const resolved = resolveMarkerCollisions(markers, { width: W, height: H, padding: 10, minGap: 2 });
                 const resolvedList = markers.map(m => {
                     const r = resolved.get(m.id);
                     const updated = r ? { ...m, x: r.x, y: r.y } : m;
@@ -1146,6 +1144,18 @@ test('Phone flat maps draw every arrow between two placed actors at least 24px l
                 markers.push({ id: cl.id, x: pt[0], y: pt[1], r: CLUSTER_DOT_RADIUS });
                 posMap.set(cl.id, pt);
             }
+            for (const loc of cs.map?.locations || []) {
+                const lat = Number(loc.latitude);
+                const lng = Number(loc.longitude);
+                const matched = entries.some(e => {
+                    const co = coordOf(byId.get(e.id));
+                    return co && Math.hypot(co[0] - lng, co[1] - lat) < 0.08;
+                });
+                if (matched || !isVisible([lng, lat])) continue;
+                const pt = projection([lng, lat]);
+                if (!pt || pt[0] < 16 || pt[0] > W - 16 || pt[1] < 16 || pt[1] > H - 16) continue;
+                markers.push({ id: `place:${loc.label}`, x: pt[0], y: pt[1], r: 5.5 });
+            }
 
             const resolved = resolveMarkerCollisions(markers, { width: W, height: H, padding: 10, minGap: 2 });
             for (const m of markers) {
@@ -1227,7 +1237,7 @@ test('Phone flat maps draw every arrow between two placed actors at least 24px l
     assert.ok(clippedFlip.quadAt(0.5)[1] >= 6, `Expected bowed arc near top edge to flip inward, got y=${clippedFlip.quadAt(0.5)[1]}`);
 });
 
-test('Flat actor maps never render out-of-frame or displaced place diamonds at phone and desktop sizes', async t => {
+test('Flat actor maps never render out-of-frame, marker-overlapping, or >14px-shifted place diamonds at phone and desktop sizes', async t => {
     const vite = await createServer({
         configFile: false,
         root: REPO_ROOT,
@@ -1264,7 +1274,9 @@ test('Flat actor maps never render out-of-frame or displaced place diamonds at p
         .replace(/&quot;/g, '"')
         .replace(/&#x27;|&#39;/g, "'");
 
-    const PLACE_MARGIN = 12;
+    const PLACE_MARGIN = 16;
+    const MAX_SHIFT_PX = 14;
+    const PLACE_RADIUS = 5.5;
     const byCaseId = new Map(CASE_STUDIES_2026.map(cs => [cs.id, cs]));
     const failures = [];
     let renderedPlaceCount = 0;
@@ -1324,6 +1336,25 @@ test('Flat actor maps never render out-of-frame or displaced place diamonds at p
                         .rotate([-view.lng, -view.lat])
                         .scale(radius);
 
+                    // Collect rendered actor/cluster marker circles from SVG markup
+                    const actorCircles = [];
+                    const nodeRe = /<g\b[^>]*class="[^"]*\bflat-node\b[^"]*"[^>]*>[\s\S]*?<\/g>/g;
+                    let nm;
+                    while ((nm = nodeRe.exec(markup)) !== null) {
+                        const block = nm[0];
+                        const tr = block.match(/transform="translate\(([-\d.]+),([-\d.]+)\)"/);
+                        const core = block.match(/<circle[^>]*r="([-\d.]+)"[^>]*class="flat-node-core"/);
+                        const al = block.match(/aria-label="([^"]+)"/);
+                        if (tr && core) {
+                            actorCircles.push({
+                                x: Number(tr[1]),
+                                y: Number(tr[2]),
+                                r: Number(core[1]),
+                                label: al ? decodeXml(al[1]) : 'marker',
+                            });
+                        }
+                    }
+
                     const gTagRe = /<g\b[^>]*class="[^"]*\bflat-place-pin\b[^"]*"[^>]*>/g;
                     let match;
                     while ((match = gTagRe.exec(markup)) !== null) {
@@ -1340,11 +1371,20 @@ test('Flat actor maps never render out-of-frame or displaced place diamonds at p
                         const pt = projection([Number(loc.longitude), Number(loc.latitude)]);
                         assert.ok(pt, `${caseId} step ${step.key} (${vp.tag}): rendered place ${label} failed to project`);
                         const outOfFrame = pt[0] < PLACE_MARGIN || pt[0] > vp.width - PLACE_MARGIN || pt[1] < PLACE_MARGIN || pt[1] > vp.height - PLACE_MARGIN;
-                        const drift = Math.hypot(drawnX - pt[0], drawnY - pt[1]);
+                        const shift = Math.hypot(drawnX - pt[0], drawnY - pt[1]);
                         if (outOfFrame) {
                             failures.push(`${caseId} step ${step.key} (${vp.tag}) ${label}: rendered outside frame proj=(${pt[0].toFixed(1)},${pt[1].toFixed(1)}) drawn=(${drawnX.toFixed(1)},${drawnY.toFixed(1)})`);
-                        } else if (drift > 1) {
-                            failures.push(`${caseId} step ${step.key} (${vp.tag}) ${label}: displaced ${drift.toFixed(1)}px from projected position`);
+                        }
+                        if (shift > MAX_SHIFT_PX) {
+                            failures.push(`${caseId} step ${step.key} (${vp.tag}) ${label}: shifted ${shift.toFixed(1)}px (> ${MAX_SHIFT_PX}px) from projected position`);
+                        }
+                        for (const ac of actorCircles) {
+                            const dist = Math.hypot(drawnX - ac.x, drawnY - ac.y);
+                            if (dist < ac.r) {
+                                failures.push(`${caseId} step ${step.key} (${vp.tag}) ${label}: center inside marker ${ac.label} (dist=${dist.toFixed(1)}px < r=${ac.r})`);
+                            } else if (dist < ac.r + PLACE_RADIUS - 0.1) {
+                                failures.push(`${caseId} step ${step.key} (${vp.tag}) ${label}: overlaps marker ${ac.label} (dist=${dist.toFixed(1)}px < ${(ac.r + PLACE_RADIUS).toFixed(1)}px)`);
+                            }
                         }
                     }
                 }
@@ -1356,5 +1396,5 @@ test('Flat actor maps never render out-of-frame or displaced place diamonds at p
     }
 
     assert.ok(renderedPlaceCount > 100, `Expected >100 rendered place diamonds across phone+desktop views, got ${renderedPlaceCount}`);
-    assert.deepEqual(failures, [], `Out-of-frame or displaced flat place diamonds:\n${failures.join('\n')}`);
+    assert.deepEqual(failures, [], `Flat place-diamond violations:\n${failures.join('\n')}`);
 });

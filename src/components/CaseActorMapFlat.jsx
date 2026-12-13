@@ -411,6 +411,7 @@ export default function CaseActorMapFlat({
         const collisionTargets = [
             ...markers.map(m => ({ id: m.actor.id, x: m.x, y: m.y, r: m.r })),
             ...clusterMarkers.map(m => ({ id: m.cluster.id, x: m.x, y: m.y, r: m.r })),
+            ...extraPlaces.map(p => ({ id: `place:${p.loc.label}`, x: p.x, y: p.y, r: 5.5 })),
         ];
         const resolvedCoords = resolveMarkerCollisions(collisionTargets, { width, height, padding: 10, minGap: 2 });
         for (const m of markers) {
@@ -427,6 +428,13 @@ export default function CaseActorMapFlat({
                 m.x = p.x;
                 m.y = p.y;
                 clusterPositions.set(m.cluster.id, [p.x, p.y]);
+            }
+        }
+        for (const extra of extraPlaces) {
+            const p = resolvedCoords.get(`place:${extra.loc.label}`);
+            if (p) {
+                extra.x = p.x;
+                extra.y = p.y;
             }
         }
         for (const lbl of actorLabels) {
