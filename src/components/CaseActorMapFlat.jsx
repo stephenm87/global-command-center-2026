@@ -4,8 +4,10 @@ import * as topojson from 'topojson-client';
 import { computeFlatTargetView, computeFloatingBadgeScreenSlots, cubicInOut } from './actorMapCamera.mjs';
 import {
     CLUSTER_DOT_RADIUS,
+    FLAT_PLACE_FRAME_MARGIN,
     buildFlatArcGeometry,
     buildStepClusterIndex,
+    isFlatPlaceInFrame,
     isRelatedActorMapItem,
     isStepConnectionVisible,
     resolveMarkerCollisions,
@@ -384,7 +386,7 @@ export default function CaseActorMapFlat({
             });
             if (matchesStepActor || !isVisible(coord)) continue;
             const pt = projection(coord);
-            if (!pt) continue;
+            if (!pt || !isFlatPlaceInFrame(pt, width, height, FLAT_PLACE_FRAME_MARGIN)) continue;
             const isPlaceSel = selected?.kind === 'place' && selected.id === loc.label;
             extraPlaces.push({
                 loc,
@@ -409,7 +411,6 @@ export default function CaseActorMapFlat({
         const collisionTargets = [
             ...markers.map(m => ({ id: m.actor.id, x: m.x, y: m.y, r: m.r })),
             ...clusterMarkers.map(m => ({ id: m.cluster.id, x: m.x, y: m.y, r: m.r })),
-            ...extraPlaces.map(p => ({ id: `place:${p.loc.label}`, x: p.x, y: p.y, r: 5.5 })),
         ];
         const resolvedCoords = resolveMarkerCollisions(collisionTargets, { width, height, padding: 10, minGap: 2 });
         for (const m of markers) {
@@ -426,13 +427,6 @@ export default function CaseActorMapFlat({
                 m.x = p.x;
                 m.y = p.y;
                 clusterPositions.set(m.cluster.id, [p.x, p.y]);
-            }
-        }
-        for (const extra of extraPlaces) {
-            const p = resolvedCoords.get(`place:${extra.loc.label}`);
-            if (p) {
-                extra.x = p.x;
-                extra.y = p.y;
             }
         }
         for (const lbl of actorLabels) {
@@ -521,10 +515,16 @@ export default function CaseActorMapFlat({
             { x0: 6, y0: height - (width < 480 ? 116 : 132), x1: width < 480 ? 114 : 148, y1: height - 6 }, // bottom-left levels overlay
         ];
 
+        const labelMarkers = [
+            ...markers.map(m => ({ id: m.actor.id, x: m.x, y: m.y, r: m.r })),
+            ...clusterMarkers.map(m => ({ id: m.cluster.id, x: m.x, y: m.y, r: m.r })),
+            ...extraPlaces.map(p => ({ id: `place:${p.loc.label}`, x: p.x, y: p.y, r: 5.5 })),
+        ];
+
         const solvedLabels = solveActorMapLabels({
             width,
             height,
-            markers: collisionTargets,
+            markers: labelMarkers,
             floatingBadges: floatingSlots,
             actorLabels,
             linkLabels: linkLabelRequests,

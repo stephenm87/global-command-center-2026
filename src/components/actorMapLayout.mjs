@@ -69,7 +69,20 @@ export function boxIntersectsArcs(box, arcPoints = [], { excludeArcId = null, pa
     return false;
 }
 
-export const FLAT_MIN_ARROW_LENGTH_PX = 26;
+export const FLAT_MIN_ARROW_LENGTH_PX = 32;
+export const FLAT_PLACE_FRAME_MARGIN = 12;
+
+export function isFlatPlaceInFrame(pt, width, height, margin = FLAT_PLACE_FRAME_MARGIN) {
+    return Boolean(
+        pt
+        && Number.isFinite(pt[0])
+        && Number.isFinite(pt[1])
+        && pt[0] >= margin
+        && pt[0] <= width - margin
+        && pt[1] >= margin
+        && pt[1] <= height - margin,
+    );
+}
 
 export function quadBezierLength(p0, p1, p2, segments = 24) {
     let total = 0;

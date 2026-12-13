@@ -2,7 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import React from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { createServer } from 'vite';
 import { geoDistance, geoOrthographic } from 'd3-geo';
+import { REPO_ROOT } from './_helpers/readAppSources.mjs';
 import {
     GLOBE_RADIUS,
     computeArcProfile,
@@ -792,7 +796,10 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
                     });
                 }
 
-                const resolved = resolveMarkerCollisions(markers, { width: W, height: H, padding: 10, minGap: 2 });
+                const collisionInput = mode === 'flat'
+                    ? markers.filter(m => !String(m.id).startsWith('place:'))
+                    : markers;
+                const resolved = resolveMarkerCollisions(collisionInput, { width: W, height: H, padding: 10, minGap: 2 });
                 const resolvedList = markers.map(m => {
                     const r = resolved.get(m.id);
                     const updated = r ? { ...m, x: r.x, y: r.y } : m;
@@ -1139,18 +1146,6 @@ test('Phone flat maps draw every arrow between two placed actors at least 24px l
                 markers.push({ id: cl.id, x: pt[0], y: pt[1], r: CLUSTER_DOT_RADIUS });
                 posMap.set(cl.id, pt);
             }
-            for (const loc of cs.map?.locations || []) {
-                const lat = Number(loc.latitude);
-                const lng = Number(loc.longitude);
-                const matched = entries.some(e => {
-                    const co = coordOf(byId.get(e.id));
-                    return co && Math.hypot(co[0] - lng, co[1] - lat) < 0.08;
-                });
-                if (matched || !isVisible([lng, lat])) continue;
-                const pt = projection([lng, lat]);
-                if (!pt) continue;
-                markers.push({ id: `place:${loc.label}`, x: pt[0], y: pt[1], r: 5.5 });
-            }
 
             const resolved = resolveMarkerCollisions(markers, { width: W, height: H, padding: 10, minGap: 2 });
             for (const m of markers) {
@@ -1230,4 +1225,136 @@ test('Phone flat maps draw every arrow between two placed actors at least 24px l
         bounds: { width: 358, height: 440, padding: 6 },
     });
     assert.ok(clippedFlip.quadAt(0.5)[1] >= 6, `Expected bowed arc near top edge to flip inward, got y=${clippedFlip.quadAt(0.5)[1]}`);
+});
+
+test('Flat actor maps never render out-of-frame or displaced place diamonds at phone and desktop sizes', async t => {
+    const vite = await createServer({
+        configFile: false,
+        root: REPO_ROOT,
+        cacheDir: `/tmp/vite-gcc-flat-place-test-${process.pid}`,
+        appType: 'custom',
+        logLevel: 'silent',
+        esbuild: { jsx: 'automatic' },
+        optimizeDeps: { noDiscovery: true },
+        plugins: [
+            {
+                name: 'ignore-css-in-flat-place-test',
+                load(id) {
+                    if (id.endsWith('.css')) return 'export default {};';
+                    return null;
+                },
+            },
+        ],
+        server: { middlewareMode: true },
+    });
+    t.after(() => vite.close());
+
+    const { default: CaseActorMapFlat } = await vite.ssrLoadModule('/src/components/CaseActorMapFlat.jsx');
+    const coordOf = actor => (
+        actor?.location?.kind === 'pin'
+            ? [actor.location.longitude, actor.location.latitude]
+            : actor?.location?.kind === 'area' && actor.location.anchor
+                ? [actor.location.anchor.longitude, actor.location.anchor.latitude]
+                : null
+    );
+    const decodeXml = s => s
+        .replace(/&amp;/g, '&')
+        .replace(/&lt;/g, '<')
+        .replace(/&gt;/g, '>')
+        .replace(/&quot;/g, '"')
+        .replace(/&#x27;|&#39;/g, "'");
+
+    const PLACE_MARGIN = 12;
+    const byCaseId = new Map(CASE_STUDIES_2026.map(cs => [cs.id, cs]));
+    const failures = [];
+    let renderedPlaceCount = 0;
+    const hadWindow = Object.prototype.hasOwnProperty.call(globalThis, 'window');
+    const prevWindow = globalThis.window;
+
+    try {
+        for (const vp of [
+            { tag: 'phone 358x440', innerWidth: 390, width: 358, height: 440 },
+            { tag: 'desktop 533x540', innerWidth: null, width: 533, height: 540 },
+        ]) {
+            if (vp.innerWidth == null) {
+                delete globalThis.window;
+            } else {
+                globalThis.window = { innerWidth: vp.innerWidth };
+            }
+
+            for (const caseId of EXPECTED_ACTOR_MAP_IDS) {
+                const cs = byCaseId.get(caseId);
+                assert.ok(cs?.actorMap, `Expected actorMap on ${caseId}`);
+                const byId = new Map(cs.actorMap.actors.map(a => [a.id, a]));
+                const connsById = new Map(cs.actorMap.connections.map(c => [c.id, c]));
+                const locByLabel = new Map((cs.map?.locations || []).map(l => [l.label, l]));
+
+                for (const step of cs.actorMap.steps) {
+                    const markup = renderToStaticMarkup(React.createElement(CaseActorMapFlat, {
+                        actorMap: cs.actorMap,
+                        mapLocations: cs.map?.locations || [],
+                        activeStepKey: String(step.key),
+                        reducedMotion: true,
+                    }));
+
+                    const { clusters, actorToCluster } = buildStepClusterIndex(step);
+                    const entries = step.actors || [];
+                    const hasFloating = entries.some(e => byId.get(e.id)?.location?.kind === 'noSinglePlace');
+                    const surfaceCoords = [
+                        ...entries.filter(e => !actorToCluster.has(e.id)).map(e => coordOf(byId.get(e.id))).filter(Boolean),
+                        ...clusters.map(cl => [cl.lng, cl.lat]),
+                    ];
+                    const coordForActorId = id => {
+                        const cl = actorToCluster.get(id);
+                        return cl ? [cl.lng, cl.lat] : coordOf(byId.get(id));
+                    };
+                    const linkedCoordPairs = String(step.key) === 'all'
+                        ? []
+                        : (step.connections || [])
+                            .map(cid => connsById.get(cid))
+                            .filter(conn => conn && isStepConnectionVisible(conn, actorToCluster))
+                            .map(conn => [coordForActorId(conn.from), coordForActorId(conn.to)])
+                            .filter(([cA, cB]) => cA && cB);
+                    const view = computeFlatTargetView(step, surfaceCoords, vp.width, vp.height, hasFloating, linkedCoordPairs);
+                    const radius = Math.min(vp.width, vp.height) / (2 * Math.sin((Math.max(1, view.half) * Math.PI) / 180));
+                    const projection = geoOrthographic()
+                        .clipAngle(90)
+                        .precision(0.4)
+                        .translate([vp.width / 2, vp.height / 2 + (hasFloating ? 18 : 0)])
+                        .rotate([-view.lng, -view.lat])
+                        .scale(radius);
+
+                    const gTagRe = /<g\b[^>]*class="[^"]*\bflat-place-pin\b[^"]*"[^>]*>/g;
+                    let match;
+                    while ((match = gTagRe.exec(markup)) !== null) {
+                        const tag = match[0];
+                        const tr = tag.match(/transform="translate\(([-\d.]+),([-\d.]+)\)"/);
+                        const al = tag.match(/aria-label="Mapped place: ([^"]+)"/);
+                        assert.ok(tr && al, `${caseId} step ${step.key} (${vp.tag}): malformed place-pin markup`);
+                        renderedPlaceCount += 1;
+                        const drawnX = Number(tr[1]);
+                        const drawnY = Number(tr[2]);
+                        const label = decodeXml(al[1]);
+                        const loc = locByLabel.get(label);
+                        assert.ok(loc, `${caseId} step ${step.key} (${vp.tag}): unknown rendered place ${label}`);
+                        const pt = projection([Number(loc.longitude), Number(loc.latitude)]);
+                        assert.ok(pt, `${caseId} step ${step.key} (${vp.tag}): rendered place ${label} failed to project`);
+                        const outOfFrame = pt[0] < PLACE_MARGIN || pt[0] > vp.width - PLACE_MARGIN || pt[1] < PLACE_MARGIN || pt[1] > vp.height - PLACE_MARGIN;
+                        const drift = Math.hypot(drawnX - pt[0], drawnY - pt[1]);
+                        if (outOfFrame) {
+                            failures.push(`${caseId} step ${step.key} (${vp.tag}) ${label}: rendered outside frame proj=(${pt[0].toFixed(1)},${pt[1].toFixed(1)}) drawn=(${drawnX.toFixed(1)},${drawnY.toFixed(1)})`);
+                        } else if (drift > 1) {
+                            failures.push(`${caseId} step ${step.key} (${vp.tag}) ${label}: displaced ${drift.toFixed(1)}px from projected position`);
+                        }
+                    }
+                }
+            }
+        }
+    } finally {
+        if (hadWindow) globalThis.window = prevWindow;
+        else delete globalThis.window;
+    }
+
+    assert.ok(renderedPlaceCount > 100, `Expected >100 rendered place diamonds across phone+desktop views, got ${renderedPlaceCount}`);
+    assert.deepEqual(failures, [], `Out-of-frame or displaced flat place diamonds:\n${failures.join('\n')}`);
 });

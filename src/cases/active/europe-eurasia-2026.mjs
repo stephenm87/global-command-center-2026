@@ -1705,7 +1705,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                     "to": "tiraspol-authorities",
                     "label": "Allows prepaid gas transit",
                     "type": "support",
-                    "side": 0.24,
+                    "side": -0.24,
                     "text": "After the left bank refused the European Union's 60 million euro offer, Moldova's emergency commission on 10 February 2025 allowed gas transit to Transnistria with transit costs paid in advance.",
                     "sourceUrl": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
                     "steps": [
@@ -1719,7 +1719,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                     "to": "tiraspol-authorities",
                     "label": "Credit financing reported",
                     "type": "support",
-                    "side": 0.24,
+                    "side": -0.24,
                     "text": "According to de facto president Vadim Krasnoselsky, gas supplies based on Russian credit financing began flowing to Transnistria on 14 February 2025.",
                     "sourceUrl": "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0",
                     "steps": [
