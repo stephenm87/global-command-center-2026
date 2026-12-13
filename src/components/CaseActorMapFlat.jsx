@@ -162,6 +162,24 @@ export default function CaseActorMapFlat({
         ];
     }, [step, actorById, stepClusters, actorToCluster]);
 
+    const linkedCoordPairs = useMemo(() => {
+        if (!step || step.key === 'all') return [];
+        const coordForActorId = id => {
+            const cl = actorToCluster.get(id);
+            if (cl) return [cl.lng, cl.lat];
+            return actorCoord(actorById.get(id));
+        };
+        const pairs = [];
+        for (const cid of step.connections || []) {
+            const conn = connById.get(cid);
+            if (!conn || !isStepConnectionVisible(conn, actorToCluster)) continue;
+            const cA = coordForActorId(conn.from);
+            const cB = coordForActorId(conn.to);
+            if (cA && cB) pairs.push([cA, cB]);
+        }
+        return pairs;
+    }, [step, actorById, connById, actorToCluster]);
+
     const floatingActors = useMemo(() => {
         if (!step) return [];
         return (step.actors || [])
@@ -175,6 +193,7 @@ export default function CaseActorMapFlat({
         box.width,
         box.height,
         floatingActors.length > 0,
+        linkedCoordPairs,
     ));
     const currentViewRef = useRef(view);
     currentViewRef.current = view;
@@ -206,7 +225,7 @@ export default function CaseActorMapFlat({
     }, []);
 
     useEffect(() => {
-        const target = computeFlatTargetView(step, surfaceCoords, box.width, box.height, floatingActors.length > 0);
+        const target = computeFlatTargetView(step, surfaceCoords, box.width, box.height, floatingActors.length > 0, linkedCoordPairs);
         const stepId = `${actorMap?.focusCountry || ''}:${String(step?.key || activeStepKey)}`;
         const isStepTransition = mountInitRef.current && lastStepKeyRef.current !== stepId;
         mountInitRef.current = true;
@@ -240,7 +259,7 @@ export default function CaseActorMapFlat({
         };
         raf = requestAnimationFrame(tick);
         return () => cancelAnimationFrame(raf);
-    }, [actorMap?.focusCountry, activeStepKey, step, surfaceCoords, box.width, box.height, floatingActors.length, reducedMotion]);
+    }, [actorMap?.focusCountry, activeStepKey, step, surfaceCoords, linkedCoordPairs, box.width, box.height, floatingActors.length, reducedMotion]);
 
     const scene = useMemo(() => {
         if (!step) return null;
@@ -449,11 +468,13 @@ export default function CaseActorMapFlat({
             const fromFloating = fromActor?.location?.kind === 'noSinglePlace';
             const padA = endpointPad(conn.from, false);
             const padB = endpointPad(conn.to, true);
-            const { d, len, quadAt, samplePts } = buildFlatArcGeometry(a, b, {
+            const { d, len, drawnLen, quadAt, samplePts } = buildFlatArcGeometry(a, b, {
                 padA,
                 padB,
                 side: conn.side || 0.16,
                 fromFloating,
+                minLength: step.key === 'all' ? 0 : undefined,
+                bounds: { width, height, padding: 6 },
             });
             arcPoints.push({ id: conn.id, points: samplePts });
             const isSel = selected?.kind === 'connection' && selected.id === conn.id;
@@ -463,11 +484,12 @@ export default function CaseActorMapFlat({
                 isRelated: isRelatedActorMapItem(selected, 'connection', conn.id, step, connById),
                 isSelected: isSel,
             });
+            const labelCheckLen = step.key === 'all' ? len : drawnLen;
             linkLabelRequests.push({
                 id: conn.id,
                 label: conn.label,
                 priority: isSel ? 180 : conn.type === 'pressure' ? 68 : 60,
-                hidden: Boolean((step.quietLabels && !isSel) || len < 22),
+                hidden: Boolean((step.quietLabels && !isSel) || labelCheckLen < 22),
                 candidates: [
                     ...[0.5, 0.4, 0.6, 0.34, 0.66, 0.26, 0.74].map(t => {
                         const p = quadAt(t);

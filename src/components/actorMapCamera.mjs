@@ -344,10 +344,14 @@ export function computeFloatingBadgeScreenSlots(floatingActors, width, height) {
     return slots;
 }
 
+const FLAT_ZOOM_FLOOR_HALF_DEG = 1.2;
+const FLAT_COMFORTABLE_PAIR_PX = 58;
+const FLAT_MIN_ZOOM_BENEFIT_PAIR_PX = 44;
+
 /**
  * Computes auto-fitted orthographic view framing for the 2D flat fallback map.
  */
-export function computeFlatTargetView(step, surfaceCoords, width, height, hasFloating) {
+export function computeFlatTargetView(step, surfaceCoords, width, height, hasFloating, linkedCoordPairs = null) {
     if (!step) return { lng: 96, lat: 20, half: 10 };
     if (step.key === 'all' || !surfaceCoords.length) {
         return { lng: step.cam.lng, lat: step.cam.lat, half: Math.min(62, Math.max(18, step.cam.dist * 34)) };
@@ -367,20 +371,85 @@ export function computeFlatTargetView(step, surfaceCoords, width, height, hasFlo
     const rightPad = width < 640 ? 34 : 64;
     const topPad = hasFloating ? (width < 640 ? 112 : 84) : 34;
     const bottomPad = 104;
+    const ty = height / 2 + (hasFloating ? 16 : 0);
 
-    for (let i = 0; i < 18; i += 1) {
-        const scale = Math.min(width, height) / (2 * Math.sin((half * Math.PI) / 180));
-        testProj
-            .translate([width / 2, height / 2 + (hasFloating ? 16 : 0)])
+    const configureProj = h => {
+        const scale = Math.min(width, height) / (2 * Math.sin((h * Math.PI) / 180));
+        return testProj
+            .translate([width / 2, ty])
             .rotate([-step.cam.lng, -step.cam.lat])
             .scale(scale);
-        const fits = surfaceCoords.every(c => {
+    };
+
+    const fitsFrame = (h, guardKeyBox = false) => {
+        const proj = configureProj(h);
+        const keyPad = 16;
+        const keyX1 = (width < 480 ? 114 : 148) + keyPad;
+        const keyY0 = height - (width < 480 ? 116 : 132) - keyPad;
+        return surfaceCoords.every(c => {
             if (geoDistance(c, [step.cam.lng, step.cam.lat]) > 1.38) return false;
-            const p = testProj(c);
-            return p && p[0] >= leftPad && p[0] <= width - rightPad && p[1] >= topPad && p[1] <= height - bottomPad;
+            const p = proj(c);
+            if (!p) return false;
+            if (p[0] < leftPad || p[0] > width - rightPad || p[1] < topPad || p[1] > height - bottomPad) return false;
+            if (guardKeyBox && p[0] <= keyX1 && p[1] >= keyY0) return false;
+            return true;
         });
-        if (fits || half >= 62) break;
+    };
+
+    for (let i = 0; i < 18; i += 1) {
+        if (fitsFrame(half, false) || half >= 62) break;
         half = Math.min(62, half * 1.15);
     }
+
+    if (Array.isArray(linkedCoordPairs) && linkedCoordPairs.length > 0 && half > FLAT_ZOOM_FLOOR_HALF_DEG) {
+        const shortestPairPx = h => {
+            const proj = configureProj(h);
+            let minPx = Infinity;
+            for (const [cA, cB] of linkedCoordPairs) {
+                if (!cA || !cB) continue;
+                const pA = proj(cA);
+                const pB = proj(cB);
+                if (!pA || !pB) continue;
+                const d = Math.hypot(pB[0] - pA[0], pB[1] - pA[1]);
+                if (d < minPx) minPx = d;
+            }
+            return minPx;
+        };
+
+        if (shortestPairPx(half) < FLAT_COMFORTABLE_PAIR_PX) {
+            let cur = half;
+            const maxZoomSteps = Math.max(
+                24,
+                Math.ceil(Math.log(half / FLAT_ZOOM_FLOOR_HALF_DEG) / Math.log(1.12)) + 2,
+            );
+            for (let i = 0; i < maxZoomSteps; i += 1) {
+                if (cur <= FLAT_ZOOM_FLOOR_HALF_DEG || shortestPairPx(cur) >= FLAT_COMFORTABLE_PAIR_PX) break;
+                const cand = Math.max(FLAT_ZOOM_FLOOR_HALF_DEG, cur / 1.12);
+                if (fitsFrame(cand, true)) {
+                    cur = cand;
+                } else {
+                    let lo = cand;
+                    let hi = cur;
+                    for (let b = 0; b < 6; b += 1) {
+                        const mid = (lo + hi) / 2;
+                        if (fitsFrame(mid, true)) {
+                            hi = mid;
+                            if (shortestPairPx(hi) >= FLAT_COMFORTABLE_PAIR_PX) break;
+                        } else {
+                            lo = mid;
+                        }
+                    }
+                    cur = hi;
+                    break;
+                }
+            }
+            // Only commit tighter zoom when it actually opens the shortest pair enough
+            // to draw an unbowed arrow; otherwise keep regional framing and let close-pair bowing handle it.
+            if (shortestPairPx(cur) >= FLAT_MIN_ZOOM_BENEFIT_PAIR_PX) {
+                half = cur;
+            }
+        }
+    }
+
     return { lng: step.cam.lng, lat: step.cam.lat, half };
 }

@@ -2066,9 +2066,9 @@ export const MENA_CASES_2026 = [
                         "global"
                     ],
                     "cam": {
-                        "lat": 34.4,
-                        "lng": 44.6,
-                        "dist": 0.2,
+                        "lat": 34.5,
+                        "lng": 43.9,
+                        "dist": 0.14,
                         "tilt": 20
                     },
                     "bloc": false,

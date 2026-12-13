@@ -2776,7 +2776,7 @@ export const AFRICA_CASES_2026 = [
                     "to": "zesco-grid",
                     "label": "Cuts 2027 water cap",
                     "type": "pressure",
-                    "side": 0.24,
+                    "side": -0.24,
                     "noShadow": true,
                     "text": "The Zambezi River Authority set the combined 2027 Kariba water allocation at 23 billion cubic metres—giving ZESCO 11.5 billion cubic metres—down from 36 billion combined in 2026.",
                     "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/",
@@ -3457,7 +3457,7 @@ export const AFRICA_CASES_2026 = [
                     "sourceUrl": "https://www.reuters.com/world/africa/protests-erupt-over-kenya-fuel-price-hikes-strike-strands-commuters-2026-05-18/",
                     "location": {
                         "kind": "area",
-                        "label": "Nairobi roads & nationwide",
+                        "label": "Kenya (nationwide strike)",
                         "countries": [
                             "Kenya"
                         ],
@@ -3644,7 +3644,7 @@ export const AFRICA_CASES_2026 = [
                         {
                             "id": "gen-z-protesters",
                             "preferredSide": "t",
-                            "note": "Gen Z Parliament breach"
+                            "note": "Jun 2024 nationwide protests"
                         },
                         {
                             "id": "kenya-gov",

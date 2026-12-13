@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { geoOrthographic } from 'd3-geo';
+import { geoDistance, geoOrthographic } from 'd3-geo';
 import {
     GLOBE_RADIUS,
     computeArcProfile,
@@ -660,12 +660,26 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
                     cam = fitCameraToActors(step.cam, surfaceCoords, W, H, { fovDeg, hasFloatingBadges: floatingActors.length > 0 });
                     pose = computeCameraPose(cam, { h: 0, t: 0 }, 0, GLOBE_RADIUS);
                 } else {
+                    const coordForActorId = id => {
+                        const cl = actorToCluster.get(id);
+                        if (cl) return [cl.lng, cl.lat];
+                        const co = coordOf(byId.get(id));
+                        return co ? [co.lng, co.lat] : null;
+                    };
+                    const linkedCoordPairs = step.key === 'all'
+                        ? []
+                        : (step.connections || [])
+                            .map(cid => connsById.get(cid))
+                            .filter(conn => conn && isStepConnectionVisible(conn, actorToCluster))
+                            .map(conn => [coordForActorId(conn.from), coordForActorId(conn.to)])
+                            .filter(([cA, cB]) => cA && cB);
                     const view = computeFlatTargetView(
                         step,
                         surfaceCoords.map(c => [c.lng, c.lat]),
                         W,
                         H,
                         floatingActors.length > 0,
+                        linkedCoordPairs,
                     );
                     flatHalf = view.half;
                     const radius = Math.min(W, H) / (2 * Math.sin((Math.max(1, view.half) * Math.PI) / 180));
@@ -811,19 +825,22 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
                     if (!pF || !pT) continue;
                     if (mode === 'flat') {
                         const fromFloat = byId.get(conn.from)?.location?.kind === 'noSinglePlace';
-                        const { len, quadAt, samplePts } = buildFlatArcGeometry(pF, pT, {
+                        const { len, drawnLen, quadAt, samplePts } = buildFlatArcGeometry(pF, pT, {
                             padA: endpointPad(conn.from, false),
                             padB: endpointPad(conn.to, true),
                             side: conn.side || 0.16,
                             fromFloating: fromFloat,
+                            minLength: step.key === 'all' ? 0 : undefined,
+                            bounds: { width: W, height: H, padding: 6 },
                         });
                         arcPoints.push({ id: conn.id, points: samplePts });
                         const halfW = Math.ceil((String(conn.label || '').length * 6.6 + 16) / 2) + 8;
+                        const labelCheckLen = step.key === 'all' ? len : (drawnLen ?? len);
                         linkLabels.push({
                             id: conn.id,
                             label: conn.label,
                             priority: conn.type === 'pressure' ? 68 : 60,
-                            hidden: Boolean(step.quietLabels || len < 22),
+                            hidden: Boolean(step.quietLabels || labelCheckLen < 22),
                             candidates: [
                                 ...[0.5, 0.4, 0.6, 0.34, 0.66, 0.26, 0.74].map(t => {
                                     const p = quadAt(t);
@@ -1034,4 +1051,183 @@ test('Strict geometry across every step (1-4 & All) at 1440px and 390px (3D & Fl
         findUnlabelledStepActors([{ id: 'igad', small: true }, { id: 'typo-actor' }], somMap, new Map(), new Map(), unlabelledCatch),
         ['igad', 'typo-actor (missing actor def)'],
     );
+});
+
+test('Phone flat maps draw every arrow between two placed actors at least 24px long across all numbered steps', () => {
+    const W = 358;
+    const H = 440;
+    const MIN_DRAWN_PX = 24;
+    const coordOf = actor => (
+        actor?.location?.kind === 'pin'
+            ? [actor.location.longitude, actor.location.latitude]
+            : actor?.location?.kind === 'area' && actor.location.anchor
+                ? [actor.location.anchor.longitude, actor.location.anchor.latitude]
+                : null
+    );
+    const measureQuadLength = (p0, p1, p2, segs = 24) => {
+        let total = 0;
+        let px = p0[0];
+        let py = p0[1];
+        for (let i = 1; i <= segs; i += 1) {
+            const t = i / segs;
+            const u = 1 - t;
+            const x = u * u * p0[0] + 2 * u * t * p1[0] + t * t * p2[0];
+            const y = u * u * p0[1] + 2 * u * t * p1[1] + t * t * p2[1];
+            total += Math.hypot(x - px, y - py);
+            px = x;
+            py = y;
+        }
+        return total;
+    };
+
+    const failures = [];
+    for (const caseId of EXPECTED_ACTOR_MAP_IDS) {
+        const cs = CASE_STUDIES_2026.find(c => c.id === caseId);
+        assert.ok(cs?.actorMap, `Expected actorMap on ${caseId}`);
+        const byId = new Map(cs.actorMap.actors.map(a => [a.id, a]));
+        const connsById = new Map(cs.actorMap.connections.map(c => [c.id, c]));
+
+        for (const step of cs.actorMap.steps) {
+            if (String(step.key) === 'all') continue;
+            const { clusters, actorToCluster } = buildStepClusterIndex(step);
+            const entries = step.actors || [];
+            const hasFloating = entries.some(e => byId.get(e.id)?.location?.kind === 'noSinglePlace');
+            const surfaceCoords = [
+                ...entries.filter(e => !actorToCluster.has(e.id)).map(e => coordOf(byId.get(e.id))).filter(Boolean),
+                ...clusters.map(cl => [cl.lng, cl.lat]),
+            ];
+            const coordForActorId = id => {
+                const cl = actorToCluster.get(id);
+                if (cl) return [cl.lng, cl.lat];
+                return coordOf(byId.get(id));
+            };
+            const linkedCoordPairs = (step.connections || [])
+                .map(cid => connsById.get(cid))
+                .filter(conn => conn && isStepConnectionVisible(conn, actorToCluster))
+                .map(conn => [coordForActorId(conn.from), coordForActorId(conn.to)])
+                .filter(([cA, cB]) => cA && cB);
+
+            const view = computeFlatTargetView(step, surfaceCoords, W, H, hasFloating, linkedCoordPairs);
+            const radius = Math.min(W, H) / (2 * Math.sin((Math.max(1, view.half) * Math.PI) / 180));
+            const projection = geoOrthographic()
+                .clipAngle(90)
+                .precision(0.4)
+                .translate([W / 2, H / 2 + (hasFloating ? 18 : 0)])
+                .rotate([-view.lng, -view.lat])
+                .scale(radius);
+
+            const NODE_RADIUS = { local: 6, state: 8, regional: 9.5, global: 7.5 };
+            const isVisible = coord => geoDistance(coord, [view.lng, view.lat]) < 1.44;
+            const markers = [];
+            const posMap = new Map();
+            for (const entry of entries) {
+                if (actorToCluster.has(entry.id)) continue;
+                const actor = byId.get(entry.id);
+                const co = coordOf(actor);
+                if (!co || !isVisible(co)) continue;
+                const pt = projection(co);
+                assert.ok(pt, `${caseId} step ${step.key}: actor ${actor.id} failed to project`);
+                const r = NODE_RADIUS[actor.level] || 7;
+                markers.push({ id: actor.id, x: pt[0], y: pt[1], r });
+                posMap.set(actor.id, pt);
+            }
+            for (const cl of clusters) {
+                const co = [cl.lng, cl.lat];
+                if (!isVisible(co)) continue;
+                const pt = projection(co);
+                assert.ok(pt, `${caseId} step ${step.key}: cluster ${cl.id} failed to project`);
+                markers.push({ id: cl.id, x: pt[0], y: pt[1], r: CLUSTER_DOT_RADIUS });
+                posMap.set(cl.id, pt);
+            }
+            for (const loc of cs.map?.locations || []) {
+                const lat = Number(loc.latitude);
+                const lng = Number(loc.longitude);
+                const matched = entries.some(e => {
+                    const co = coordOf(byId.get(e.id));
+                    return co && Math.hypot(co[0] - lng, co[1] - lat) < 0.08;
+                });
+                if (matched || !isVisible([lng, lat])) continue;
+                const pt = projection([lng, lat]);
+                if (!pt) continue;
+                markers.push({ id: `place:${loc.label}`, x: pt[0], y: pt[1], r: 5.5 });
+            }
+
+            const resolved = resolveMarkerCollisions(markers, { width: W, height: H, padding: 10, minGap: 2 });
+            for (const m of markers) {
+                const r = resolved.get(m.id);
+                if (r && posMap.has(m.id)) posMap.set(m.id, [r.x, r.y]);
+            }
+
+            const stepActorMap = new Map(entries.map(e => [e.id, e]));
+            const endpointPad = (actorId, isTo) => {
+                if (actorToCluster.has(actorId)) return CLUSTER_DOT_RADIUS + (isTo ? 5 : 4);
+                const a = byId.get(actorId);
+                const baseR = NODE_RADIUS[a?.level] || 7;
+                return (stepActorMap.get(actorId)?.small ? 4 : baseR) + (isTo ? 5 : 4);
+            };
+
+            for (const cid of step.connections || []) {
+                const conn = connsById.get(cid);
+                if (!conn || !isStepConnectionVisible(conn, actorToCluster)) continue;
+                const fromActor = byId.get(conn.from);
+                const toActor = byId.get(conn.to);
+                if (fromActor?.location?.kind === 'noSinglePlace' || toActor?.location?.kind === 'noSinglePlace') continue;
+                const clFrom = actorToCluster.get(conn.from);
+                const clTo = actorToCluster.get(conn.to);
+                const pF = clFrom ? posMap.get(clFrom.id) : posMap.get(conn.from);
+                const pT = clTo ? posMap.get(clTo.id) : posMap.get(conn.to);
+                assert.ok(pF && pT, `${caseId} step ${step.key}: missing placed endpoints for ${conn.id}`);
+                const geom = buildFlatArcGeometry(pF, pT, {
+                    padA: endpointPad(conn.from, false),
+                    padB: endpointPad(conn.to, true),
+                    side: conn.side || 0.16,
+                    fromFloating: false,
+                    bounds: { width: W, height: H, padding: 6 },
+                });
+                const arcPx = measureQuadLength(geom.a2, geom.ctrl, geom.b2);
+                assert.ok(Number.isFinite(arcPx), `${caseId} step ${step.key} ${conn.id}: non-finite arrow length`);
+                if (arcPx < MIN_DRAWN_PX) {
+                    failures.push(`${caseId} step ${step.key} ${conn.id}: ${arcPx.toFixed(1)}px (< ${MIN_DRAWN_PX}px)`);
+                }
+            }
+        }
+    }
+    assert.deepEqual(failures, [], `Short phone arrows found:\n${failures.join('\n')}`);
+
+    // Targeted invariants: wide-start zoom reaches 1.2° floor, "all" view stays invariant, and bowing flips away from top clip
+    const wideStart = computeFlatTargetView(
+        { key: '1', cam: { lat: 0, lng: 0, dist: 0.72 } },
+        [[-0.2, 0], [0.2, 0]],
+        358,
+        440,
+        false,
+        [[[-0.2, 0], [0.2, 0]]],
+    );
+    assert.ok(wideStart.half >= 1.2 - 1e-6 && wideStart.half <= 1.25, `Expected zoom floor near 1.2°, got ${wideStart.half}`);
+
+    const allViewWithPairs = computeFlatTargetView(
+        { key: 'all', cam: { lat: 0, lng: 0, dist: 0.5 } },
+        [[-0.2, 0], [0.2, 0]],
+        358,
+        440,
+        false,
+        [[[-0.2, 0], [0.2, 0]]],
+    );
+    const allViewWithoutPairs = computeFlatTargetView(
+        { key: 'all', cam: { lat: 0, lng: 0, dist: 0.5 } },
+        [[-0.2, 0], [0.2, 0]],
+        358,
+        440,
+        false,
+    );
+    assert.deepEqual(allViewWithPairs, allViewWithoutPairs);
+
+    const clippedFlip = buildFlatArcGeometry([100, 18], [119, 18], {
+        padA: 10,
+        padB: 13,
+        side: -0.24,
+        fromFloating: false,
+        bounds: { width: 358, height: 440, padding: 6 },
+    });
+    assert.ok(clippedFlip.quadAt(0.5)[1] >= 6, `Expected bowed arc near top edge to flip inward, got y=${clippedFlip.quadAt(0.5)[1]}`);
 });
