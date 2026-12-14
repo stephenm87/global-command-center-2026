@@ -1721,7 +1721,8 @@ export const EUROPE_EURASIA_CASES_2026 = [
                     "to": "tiraspol-authorities",
                     "label": "Credit financing reported",
                     "type": "support",
-                    "side": -0.24,
+                    "side": 0.28,
+                    "sideFlat": -0.24,
                     "text": "According to de facto president Vadim Krasnoselsky, gas supplies based on Russian credit financing began flowing to Transnistria on 14 February 2025.",
                     "sourceUrl": "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0",
                     "steps": [
