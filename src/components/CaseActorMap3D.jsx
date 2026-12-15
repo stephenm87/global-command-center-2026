@@ -4,7 +4,9 @@ import * as topojson from 'topojson-client';
 import {
     FLIGHT_DURATION_MS,
     GLOBE_RADIUS,
+    MIN_3D_VISIBLE_ARROW_PX,
     computeArcProfile,
+    computeArcScreenMetrics,
     computeCameraPose,
     computeFloatingBadgeScreenSlots,
     fitCameraToActors,
@@ -820,6 +822,9 @@ export default function CaseActorMap3D({
         const linkLabelRequests = [];
         const linkMidPoints = new Map();
         const arcPoints = [];
+        const arrowHeads = [];
+        const isAllStep = String(activeStep.key) === 'all';
+        const markerCircleById = new Map(markers.map(m => [m.id, { x: m.x, y: m.y, r: m.r + 2 }]));
 
         for (const cid of activeStep.connections || []) {
             const conn = connsMap.get(cid);
@@ -827,6 +832,11 @@ export default function CaseActorMap3D({
             const pFrom = nodePoint(conn.from);
             const pTo = nodePoint(conn.to);
             if (!pFrom || !pTo) continue;
+            const fromKey = actorToCluster.get(conn.from)?.id || conn.from;
+            const toKey = actorToCluster.get(conn.to)?.id || conn.to;
+            const fromCircle = !pFrom.isFloating ? markerCircleById.get(fromKey) : null;
+            const toCircle = !pTo.isFloating ? markerCircleById.get(toKey) : null;
+            const allowBow = !isAllStep && !pFrom.isFloating && !pTo.isFloating && Boolean(fromCircle && toCircle);
 
             const profile = computeArcProfile(
                 [pFrom.lng, pFrom.lat],
@@ -840,8 +850,25 @@ export default function CaseActorMap3D({
                     fromAlt: pFrom.alt,
                     toAlt: pTo.alt,
                     type: conn.type,
+                    bow3D: allowBow ? {
+                        pose,
+                        width,
+                        height,
+                        fovDeg,
+                        fromCircle,
+                        toCircle,
+                        minVisiblePx: MIN_3D_VISIBLE_ARROW_PX,
+                    } : null,
                 },
             );
+
+            if (!isAllStep && toCircle) {
+                const arrowTip = profile.arrowTip
+                    || computeArcScreenMetrics(profile.pts, pose, width, height, fovDeg, fromCircle, toCircle, GLOBE_RADIUS).arrowTip;
+                if (arrowTip?.coord) {
+                    arrowHeads.push({ conn, tip: arrowTip });
+                }
+            }
 
             const arcScreenPts = [];
             const lastSampleIdx = Math.max(1, profile.pts.length - 2);
@@ -912,8 +939,12 @@ export default function CaseActorMap3D({
             }
             const midPt = profile.pts[Math.round((profile.pts.length - 1) * 0.5)];
             const midProj = projectPointWithPose(latLngAltToVec3(midPt[1], midPt[0], midPt[2], GLOBE_RADIUS), pose, width, height, fovDeg);
-            const fromProj = projectPointWithPose(latLngAltToVec3(pFrom.lat, pFrom.lng, pFrom.alt, GLOBE_RADIUS), pose, width, height, fovDeg);
-            const toProj = projectPointWithPose(latLngAltToVec3(pTo.lat, pTo.lng, pTo.alt, GLOBE_RADIUS), pose, width, height, fovDeg);
+            const fromProj = fromCircle
+                ? { x: fromCircle.x, y: fromCircle.y, visibleOnHorizon: true }
+                : projectPointWithPose(latLngAltToVec3(pFrom.lat, pFrom.lng, pFrom.alt, GLOBE_RADIUS), pose, width, height, fovDeg);
+            const toProj = toCircle
+                ? { x: toCircle.x, y: toCircle.y, visibleOnHorizon: true }
+                : projectPointWithPose(latLngAltToVec3(pTo.lat, pTo.lng, pTo.alt, GLOBE_RADIUS), pose, width, height, fovDeg);
             if (midProj.visibleOnHorizon && fromProj.visibleOnHorizon && toProj.visibleOnHorizon) {
                 const chordMidX = (fromProj.x + toProj.x) / 2;
                 const chordMidY = (fromProj.y + toProj.y) / 2;
@@ -1062,6 +1093,42 @@ export default function CaseActorMap3D({
         };
 
         const finalHtml = [];
+        for (const { conn, tip } of arrowHeads) {
+            const focusKey = `arrow:${conn.id}`;
+            const isRel = isRelatedActorMapItem(currentSel, 'connection', conn.id, activeStep, connsMap);
+            let entry = prevCache.get(focusKey);
+            if (!entry) {
+                const wrap = document.createElement('div');
+                wrap.setAttribute('aria-hidden', 'true');
+                const svgNS = 'http://www.w3.org/2000/svg';
+                const svg = document.createElementNS(svgNS, 'svg');
+                svg.setAttribute('class', 'a3-svg');
+                svg.setAttribute('width', '20');
+                svg.setAttribute('height', '20');
+                svg.setAttribute('viewBox', '-10 -10 20 20');
+                const poly = document.createElementNS(svgNS, 'polygon');
+                poly.setAttribute('points', '0.5,0 -8.5,-4.4 -6.0,0 -8.5,4.4');
+                poly.setAttribute('stroke', '#04080d');
+                poly.setAttribute('stroke-width', '1.25');
+                poly.setAttribute('stroke-linejoin', 'round');
+                svg.appendChild(poly);
+                wrap.appendChild(svg);
+                entry = {
+                    datum: { kind: 'arrow', id: conn.id, at: [0, 0], alt: 0, el: wrap },
+                    wrap,
+                    svg,
+                    poly,
+                };
+            }
+            nextCache.set(focusKey, entry);
+            entry.wrap.className = `a3${!isRel ? ' dim' : ''}`;
+            entry.svg.style.transform = `translate(-50%, -50%) rotate(${tip.angleDeg.toFixed(1)}deg)`;
+            entry.poly.setAttribute('fill', TYPE_COLORS[conn.type] || '#67d5f5');
+            entry.datum.at = [tip.coord[0], tip.coord[1]];
+            entry.datum.alt = tip.coord[2];
+            finalHtml.push(entry.datum);
+        }
+
         for (const it of items) {
             if (it.kind === 'badge') {
                 const focusKey = `actor:${it.id}`;

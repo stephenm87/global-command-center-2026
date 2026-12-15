@@ -2711,6 +2711,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "label": "Monitors fighter reintegration",
                     "type": "support",
                     "side": 0.24,
+                    "sideFlat": 0.24,
                     "text": "The UN Verification Mission reported more than 11,000 former fighters remaining in active reintegration and individually verified 501 signatory killings through late September 2026.",
                     "sourceUrl": "https://colombia.unmissions.org/en/news/secretario-general-de-la-onu-destaca-la-resiliencia-de-las-instituciones-y-la",
                     "steps": [
@@ -2725,6 +2726,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "label": "Delists dissolved FARC org",
                     "type": "support",
                     "side": 0.22,
+                    "sideFlat": 0.22,
                     "text": "On 30 November 2021, the U.S. Department of State revoked the Foreign Terrorist Organization designation of the dissolved FARC organization.",
                     "sourceUrl": "https://2021-2025.state.gov/revocation-of-the-terrorist-designations-of-the-revolutionary-armed-forces-of-colombia-farc-and-additional-terrorist-designations/",
                     "steps": [
@@ -2739,6 +2741,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "label": "Blacklists active dissidents",
                     "type": "pressure",
                     "side": -0.12,
+                    "sideFlat": -0.12,
                     "text": "On 30 November 2021, the U.S. Department of State designated breakaway factions Segunda Marquetalia and FARC-EP as Foreign Terrorist Organizations.",
                     "sourceUrl": "https://2021-2025.state.gov/revocation-of-the-terrorist-designations-of-the-revolutionary-armed-forces-of-colombia-farc-and-additional-terrorist-designations/",
                     "steps": [
