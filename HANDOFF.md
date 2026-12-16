@@ -2,6 +2,15 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-12-16 — Antigravity — PR #72 Fix Round (`feat/actor-map-rollout-3`; DO NOT MERGE)
+- **Changes (`a13c91e`; data and `ottawa-local` imagery only — `0` component/test changes, `KNOWN_MAIN_PLACE_GRAZES` and `countries-50m.json` untouched):**
+  1. Re-cut `ottawa-local.{jpg,webp}` via `scripts/fetch-actor-map-assets.mjs` to cover Lebanon (`[32, 31, 40, 37]`, `2880×2160` = `360 px/deg`, `503 KB` JPG / `240 KB` WebP) and updated `ottawa-mine-ban-treaty-exits` `terrainPatches[1].bounds`; Step 1 is now sharp at `1440px` and `390px` 3D with zero seam (`>= 1.35°` margin), and Steps 3–5 remain sharp on `ottawa-region` (`50 px/deg`; Step 3 edge variance `2560.3 -> 2582.3`, no 3rd patch needed).
+  2. Rewrote South Africa `tac-wins-court-order` text to a full plain sentence grounded in the TAC About page.
+  3. Replaced South Africa Step 5 `sa-health-dept` note with `"About US$400M lost a year"` (`25` chars `<= 28`).
+  4. Updated El Salvador `us-transfers-venezuelans` `sideFlat` only (`0.22 -> -0.18`, keeping 3D `side: -0.22`), moving `Guatemala City` clearance from `-4.7px` to `+6.5px` edge (`+7.1px` vertex / `12.0px` center) at `390px` flat (`Tecoluca` `+5.7px`) and `+4.3px` to `+13.4px` edge at `1440px` flat (`Tecoluca` `+9.7px`).
+  5. Renamed El Salvador `haiti-mission` actor `"Haiti security mission"` -> `"Haiti"`.
+- **Verification (`https://deploy-preview-72--globalcommandcenter2026.netlify.app`, deploy `6b21ec78a8890bc5b7180187`):** `npm run sources:manifest` (`481`/`40`), `npm test` (`102/102`), `npm run build` (`0` errors). All 9 touched views (`Ottawa 1–5 & all`, `South Africa 5`, `El Salvador 4 & all`) verified at `1440px` 3D (`reducedMotion: "no-preference"`, Metal ANGLE WebGL) and `390px` flat (`reducedMotion: "reduce"`): `0` DOM overlaps, `0` OOB markers, all numbered arrows `>= 32.0px` and `>= 1` arrow label at `1440px` 3D, **`0 of 77`** `.actor-levels-key` hits (`390px` flat), **`0 of 106`** existing-map flat diffs vs live post-PR #70 baseline, Ottawa `390px` first-load fetched `0` 3D textures before tap (`3` `.webp` after tap), `0` console/page errors. Full proof posted in one PR #72 comment (**do NOT merge**; PR #47, #49, and #65 untouched).
+
 ## 2026-12-16 — Antigravity — PR #72 Batch 3 Actor-Map Rollout (`feat/actor-map-rollout-3`; DO NOT MERGE)
 - **Changes (`d27b02f`, `de2f4e1`; data, terrain assets, and test registry only — `0` component changes, `KNOWN_MAIN_PLACE_GRAZES` untouched):**
   - Added full `actorMap` data (5 guided steps + `all`, GeoNames-verified coordinates, single-source `sourceUrl` per actor/connection, `boundaryNote` for every disputed border in frame, `0` clusters in numbered steps) for `el-salvador-security-legitimacy-checks` (`8` actors, `7` links), `argentina-abortion-law-budget-implementation` (`8` actors, `7` links), `south-africa-hiv-constitutional-court-pepfar` (`9` actors, `7` links), and `ottawa-mine-ban-treaty-exits` (`12` actors, `10` links, five-state exit `bloc`).
