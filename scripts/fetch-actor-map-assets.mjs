@@ -164,6 +164,62 @@ const TEXTURES = [
         height: 1800,
         quality: 76,
     },
+    {
+        file: 'el-salvador-region.jpg',
+        bbox: [-98, 4, -62, 42],
+        width: 2160,
+        height: 2280,
+        quality: 76,
+    },
+    {
+        file: 'el-salvador-local.jpg',
+        bbox: [-92, 11, -86, 16],
+        width: 2160,
+        height: 1800,
+        quality: 76,
+    },
+    {
+        file: 'argentina-region.jpg',
+        bbox: [-80, -56, -46, -18],
+        width: 2040,
+        height: 2280,
+        quality: 76,
+    },
+    {
+        file: 'argentina-local.jpg',
+        bbox: [-70, -39, -54, -22],
+        width: 1920,
+        height: 2040,
+        quality: 76,
+    },
+    {
+        file: 'south-africa-region.jpg',
+        bbox: [8, -40, 42, -12],
+        width: 2210,
+        height: 1820,
+        quality: 76,
+    },
+    {
+        file: 'south-africa-local.jpg',
+        bbox: [16, -36, 34, -22],
+        width: 2160,
+        height: 1680,
+        quality: 76,
+    },
+    {
+        file: 'ottawa-region.jpg',
+        bbox: [0, 30, 46, 68],
+        width: 2300,
+        height: 1900,
+        quality: 76,
+    },
+    {
+        file: 'ottawa-local.jpg',
+        bbox: [14, 44, 40, 64],
+        width: 2340,
+        height: 1800,
+        quality: 76,
+    },
 ];
 
 // Matches the mockup's Canvas 2D compositing pass byte-for-byte:

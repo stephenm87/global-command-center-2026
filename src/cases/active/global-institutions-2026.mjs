@@ -1180,6 +1180,744 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspective": "Field documentation of two-year mine and cluster clearance completed in February 2025 across 13 Lebanese villages and safe grazing in West Bekaa"
             }
         ],
+        "actorMap": {
+            "focusCountry": "Ukraine",
+            "bloc": {
+                "name": "Five exiting Ottawa states",
+                "members": [
+                    "Finland",
+                    "Estonia",
+                    "Latvia",
+                    "Lithuania",
+                    "Poland"
+                ]
+            },
+            "boundaryNote": "Russia occupies Crimea and parts of eastern and southern Ukraine; boundaries in Moldova (Transnistria), Kosovo, Cyprus, and the Levant (including Israel, Palestine, the Golan Heights, and the Blue Line) are also disputed or militarized. Outlines shown come from the Natural Earth dataset and do not imply recognition of any claim or occupation.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/ottawa-region.jpg",
+                    "bounds": [
+                        0,
+                        30,
+                        46,
+                        68
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/ottawa-local.jpg",
+                    "bounds": [
+                        14,
+                        44,
+                        40,
+                        64
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Ukraine",
+                    "latitude": 49,
+                    "longitude": 32,
+                    "gazetteer": "GeoNames 690791 (Ukraine)"
+                },
+                {
+                    "name": "Poland",
+                    "latitude": 52,
+                    "longitude": 20,
+                    "gazetteer": "GeoNames 798544 (Republic of Poland)"
+                },
+                {
+                    "name": "Finland",
+                    "latitude": 64,
+                    "longitude": 26,
+                    "gazetteer": "GeoNames 660013 (Republic of Finland)"
+                },
+                {
+                    "name": "Belarus",
+                    "latitude": 53,
+                    "longitude": 28,
+                    "gazetteer": "GeoNames 630336 (Republic of Belarus)"
+                },
+                {
+                    "name": "Norway",
+                    "latitude": 62,
+                    "longitude": 10,
+                    "gazetteer": "GeoNames 3144096 (Kingdom of Norway)"
+                },
+                {
+                    "name": "Sweden",
+                    "latitude": 62,
+                    "longitude": 15,
+                    "gazetteer": "GeoNames 2661886 (Kingdom of Sweden)"
+                },
+                {
+                    "name": "Germany",
+                    "latitude": 51.5,
+                    "longitude": 10.5,
+                    "gazetteer": "GeoNames 2921044 (Federal Republic of Germany)"
+                },
+                {
+                    "name": "Lebanon",
+                    "latitude": 33.83333,
+                    "longitude": 35.83333,
+                    "gazetteer": "GeoNames 272103 (Lebanese Republic)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "mag-deminers",
+                    "name": "MAG Lebanon deminers",
+                    "level": "local",
+                    "role": "Humanitarian demining teams whose German-funded project cleared mines and unexploded munitions across 13 villages in southern Lebanon, West Bekaa, and Mount Lebanon through February 2025.",
+                    "sourceUrl": "https://www.mag-us.org/whats-happening/mag-reaches-over-four-million-people-in-lebanon/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Mount Lebanon & southern Lebanon (MAG)",
+                        "countries": [
+                            "Lebanon"
+                        ],
+                        "anchor": {
+                            "latitude": 33.91667,
+                            "longitude": 35.66667,
+                            "gazetteer": "GeoNames 273607 (Mohafazat Mont-Liban)"
+                        }
+                    }
+                },
+                {
+                    "id": "west-bekaa-villages",
+                    "name": "West Bekaa communities",
+                    "level": "local",
+                    "role": "Lebanese communities including West Bekaa resident Salim Hazra, whose sheep could graze safely again after MAG cleared mines across 13 villages through February 2025.",
+                    "sourceUrl": "https://www.mag-us.org/whats-happening/mag-reaches-over-four-million-people-in-lebanon/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "West Bekaa, Lebanon",
+                        "latitude": 33.63161,
+                        "longitude": 35.74286,
+                        "gazetteer": "GeoNames 280280 (Caza de la Béqaa Ouest)"
+                    }
+                },
+                {
+                    "id": "russia",
+                    "name": "Russia",
+                    "level": "state",
+                    "role": "Non-party to the Ottawa Convention whose forces laid dense minefields along a fortified defensive line exceeding 800 kilometers in occupied Ukraine during 2023.",
+                    "sourceUrl": "https://icds.ee/en/legality-and-reality-the-eastern-flank-and-the-ottawa-convention/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Russia",
+                        "countries": [
+                            "Russia"
+                        ],
+                        "anchor": {
+                            "latitude": 55.75204,
+                            "longitude": 37.61781,
+                            "gazetteer": "GeoNames 524901 (Moscow)"
+                        }
+                    }
+                },
+                {
+                    "id": "ukraine",
+                    "name": "Ukraine",
+                    "level": "state",
+                    "role": "Ottawa Convention party fighting Russian forces that notified the UN on 18 July 2025 of its decision to suspend the convention under the 1969 Vienna Convention.",
+                    "sourceUrl": "https://treaties.un.org/doc/Publication/CN/2025/CN.385.2025-Eng.pdf",
+                    "location": {
+                        "kind": "area",
+                        "label": "Ukraine",
+                        "countries": [
+                            "Ukraine"
+                        ],
+                        "anchor": {
+                            "latitude": 50.45466,
+                            "longitude": 30.5238,
+                            "gazetteer": "GeoNames 703448 (Kyiv)"
+                        }
+                    }
+                },
+                {
+                    "id": "us-gov",
+                    "name": "United States",
+                    "level": "state",
+                    "role": "Non-party to the Ottawa Convention whose administration approved supplying battery-limited non-persistent anti-personnel mines to Ukraine by 20 November 2024.",
+                    "sourceUrl": "https://www.reuters.com/world/biden-approves-anti-personnel-mines-ukraine-us-official-says-2024-11-20/",
+                    "location": {
+                        "kind": "area",
+                        "label": "United States",
+                        "countries": [
+                            "United States of America"
+                        ],
+                        "anchor": {
+                            "latitude": 38.89511,
+                            "longitude": -77.03637,
+                            "gazetteer": "GeoNames 4140963 (Washington)"
+                        }
+                    }
+                },
+                {
+                    "id": "poland",
+                    "name": "Poland",
+                    "level": "state",
+                    "role": "Completed Ottawa Convention withdrawal on 20 February 2026 and launched March market consultations to acquire 14.7 million operational anti-personnel mines for eastern borders.",
+                    "sourceUrl": "https://icblcmc.org/our-impact/icbl-calls-on-global-leaders-to-prevent-renewed-production-of-antipersonnel-mines-by-poland-and-finland",
+                    "location": {
+                        "kind": "area",
+                        "label": "Poland",
+                        "countries": [
+                            "Poland"
+                        ],
+                        "anchor": {
+                            "latitude": 52.22977,
+                            "longitude": 21.01178,
+                            "gazetteer": "GeoNames 756135 (Warsaw)"
+                        }
+                    }
+                },
+                {
+                    "id": "finland",
+                    "name": "Finland",
+                    "level": "state",
+                    "role": "Completed Ottawa Convention withdrawal on 10 January 2026 and announced plans to manufacture anti-personnel mines domestically, targeting first availability in 2027.",
+                    "sourceUrl": "https://icblcmc.org/our-impact/icbl-calls-on-global-leaders-to-prevent-renewed-production-of-antipersonnel-mines-by-poland-and-finland",
+                    "location": {
+                        "kind": "area",
+                        "label": "Finland",
+                        "countries": [
+                            "Finland"
+                        ],
+                        "anchor": {
+                            "latitude": 60.16952,
+                            "longitude": 24.93545,
+                            "gazetteer": "GeoNames 658225 (Helsinki)"
+                        }
+                    }
+                },
+                {
+                    "id": "baltic-states",
+                    "name": "Estonia, Latvia & Lithuania",
+                    "level": "regional",
+                    "role": "Three Baltic states among five European states that withdrew from the Mine Ban Treaty since December 2025, citing deteriorating regional security and the threat posed by Russia.",
+                    "sourceUrl": "https://icblcmc.org/our-impact/icbl-calls-on-global-leaders-to-prevent-renewed-production-of-antipersonnel-mines-by-poland-and-finland",
+                    "location": {
+                        "kind": "area",
+                        "label": "Baltic states",
+                        "countries": [
+                            "Estonia",
+                            "Latvia",
+                            "Lithuania"
+                        ],
+                        "anchor": {
+                            "latitude": 54.68916,
+                            "longitude": 25.2798,
+                            "gazetteer": "GeoNames 593116 (Vilnius)"
+                        }
+                    }
+                },
+                {
+                    "id": "switzerland",
+                    "name": "Switzerland",
+                    "level": "state",
+                    "role": "Filed a formal diplomatic objection stating Ukraine's wartime suspension was inadmissible and incompatible with both the Ottawa Convention and the 1969 Vienna Convention.",
+                    "sourceUrl": "https://lieber.westpoint.edu/ukraines-suspension-anti-personnel-mine-ban-convention/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Switzerland",
+                        "countries": [
+                            "Switzerland"
+                        ],
+                        "anchor": {
+                            "latitude": 46.94809,
+                            "longitude": 7.44744,
+                            "gazetteer": "GeoNames 2661552 (Bern)"
+                        }
+                    }
+                },
+                {
+                    "id": "ottawa-parties",
+                    "name": "Ottawa parties",
+                    "level": "global",
+                    "role": "Assembly of States Parties to the 1997 Ottawa Convention, whose December 2025 final report concluded the treaty does not permit suspension and urged Ukraine to engage as a State Party.",
+                    "sourceUrl": "https://lieber.westpoint.edu/ukraines-suspension-anti-personnel-mine-ban-convention/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "icbl",
+                    "name": "ICBL campaign",
+                    "level": "global",
+                    "role": "International Campaign to Ban Landmines coalition that wrote to global leaders on 12 October 2026 urging Poland and Finland to cancel renewed mine production plans.",
+                    "sourceUrl": "https://icblcmc.org/our-impact/icbl-calls-on-global-leaders-to-prevent-renewed-production-of-antipersonnel-mines-by-poland-and-finland",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "lebanon",
+                    "name": "Lebanon",
+                    "level": "state",
+                    "role": "Deposited its instrument of accession on 1 May 2026 to become the 162nd party to the Mine Ban Treaty, taking effect on 1 November 2026 despite active regional conflict.",
+                    "sourceUrl": "https://www.hrw.org/news/2026/05/27/lebanon-joins-mine-ban-treaty",
+                    "location": {
+                        "kind": "area",
+                        "label": "Lebanon",
+                        "countries": [
+                            "Lebanon"
+                        ],
+                        "anchor": {
+                            "latitude": 33.89332,
+                            "longitude": 35.50157,
+                            "gazetteer": "GeoNames 276781 (Beirut)"
+                        }
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "mag-clears-west-bekaa",
+                    "from": "mag-deminers",
+                    "to": "west-bekaa-villages",
+                    "label": "Clears 13 villages",
+                    "type": "support",
+                    "side": -0.95,
+                    "sideFlat": 0.34,
+                    "noShadow": true,
+                    "text": "From May 2023 to February 2025, MAG's German-funded project cleared mines across 13 villages in southern Lebanon, West Bekaa, and Mount Lebanon, letting West Bekaa resident Salim Hazra graze sheep safely.",
+                    "sourceUrl": "https://www.mag-us.org/whats-happening/mag-reaches-over-four-million-people-in-lebanon/",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "russia-mines-ukraine",
+                    "from": "russia",
+                    "to": "ukraine",
+                    "label": "Mines 800+ km line",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "sideFlat": -0.24,
+                    "noShadow": true,
+                    "text": "Russia, a non-party to the Ottawa Convention, laid dense minefields along a fortified defensive line exceeding 800 kilometers in occupied Ukraine during 2023.",
+                    "sourceUrl": "https://icds.ee/en/legality-and-reality-the-eastern-flank-and-the-ottawa-convention/",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "us-supplies-ukraine-mines",
+                    "from": "us-gov",
+                    "to": "ukraine",
+                    "label": "Approves mine transfers",
+                    "type": "support",
+                    "side": -0.28,
+                    "sideFlat": -0.24,
+                    "noShadow": true,
+                    "text": "By 20 November 2024, the United States approved supplying battery-limited non-persistent anti-personnel mines to Ukrainian forces resisting Russian advances.",
+                    "sourceUrl": "https://www.reuters.com/world/biden-approves-anti-personnel-mines-ukraine-us-official-says-2024-11-20/",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "poland-plans-border-mines",
+                    "from": "russia",
+                    "to": "poland",
+                    "label": "War drives Poland exit",
+                    "type": "pressure",
+                    "side": 0.12,
+                    "sideFlat": -0.12,
+                    "noShadow": true,
+                    "text": "In its UN withdrawal notification, Poland cited aggressive actions by Russia and Belarus—including the war in Ukraine—as forcing its Ottawa exit and stronger border deterrence.",
+                    "sourceUrl": "https://treaties.un.org/doc/Publication/CN/2025/CN.421.2025-Eng.pdf",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "finland-plans-domestic-mines",
+                    "from": "russia",
+                    "to": "finland",
+                    "label": "Threat drives Jan exit",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "sideFlat": 0.24,
+                    "noShadow": true,
+                    "text": "Citing deteriorating regional security and the threat posed by Russia, Finland left the Mine Ban Treaty on 10 January 2026 and announced plans for domestic mine output by 2027.",
+                    "sourceUrl": "https://icblcmc.org/our-impact/icbl-calls-on-global-leaders-to-prevent-renewed-production-of-antipersonnel-mines-by-poland-and-finland",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "baltics-exit-for-deterrence",
+                    "from": "russia",
+                    "to": "baltic-states",
+                    "label": "Threat drives treaty exits",
+                    "type": "pressure",
+                    "side": -0.08,
+                    "sideFlat": 0.08,
+                    "noShadow": true,
+                    "text": "Estonia, Latvia, and Lithuania were among five European states that withdrew from the Mine Ban Treaty since December 2025, citing deteriorating regional security and the threat posed by Russia.",
+                    "sourceUrl": "https://icblcmc.org/our-impact/icbl-calls-on-global-leaders-to-prevent-renewed-production-of-antipersonnel-mines-by-poland-and-finland",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "switzerland-objects-suspension",
+                    "from": "switzerland",
+                    "to": "ukraine",
+                    "label": "Objects to treaty freeze",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "sideFlat": 0.22,
+                    "noShadow": true,
+                    "text": "Switzerland formally objected that Ukraine's wartime suspension was inadmissible and incompatible with both the Ottawa Convention and the 1969 Vienna Convention.",
+                    "sourceUrl": "https://lieber.westpoint.edu/ukraines-suspension-anti-personnel-mine-ban-convention/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "parties-reject-suspension",
+                    "from": "ottawa-parties",
+                    "to": "ukraine",
+                    "label": "Rejects wartime suspension",
+                    "type": "pressure",
+                    "side": -0.18,
+                    "sideFlat": 0.18,
+                    "noShadow": true,
+                    "text": "In its December 2025 final report, the Assembly of States Parties concluded the Ottawa Convention does not permit suspension and urged Ukraine to engage as a State Party.",
+                    "sourceUrl": "https://lieber.westpoint.edu/ukraines-suspension-anti-personnel-mine-ban-convention/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "icbl-urges-poland-halt",
+                    "from": "icbl",
+                    "to": "poland",
+                    "label": "Urges halting mines",
+                    "type": "pressure",
+                    "side": -0.58,
+                    "sideFlat": 0.22,
+                    "noShadow": true,
+                    "text": "On 12 October 2026, ICBL urged global leaders and Poland to cancel planned anti-personnel mine production and return to the Mine Ban Treaty.",
+                    "sourceUrl": "https://icblcmc.org/our-impact/icbl-calls-on-global-leaders-to-prevent-renewed-production-of-antipersonnel-mines-by-poland-and-finland",
+                    "steps": [
+                        5,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "icbl-urges-finland-halt",
+                    "from": "icbl",
+                    "to": "finland",
+                    "label": "Opposes 2027 mines",
+                    "type": "pressure",
+                    "side": 0.42,
+                    "sideFlat": 0.12,
+                    "noShadow": true,
+                    "text": "ICBL's 12 October 2026 letters urged Finland to cancel its planned 2027 domestic anti-personnel mine production and commit not to use or transfer banned mines.",
+                    "sourceUrl": "https://icblcmc.org/our-impact/icbl-calls-on-global-leaders-to-prevent-renewed-production-of-antipersonnel-mines-by-poland-and-finland",
+                    "steps": [
+                        5,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": 1,
+                    "shortLabel": "Civilian harm & clearance",
+                    "levels": [
+                        "local"
+                    ],
+                    "cam": {
+                        "lat": 33.74,
+                        "lng": 35.78,
+                        "dist": 0.04,
+                        "tilt": 22
+                    },
+                    "actors": [
+                        {
+                            "id": "mag-deminers",
+                            "note": "13 villages (May 2023–Feb 2025)",
+                            "preferredSide": "t"
+                        },
+                        {
+                            "id": "west-bekaa-villages",
+                            "note": "Safe grazing restored (2025)",
+                            "preferredSide": "b"
+                        }
+                    ],
+                    "connections": [
+                        "mag-clears-west-bekaa"
+                    ]
+                },
+                {
+                    "key": 2,
+                    "shortLabel": "Ukraine battlefield shock",
+                    "levels": [
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 50,
+                        "lng": -12,
+                        "dist": 1.56,
+                        "tilt": 12
+                    },
+                    "actors": [
+                        {
+                            "id": "us-gov",
+                            "note": "Nov 2024 mine approval",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "ukraine",
+                            "note": "Kyiv",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "russia",
+                            "note": "800+ km fortified line",
+                            "preferredSide": "t"
+                        }
+                    ],
+                    "connections": [
+                        "russia-mines-ukraine",
+                        "us-supplies-ukraine-mines"
+                    ]
+                },
+                {
+                    "key": 3,
+                    "shortLabel": "Five border states exit",
+                    "levels": [
+                        "state",
+                        "regional"
+                    ],
+                    "bloc": true,
+                    "cam": {
+                        "lat": 56.2,
+                        "lng": 28.5,
+                        "dist": 0.42,
+                        "tilt": 20
+                    },
+                    "actors": [
+                        {
+                            "id": "poland",
+                            "note": "Exited 20 Feb 2026",
+                            "preferredSide": "l"
+                        },
+                        {
+                            "id": "finland",
+                            "note": "Exited 10 Jan 2026",
+                            "preferredSide": "l"
+                        },
+                        {
+                            "id": "baltic-states",
+                            "note": "Withdrew since Dec 2025",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "russia",
+                            "note": "Non-party to Ottawa",
+                            "preferredSide": "r"
+                        }
+                    ],
+                    "connections": [
+                        "poland-plans-border-mines",
+                        "finland-plans-domestic-mines",
+                        "baltics-exit-for-deterrence"
+                    ]
+                },
+                {
+                    "key": 4,
+                    "shortLabel": "Wartime suspension test",
+                    "levels": [
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 49,
+                        "lng": 19,
+                        "dist": 0.48,
+                        "tilt": 20
+                    },
+                    "actors": [
+                        {
+                            "id": "ottawa-parties"
+                        },
+                        {
+                            "id": "switzerland",
+                            "note": "Filed formal objection",
+                            "preferredSide": "l"
+                        },
+                        {
+                            "id": "ukraine",
+                            "note": "July 2025 suspension note",
+                            "preferredSide": "r"
+                        }
+                    ],
+                    "connections": [
+                        "switzerland-objects-suspension",
+                        "parties-reject-suspension"
+                    ]
+                },
+                {
+                    "key": 5,
+                    "shortLabel": "Pushback & Lebanon joins",
+                    "levels": [
+                        "state",
+                        "global"
+                    ],
+                    "bloc": true,
+                    "cam": {
+                        "lat": 51,
+                        "lng": 14,
+                        "dist": 0.85,
+                        "tilt": 16
+                    },
+                    "actors": [
+                        {
+                            "id": "icbl"
+                        },
+                        {
+                            "id": "poland",
+                            "note": "14.7M-mine consultations",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "finland",
+                            "note": "2027 domestic production",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "lebanon",
+                            "note": "162nd party (Nov 2026)",
+                            "preferredSide": "r"
+                        }
+                    ],
+                    "connections": [
+                        "icbl-urges-poland-halt",
+                        "icbl-urges-finland-halt"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All actors",
+                    "levels": [
+                        "local",
+                        "state",
+                        "regional",
+                        "global"
+                    ],
+                    "bloc": true,
+                    "cam": {
+                        "lat": 46,
+                        "lng": -8,
+                        "dist": 1.72,
+                        "tilt": 12
+                    },
+                    "clusters": [
+                        {
+                            "id": "europe-treaty-actors",
+                            "name": "Europe: 6 actors",
+                            "note": "Tap or hover to list",
+                            "level": "regional",
+                            "lat": 52.22977,
+                            "lng": 25.2798,
+                            "preferredSide": "b",
+                            "memberIds": [
+                                "poland",
+                                "finland",
+                                "baltic-states",
+                                "ukraine",
+                                "russia",
+                                "switzerland"
+                            ]
+                        },
+                        {
+                            "id": "lebanon-all",
+                            "name": "Lebanon: 3 actors",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": 33.89332,
+                            "lng": 35.50157,
+                            "preferredSide": "b",
+                            "memberIds": [
+                                "lebanon",
+                                "west-bekaa-villages",
+                                "mag-deminers"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "mag-deminers"
+                        },
+                        {
+                            "id": "west-bekaa-villages"
+                        },
+                        {
+                            "id": "lebanon"
+                        },
+                        {
+                            "id": "us-gov",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "switzerland"
+                        },
+                        {
+                            "id": "poland"
+                        },
+                        {
+                            "id": "finland"
+                        },
+                        {
+                            "id": "baltic-states"
+                        },
+                        {
+                            "id": "ukraine"
+                        },
+                        {
+                            "id": "russia"
+                        },
+                        {
+                            "id": "icbl"
+                        },
+                        {
+                            "id": "ottawa-parties"
+                        }
+                    ],
+                    "connections": [
+                        "mag-clears-west-bekaa",
+                        "russia-mines-ukraine",
+                        "us-supplies-ukraine-mines",
+                        "poland-plans-border-mines",
+                        "finland-plans-domestic-mines",
+                        "baltics-exit-for-deterrence",
+                        "switzerland-objects-suspension",
+                        "parties-reject-suspension",
+                        "icbl-urges-poland-halt",
+                        "icbl-urges-finland-halt"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "UN_OPEC",

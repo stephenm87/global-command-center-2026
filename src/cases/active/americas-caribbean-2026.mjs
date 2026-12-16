@@ -1518,6 +1518,535 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspective": "Nonpartisan U.S. legislative analysis covering 60% withholding on specified assistance accounts, homicide data methodology disputes, and 2025 deportation cooperation"
             }
         ],
+        "actorMap": {
+            "focusCountry": "El Salvador",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on territorial disputes in frame, including the Guatemala–Belize and Venezuela–Guyana boundary disputes.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/el-salvador-region.jpg",
+                    "bounds": [
+                        -98,
+                        4,
+                        -62,
+                        42
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/el-salvador-local.jpg",
+                    "bounds": [
+                        -92,
+                        11,
+                        -86,
+                        16
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "El Salvador",
+                    "latitude": 13.83333,
+                    "longitude": -88.91667,
+                    "gazetteer": "GeoNames 3585968 (Republic of El Salvador)"
+                },
+                {
+                    "name": "Guatemala",
+                    "latitude": 15.5,
+                    "longitude": -90.25,
+                    "gazetteer": "GeoNames 3595528 (Republic of Guatemala)"
+                },
+                {
+                    "name": "Honduras",
+                    "latitude": 15,
+                    "longitude": -86.5,
+                    "gazetteer": "GeoNames 3608932 (Republic of Honduras)"
+                },
+                {
+                    "name": "Nicaragua",
+                    "latitude": 13,
+                    "longitude": -85,
+                    "gazetteer": "GeoNames 3617476 (Republic of Nicaragua)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "salvadoran-gov",
+                    "name": "Salvadoran government",
+                    "level": "state",
+                    "role": "President Nayib Bukele's government and the Nuevas Ideas-controlled Legislative Assembly, which maintained the March 2022 state of emergency, enacted the 30% Foreign Agents Law in May 2025, and removed presidential term limits in July 2025.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",
+                    "location": {
+                        "kind": "pin",
+                        "place": "San Salvador",
+                        "latitude": 13.68935,
+                        "longitude": -89.18718,
+                        "gazetteer": "GeoNames 3583361 (San Salvador)"
+                    }
+                },
+                {
+                    "id": "salvadoran-voters",
+                    "name": "Salvadoran voters",
+                    "level": "local",
+                    "role": "Nationally representative May 2026 UCA survey respondents: 87.8% rated Bukele's seventh year good or very good and 68.9% backed continuing emergency rule, while 37.3% named the economy the main national problem.",
+                    "sourceUrl": "https://uca.edu.sv/iudop/wp-content/uploads/2026/06/Boletin-Eva-7mo-Anio-Gobierno-24-Junio.pdf",
+                    "location": {
+                        "kind": "area",
+                        "label": "El Salvador (nationwide)",
+                        "countries": [
+                            "El Salvador"
+                        ],
+                        "anchor": {
+                            "latitude": 13.83333,
+                            "longitude": -88.91667,
+                            "gazetteer": "GeoNames 3585968 (Republic of El Salvador)"
+                        }
+                    }
+                },
+                {
+                    "id": "salvadoran-detainees",
+                    "name": "Detainees nationwide",
+                    "level": "local",
+                    "role": "Estimated 118,000 people held in El Salvador's prisons—more than double official capacity—under the state of emergency enacted in March 2022.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",
+                    "location": {
+                        "kind": "area",
+                        "label": "El Salvador (prisons nationwide)",
+                        "countries": [
+                            "El Salvador"
+                        ],
+                        "anchor": {
+                            "latitude": 13.83333,
+                            "longitude": -88.91667,
+                            "gazetteer": "GeoNames 3585968 (Republic of El Salvador)"
+                        }
+                    }
+                },
+                {
+                    "id": "cristosal-exiles",
+                    "name": "Cristosal & exiled monitors",
+                    "level": "local",
+                    "role": "Human-rights organization that suspended operations in El Salvador in July 2025 citing escalating repression and continued reorganized work from offices in Guatemala and Honduras.",
+                    "sourceUrl": "https://cristosal.org/ES/cristosal-suspende-operaciones-en-el-salvador-ante-escalada-represiva/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Guatemala City",
+                        "latitude": 14.64072,
+                        "longitude": -90.51327,
+                        "gazetteer": "GeoNames 3598132 (Guatemala City)"
+                    }
+                },
+                {
+                    "id": "us-gov",
+                    "name": "United States",
+                    "level": "state",
+                    "role": "Transferred 252 Venezuelans to El Salvador's CECOT prison between March and April 2025 and paid El Salvador to hold the deportees.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",
+                    "location": {
+                        "kind": "area",
+                        "label": "United States",
+                        "countries": [
+                            "United States of America"
+                        ],
+                        "anchor": {
+                            "latitude": 38.89511,
+                            "longitude": -77.03637,
+                            "gazetteer": "GeoNames 4140963 (Washington)"
+                        }
+                    }
+                },
+                {
+                    "id": "venezuela",
+                    "name": "Venezuela",
+                    "level": "state",
+                    "role": "Received the 252 Venezuelan detainees transferred out of El Salvador's CECOT prison in a July 2025 prisoner exchange.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",
+                    "location": {
+                        "kind": "area",
+                        "label": "Venezuela",
+                        "countries": [
+                            "Venezuela"
+                        ],
+                        "anchor": {
+                            "latitude": 10.48801,
+                            "longitude": -66.87919,
+                            "gazetteer": "GeoNames 3646738 (Caracas)"
+                        }
+                    }
+                },
+                {
+                    "id": "haiti-mission",
+                    "name": "Haiti security mission",
+                    "level": "state",
+                    "role": "Country where El Salvador deployed more than 2,000 troops in October 2026 to combat armed gangs.",
+                    "sourceUrl": "https://www.reuters.com/world/americas/el-salvadors-bukele-expected-seek-unprecedented-third-term-leader-2026-11-19/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Haiti",
+                        "countries": [
+                            "Haiti"
+                        ],
+                        "anchor": {
+                            "latitude": 18.54349,
+                            "longitude": -72.33881,
+                            "gazetteer": "GeoNames 3718426 (Port-au-Prince)"
+                        }
+                    }
+                },
+                {
+                    "id": "imf",
+                    "name": "International Monetary Fund",
+                    "level": "global",
+                    "role": "Completed El Salvador's second and third Extended Fund Facility reviews on 1 October 2026, releasing about US$138 million under the US$1.4 billion loan package.",
+                    "sourceUrl": "https://www.imf.org/en/news/articles/2026/10/01/pr26316-el-salvador-imf-concludes-2nd-and-3rd-reviews-under-the-eff",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "voters-back-bukele",
+                    "from": "salvadoran-voters",
+                    "to": "salvadoran-gov",
+                    "label": "87.8% approval",
+                    "type": "support",
+                    "side": -0.78,
+                    "sideFlat": 0.38,
+                    "noShadow": true,
+                    "text": "In a May 2026 nationwide UCA survey, 87.8% of respondents rated President Bukele's seventh year good or very good and 68.9% supported continuing the state of exception.",
+                    "sourceUrl": "https://uca.edu.sv/iudop/wp-content/uploads/2026/06/Boletin-Eva-7mo-Anio-Gobierno-24-Junio.pdf",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "state-holds-detainees",
+                    "from": "salvadoran-gov",
+                    "to": "salvadoran-detainees",
+                    "label": "~118,000 detainees",
+                    "type": "pressure",
+                    "side": 0.78,
+                    "sideFlat": -0.38,
+                    "noShadow": true,
+                    "text": "Mass imprisonment under the March 2022 state of emergency raised El Salvador's prison population to an estimated 118,000 detainees, exceeding double official capacity.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "foreign-agents-tax-exiles",
+                    "from": "salvadoran-gov",
+                    "to": "cristosal-exiles",
+                    "label": "Taxes foreign funds 30%",
+                    "type": "pressure",
+                    "side": 0.32,
+                    "sideFlat": -0.32,
+                    "noShadow": true,
+                    "text": "After lawmakers passed a Foreign Agents Law imposing a 30% tax on foreign funding in May 2025, Cristosal closed its El Salvador offices and at least 140 defenders and journalists fled.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "us-transfers-venezuelans",
+                    "from": "us-gov",
+                    "to": "salvadoran-gov",
+                    "label": "Transfers 252 Venezuelans",
+                    "type": "movement",
+                    "side": -0.22,
+                    "sideFlat": 0.22,
+                    "noShadow": true,
+                    "text": "Between March and April 2025, the United States transferred 252 Venezuelans to El Salvador's Center for Terrorism Confinement (CECOT) under a paid detention arrangement.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "el-salvador-exchanges-detainees",
+                    "from": "salvadoran-gov",
+                    "to": "venezuela",
+                    "label": "Exchanges 252 detainees",
+                    "type": "movement",
+                    "side": -0.38,
+                    "sideFlat": 0.38,
+                    "noShadow": true,
+                    "text": "After holding the 252 Venezuelan deportees in CECOT for four months, authorities sent them to Venezuela in July 2025 as part of a prisoner exchange.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "el-salvador-deploys-haiti",
+                    "from": "salvadoran-gov",
+                    "to": "haiti-mission",
+                    "label": "Deploys 2,000+ troops",
+                    "type": "movement",
+                    "side": 0.24,
+                    "sideFlat": -0.24,
+                    "noShadow": true,
+                    "text": "In October 2026, El Salvador deployed more than 2,000 troops to Haiti to assist operations against armed gangs.",
+                    "sourceUrl": "https://www.reuters.com/world/americas/el-salvadors-bukele-expected-seek-unprecedented-third-term-leader-2026-11-19/",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "imf-clears-tranche",
+                    "from": "imf",
+                    "to": "salvadoran-gov",
+                    "label": "Clears US$138M tranche",
+                    "type": "support",
+                    "side": 0.14,
+                    "sideFlat": -0.28,
+                    "noShadow": true,
+                    "text": "On 1 October 2026, the IMF Executive Board completed El Salvador's second and third Extended Fund Facility reviews, releasing about US$138 million while urging stronger asset disclosures.",
+                    "sourceUrl": "https://www.imf.org/en/news/articles/2026/10/01/pr26316-el-salvador-imf-concludes-2nd-and-3rd-reviews-under-the-eff",
+                    "steps": [
+                        5,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": 1,
+                    "shortLabel": "Safe-street approval",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 13.76,
+                        "lng": -89.05,
+                        "dist": 0.04,
+                        "tilt": 22
+                    },
+                    "actors": [
+                        {
+                            "id": "salvadoran-gov",
+                            "note": "San Salvador",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "salvadoran-voters",
+                            "note": "87.8% May 2026 UCA poll",
+                            "preferredSide": "b"
+                        }
+                    ],
+                    "connections": [
+                        "voters-back-bukele"
+                    ]
+                },
+                {
+                    "key": 2,
+                    "shortLabel": "Emergency detentions",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 13.76,
+                        "lng": -89.05,
+                        "dist": 0.04,
+                        "tilt": 22
+                    },
+                    "actors": [
+                        {
+                            "id": "salvadoran-gov",
+                            "note": "March 2022 emergency rule",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "salvadoran-detainees",
+                            "note": "~118,000 detainees (2025)",
+                            "preferredSide": "b"
+                        }
+                    ],
+                    "connections": [
+                        "state-holds-detainees"
+                    ]
+                },
+                {
+                    "key": 3,
+                    "shortLabel": "Curbing watchdogs",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 14.15,
+                        "lng": -89.85,
+                        "dist": 0.08,
+                        "tilt": 22
+                    },
+                    "actors": [
+                        {
+                            "id": "salvadoran-gov",
+                            "note": "30% foreign-agents tax",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "cristosal-exiles",
+                            "note": "Relocated July 2025",
+                            "preferredSide": "t"
+                        }
+                    ],
+                    "connections": [
+                        "foreign-agents-tax-exiles"
+                    ]
+                },
+                {
+                    "key": 4,
+                    "shortLabel": "External security ties",
+                    "levels": [
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 21.5,
+                        "lng": -82.5,
+                        "dist": 0.9,
+                        "tilt": 16
+                    },
+                    "actors": [
+                        {
+                            "id": "us-gov",
+                            "note": "Paid CECOT detention",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "salvadoran-gov",
+                            "note": "Paid CECOT detention deal",
+                            "preferredSide": "l"
+                        },
+                        {
+                            "id": "venezuela",
+                            "note": "Received 252 detainees",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "haiti-mission",
+                            "note": "2,000+ Salvadoran troops",
+                            "preferredSide": "t"
+                        }
+                    ],
+                    "connections": [
+                        "us-transfers-venezuelans",
+                        "el-salvador-exchanges-detainees",
+                        "el-salvador-deploys-haiti"
+                    ]
+                },
+                {
+                    "key": 5,
+                    "shortLabel": "IMF loan review",
+                    "levels": [
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 14,
+                        "lng": -89.2,
+                        "dist": 0.24,
+                        "tilt": 18
+                    },
+                    "actors": [
+                        {
+                            "id": "imf"
+                        },
+                        {
+                            "id": "salvadoran-gov",
+                            "note": "San Salvador",
+                            "preferredSide": "r"
+                        }
+                    ],
+                    "connections": [
+                        "imf-clears-tranche"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All actors",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 18.5,
+                        "lng": -85,
+                        "dist": 1.08,
+                        "tilt": 14
+                    },
+                    "clusters": [
+                        {
+                            "id": "el-salvador-all-actors",
+                            "name": "El Salvador: 4 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 13.68935,
+                            "lng": -89.18718,
+                            "preferredSide": "l",
+                            "memberIds": [
+                                "salvadoran-gov",
+                                "salvadoran-voters",
+                                "salvadoran-detainees",
+                                "cristosal-exiles"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "salvadoran-gov"
+                        },
+                        {
+                            "id": "salvadoran-voters"
+                        },
+                        {
+                            "id": "salvadoran-detainees"
+                        },
+                        {
+                            "id": "cristosal-exiles"
+                        },
+                        {
+                            "id": "us-gov",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "venezuela",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "haiti-mission",
+                            "preferredSide": "t"
+                        },
+                        {
+                            "id": "imf"
+                        }
+                    ],
+                    "connections": [
+                        "voters-back-bukele",
+                        "state-holds-detainees",
+                        "foreign-agents-tax-exiles",
+                        "us-transfers-venezuelans",
+                        "el-salvador-exchanges-detainees",
+                        "el-salvador-deploys-haiti",
+                        "imf-clears-tranche"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "LatinAmerica",
@@ -1994,6 +2523,551 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspective": "Scholarly analysis of how the 2005 Green Wave coalition, feminist networks, and companion support bills reshaped statutory design"
             }
         ],
+        "actorMap": {
+            "focusCountry": "Argentina",
+            "boundaryNote": "Sovereignty over the Falkland Islands / Islas Malvinas is disputed between Argentina and the United Kingdom. Outlines shown come from the Natural Earth dataset and do not imply a position on any claim.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/argentina-region.jpg",
+                    "bounds": [
+                        -80,
+                        -56,
+                        -46,
+                        -18
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/argentina-local.jpg",
+                    "bounds": [
+                        -70,
+                        -39,
+                        -54,
+                        -22
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Argentina",
+                    "latitude": -34,
+                    "longitude": -64,
+                    "gazetteer": "GeoNames 3865483 (Argentine Republic)"
+                },
+                {
+                    "name": "Chile",
+                    "latitude": -30,
+                    "longitude": -71,
+                    "gazetteer": "GeoNames 3895114 (Republic of Chile)"
+                },
+                {
+                    "name": "Uruguay",
+                    "latitude": -33,
+                    "longitude": -56,
+                    "gazetteer": "GeoNames 3439705 (Oriental Republic of Uruguay)"
+                },
+                {
+                    "name": "Paraguay",
+                    "latitude": -23.33333,
+                    "longitude": -58,
+                    "gazetteer": "GeoNames 3437598 (Republic of Paraguay)"
+                },
+                {
+                    "name": "Bolivia",
+                    "latitude": -17,
+                    "longitude": -65,
+                    "gazetteer": "GeoNames 3923057 (Plurinational State of Bolivia)"
+                },
+                {
+                    "name": "Brazil",
+                    "latitude": -10,
+                    "longitude": -55,
+                    "gazetteer": "GeoNames 3469034 (Federative Republic of Brazil)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "argentina-health-ministry",
+                    "name": "Argentine government",
+                    "level": "state",
+                    "role": "Argentina's national executive and Ministry of Health, which delivered zero misoprostol and mifepristone abortion medications across 2024 and January–September 2025 after 106,737 deliveries in 2023.",
+                    "sourceUrl": "https://chequeado.com/el-explicador/a-5-anos-de-la-ley-de-aborto-el-gobierno-no-entrego-medicamentos-y-crecen-las-denuncias-por-barreras-de-acceso/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Buenos Aires",
+                        "latitude": -34.61315,
+                        "longitude": -58.37723,
+                        "gazetteer": "GeoNames 3435910 (Buenos Aires)"
+                    }
+                },
+                {
+                    "id": "national-congress",
+                    "name": "Argentine Congress",
+                    "level": "state",
+                    "role": "Legalized voluntary abortion in Buenos Aires on 30 December 2020 when the Senate voted 38–29 with one abstention to approve free legal abortions up to the 14th week of pregnancy.",
+                    "sourceUrl": "https://www.bbc.com/news/world-latin-america-55475036",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Buenos Aires",
+                        "latitude": -34.61315,
+                        "longitude": -58.37723,
+                        "gazetteer": "GeoNames 3435910 (Buenos Aires)"
+                    }
+                },
+                {
+                    "id": "salta-clinics",
+                    "name": "Salta clinics & callers",
+                    "level": "local",
+                    "role": "Province accounting for 46.1% of the 191 medication-shortage records logged in 2025 on Argentina's national 0800 sexual-health helpline.",
+                    "sourceUrl": "https://amnistia.org.ar/storage/uploads/352829af-4f55-4032-b58b-6a82b64fce79/Costo-de-la-Retirada.pdf",
+                    "location": {
+                        "kind": "area",
+                        "label": "Salta province",
+                        "countries": [
+                            "Argentina"
+                        ],
+                        "anchor": {
+                            "latitude": -24.80645,
+                            "longitude": -65.41999,
+                            "gazetteer": "GeoNames 3838233 (Salta)"
+                        }
+                    }
+                },
+                {
+                    "id": "tucuman-patients",
+                    "name": "Tucumán clinic patients",
+                    "level": "local",
+                    "role": "Patients including 31-year-old Paula in Tucumán province who were told public clinics lacked free pills and pharmacy tablets cost 170,000 pesos.",
+                    "sourceUrl": "https://amnistia.org.ar/storage/uploads/352829af-4f55-4032-b58b-6a82b64fce79/Costo-de-la-Retirada.pdf",
+                    "location": {
+                        "kind": "area",
+                        "label": "Tucumán province",
+                        "countries": [
+                            "Argentina"
+                        ],
+                        "anchor": {
+                            "latitude": -26.81601,
+                            "longitude": -65.21051,
+                            "gazetteer": "GeoNames 3836873 (San Miguel de Tucumán)"
+                        }
+                    }
+                },
+                {
+                    "id": "argentine-public-clinics",
+                    "name": "Clinics & patients",
+                    "level": "local",
+                    "role": "Nationwide abortion access tracked across Argentina—where official figures recorded 107,505 abortions in 2023 and 79,186 in 2024 amid incomplete provincial reporting, while federal pill deliveries fell to zero across 2024 and January–September 2025.",
+                    "sourceUrl": "https://chequeado.com/el-explicador/a-5-anos-de-la-ley-de-aborto-el-gobierno-no-entrego-medicamentos-y-crecen-las-denuncias-por-barreras-de-acceso/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Argentina (nationwide)",
+                        "countries": [
+                            "Argentina"
+                        ],
+                        "anchor": {
+                            "latitude": -34,
+                            "longitude": -64,
+                            "gazetteer": "GeoNames 3865483 (Argentine Republic)"
+                        }
+                    }
+                },
+                {
+                    "id": "corrientes-clinics",
+                    "name": "Corrientes public providers",
+                    "level": "local",
+                    "role": "Provincial provider network monitored by FunDheg and ELA that fell from 28 active public providers in 2023 to 19 in 2024–2025 after national sexual-health defunding.",
+                    "sourceUrl": "https://ela.org.ar/wp-content/uploads/2026/06/From-data-to-action.-Executive-summary-in-English.-Equipo-Latinoamericano-de-Justicia-y-Genero.pdf",
+                    "location": {
+                        "kind": "area",
+                        "label": "Corrientes province",
+                        "countries": [
+                            "Argentina"
+                        ],
+                        "anchor": {
+                            "latitude": -27.46784,
+                            "longitude": -58.8344,
+                            "gazetteer": "GeoNames 3435217 (Corrientes)"
+                        }
+                    }
+                },
+                {
+                    "id": "la-ciega-cels",
+                    "name": "La Ciega & CELS litigants",
+                    "level": "local",
+                    "role": "Civil association La Ciega, represented by CELS, pursuing a collective lawsuit before Federal Court No. 2 of La Plata to restore federal abortion-medication purchases.",
+                    "sourceUrl": "https://www.cels.org.ar/web/2026/11/el-estado-dejo-de-comprar-medicamentos-esenciales-para-la-interrupcion-del-embarazo-reclamamos-una-respuesta-judicial/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "La Plata",
+                        "latitude": -34.92126,
+                        "longitude": -57.95442,
+                        "gazetteer": "GeoNames 3432043 (La Plata)"
+                    }
+                },
+                {
+                    "id": "us-hhs",
+                    "name": "United States (HHS)",
+                    "level": "state",
+                    "role": "Serves as Secretariat of the non-binding Geneva Consensus Declaration and welcomed Argentina's signing on 10 August 2026.",
+                    "sourceUrl": "https://www.hhs.gov/about/agencies/oga/news-events/statement-director-kozma-at-signing-geneva-consensus-declaration-with-argentina/index.html",
+                    "location": {
+                        "kind": "area",
+                        "label": "United States",
+                        "countries": [
+                            "United States of America"
+                        ],
+                        "anchor": {
+                            "latitude": 38.89511,
+                            "longitude": -77.03637,
+                            "gazetteer": "GeoNames 4140963 (Washington)"
+                        }
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "ministry-stockouts-salta",
+                    "from": "argentina-health-ministry",
+                    "to": "salta-clinics",
+                    "label": "Stops free pill supply",
+                    "type": "pressure",
+                    "side": -0.16,
+                    "sideFlat": 0.16,
+                    "noShadow": true,
+                    "text": "After federal pill supply withdrew, Salta accounted for 46.1% of the 191 medication-shortage records logged in 2025 on Argentina's national 0800 sexual-health helpline.",
+                    "sourceUrl": "https://amnistia.org.ar/storage/uploads/352829af-4f55-4032-b58b-6a82b64fce79/Costo-de-la-Retirada.pdf",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "ministry-costs-tucuman",
+                    "from": "argentina-health-ministry",
+                    "to": "tucuman-patients",
+                    "label": "Shifts costs to patients",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "sideFlat": -0.26,
+                    "noShadow": true,
+                    "text": "Amnesty International documented Tucumán patients including Paula who found public clinics out of free pills and learned pharmacy tablets cost 170,000 pesos.",
+                    "sourceUrl": "https://amnistia.org.ar/storage/uploads/352829af-4f55-4032-b58b-6a82b64fce79/Costo-de-la-Retirada.pdf",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "congress-enacts-law-27610",
+                    "from": "national-congress",
+                    "to": "argentine-public-clinics",
+                    "label": "Mandates free 14-week care",
+                    "type": "support",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "On 30 December 2020, Argentina's Senate passed legalization by 38 votes to 29 with one abstention, establishing free legal abortions up to the 14th week of pregnancy.",
+                    "sourceUrl": "https://www.bbc.com/news/world-latin-america-55475036",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "ministry-halts-pill-shipments",
+                    "from": "argentina-health-ministry",
+                    "to": "argentine-public-clinics",
+                    "label": "Halts federal pill shipments",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "Federal abortion-medication deliveries dropped 100%, from 106,737 treatments in 2023 to zero across 2024 and January–September 2025.",
+                    "sourceUrl": "https://chequeado.com/el-explicador/a-5-anos-de-la-ley-de-aborto-el-gobierno-no-entrego-medicamentos-y-crecen-las-denuncias-por-barreras-de-acceso/",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "ministry-defunds-corrientes",
+                    "from": "argentina-health-ministry",
+                    "to": "corrientes-clinics",
+                    "label": "Defunds reproductive health",
+                    "type": "pressure",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "After national defunding of sexual and reproductive health policy, FunDheg's monitoring found active providers in Corrientes fell from 28 in 2023 to 19 in 2024–2025.",
+                    "sourceUrl": "https://ela.org.ar/wp-content/uploads/2026/06/From-data-to-action.-Executive-summary-in-English.-Equipo-Latinoamericano-de-Justicia-y-Genero.pdf",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "la-ciega-sues-ministry",
+                    "from": "la-ciega-cels",
+                    "to": "argentina-health-ministry",
+                    "label": "Sues to restore supplies",
+                    "type": "pressure",
+                    "side": -0.26,
+                    "sideFlat": 0.26,
+                    "noShadow": true,
+                    "text": "Represented by CELS, civil association La Ciega petitioned Federal Court No. 2 of La Plata against the National Health Ministry ahead of a 3 November 2026 hearing after federal pill purchases stopped.",
+                    "sourceUrl": "https://www.cels.org.ar/web/2026/11/el-estado-dejo-de-comprar-medicamentos-esenciales-para-la-interrupcion-del-embarazo-reclamamos-una-respuesta-judicial/",
+                    "steps": [
+                        5,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "argentina-signs-geneva-consensus",
+                    "from": "argentina-health-ministry",
+                    "to": "us-hhs",
+                    "label": "Signs Geneva Consensus",
+                    "type": "support",
+                    "side": 0.34,
+                    "sideFlat": -0.34,
+                    "noShadow": true,
+                    "text": "On 10 August 2026, Argentina became the first nation to sign the Geneva Consensus Declaration after the United States assumed the Secretariat role.",
+                    "sourceUrl": "https://www.hhs.gov/about/agencies/oga/news-events/statement-director-kozma-at-signing-geneva-consensus-declaration-with-argentina/index.html",
+                    "steps": [
+                        5,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": 1,
+                    "shortLabel": "Clinic pill shortages",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -29.8,
+                        "lng": -64,
+                        "dist": 0.48,
+                        "tilt": 16
+                    },
+                    "actors": [
+                        {
+                            "id": "argentina-health-ministry",
+                            "note": "Buenos Aires",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "salta-clinics",
+                            "note": "46.1% of 2025 stockouts",
+                            "preferredSide": "t"
+                        },
+                        {
+                            "id": "tucuman-patients",
+                            "note": "170,000-peso pills",
+                            "preferredSide": "l"
+                        }
+                    ],
+                    "connections": [
+                        "ministry-stockouts-salta",
+                        "ministry-costs-tucuman"
+                    ]
+                },
+                {
+                    "key": 2,
+                    "shortLabel": "Law 27.610 enacted",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -34.2,
+                        "lng": -61.2,
+                        "dist": 0.24,
+                        "tilt": 22
+                    },
+                    "actors": [
+                        {
+                            "id": "national-congress",
+                            "note": "38–29 Senate vote (2020)",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "argentine-public-clinics",
+                            "note": "Argentina (nationwide)",
+                            "preferredSide": "l"
+                        }
+                    ],
+                    "connections": [
+                        "congress-enacts-law-27610"
+                    ]
+                },
+                {
+                    "key": 3,
+                    "shortLabel": "Zero federal deliveries",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -34.2,
+                        "lng": -61.8,
+                        "dist": 0.28,
+                        "tilt": 18
+                    },
+                    "actors": [
+                        {
+                            "id": "argentina-health-ministry",
+                            "note": "0 pills (2024–Sep 2025)",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "argentine-public-clinics",
+                            "note": "Down from 106,737 (2023)",
+                            "preferredSide": "b"
+                        }
+                    ],
+                    "connections": [
+                        "ministry-halts-pill-shipments"
+                    ]
+                },
+                {
+                    "key": 4,
+                    "shortLabel": "Provincial provider gaps",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -31,
+                        "lng": -59,
+                        "dist": 0.32,
+                        "tilt": 22
+                    },
+                    "actors": [
+                        {
+                            "id": "argentina-health-ministry",
+                            "note": "Buenos Aires",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "corrientes-clinics",
+                            "note": "Providers fell 28 to 19",
+                            "preferredSide": "r"
+                        }
+                    ],
+                    "connections": [
+                        "ministry-defunds-corrientes"
+                    ]
+                },
+                {
+                    "key": 5,
+                    "shortLabel": "Courts & global ties",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -4,
+                        "lng": -66,
+                        "dist": 1.48,
+                        "tilt": 12
+                    },
+                    "actors": [
+                        {
+                            "id": "la-ciega-cels",
+                            "note": "Collective amparo, La Plata",
+                            "preferredSide": "l"
+                        },
+                        {
+                            "id": "argentina-health-ministry",
+                            "note": "Buenos Aires",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "us-hhs",
+                            "note": "Geneva Consensus secretariat",
+                            "preferredSide": "r"
+                        }
+                    ],
+                    "connections": [
+                        "la-ciega-sues-ministry",
+                        "argentina-signs-geneva-consensus"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All actors",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 2,
+                        "lng": -67.5,
+                        "dist": 1.52,
+                        "tilt": 12
+                    },
+                    "clusters": [
+                        {
+                            "id": "argentina-all-actors",
+                            "name": "Argentina: 7 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -34.61315,
+                            "lng": -58.37723,
+                            "preferredSide": "r",
+                            "memberIds": [
+                                "argentina-health-ministry",
+                                "national-congress",
+                                "salta-clinics",
+                                "tucuman-patients",
+                                "argentine-public-clinics",
+                                "corrientes-clinics",
+                                "la-ciega-cels"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "argentina-health-ministry"
+                        },
+                        {
+                            "id": "national-congress"
+                        },
+                        {
+                            "id": "salta-clinics"
+                        },
+                        {
+                            "id": "tucuman-patients"
+                        },
+                        {
+                            "id": "argentine-public-clinics"
+                        },
+                        {
+                            "id": "corrientes-clinics"
+                        },
+                        {
+                            "id": "la-ciega-cels"
+                        },
+                        {
+                            "id": "us-hhs",
+                            "preferredSide": "r"
+                        }
+                    ],
+                    "connections": [
+                        "ministry-stockouts-salta",
+                        "ministry-costs-tucuman",
+                        "congress-enacts-law-27610",
+                        "ministry-halts-pill-shipments",
+                        "ministry-defunds-corrientes",
+                        "la-ciega-sues-ministry",
+                        "argentina-signs-geneva-consensus"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "LatinAmerica",
