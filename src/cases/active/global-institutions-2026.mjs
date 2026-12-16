@@ -1208,10 +1208,10 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 {
                     "url": "/assets/actor-map/ottawa-local.jpg",
                     "bounds": [
-                        14,
-                        44,
+                        32,
+                        31,
                         40,
-                        64
+                        37
                     ],
                     "altitude": 0.0003,
                     "order": 2

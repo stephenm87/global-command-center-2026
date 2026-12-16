@@ -1678,7 +1678,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 },
                 {
                     "id": "haiti-mission",
-                    "name": "Haiti security mission",
+                    "name": "Haiti",
                     "level": "state",
                     "role": "Country where El Salvador deployed more than 2,000 troops in October 2026 to combat armed gangs.",
                     "sourceUrl": "https://www.reuters.com/world/americas/el-salvadors-bukele-expected-seek-unprecedented-third-term-leader-2026-11-19/",
@@ -1762,7 +1762,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "label": "Transfers 252 Venezuelans",
                     "type": "movement",
                     "side": -0.22,
-                    "sideFlat": 0.22,
+                    "sideFlat": -0.18,
                     "noShadow": true,
                     "text": "Between March and April 2025, the United States transferred 252 Venezuelans to El Salvador's Center for Terrorism Confinement (CECOT) under a paid detention arrangement.",
                     "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",

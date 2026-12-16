@@ -4549,7 +4549,7 @@ export const AFRICA_CASES_2026 = [
                     "type": "pressure",
                     "side": 0.24,
                     "noShadow": true,
-                    "text": "TAC's campaign and 2002 Constitutional Court ruling ordered the South African government to provide antiretroviral medicines preventing mother-to-child HIV transmission during birth.",
+                    "text": "TAC counts the 2002 Constitutional Court ruling, which ordered the government to provide antiretroviral medicines to prevent HIV passing from mothers to babies during birth, among its most significant victories.",
                     "sourceUrl": "https://www.tac.org.za/about/",
                     "steps": [
                         1,
@@ -4790,7 +4790,7 @@ export const AFRICA_CASES_2026 = [
                         },
                         {
                             "id": "sa-health-dept",
-                            "note": "~$400M/yr prior PEPFAR",
+                            "note": "About US$400M lost a year",
                             "preferredSide": "l"
                         }
                     ],

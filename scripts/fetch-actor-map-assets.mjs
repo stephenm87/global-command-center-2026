@@ -215,9 +215,9 @@ const TEXTURES = [
     },
     {
         file: 'ottawa-local.jpg',
-        bbox: [14, 44, 40, 64],
-        width: 2340,
-        height: 1800,
+        bbox: [32, 31, 40, 37],
+        width: 2880,
+        height: 2160,
         quality: 76,
     },
 ];
