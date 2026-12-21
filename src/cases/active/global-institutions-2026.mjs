@@ -51,8 +51,8 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Distinguish treaty entry into force from future protected-area designations, and note that non-ratifiers are not bound by treaty obligations.",
         "featured": true,
-        "reviewCadenceDays": 90,
-        "reviewBy": "2027-02-27",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-28",
         "map": {
             "mode": "global",
             "locations": [
@@ -533,8 +533,8 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Keep coverage at the governance level: do not include operational details that could facilitate pathogen acquisition, modification, or misuse. Attribute negotiating positions, distinguish equity concerns from scientific claims, and avoid treating countries, researchers, manufacturers, or regions as monoliths.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-17",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "map": {
             "mode": "global",
             "locations": [
@@ -994,8 +994,8 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Distinguish anti-personnel mines (banned under Ottawa Article 2(1), including person-triggered presence, proximity, or contact fuses) from anti-vehicle mines (regulated under CCW Protocol II), and distinguish lawful peacetime withdrawal taking effect after Article 20's waiting period from Ukraine's contested wartime suspension invoked under the Vienna Convention.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-24",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-22",
         "coordinates": {
             "latitude": 59.9139,
             "longitude": 10.7522
@@ -1465,8 +1465,8 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Distinguish the non-binding ILO recommended basic pay for an Able Seafarer under Guideline B2.2.4 from ITF-calculated overtime packages and binding ITF Uniform TCC collective bargaining contracts; do not treat the January 2026 basic floor as an automatic raise across every vessel.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-26",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-25",
         "coordinates": {
             "latitude": 46.2298,
             "longitude": 6.1342

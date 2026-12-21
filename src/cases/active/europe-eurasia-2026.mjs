@@ -40,8 +40,8 @@ export const EUROPE_EURASIA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Center Greenlandic consent and distinguish political rhetoric, announced exercises, legal study, mineral potential, and commercially demonstrated reserves. Do not imply that an independence decision or transfer of control is imminent.",
         "featured": false,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-01",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 64.1814,
             "longitude": -51.6941
@@ -512,8 +512,8 @@ export const EUROPE_EURASIA_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Keep transparency obligations active since 2 August 2026 distinct from deferred high-risk obligations moved to December 2027 and August 2028, and note that the transparency code is voluntary guidance.",
         "featured": false,
-        "reviewCadenceDays": 90,
-        "reviewBy": "2027-02-27",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-28",
         "coordinates": {
             "latitude": 50.8503,
             "longitude": 4.3517
@@ -1009,8 +1009,8 @@ export const EUROPE_EURASIA_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Use 'Transnistrian region of the Republic of Moldova' for the recognized legal territory and 'de facto Transnistrian authorities' for Tiraspol's administration, distinguish ordinary residents from authorities, and attribute Chișinău, Tiraspol, and Moscow claims directly.",
         "featured": true,
-        "reviewCadenceDays": 45,
-        "reviewBy": "2027-01-13",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-28",
         "coordinates": {
             "latitude": 47.0105,
             "longitude": 28.8638

@@ -155,11 +155,18 @@ exports.handler = async (event) => {
         return { statusCode: 503, headers, body: JSON.stringify({ error: 'SERPER_API_KEY not configured' }) };
     }
 
+    let rawQuery = null;
+    if (event.httpMethod === 'POST') {
+        try {
+            const parsedBody = JSON.parse(event.body || '{}');
+            rawQuery = parsedBody && typeof parsedBody === 'object' ? (parsedBody.query || null) : null;
+        } catch {
+            return { statusCode: 400, headers, body: JSON.stringify({ error: 'Invalid JSON request body.' }) };
+        }
+    }
+
     try {
         // 1. Fetch news via Serper (with input sanitization)
-        const rawQuery = event.httpMethod === 'POST'
-            ? (JSON.parse(event.body || '{}').query || null)
-            : null;
         const customQuery = sanitizeQuery(rawQuery) || GEOPOLITICS_QUERY;
 
         const serperRes = await fetch('https://google.serper.dev/news', {

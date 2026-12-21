@@ -225,6 +225,25 @@ export const KEY_DOCUMENTS = [
     { name: 'Westphalian Model (1648)', articles: 'Treaty of Westphalia', relevance: 'Foundation of the sovereign state system — challenged by globalization' }
 ];
 
+const PUBLISHER_DOMAIN_PATTERN = /\b[a-z0-9-]+\.(?:com|org|net|int|edu|gov|co\.[a-z]{2})\b/i;
+
+function normalizeEventForTheory(event) {
+    if (!event || event.isCaseStudy) return event;
+    const players = String(event['Key Player/Organization'] || '').trim();
+    const source = String(event.Source || '').trim();
+    const isPublisherActor = !players
+        || (source && players.toLowerCase() === source.toLowerCase())
+        || (event.isLive && (PUBLISHER_DOMAIN_PATTERN.test(players) || /^(news source|un news|reliefweb|allafrica)$/i.test(players)));
+    const rawImpact = String(event['Expected Impact/Value'] || '');
+    const cleanImpact = /open link to read full report at source/i.test(rawImpact) ? '' : rawImpact;
+    if (!isPublisherActor && cleanImpact === rawImpact) return event;
+    return {
+        ...event,
+        ...(isPublisherActor ? { 'Key Player/Organization': 'The actors involved' } : {}),
+        'Expected Impact/Value': cleanImpact,
+    };
+}
+
 export const getTheoryInterpretation = (theoryName, event) => {
     const theory = theories[theoryName];
     if (!theory) return "Select a theory to view perspective.";
@@ -243,5 +262,5 @@ export const getTheoryInterpretation = (theoryName, event) => {
         const title = event['Entity/Subject'] || 'this case';
         return `Interpretive lens—not an established factual conclusion. ${theory.description} Applied to “${title}”: ${caseQuestions[theoryName]} Test the answer against the dated sources and the case’s stated uncertainty.`;
     }
-    return theory.getInterpretation(event);
+    return theory.getInterpretation(normalizeEventForTheory(event));
 };

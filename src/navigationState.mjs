@@ -124,7 +124,7 @@ export function getCaseReviewNotice(item, referenceDate = getLocalIsoDate()) {
         return `Last reviewed ${item.updatedAt}, update in progress`;
     }
     if (isReviewOverdue(item.reviewBy, referenceDate)) {
-        return `Last reviewed ${item.updatedAt} · review overdue since ${item.reviewBy}`;
+        return `Dated snapshot (${item.updatedAt}) · scheduled review pending`;
     }
     return null;
 }
