@@ -855,7 +855,8 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
                 assert.match(pilotHtml, /Quick \d+ min · Full \d+ min/, `${pilotId} must render quick & full reading times`);
                 assert.match(pilotHtml, /class="cite-marker"/, `${pilotId} must render numbered source markers in step prose`);
                 assert.match(pilotHtml, /id="briefing-source-1"/, `${pilotId} must assign numbered source anchor IDs`);
-                assert.match(pilotHtml, /Read more: what this shows/, `${pilotId} must collapse second step paragraph behind Read more`);
+                assert.ok(!pilotHtml.includes('Read more: what this shows'), `${pilotId} must show both step paragraphs open by default`);
+                assert.match(pilotHtml, /class="briefing-narration"><p>[\s\S]*?<\/p><p>/, `${pilotId} must render both step narration paragraphs visibly`);
                 assert.match(pilotHtml, /Influence check/, `${pilotId} must render 3-stage Influence check`);
                 assert.match(pilotHtml, /Editorial assessment/, `${pilotId} must label Influence check as editorial assessment`);
                 assert.match(pilotHtml, /Concept lens/, `${pilotId} must render Concept lens cards`);

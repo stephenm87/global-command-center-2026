@@ -130,31 +130,12 @@ export function SourceLinks({ urls, sourceIndex, label = 'Source' }) {
 
 export function StepNarration({ narration, sourceByNumber, onJumpToSource }) {
     const paragraphs = splitNarration(narration);
-    const [expanded, setExpanded] = useState(false);
-    const moreId = useId();
     if (paragraphs.length === 0) return null;
-    const [first, ...rest] = paragraphs;
     return (
         <div className="briefing-narration">
-            <p>{renderCitedText(first, sourceByNumber, onJumpToSource)}</p>
-            {rest.length > 0 && (
-                <>
-                    <div id={moreId} hidden={!expanded}>
-                        {rest.map((paragraph, index) => (
-                            <p key={index}>{renderCitedText(paragraph, sourceByNumber, onJumpToSource)}</p>
-                        ))}
-                    </div>
-                    <button
-                        type="button"
-                        className="briefing-read-more"
-                        aria-expanded={expanded}
-                        aria-controls={moreId}
-                        onClick={() => setExpanded(value => !value)}
-                    >
-                        {expanded ? 'Show less' : 'Read more: what this shows'}
-                    </button>
-                </>
-            )}
+            {paragraphs.map((paragraph, index) => (
+                <p key={index}>{renderCitedText(paragraph, sourceByNumber, onJumpToSource)}</p>
+            ))}
         </div>
     );
 }
