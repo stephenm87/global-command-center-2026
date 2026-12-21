@@ -1698,6 +1698,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
     {
         "id": "rio-bravo-rio-grande-water-treaty",
         "status": "active",
+        "briefingVersion": 2,
         "title": "Rio Bravo / Rio Grande: Sharing Water Under Extreme Drought",
         "subtitle": "A binational treaty confronts hydrological scarcity and competing community needs",
         "coverageRegion": "Americas & Caribbean",
@@ -1727,16 +1728,16 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             "LatinAmerica",
             "UN_OPEC"
         ],
-        "statusSummary": "On 24 October 2026, Year 1 of the 37th five-year cycle under the 1944 Water Treaty concluded. Mexico's Foreign Ministry stated on 24 October 2026 that Mexico met the Cycle 37 Year 1 annual minimum volume under February 2026 bilateral strategies while protecting community consumption, water as a human right, and border food production amid extreme drought. Regional reporting by the Rio Grande Valley Business Journal (31 October 2026, citing a 27 October Texas International Produce Association statement) confirmed at least 350,000 acre-feet delivered in Year 1 while warning that cumulative shortages still threaten South Texas agriculture. IBWC accounting separately tracks an 865,139 acre-feet deficit carried over from the 2020–2025 cycle (due by 24 October 2030), with 3,159 acre-feet credited toward that prior debt by 24 October 2026, while Texas Tribune reporting highlights ongoing agricultural, municipal, and groundwater-cost tradeoffs.",
-        "whyItMatters": "The basin shows how a durable treaty must adapt to climate stress while balancing national obligations, human water needs, food production, ecosystems, and unequal local adjustment costs.",
-        "updatedAt": "2026-11-17",
+        "statusSummary": "On 24 October 2026, Year 1 of Cycle 37 under the 1944 Water Treaty closed with Mexico confirming compliance with the 350,000 acre-feet annual minimum set under February 2026 bilateral strategies while asserting domestic human-consumption rights amid extreme drought. IBWC accounting separately tracks an 865,139 acre-feet deficit carried over from 2020–2025 (due by 24 October 2030), with only 3,159 acre-feet credited toward that prior debt by late October 2026. Following US 5% tariff warnings in December 2025 and the 2024 closure of Texas's last sugar mill (~8,400 jobs lost), both nations face acute agricultural, municipal, and evaporation pressures.",
+        "whyItMatters": "The basin tests whether an eighty-year-old reciprocal river treaty can survive hotter droughts without triggering trade coercion or leaving border farmers and cities to shoulder unequal scarcity costs.",
+        "updatedAt": "2026-12-21",
         "confidence": "high",
-        "uncertainty": "Amistad and Falcon reservoir levels, rainfall, prior-cycle debt repayments (865,139 acre-feet carried over from 2020–2025), allocations, and diplomatic understandings change quickly. Recheck IBWC/CILA weekly cycle data and both governments' statements before presenting current compliance.",
+        "uncertainty": "Amistad and Falcon reservoir storage, basin rainfall, repayment of the 865,139 acre-feet prior-cycle debt, and bilateral trade leverage can shift rapidly; recheck weekly IBWC/CILA cycle ledgers before citing live balances.",
         "sensitivity": "high",
         "editorialCaution": "Use both Rio Bravo and Rio Grande. Attribute treaty interpretations and avoid nationalist blame language; distinguish federal positions from those of states, tribes, irrigation districts, farmers, cities, and residents on both sides.",
         "featured": true,
         "reviewCadenceDays": 90,
-        "reviewBy": "2027-02-15",
+        "reviewBy": "2027-03-21",
         "coordinates": {
             "latitude": 26.5,
             "longitude": -99.1
@@ -1788,7 +1789,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "publisher": "International Boundary and Water Commission, United States and Mexico",
                 "publishedAt": null,
                 "sourceType": "living-reference",
-                "reviewedAt": "2026-11-17",
+                "reviewedAt": "2026-12-21",
                 "milestoneDate": "2026-10-24",
                 "milestoneLabel": "Close of Cycle 37 Year 1 (2025–2030)",
                 "url": "https://www.ibwc.gov/water-data/mexico-deliveries/",
@@ -1818,21 +1819,247 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "publisher": "Comisión Nacional del Agua, Government of Mexico",
                 "publishedAt": "2026-02-03",
                 "url": "https://www.gob.mx/conagua/prensa/mexico-y-estados-unidos-acuerdan-un-plan-tecnico-para-la-gestion-del-agua-en-la-cuenca-del-rio-bravo-conforme-al-tratado-de-1944-418614?idiom=es",
-                "perspective": "Earlier 3 February 2026 Mexican water-authority announcement detailing the bilateral technical management plan"
+                "perspective": "Mexican water-authority announcement detailing the 3 February 2026 bilateral technical management plan"
             },
             {
                 "title": "IBWC Signs Minute 331 Focused on Improving Reliability, Predictability of Rio Grande Water Deliveries",
                 "publisher": "International Boundary and Water Commission, United States and Mexico",
                 "publishedAt": "2024-11-09",
                 "url": "https://www.ibwc.gov/wp-content/uploads/2024/11/IBWC-Signs-Minute-331-Focused-on-Improving-Reliability-Predictability-of-Rio-Grande-Water-Deliveries.pdf",
-                "perspective": "Foundational binational treaty minute establishing flexibility, conservation, and water-quality tools"
+                "perspective": "Binational treaty minute adding tributary flexibility, conservation, and predictability mechanisms"
             },
             {
                 "title": "As the Rio Grande runs dry, South Texas leaders look to new water supplies to sustain growth",
                 "publisher": "The Texas Tribune",
                 "publishedAt": "2025-05-15",
                 "url": "https://www.texastribune.org/2025/05/15/texas-water-rio-grande-valley-drought/",
-                "perspective": "Structural Texas reporting on agricultural-municipal water competition, infrastructure losses, and alternative-supply costs"
+                "perspective": "Texas reporting on ~20% reservoir levels, heat evaporation, rapid lower-valley population growth, developer water fees, and groundwater alternatives"
+            },
+            {
+                "title": "'Both sides are running out of water': U.S. and Mexico's deal amid historic drought",
+                "publisher": "Texas Public Radio",
+                "publishedAt": "2026-02-22",
+                "url": "https://www.tpr.org/news/2026-02-22/both-sides-are-running-out-of-water-us-and-mexicos-deal-amid-historic-drought",
+                "perspective": "Binational reporting on the 431.7 million cubic meters/year pledge, Texas's 2024 sugar-mill closure (~8,400 jobs), Colorado River reciprocity, and Chihuahua drought"
+            },
+            {
+                "title": "Mexico Agrees to Meet Water Treaty Obligations for Farmers in the American Southwest",
+                "publisher": "U.S. Department of Agriculture",
+                "publishedAt": "2025-12-12",
+                "url": "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest",
+                "perspective": "Official US statement announcing 202,000 acre-feet in releases and warning that Washington reserves the right to impose 5% tariffs for noncompliance"
+            },
+            {
+                "title": "The Other Border Dispute Is Over an 80-Year-Old Water Treaty",
+                "publisher": "Circle of Blue",
+                "publishedAt": "2024-05-30",
+                "url": "https://www.circleofblue.org/2024/supply/the-other-border-dispute-is-over-an-80-year-old-water-treaty/",
+                "perspective": "Investigative cross-border reporting on the 2020 La Boquilla Dam clash, IBWC's diplomacy-over-force mandate, and irrigation-canal municipal interdependence"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "350,000 acre-feet",
+                "unit": "Cycle 37 Year 1 delivery",
+                "label": "Annual minimum volume Mexico met by 24 October 2026 under February 2026 bilateral schedules",
+                "asOf": "2026-10-31",
+                "sourceUrl": "https://www.rgvbusinessjournal.com/news/31/10/2026/mexico-water-treaty-deliveries-rgv-farmers-losses-article/"
+            },
+            {
+                "value": "865,139 acre-feet",
+                "unit": "2020–2025 treaty deficit",
+                "label": "Prior-cycle shortfall due by 24 October 2030, with 3,159 acre-feet credited by late October 2026",
+                "asOf": "2026-10-24",
+                "sourceUrl": "https://www.ibwc.gov/water-data/mexico-deliveries/"
+            },
+            {
+                "value": "~8,400 jobs",
+                "unit": "sugar-industry loss",
+                "label": "Lost after Texas's last sugar mill closed permanently in 2024 amid irrigation water shortages",
+                "asOf": "2026-02-22",
+                "sourceUrl": "https://www.tpr.org/news/2026-02-22/both-sides-are-running-out-of-water-us-and-mexicos-deal-amid-historic-drought"
+            }
+        ],
+        "background": "Signed in 1944, the United States–Mexico Water Treaty divides two major border rivers under one reciprocal bargain [7][9]. The United States delivers 1.5 million acre-feet annually from the Colorado River to Mexico, while Mexico owes 1.75 million acre-feet every five years—averaging 350,000 acre-feet annually—from six Rio Bravo tributaries [2][7]. Both governments administer accounting through the binational International Boundary and Water Commission (IBWC/CILA) [2][9].\n\nEight decades later, hotter temperatures, multi-year drought, and rapid border growth have outrun the treaty's historical flow assumptions [6][7]. During the 2020–2025 cycle, Mexico delivered 884,861 acre-feet, leaving an 865,139 acre-feet deficit carried into Cycle 37 [2]. After Washington warned of 5% tariffs in December 2025, both governments negotiated a February 2026 technical schedule setting guaranteed annual minimums [4][8].\n\nScarcity hits livelihoods on both sides of the river. In Chihuahua, drought forced ranchers and walnut growers to shrink production after a deadly 2020 clash over La Boquilla Dam [7][9]. Downstream in South Texas, reservoirs hovered near 20%, closing the state's last sugar mill in 2024 with roughly 8,400 jobs lost and forcing cities to price scarce water rights [6][7].",
+        "backgroundSources": [
+            "https://www.ibwc.gov/water-data/mexico-deliveries/",
+            "https://www.gob.mx/conagua/prensa/mexico-y-estados-unidos-acuerdan-un-plan-tecnico-para-la-gestion-del-agua-en-la-cuenca-del-rio-bravo-conforme-al-tratado-de-1944-418614?idiom=es",
+            "https://www.texastribune.org/2025/05/15/texas-water-rio-grande-valley-drought/",
+            "https://www.tpr.org/news/2026-02-22/both-sides-are-running-out-of-water-us-and-mexicos-deal-amid-historic-drought",
+            "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest",
+            "https://www.circleofblue.org/2024/supply/the-other-border-dispute-is-over-an-80-year-old-water-treaty/"
+        ],
+        "timeline": [
+            {
+                "date": "2024-11-09",
+                "label": "US and Mexican IBWC commissioners sign Minute 331 adding tributary flexibility and conservation planning",
+                "sourceUrl": "https://www.ibwc.gov/wp-content/uploads/2024/11/IBWC-Signs-Minute-331-Focused-on-Improving-Reliability-Predictability-of-Rio-Grande-Water-Deliveries.pdf"
+            },
+            {
+                "date": "2025-10-24",
+                "label": "Five-year 2020–2025 cycle closes with Mexico delivering 884,861 of 1,750,000 acre-feet, carrying an 865,139 acre-feet deficit into Cycle 37",
+                "sourceUrl": "https://www.ibwc.gov/water-data/mexico-deliveries/"
+            },
+            {
+                "date": "2025-12-12",
+                "label": "Bilateral communiqué schedules 202,000 acre-feet in releases as USDA warns Washington reserves the right to levy 5% tariffs",
+                "sourceUrl": "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest"
+            },
+            {
+                "date": "2026-02-03",
+                "label": "CONAGUA and US counterparts agree on a technical management plan establishing guaranteed annual delivery schedules and monthly review",
+                "sourceUrl": "https://www.gob.mx/conagua/prensa/mexico-y-estados-unidos-acuerdan-un-plan-tecnico-para-la-gestion-del-agua-en-la-cuenca-del-rio-bravo-conforme-al-tratado-de-1944-418614?idiom=es"
+            },
+            {
+                "date": "2026-10-24",
+                "label": "Cycle 37 Year 1 closes with Mexico meeting the 350,000 acre-feet minimum while 3,159 acre-feet are credited toward prior debt",
+                "sourceUrl": "https://www.gob.mx/sre/prensa/mexico-completes-first-year-of-37th-rio-grande-water-delivery-cycle-in-compliance-with-1944-water-treaty"
+            }
+        ],
+        "keyTerms": [
+            {
+                "term": "1944 Water Treaty",
+                "definition": "Binational agreement allocating Colorado River flows from the United States to Mexico and Rio Bravo/Rio Grande tributary flows from Mexico to the United States.",
+                "sourceUrl": "https://www.tpr.org/news/2026-02-22/both-sides-are-running-out-of-water-us-and-mexicos-deal-amid-historic-drought"
+            },
+            {
+                "term": "IBWC / CILA",
+                "definition": "The joint US–Mexico International Boundary and Water Commission that measures deliveries, manages shared dams, and negotiates binding treaty minutes.",
+                "sourceUrl": "https://www.ibwc.gov/water-data/mexico-deliveries/"
+            },
+            {
+                "term": "Treaty Minute (Minute 331)",
+                "definition": "A formal, legally binding bilateral addendum updating how the 1944 treaty operates without reopening the entire treaty text.",
+                "sourceUrl": "https://www.ibwc.gov/wp-content/uploads/2024/11/IBWC-Signs-Minute-331-Focused-on-Improving-Reliability-Predictability-of-Rio-Grande-Water-Deliveries.pdf"
+            },
+            {
+                "term": "Acre-Foot",
+                "definition": "Volume of water covering one acre to a depth of one foot (about 1,233 cubic meters), used in binational river accounting.",
+                "sourceUrl": "https://www.ibwc.gov/water-data/mexico-deliveries/"
+            }
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "South Texas farm losses, 20% reservoir levels, and USDA's 12 December 2025 warning of 5% tariffs pushed Rio Bravo delivery shortfalls to the top of US–Mexico bilateral talks.",
+                "sourceUrls": [
+                    "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest",
+                    "https://www.texastribune.org/2025/05/15/texas-water-rio-grande-valley-drought/"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "Both governments signed Minute 331 (November 2024), agreed on 202,000 acre-feet in December 2025, and adopted the 3 February 2026 technical schedule setting guaranteed annual minimums.",
+                "sourceUrls": [
+                    "https://www.ibwc.gov/wp-content/uploads/2024/11/IBWC-Signs-Minute-331-Focused-on-Improving-Reliability-Predictability-of-Rio-Grande-Water-Deliveries.pdf",
+                    "https://www.gob.mx/conagua/prensa/mexico-y-estados-unidos-acuerdan-un-plan-tecnico-para-la-gestion-del-agua-en-la-cuenca-del-rio-bravo-conforme-al-tratado-de-1944-418614?idiom=es"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Mexico met the 350,000 acre-feet Cycle 37 Year 1 benchmark by 24 October 2026, yet only 3,159 acre-feet were credited against the 865,139 acre-feet prior-cycle debt as both sides endure historic drought.",
+                "sourceUrls": [
+                    "https://www.gob.mx/sre/prensa/mexico-completes-first-year-of-37th-rio-grande-water-delivery-cycle-in-compliance-with-1944-water-treaty",
+                    "https://www.ibwc.gov/water-data/mexico-deliveries/",
+                    "https://www.rgvbusinessjournal.com/news/31/10/2026/mexico-water-treaty-deliveries-rgv-farmers-losses-article/"
+                ]
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "US federal & Texas farm officials",
+                "claim": "Multi-year arrears devastated South Texas agriculture and shuttered the state's last sugar mill (~8,400 jobs); credible 5% tariff leverage produced guaranteed annual minimums.",
+                "counterBy": "Mexican authorities & basin analysts",
+                "counterClaim": "Coercive trade threats ignore extreme northern Mexican drought, inflame domestic clashes like La Boquilla, and risk undermining reciprocal Colorado River cooperation.",
+                "sourceUrls": [
+                    "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest",
+                    "https://www.tpr.org/news/2026-02-22/both-sides-are-running-out-of-water-us-and-mexicos-deal-amid-historic-drought",
+                    "https://www.circleofblue.org/2024/supply/the-other-border-dispute-is-over-an-80-year-old-water-treaty/"
+                ]
+            },
+            {
+                "claimBy": "IBWC / CILA technical diplomats",
+                "claim": "Minute 331 and the February 2026 technical schedule add conservation and tributary flexibility without risking political collapse by reopening the 1944 treaty.",
+                "counterBy": "Climatologists & border water planners",
+                "counterClaim": "Heat-driven evaporation and booming border cities mean rigid 1944 quotas promise more water than the basin reliably holds without major supply diversification.",
+                "sourceUrls": [
+                    "https://www.ibwc.gov/wp-content/uploads/2024/11/IBWC-Signs-Minute-331-Focused-on-Improving-Reliability-Predictability-of-Rio-Grande-Water-Deliveries.pdf",
+                    "https://www.texastribune.org/2025/05/15/texas-water-rio-grande-valley-drought/"
+                ]
+            },
+            {
+                "claimBy": "Fast-growing lower-basin municipalities",
+                "claim": "Population growth of over 100,000 residents in a decade requires developer water-rights fees, brackish groundwater treatment, and recycling so city taps stay reliable.",
+                "counterBy": "Rio Grande Valley agricultural districts",
+                "counterClaim": "South Texas's US$1 billion farming economy anchors rural jobs—and border cities still rely on irrigation canals to physically move municipal drinking water.",
+                "sourceUrls": [
+                    "https://www.texastribune.org/2025/05/15/texas-water-rio-grande-valley-drought/",
+                    "https://www.rgvbusinessjournal.com/news/31/10/2026/mexico-water-treaty-deliveries-rgv-farmers-losses-article/",
+                    "https://www.circleofblue.org/2024/supply/the-other-border-dispute-is-over-an-80-year-old-water-treaty/"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "2027-06",
+                "indicator": "Amistad and Falcon international reservoir storage levels through the dry season and South Texas municipal drought triggers",
+                "sourceUrl": "https://www.texastribune.org/2025/05/15/texas-water-rio-grande-valley-drought/"
+            },
+            {
+                "date": "2027-10-24",
+                "indicator": "Close of Cycle 37 Year 2 in weekly IBWC ledgers showing whether Mexico reduces the 865,139 acre-feet 2020–2025 debt",
+                "sourceUrl": "https://www.ibwc.gov/water-data/mexico-deliveries/"
+            },
+            {
+                "date": "2030-10-24",
+                "indicator": "Statutory five-year deadline to clear both Cycle 37 minimums and the prior-cycle deficit without renewed tariff escalation",
+                "sourceUrl": "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate the effectiveness of bilateral treaties in managing shared natural resources under climate stress, referring to the Rio Bravo / Rio Grande basin.",
+            "To what extent does economic leverage resolve transboundary resource disputes without undermining long-term cooperation? Discuss with reference to the 1944 US–Mexico Water Treaty."
+        ],
+        "conceptLens": {
+            "power": "Washington used 5% tariff warnings to secure guaranteed annual water schedules, showing how asymmetric trade power spills into resource diplomacy.",
+            "sovereignty": "Mexico asserted domestic human-water rights amid severe drought, while Chihuahua's 2020 dam clash proved federal treaty pledges face local limits.",
+            "legitimacy": "IBWC's transparent weekly accounting and Minute 331 sustain trust in an 80-year-old pact even when climate-driven scarcity tests strict quotas.",
+            "interdependence": "Colorado River reciprocity and shared municipal-irrigation canals bind US and Mexican border economies into one indivisible hydrological system."
+        },
+        "essayBuilder": {
+            "prompt": "Evaluate the effectiveness of bilateral treaties in managing shared natural resources under climate stress, referring to the Rio Bravo / Rio Grande basin.",
+            "claim": "The 1944 US–Mexico Water Treaty remains surprisingly resilient because binational technical minutes adapt delivery rules, yet extreme drought exposes how rigid quotas trigger trade coercion and unequal local harm.",
+            "evidence": "Minute 331 (November 2024), the February 2026 technical schedule, and Mexico's Cycle 37 Year 1 delivery of at least 350,000 acre-feet kept binational accounting functioning via IBWC/CILA.",
+            "counterClaim": "An 865,139 acre-feet prior-cycle debt, US 5% tariff warnings in December 2025, the 2020 La Boquilla clash, and ~8,400 lost Texas sugar jobs show diplomacy alone cannot offset prolonged aridification.",
+            "judgment": "Bilateral treaties work best when paired with adaptive conservation investment on both sides, because legal leverage and tariffs can shift timing but cannot create new river water.",
+            "sourceUrls": [
+                "https://www.ibwc.gov/water-data/mexico-deliveries/",
+                "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest",
+                "https://www.tpr.org/news/2026-02-22/both-sides-are-running-out-of-water-us-and-mexicos-deal-amid-historic-drought",
+                "https://www.circleofblue.org/2024/supply/the-other-border-dispute-is-over-an-80-year-old-water-treaty/"
+            ]
+        },
+        "concepts": [
+            "Sovereignty",
+            "Legitimacy",
+            "Power",
+            "Interdependence"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "peace-and-conflict"
+        ],
+        "relatedCases": [
+            {
+                "caseId": "mekong-energy-food-bargain",
+                "note": "Compare the binding 1944 US–Mexico water-delivery treaty with the Mekong River Commission's non-binding consultation framework."
+            },
+            {
+                "caseId": "indus-water-regime-under-strain",
+                "note": "Contrast adaptive treaty minutes on the Rio Bravo / Rio Grande with India's security-triggered suspension of the Indus Waters Treaty."
             }
         ],
         "waypoints": [
@@ -1841,7 +2068,9 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "title": "Start With Mexico's Water Priorities",
                 "perspectiveLabel": "Mexican basin-management position",
                 "perspectiveType": "local",
-                "narration": "Mexico's October 2026 Foreign Ministry statement and February 2026 technical plan frame treaty compliance alongside extreme drought, national sovereignty, community water access, and food production.",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-10-24",
+                "narration": "On 24 October 2026, Mexico's Foreign Ministry announced that interagency releases had satisfied Year 1 of Cycle 37 under the 1944 Water Treaty [1]. The statement paired treaty compliance with a clear domestic boundary: water remains a human right, and federal transfers cannot strip border communities or northern food producers during extreme drought [1]. Earlier, on 3 February 2026, CONAGUA negotiated a technical schedule committing at least 431.7 million cubic meters annually [4][7].\n\nNorthern Mexican states experience those federal promises as an existential zero-sum test. Prolonged drought has shrunk Chihuahua's cattle herds and walnut orchards while rapid manufacturing growth strains reservoirs around Monterrey [7]. Residents still remember the 2020 National Guard standoff at La Boquilla Dam, where a protester was killed opposing treaty releases [9]. As Chihuahua legislator Salvador Alcántar put it, \"No one is obligated to give what they don't have\" [9]. Domestic politics sharply constrains sovereign treaty performance.",
                 "focusQuestion": "How should treaty delivery expectations adjust when the supplying basin also faces severe scarcity?"
             },
             {
@@ -1849,7 +2078,9 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "title": "Use the Treaty's Adaptive Tools",
                 "perspectiveLabel": "Binational treaty administration",
                 "perspectiveType": "institutional",
-                "narration": "IBWC cycle accounting separates annual deliveries from repaying the remaining 865,139 acre-feet 2020–2025 deficit by 2030, while Minute 331 adds conservation and planning tools without eliminating hydrological risk.",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2024-11-09",
+                "narration": "Bridging national politics and dry riverbeds falls to the binational commission tracking every drop [2]. On 9 November 2024, commissioners signed Minute 331, letting Mexico use extra tributaries and joint conservation projects to stabilize deliveries [5]. Still, IBWC ledgers show steep arrears: Mexico closed 2020–2025 with an 865,139 acre-feet deficit due by October 2030, with just 3,159 acre-feet repaid by 24 October 2026 [2].\n\nRather than scrapping the 1944 framework, technical diplomats rely on binding minutes to adapt an eighty-year-old text to hotter weather [5][6]. Texas State Climatologist John Nielsen-Gammon notes that rising heat accelerates evaporation across reservoirs even before diversions begin [6]. Without credible weekly accounting and transparent rules, both sides would treat drought shortfalls as bad faith [2][9]. Institutional legitimacy endures when shared technical bodies adjust rigid quotas to physical reality without abandoning mutual obligations.",
                 "focusQuestion": "Which shared rules can create predictability without promising water that the basin does not contain?"
             },
             {
@@ -1857,7 +2088,9 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "title": "See the Lower-Basin Tradeoffs",
                 "perspectiveLabel": "Independent South Texas reporting",
                 "perspectiveType": "independent",
-                "narration": "Rio Grande Valley Business Journal and Texas Tribune reporting connect treaty timing and prior deficits to South Texas crop viability, municipal growth, infrastructure losses, and higher alternative-water costs.",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2025-12-12",
+                "narration": "When reservoir levels at Amistad and Falcon sank near 20%, frustration in South Texas spilled directly into trade diplomacy [6]. On 12 December 2025, Washington and Mexico City issued a joint communiqué releasing 202,000 acre-feet, while US Agriculture Secretary Brooke Rollins warned that noncompliance could trigger 5% tariffs on Mexican exports [8]. Linking water arrears to broader US–Mexico trade pressure underscored the asymmetric economic leverage Washington brings to bilateral negotiations [7][8].\n\nDownstream farmers and fast-growing cities still absorb the daily shortfall [3][6]. Even after Mexico delivered at least 350,000 acre-feet in Cycle 37 Year 1, Valley growers warned that cumulative shortages threaten a US$1 billion agricultural economy [3]. Texas's last sugar mill closed permanently in 2024, costing roughly 8,400 jobs [7]. Meanwhile, after adding over 100,000 residents in a decade, cities like Mission began charging developers water-rights fees [6]. Coercive trade power can speed emergency releases, yet it cannot manufacture rain.",
                 "focusQuestion": "Who pays when a region shifts from inexpensive river water to conservation, reuse, or treated groundwater?"
             },
             {
@@ -1865,7 +2098,9 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "title": "Manage One Basin, Not Two Narratives",
                 "perspectiveLabel": "Cross-border community lens",
                 "perspectiveType": "local",
-                "narration": "The three readings show a shared hydrological system interpreted through different legal, national, agricultural, urban, and community priorities.",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-02-03",
+                "narration": "Emergency deals expose why neither country can isolate its half of the watershed [7][9]. Under the same 1944 treaty, the United States sends 1.5 million acre-feet yearly from the overstretched Colorado River to northwest Mexico, tying both governments into mutual vulnerability [7]. Even along the lower Rio Grande, municipal water physically rides inside agricultural irrigation canals to reach city treatment plants [6][9]. When farms lose river allocations, urban delivery systems lose pressure too.\n\nIBWC Commissioner Maria-Elena Giner captured the limits of unilateral force in El Paso: \"Mexico is a sovereign country. And our tool is influence\" [9]. The February 2026 bilateral plan pairs monthly coordination with long-term conservation, while Texas cities explore brackish groundwater and reuse projects [4][6]. Hidalgo County Judge Richard Cortez urged balancing municipal and farm needs rather than pitting neighbors against each other [6]. Hydrological interdependence turns border water from a zero-sum dispute into shared survival.",
                 "focusQuestion": "What data and decision process would let communities on both sides evaluate scarcity and burden-sharing together?"
             }
         ]

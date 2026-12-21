@@ -2145,6 +2145,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
     {
         "id": "bangladesh-ldc-graduation-decision",
         "status": "active",
+        "briefingVersion": 2,
         "title": "Bangladesh at the Graduation Gate",
         "subtitle": "Trade preferences, domestic reform, and the contested timing of LDC graduation",
         "coverageRegion": "Asia-Pacific",
@@ -2165,7 +2166,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "Government of Bangladesh",
             "Bangladeshi exporters and workers",
             "UN Committee for Development Policy",
-            "Trading partners"
+            "European Union and trading partners",
+            "Pharmaceutical manufacturers and patients"
         ],
         "nexusNodeIds": [
             "AsiaPacific",
@@ -2173,16 +2175,16 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "Europe",
             "BiotechHub"
         ],
-        "statusSummary": "On 29 October 2026, the UN General Assembly adopted resolution A/81/L.8 extending Bangladesh's preparatory period and postponing its scheduled graduation from least-developed-country status from 24 November 2026 to 24 November 2029. Following Bangladesh's 18 February 2026 crisis-response request, the UN Committee for Development Policy concluded that an extension would be appropriate provided Bangladesh makes significant progress on domestic reforms addressing persistent structural vulnerabilities, while independent Bangladeshi policy analysis continues to emphasize that export competitiveness, governance, and transition preparedness still determine whether the extended window succeeds.",
-        "whyItMatters": "Graduation can signal development progress while also changing trade preferences, financing terms, pharmaceutical flexibilities, and the adjustment pressures borne by workers and export industries.",
-        "updatedAt": "2026-11-16",
+        "statusSummary": "On 29 October 2026, the UN General Assembly unanimously adopted resolution A/RES/81/8 extending Bangladesh's preparatory period and postponing graduation from least-developed-country status from 24 November 2026 to 24 Nov 2029, paired with annual reform reporting to the Committee for Development Policy. Preliminary Bangladesh–EU free-trade talks opened in Brussels on 15–17 December 2026 over €21.2B in annual Bangladeshi goods exports (~94% textiles and apparel), while WTO estimates warn that losing post-LDC trade preferences could cost up to US$8B a year without replacement deals and domestic diversification.",
+        "whyItMatters": "Graduation signals decades of development gains while exposing how trade preferences, patent waivers, and buyer standards tie factory wages and medicine prices to global economic rules.",
+        "updatedAt": "2026-12-21",
         "confidence": "high",
-        "uncertainty": "Whether the extended preparatory window through 24 November 2029 translates into durable export diversification, domestic institutional reform, and negotiated post-graduation trade terms with major partners remains contested.",
+        "uncertainty": "Whether the extended window through 24 Nov 2029 delivers verifiable banking, tax, and logistics reforms—and whether Brussels grants GSP+ or a bilateral trade agreement before Everything But Arms transitions expire—remains open.",
         "sensitivity": "standard",
-        "editorialCaution": "Whether the extended preparatory window through 24 November 2029 translates into durable export diversification, domestic institutional reform, and negotiated post-graduation trade terms with major partners remains contested.",
+        "editorialCaution": "Distinguish UN graduation eligibility from readiness for tariff and patent adjustments, and attribute modeled export-loss estimates to their publishing institutions.",
         "featured": true,
         "reviewCadenceDays": 180,
-        "reviewBy": "2027-05-15",
+        "reviewBy": "2027-06-19",
         "coordinates": {
             "latitude": 23.8103,
             "longitude": 90.4125
@@ -2231,13 +2233,13 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publisher": "United Nations LDC Portal",
                 "publishedAt": null,
                 "sourceType": "living-reference",
-                "reviewedAt": "2026-11-16",
+                "reviewedAt": "2026-12-21",
                 "milestoneDate": "2026-10-29",
                 "milestoneLabel": "General Assembly resolution extending preparatory period to 2029",
                 "url": "https://www.un.org/ldcportal/en/content/bangladesh-graduation-status",
                 "perspectiveType": "institutional",
                 "perspective": "Maintained United Nations LDC Portal status record for Bangladesh's graduation timetable and General Assembly decisions",
-                "supports": "The 18 February 2026 crisis-response request, the CDP reform condition and 21 July ECOSOC review, and the 29 October General Assembly resolution (A/81/L.8) postponing scheduled graduation to 24 November 2029"
+                "supports": "The 18 February 2026 crisis-response request, the CDP reform condition and 21 July ECOSOC review, and the 29 October General Assembly resolution (A/RES/81/8) postponing scheduled graduation to 24 November 2029"
             },
             {
                 "title": "Deferring Bangladesh's LDC graduation and the road ahead",
@@ -2249,13 +2251,277 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "supports": "Why competitiveness, governance, and transition measures matter with or without a deferral"
             }
         ],
+        "supplementalSources": [
+            {
+                "title": "General Assembly resolution on the graduation of Bangladesh and Nepal from the LDC category",
+                "publisher": "UN DESA Economic Analysis and Policy Division",
+                "publishedAt": "2026-11-04",
+                "url": "https://policy.desa.un.org/themes/cdp-news-and-events/news/general-assembly-resolution-on-the-graduation-of-bangladesh-and?language_content_entity=en",
+                "perspective": "Official UN DESA summary of resolution A/RES/81/8 (29 October 2026) extending graduation to 24 November 2029 with annual CDP reform reporting"
+            },
+            {
+                "title": "UN approves 3-year extension for Bangladesh's LDC graduation",
+                "publisher": "Prothom Alo",
+                "publishedAt": "2026-10-29",
+                "url": "https://en.prothomalo.com/bangladesh/addcsizr3s",
+                "perspective": "Bangladeshi reporting on unanimous UNGA passage tabled via G-77/Uruguay and EU, French, and Canadian statements tying support to domestic reform"
+            },
+            {
+                "title": "Bangladesh–EU FTA talks begin in Brussels as Dhaka braces for post-LDC trade realities",
+                "publisher": "Prothom Alo",
+                "publishedAt": "2026-12-19",
+                "url": "https://en.prothomalo.com/business/local/21zjbf1i2n",
+                "perspective": "Reporting on the 15–17 December 2026 Brussels preliminary FTA talks, €21.2B in 2025 Bangladeshi exports to the EU (~94% apparel), and ILO ratification"
+            },
+            {
+                "title": "EU's GSP+ lifeline: What Bangladesh must win before 2029",
+                "publisher": "The Daily Star",
+                "publishedAt": "2025-12-06",
+                "url": "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411",
+                "perspective": "Trade-policy analysis of EBA reliance (58% of total exports), WTO US$8B annual loss warning, 9–12% MFN tariffs, and EU GSP+ safeguard hurdles"
+            },
+            {
+                "title": "Bangladesh gets 3 more years before LDC graduation",
+                "publisher": "The Business Standard",
+                "publishedAt": "2026-10-30",
+                "url": "https://www.tbsnews.net/bangladesh/bangladesh-gets-3-more-years-ldc-graduation-1587421",
+                "perspective": "Bangladeshi business coverage quoting BGMEA, CPD, and BFTI leaders on garment tariffs, pharmaceutical patent shifts, and concessional finance"
+            },
+            {
+                "title": "Intellectual property (TRIPS): Responding to least developed countries' special needs",
+                "publisher": "World Trade Organization",
+                "publishedAt": "2021-06-29",
+                "url": "https://www.wto.org/english/tratop_e/trips_e/ldc_e.htm",
+                "perspective": "WTO legal reference showing the LDC pharmaceutical patent transition runs until 1 January 2033 or until a member leaves the LDC category"
+            },
+            {
+                "title": "LDC graduation: Bangladesh cannot graduate on low-cost labour alone",
+                "publisher": "The Business Standard",
+                "publishedAt": "2026-11-20",
+                "url": "https://www.tbsnews.net/thoughts/ldc-graduation-bangladesh-cannot-graduate-low-cost-labour-alone-1608981",
+                "perspective": "Analysis citing WIPO Global Innovation Index 2026 (105th of 139) and Bangladesh's 2026–2029 roadmap targets for non-garment exports and worker certification"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "24 Nov 2029",
+                "unit": "revised LDC graduation date",
+                "label": "Postponed three years by UN General Assembly resolution A/RES/81/8 on 29 October 2026",
+                "asOf": "2026-10-29",
+                "sourceUrl": "https://www.un.org/ldcportal/en/content/bangladesh-graduation-status"
+            },
+            {
+                "value": "€21.2B",
+                "unit": "2025 exports to the EU",
+                "label": "About 94% textiles and apparel, yet only 0.5% of total EU goods imports",
+                "asOf": "2026-12-19",
+                "sourceUrl": "https://en.prothomalo.com/business/local/21zjbf1i2n"
+            },
+            {
+                "value": "US$8B",
+                "unit": "potential annual export loss",
+                "label": "WTO estimate (~14% of exports) if Bangladesh loses preferential market access without replacements",
+                "asOf": "2025-12-06",
+                "sourceUrl": "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411"
+            }
+        ],
+        "background": "Bangladesh entered the United Nations Least Developed Country (LDC) category in December 1975, four years after independence [3]. Decades of garment manufacturing, agriculture, remittances, and gains in schooling and health lifted the country past all three UN graduation thresholds—income per capita, human assets, and economic vulnerability—in 2018 and 2021 [3][8]. After COVID-19 disruptions, the General Assembly initially granted a five-year transition ending 24 November 2026 [8].\n\nFollowing the 2024 political uprising, banking-sector distress, and global trade shocks, Dhaka requested an extension under the UN crisis-response mechanism in February 2026 [2][5]. On 29 October 2026, the General Assembly unanimously adopted resolution A/RES/81/8 postponing graduation to 24 November 2029 [2][4]. The resolution paired that reprieve with annual reform reporting to the Committee for Development Policy [4].\n\nLeaving LDC status changes more than diplomatic labels. Duty-free access in European and other markets covers roughly three-quarters of exports, while WTO patent waivers let domestic firms produce affordable generic medicines [7][9]. Whether garment workers and patients absorb higher costs after 2029 depends on how Dhaka uses three borrowed years [8][10].",
+        "backgroundSources": [
+            "https://www.un.org/ldcportal/en/content/bangladesh-graduation-status",
+            "https://cpd.org.bd/deferring-bangladeshs-ldc-graduation-and-the-road-ahead/",
+            "https://policy.desa.un.org/themes/cdp-news-and-events/news/general-assembly-resolution-on-the-graduation-of-bangladesh-and?language_content_entity=en",
+            "https://en.prothomalo.com/bangladesh/addcsizr3s",
+            "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411",
+            "https://www.tbsnews.net/bangladesh/bangladesh-gets-3-more-years-ldc-graduation-1587421",
+            "https://www.wto.org/english/tratop_e/trips_e/ldc_e.htm",
+            "https://www.tbsnews.net/thoughts/ldc-graduation-bangladesh-cannot-graduate-low-cost-labour-alone-1608981"
+        ],
+        "timeline": [
+            {
+                "date": "2021-11-24",
+                "label": "UN General Assembly approves Bangladesh's LDC graduation with a five-year COVID-adjusted window to November 2026",
+                "sourceUrl": "https://www.tbsnews.net/bangladesh/bangladesh-gets-3-more-years-ldc-graduation-1587421"
+            },
+            {
+                "date": "2026-02-18",
+                "label": "Dhaka submits a formal crisis-response request to the UN Committee for Development Policy seeking a three-year deferral",
+                "sourceUrl": "https://www.un.org/ldcportal/en/content/bangladesh-graduation-status"
+            },
+            {
+                "date": "2026-06-02",
+                "label": "UN Committee for Development Policy recommends favorable consideration tied to measurable domestic reform",
+                "sourceUrl": "https://ssgp.erd.gov.bd/news-posts/cdp-recommends-favorable-consideration-of-bangladeshs-request-for-extension-of-ldc-graduation-preparatory-period/"
+            },
+            {
+                "date": "2026-10-29",
+                "label": "UN General Assembly unanimously adopts resolution A/RES/81/8 postponing graduation to 24 November 2029",
+                "sourceUrl": "https://policy.desa.un.org/themes/cdp-news-and-events/news/general-assembly-resolution-on-the-graduation-of-bangladesh-and?language_content_entity=en"
+            },
+            {
+                "date": "2026-12-15",
+                "label": "Bangladesh and the European Union open preliminary free-trade negotiations in Brussels with a second round planned for April 2027",
+                "sourceUrl": "https://en.prothomalo.com/business/local/21zjbf1i2n"
+            },
+            {
+                "date": "2029-11-24",
+                "label": "Revised UN graduation deadline ending LDC TRIPS patent flexibility and triggering three-year partner tariff transitions",
+                "sourceUrl": "https://www.wto.org/english/tratop_e/trips_e/ldc_e.htm"
+            }
+        ],
+        "keyTerms": [
+            {
+                "term": "LDC Graduation",
+                "definition": "Formal exit from the UN Least Developed Country category after meeting income, human-assets, and vulnerability thresholds in consecutive reviews.",
+                "sourceUrl": "https://www.un.org/ldcportal/en/content/bangladesh-graduation-status"
+            },
+            {
+                "term": "Everything But Arms (EBA)",
+                "definition": "European Union trade scheme granting duty-free, quota-free access to all goods except weapons for LDCs, with a post-graduation transition.",
+                "sourceUrl": "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411"
+            },
+            {
+                "term": "GSP+",
+                "definition": "EU special tariff-reduction scheme for vulnerable developing countries that ratify and implement 32 international human-rights, labor, and climate conventions.",
+                "sourceUrl": "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411"
+            },
+            {
+                "term": "TRIPS Article 66.1 Waiver",
+                "definition": "WTO flexibility exempting LDCs from enforcing pharmaceutical patents until 2033 or until they leave the LDC category.",
+                "sourceUrl": "https://www.wto.org/english/tratop_e/trips_e/ldc_e.htm"
+            }
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Dhaka invoked the UN crisis-response clause on 18 February 2026 and mobilized G-77 backing (tabled by Uruguay) alongside EU and Canadian support to put a three-year deferral on the UNGA agenda.",
+                "sourceUrls": [
+                    "https://ssgp.erd.gov.bd/news-posts/cdp-recommends-favorable-consideration-of-bangladeshs-request-for-extension-of-ldc-graduation-preparatory-period/",
+                    "https://en.prothomalo.com/bangladesh/addcsizr3s"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "On 29 October 2026, the UN General Assembly unanimously adopted resolution A/RES/81/8 postponing graduation to 24 November 2029, paired with annual CDP reform reporting.",
+                "sourceUrls": [
+                    "https://www.un.org/ldcportal/en/content/bangladesh-graduation-status",
+                    "https://policy.desa.un.org/themes/cdp-news-and-events/news/general-assembly-resolution-on-the-graduation-of-bangladesh-and?language_content_entity=en"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Deferral preserved EBA tariff access and TRIPS medicine flexibility while opening December 2026 EU FTA talks, yet GSP+ apparel safeguards, banking stress, and low innovation rankings (105th of 139) remain unresolved.",
+                "sourceUrls": [
+                    "https://en.prothomalo.com/business/local/21zjbf1i2n",
+                    "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411",
+                    "https://www.tbsnews.net/thoughts/ldc-graduation-bangladesh-cannot-graduate-low-cost-labour-alone-1608981"
+                ]
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Government of Bangladesh & BGMEA exporters",
+                "claim": "After the 2024 upheaval, banking stress, and energy shocks, three extra years protect garment jobs while Dhaka negotiates free-trade deals and upgrades ports and skills.",
+                "counterBy": "Centre for Policy Dialogue (CPD) economists",
+                "counterClaim": "Delaying graduation alone will not fix banking, revenue, or productivity gaps; without hard six-month reform benchmarks, exporters will face the same tariff cliff in 2029.",
+                "sourceUrls": [
+                    "https://ssgp.erd.gov.bd/news-posts/cdp-recommends-favorable-consideration-of-bangladeshs-request-for-extension-of-ldc-graduation-preparatory-period/",
+                    "https://cpd.org.bd/deferring-bangladeshs-ldc-graduation-and-the-road-ahead/",
+                    "https://www.tbsnews.net/bangladesh/bangladesh-gets-3-more-years-ldc-graduation-1587421"
+                ]
+            },
+            {
+                "claimBy": "Bangladeshi trade negotiators",
+                "claim": "Relaxing EU GSP+ apparel safeguards or signing a balanced FTA is vital to prevent 9–12% tariffs and up to US$8B in annual export losses.",
+                "counterBy": "European Union trade policymakers",
+                "counterClaim": "Post-LDC market access must remain tied to enforcing 32 international conventions, stricter rules of origin, and reciprocal tariff liberalization.",
+                "sourceUrls": [
+                    "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411",
+                    "https://en.prothomalo.com/business/local/21zjbf1i2n"
+                ]
+            },
+            {
+                "claimBy": "Public-health & domestic pharma advocates",
+                "claim": "Losing the WTO TRIPS pharmaceutical waiver upon LDC exit risks raising prices for newer patented medicines unless transitional flexibilities and local API capacity expand.",
+                "counterBy": "WTO TRIPS legal framework",
+                "counterClaim": "TRIPS Article 66.1 explicitly ends the pharmaceutical waiver when a member leaves the LDC list, expecting graduating states to modernize patent systems.",
+                "sourceUrls": [
+                    "https://www.tbsnews.net/bangladesh/bangladesh-gets-3-more-years-ldc-graduation-1587421",
+                    "https://www.wto.org/english/tratop_e/trips_e/ldc_e.htm"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "2027-04",
+                "indicator": "Second round of Bangladesh–EU preliminary free-trade talks in Dhaka and EU GSP+ apparel-safeguard terms",
+                "sourceUrl": "https://en.prothomalo.com/business/local/21zjbf1i2n"
+            },
+            {
+                "date": "2027-10",
+                "indicator": "Bangladesh's first annual smooth-transition reform report to the UN Committee for Development Policy under A/RES/81/8",
+                "sourceUrl": "https://policy.desa.un.org/themes/cdp-news-and-events/news/general-assembly-resolution-on-the-graduation-of-bangladesh-and?language_content_entity=en"
+            },
+            {
+                "date": "2029-11-24",
+                "indicator": "Whether non-garment exports approach the 25% roadmap target ahead of LDC exit and TRIPS waiver expiry",
+                "sourceUrl": "https://www.tbsnews.net/thoughts/ldc-graduation-bangladesh-cannot-graduate-low-cost-labour-alone-1608981"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate the extent to which multilateral trade and intellectual-property rules constrain the development choices of graduating states, referring to Bangladesh's LDC transition.",
+            "To what extent does structural market power shape negotiations between developing exporters and major trading blocs? Discuss with reference to Bangladesh and the European Union."
+        ],
+        "conceptLens": {
+            "power": "The EU absorbs €21.2B of Bangladeshi exports yet relies on Bangladesh for only 0.5% of EU imports, giving Brussels structural leverage over tariffs and compliance.",
+            "sovereignty": "Dhaka chose to invoke the UN crisis-response clause to pace its transition, yet post-graduation competitiveness still depends on domestic banking, tax, and industrial reform.",
+            "legitimacy": "Unanimous UNGA approval paired with annual CDP monitoring shows how multilateral institutions balance flexibility during crises with rules-based accountability.",
+            "interdependence": "European tariff schedules and Geneva patent rules ripple directly into garment wages in Gazipur and generic medicine prices across Bangladesh."
+        },
+        "essayBuilder": {
+            "prompt": "Evaluate the extent to which multilateral trade and intellectual-property rules constrain the development choices of graduating states, referring to Bangladesh's LDC transition.",
+            "claim": "Bangladesh's deferred 2029 graduation shows that while UN crisis mechanisms grant valuable breathing room, WTO patent deadlines and asymmetric EU tariff rules tightly constrain post-LDC development options unless paired with domestic reform.",
+            "evidence": "UNGA resolution A/RES/81/8 postponed graduation to 24 November 2029, preserving Everything But Arms access (58% of exports) and TRIPS medicine waivers while Dhaka opened EU FTA talks in December 2026.",
+            "counterClaim": "EU GSP+ apparel safeguard caps currently block Bangladesh, WTO warns of up to US$8B in annual preference losses, and Bangladesh ranks 105th of 139 in WIPO's 2026 Global Innovation Index.",
+            "judgment": "Multilateral rules do not prevent development upgrading, but they raise compliance costs sharply—making domestic banking, tax, and export-diversification reforms decisive before 2029.",
+            "sourceUrls": [
+                "https://policy.desa.un.org/themes/cdp-news-and-events/news/general-assembly-resolution-on-the-graduation-of-bangladesh-and?language_content_entity=en",
+                "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411",
+                "https://www.wto.org/english/tratop_e/trips_e/ldc_e.htm",
+                "https://www.tbsnews.net/thoughts/ldc-graduation-bangladesh-cannot-graduate-low-cost-labour-alone-1608981"
+            ]
+        },
+        "concepts": [
+            "Sovereignty",
+            "Legitimacy",
+            "Power",
+            "Interdependence"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "rights-and-justice"
+        ],
+        "relatedCases": [
+            {
+                "caseId": "indonesia-nickel-development-bargain",
+                "note": "Compare Bangladesh's effort to retain tariff preferences and diversify past garments with Indonesia's aggressive mineral-downstreaming industrial policy."
+            },
+            {
+                "caseId": "mongolia-coal-critical-minerals-transition",
+                "note": "Contrast Bangladesh's single-sector apparel concentration with Mongolia's fiscal dependence on coal and copper exports."
+            }
+        ],
         "waypoints": [
             {
                 "nodeId": "AsiaPacific",
                 "title": "Readiness at Home",
                 "perspectiveLabel": "Bangladesh government",
                 "perspectiveType": "local",
-                "narration": "The government requested an extension of its preparatory period to 2029 under the CDP crisis-response mechanism, framing additional time as essential for a smoother transition.",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-02-18",
+                "narration": "Inside a Gazipur shirt factory in December 2026, managers priced spring orders around a single question: what tariff will European buyers pay once Bangladesh leaves the UN Least Developed Country list [6]? Months earlier, on 18 February 2026, Dhaka filed an emergency deferral request citing banking stress, energy shortages, global trade volatility, and Rohingya hosting costs [1][5]. Officials argued that a premature exit would undercut recovery and erode household living standards [1].\n\nIndependent economists in Dhaka countered that delaying graduation buys breathing room without solving domestic bottlenecks [3]. In WIPO's 2026 Global Innovation Index, Bangladesh ranked 105th of 139 economies, underscoring why low-cost labor alone cannot carry post-LDC growth [10]. The government's 2026–2029 roadmap promises to lift non-garment exports from roughly 19% to 25% and certify three million workers [10]. Sovereignty in trade means choosing a transition pace while still building the domestic capacity to compete.",
                 "focusQuestion": "Which domestic reforms justify the extended preparatory period through 2029, and how should progress be measured?"
             },
             {
@@ -2263,7 +2529,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "The Multilateral Decision Gate",
                 "perspectiveLabel": "United Nations process",
                 "perspectiveType": "institutional",
-                "narration": "Following CDP and ECOSOC review, the UN General Assembly adopted resolution A/81/L.8 on 29 October 2026 postponing Bangladesh's scheduled graduation to 24 November 2029, paired with expectations of domestic reform.",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-10-29",
+                "narration": "That domestic plea moved into a formal United Nations review chain [2]. In June 2026, the Committee for Development Policy backed an extension only if Dhaka tackled persistent structural vulnerabilities [1][2]. ECOSOC referred the file in July, and on 29 October 2026 the General Assembly unanimously adopted resolution A/RES/81/8, moving graduation to 24 November 2029 [2][4]. Delegations from Uruguay, France, Canada, and the European Union supported the delay while urging concrete domestic reform [5].\n\nYet approval came with visible oversight rather than a blank check. Resolution A/RES/81/8 directs Bangladesh to report reform progress every year to the Committee for Development Policy [4]. As Centre for Policy Dialogue fellow Fahmida Khatun warned, an extended calendar alone will not make the economy competitive without banking, tax, and infrastructure overhaul [3][8]. Multilateral legitimacy rests on treating exceptional deferrals as accountable contracts rather than permanent exemptions.",
                 "focusQuestion": "How should a rules-based graduation system balance formal eligibility thresholds against shock resilience and reform capacity?"
             },
             {
@@ -2271,7 +2539,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "Preferences and Market Access",
                 "perspectiveLabel": "Trading partners and exporters",
                 "perspectiveType": "independent",
-                "narration": "Export sectors must prepare for changing preference regimes and tougher compliance expectations in major markets, including Europe.",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-12-15",
+                "narration": "Even with a 2029 deadline, tariff bargaining with Europe could not wait. From 15 to 17 December 2026, Bangladeshi and European negotiators opened preliminary free-trade talks in Brussels, scheduling a second round in Dhaka for April 2027 [6]. The asymmetry is stark: EU buyers absorbed €21.2B of Bangladesh's goods in 2025—roughly 94% textiles and apparel—yet Bangladesh supplied only 0.5% of total EU goods imports [6].\n\nUnder Everything But Arms, 58% of Bangladesh's total exports and over 64% of its garments enter Europe duty-free. WTO estimates warn that losing preferences could cost up to US$8B annually, roughly 14% of exports, with standard tariffs jumping to 9–12% [7]. Qualifying for Europe's GSP+ successor demands enforcing 32 international conventions and clearing apparel safeguard caps that currently disqualify Bangladesh [7]. Market size hands major buyers quiet structural power over smaller exporters' domestic labor and environmental rules.",
                 "focusQuestion": "Who should carry the cost of meeting new standards: firms, workers, the state, or trading partners?"
             },
             {
@@ -2279,7 +2549,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "Medicines and Social Adjustment",
                 "perspectiveLabel": "Public-interest transition",
                 "perspectiveType": "independent",
-                "narration": "Changes to LDC-specific flexibilities can affect pharmaceutical policy, while industrial adjustment can affect employment and household resilience.",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2029-11-24",
+                "narration": "Beyond garments, graduation reshapes the legal rules behind everyday medicine [8]. Under WTO TRIPS Article 66.1, least developed countries hold a pharmaceutical patent waiver running until 1 January 2033—or only until a country leaves the LDC list [9]. Postponing graduation to 24 November 2029 gives Bangladeshi generic drugmakers three extra years to prepare for full patent compliance and higher licensing costs [8][9]. Without domestic active-ingredient capacity, patients could face steeper prices for newer patented therapies [8].\n\nAdjustment also stretches across finance, ports, and factory floors. Bangladesh ratified all 10 fundamental International Labour Organization conventions, yet garment leaders warn that buyers' stricter rules of origin and green standards will squeeze margins unless energy and logistics improve [6][8]. Concessional loans will gradually harden alongside shifting trade terms, demanding broader domestic tax revenue [8]. Deep global interdependence links Geneva patent clauses and Brussels customs forms directly to wages and medicine prices in Dhaka.",
                 "focusQuestion": "How can graduation preserve development gains for workers and patients as formal preferences change?"
             }
         ]
@@ -2287,6 +2559,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
     {
         "id": "kyrgyzstan-tajikistan-border-peace",
         "status": "active",
+        "briefingVersion": 2,
         "title": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
         "subtitle": "Turning a state-level settlement into security and trust in the Ferghana Valley",
         "coverageRegion": "Asia-Pacific",
@@ -2315,16 +2588,16 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "UN_OPEC",
             "Russia"
         ],
-        "statusSummary": "After signing a border treaty and reopening crossings in March 2025, Kyrgyzstan and Tajikistan began jointly installing physical border pillars from the Uzbekistan tri-junction in July 2026 (Kabar). Regional reporting by Kazinform (29 October 2026, citing the Batken region governor) confirms completion of 327.5 kilometers of border fencing and hundreds of kilometers of field roads along the 1,008.14-kilometer border while demarcation continues, and The Times of Central Asia (30 October 2026) reports 338.5 kilometers of 2025–2026 patrol roads alongside resident questions about compensation for lost homes and farmland. UN and independent reporting indicates durable everyday peace still depends on local trust, land and water access, and inclusive institutions.",
-        "whyItMatters": "The settlement is a rare opportunity to study whether elite diplomacy can resolve territorial disagreement while also repairing the community relationships and resource arrangements damaged by earlier clashes.",
-        "updatedAt": "2026-11-17",
+        "statusSummary": "Following the March 2025 bilateral border treaty and checkpoint reopenings, Kyrgyzstan and Tajikistan began setting joint boundary pillars in July 2026 and completed 327.5 km of border fencing along the 1,008.14 km frontier by October 2026 alongside 338.5 km of patrol roads. Bilateral trade grew from US$12.2 million in 2024 to US$33.1M in 2025 after 2022 clashes that displaced >140,000 people on the Kyrgyz side, yet relocated families in Zhany-Dostuk still press officials over land compensation while local markets and interethnic trust rebuild slowly.",
+        "whyItMatters": "The settlement tests whether direct state-to-state diplomacy can end decades of deadly border clashes while repairing local livelihoods, land rights, and cross-border trust in the Ferghana Valley.",
+        "updatedAt": "2026-12-21",
         "confidence": "high",
-        "uncertainty": "Field demarcation and boundary-record preparation remain ongoing, and local property access, compensation claims for lost homes and farmland, fencing impacts, and community acceptance remain uneven and less visible than national ceremonies.",
+        "uncertainty": "Field demarcation and boundary-record preparation continue, and local property compensation, reopened border bazaars, and accountability for 2022 civilian harm remain uneven and less visible than national ceremonies.",
         "sensitivity": "high",
-        "editorialCaution": "The treaty reduces formal territorial uncertainty, but local implementation, property access, compensation questions, infrastructure, and public acceptance remain uneven and less visible than national ceremonies.",
+        "editorialCaution": "Distinguish official state demarcation milestones from local residents' lived access to housing, pastures, water, and cross-border markets, and avoid blaming either ethnic community.",
         "featured": true,
         "reviewCadenceDays": 90,
-        "reviewBy": "2027-02-15",
+        "reviewBy": "2027-03-21",
         "coordinates": {
             "latitude": 40.0626,
             "longitude": 70.8194
@@ -2348,7 +2621,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "label": "Khujand",
                     "latitude": 40.2833,
                     "longitude": 69.6222,
-                    "role": "Northern Tajik regional center bordering the Fergana Valley crossing and water-access corridors"
+                    "role": "Northern Tajik regional center hosting the March 2025 trilateral tri-junction summit"
                 },
                 {
                     "label": "Dushanbe",
@@ -2375,7 +2648,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "url": "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan",
                 "perspectiveType": "institutional",
                 "perspective": "UN community-peacebuilding and social-inclusion lens",
-                "supports": "The importance of women's leadership, local trust, and resource-pressure management after conflict"
+                "supports": "Women's council representation, Sumbula interethnic hydroponics cooperation, and 62 Peacebuilding Fund climate-smart grants"
             },
             {
                 "title": "Central Asian States Have Put Aside Their Territorial Disputes. Why Now?",
@@ -2384,7 +2657,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "url": "https://carnegieendowment.org/russia-eurasia/politika/2025/04/kyrgyzstan-tajikistan-border-deal",
                 "perspectiveType": "independent",
                 "perspective": "Independent Central Asian analysis of the settlement's incentives and constraints",
-                "supports": "Regional diplomacy, domestic trade-offs, and reasons implementation may still face setbacks"
+                "supports": "Regional diplomacy, shifting Russian influence, and domestic trade-offs during implementation"
             }
         ],
         "supplementalSources": [
@@ -2393,21 +2666,259 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publisher": "Kazinform International News Agency",
                 "publishedAt": "2026-10-29",
                 "url": "https://qazinform.com/news/kyrgyz-tajik-border-fencing-completed-9361a0",
-                "perspective": "Regional news report citing Batken's governor and Kabar on completion of 327.5 km (327 km 500.4 m) of fencing and field roads along the 1,008.14 km Kyrgyz–Tajik border"
+                "perspective": "Regional news report citing Batken's governor on completion of 327.5 km of fencing along the 1,008.14 km Kyrgyz–Tajik border"
             },
             {
                 "title": "Kyrgyzstan-Tajikistan Border Fencing Complete in Batken, Demarcation Continues",
                 "publisher": "The Times of Central Asia",
                 "publishedAt": "2026-10-30",
                 "url": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/",
-                "perspective": "Independent regional reporting noting 338.5 km of 2025–2026 patrol roads in Batken and Leilek alongside residents' compensation questions over lost homes and farmland"
+                "perspective": "Independent regional reporting on 338.5 km of patrol roads, >140,000 displaced in 2022, 73 Zhany-Dostuk families' compensation questions, and US$33.1M trade"
             },
             {
                 "title": "Kyrgyzstan and Tajikistan installing first pillars on state borders",
                 "publisher": "Kabar Kyrgyz National News Agency",
                 "publishedAt": "2026-07-14",
                 "url": "https://en.kabar.kg/news/kyrgyzstan-and-tajikistan-installing-first-pillars-on-state-borders/",
-                "perspective": "Official Kyrgyz report on the launch of joint physical border-pillar demarcation starting at the Kyrgyzstan–Tajikistan–Uzbekistan tri-junction"
+                "perspective": "Official Kyrgyz report on launching joint physical border-pillar demarcation from the Kyrgyzstan–Tajikistan–Uzbekistan tri-junction"
+            },
+            {
+                "title": "Kyrgyzstan, Tajikistan: Put Rights at Center of Border Deal",
+                "publisher": "Human Rights Watch",
+                "publishedAt": "2025-03-28",
+                "url": "https://www.hrw.org/news/2025/03/28/kyrgyzstan-tajikistan-put-rights-center-border-deal",
+                "perspective": "Human rights monitoring of the March 2025 ratification, Dostuk village relocation, heavy-weapons ban, and lack of public accountability for 2022 civilian killings"
+            },
+            {
+                "title": "A New Chapter of Peace and Cooperation in Central Asia: The Kyrgyz-Tajik Border Agreement",
+                "publisher": "The Times of Central Asia",
+                "publishedAt": "2025-03-21",
+                "url": "https://timesca.com/a-new-chapter-of-peace-and-cooperation-in-central-asia-the-kyrgyz-tajik-border-agreement/",
+                "perspective": "Regional coverage of the 13 March 2025 Bishkek signing, President Japarov's land-swap remarks, and the 31 March Khujand summit"
+            },
+            {
+                "title": "OSCE Permanent Council No. 1514: EU Statement on the Kyrgyz–Tajik State Border Agreement",
+                "publisher": "European External Action Service",
+                "publishedAt": "2025-03-27",
+                "url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/osce-permanent-council-no-1514-vienna-27-march-2025-1_en",
+                "perspective": "European Union multilateral endorsement welcoming peaceful delimitation and offering implementation support under its Central Asia strategy"
+            },
+            {
+                "title": "The UK commends the historic border agreement between Kyrgyzstan and Tajikistan: UK statement to the OSCE",
+                "publisher": "UK Foreign, Commonwealth & Development Office",
+                "publishedAt": "2025-03-28",
+                "url": "https://www.gov.uk/government/speeches/the-uk-commends-the-historic-border-agreement-between-kyrgyzstan-and-tajikistan-uk-statement-to-the-osce",
+                "perspective": "Diplomatic OSCE statement noting that both states achieved the settlement without third-party mediators and urging support for border communities"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "327.5 km",
+                "unit": "border fencing completed",
+                "label": "Finished across Batken by October 2026 along the 1,008.14 km frontier alongside 338.5 km of patrol roads",
+                "asOf": "2026-10-29",
+                "sourceUrl": "https://qazinform.com/news/kyrgyz-tajik-border-fencing-completed-9361a0"
+            },
+            {
+                "value": "US$33.1M",
+                "unit": "2025 bilateral trade",
+                "label": "Up from US$12.2M in 2024 as crossings reopened, still far below the US$500M 2030 goal",
+                "asOf": "2026-10-30",
+                "sourceUrl": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/"
+            },
+            {
+                "value": ">140,000",
+                "unit": "displaced in Sept 2022",
+                "label": "Residents forced from border homes on the Kyrgyz side during clashes that killed over 100 people",
+                "asOf": "2026-10-30",
+                "sourceUrl": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/"
+            }
+        ],
+        "background": "When the Soviet Union dissolved in 1991, Kyrgyzstan and Tajikistan inherited roughly 1,008 kilometers of interlaced Ferghana Valley roads, canals, and enclaves with no agreed frontier [4][5]. Clashes escalated from skirmishes into heavy combat, killing at least 41 people in April 2021 and more than 100 in September 2022 while displacing over 140,000 residents on the Kyrgyz side alone [5][7].\n\nAfter four years of direct talks without third-party mediators, Presidents Sadyr Japarov and Emomali Rahmon signed a border delimitation treaty in Bishkek on 13 March 2025 [8][10]. Rapid ratification and a Khujand tri-junction pact with Uzbekistan followed, and joint teams began placing pillars in July 2026 before finishing 327.5 kilometers of fencing by October [4][6][8].\n\nDrawing a line ends artillery fire faster than it heals local distrust. Land swaps required relocating whole Kyrgyz border villages such as Dostuk, leaving 73 families pressing officials over housing and farmland compensation in October 2026 [5][7]. Reopening trade, water channels, and interethnic trust now decides whether treaty signatures hold on the ground [2][5].",
+        "backgroundSources": [
+            "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan",
+            "https://qazinform.com/news/kyrgyz-tajik-border-fencing-completed-9361a0",
+            "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/",
+            "https://en.kabar.kg/news/kyrgyzstan-and-tajikistan-installing-first-pillars-on-state-borders/",
+            "https://www.hrw.org/news/2025/03/28/kyrgyzstan-tajikistan-put-rights-center-border-deal",
+            "https://timesca.com/a-new-chapter-of-peace-and-cooperation-in-central-asia-the-kyrgyz-tajik-border-agreement/",
+            "https://www.gov.uk/government/speeches/the-uk-commends-the-historic-border-agreement-between-kyrgyzstan-and-tajikistan-uk-statement-to-the-osce"
+        ],
+        "timeline": [
+            {
+                "date": "2022-09-14",
+                "label": "Deadly border clashes kill over 100 people and displace more than 140,000 residents on the Kyrgyz side",
+                "sourceUrl": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/"
+            },
+            {
+                "date": "2025-03-13",
+                "label": "Presidents Japarov and Rahmon sign the final border delimitation treaty in Bishkek and reopen Kairagach and Kyzyl-Bel crossings",
+                "sourceUrl": "https://president.kg/ru/news/21/38920"
+            },
+            {
+                "date": "2025-03-27",
+                "label": "EU and UK delegations at the OSCE commend the unmediated settlement ahead of the 31 March Khujand tri-junction summit",
+                "sourceUrl": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/osce-permanent-council-no-1514-vienna-27-march-2025-1_en"
+            },
+            {
+                "date": "2026-01-19",
+                "label": "UN Peacebuilding Fund reports 44 women elected across seven border councils and 62 interethnic livelihood grants active in Batken",
+                "sourceUrl": "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan"
+            },
+            {
+                "date": "2026-07-14",
+                "label": "Joint Kyrgyz–Tajik survey teams install the first physical border pillars starting from the Uzbekistan tri-junction",
+                "sourceUrl": "https://en.kabar.kg/news/kyrgyzstan-and-tajikistan-installing-first-pillars-on-state-borders/"
+            },
+            {
+                "date": "2026-10-30",
+                "label": "Batken completes 327.5 km of border fencing and 338.5 km of patrol roads as 73 Zhany-Dostuk families raise compensation claims",
+                "sourceUrl": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/"
+            }
+        ],
+        "keyTerms": [
+            {
+                "term": "Delimitation vs. Demarcation",
+                "definition": "Delimitation defines a border legally on maps by treaty; demarcation marks that line physically on the ground with pillars, fences, and survey records.",
+                "sourceUrl": "https://en.kabar.kg/news/kyrgyzstan-and-tajikistan-installing-first-pillars-on-state-borders/"
+            },
+            {
+                "term": "Negative vs. Positive Peace",
+                "definition": "Negative peace halts direct violence and artillery clashes; positive peace builds fair compensation, shared water access, and interethnic trust.",
+                "sourceUrl": "https://www.hrw.org/news/2025/03/28/kyrgyzstan-tajikistan-put-rights-center-border-deal"
+            },
+            {
+                "term": "Enclave / Exclave",
+                "definition": "A territory belonging to one state that is completely surrounded by another state, complicating roads, pastures, and customs across the Ferghana Valley.",
+                "sourceUrl": "https://carnegieendowment.org/russia-eurasia/politika/2025/04/kyrgyzstan-tajikistan-border-deal"
+            },
+            {
+                "term": "Track-Three Peacebuilding",
+                "definition": "Grassroots community initiatives—such as women-led local councils and shared farming cooperatives—that repair everyday social cohesion after conflict.",
+                "sourceUrl": "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan"
+            }
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Deadly 2021–2022 clashes, shifting Russian leverage during the Ukraine war, and Central Asian transit goals pushed Bishkek and Dushanbe into direct bilateral talks without outside mediators.",
+                "sourceUrls": [
+                    "https://carnegieendowment.org/russia-eurasia/politika/2025/04/kyrgyzstan-tajikistan-border-deal",
+                    "https://www.gov.uk/government/speeches/the-uk-commends-the-historic-border-agreement-between-kyrgyzstan-and-tajikistan-uk-statement-to-the-osce"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "Presidents Japarov and Rahmon signed the border treaty on 13 March 2025, ratified land swaps and heavy-weapon bans, reopened checkpoints, and anchored the 31 March Khujand tri-junction pact.",
+                "sourceUrls": [
+                    "https://president.kg/ru/news/21/38920",
+                    "https://timesca.com/a-new-chapter-of-peace-and-cooperation-in-central-asia-the-kyrgyz-tajik-border-agreement/",
+                    "https://www.hrw.org/news/2025/03/28/kyrgyzstan-tajikistan-put-rights-center-border-deal"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Crews installed pillars and 327.5 km of fencing while bilateral trade rose to US$33.1M and 62 UN community grants grew local trust, yet Zhany-Dostuk compensation claims, stalled bazaars, and 2022 justice gaps persist.",
+                "sourceUrls": [
+                    "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/",
+                    "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan"
+                ]
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "National border & security officials",
+                "claim": "Finishing 327.5 km of fencing, 338.5 km of patrol roads, and boundary pillars removes territorial gray zones where stray livestock or road disputes previously ignited clashes.",
+                "counterBy": "Relocated border residents & local traders",
+                "counterClaim": "Hard fences without fair land compensation for 73 Zhany-Dostuk families, reopened bazaars like Arka and Khistevarz, or shared canal rules can entrench everyday hardship.",
+                "sourceUrls": [
+                    "https://qazinform.com/news/kyrgyz-tajik-border-fencing-completed-9361a0",
+                    "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/"
+                ]
+            },
+            {
+                "claimBy": "Bishkek & Dushanbe diplomatic officials",
+                "claim": "Forward-looking demarcation, reopened checkpoints, and regional trade corridors stabilize Central Asia better than reopening mutual blame over 2022 clashes.",
+                "counterBy": "Human Rights Watch & civilian-rights advocates",
+                "counterClaim": "Leaving at least 37 civilian deaths from September 2022 uninvestigated and sidelining displaced villagers weakens long-term trust in the settlement.",
+                "sourceUrls": [
+                    "https://timesca.com/a-new-chapter-of-peace-and-cooperation-in-central-asia-the-kyrgyz-tajik-border-agreement/",
+                    "https://www.hrw.org/news/2025/03/28/kyrgyzstan-tajikistan-put-rights-center-border-deal"
+                ]
+            },
+            {
+                "claimBy": "Regional analysts (Carnegie)",
+                "claim": "Russia's preoccupation in Ukraine and shared Central Asian ambitions for unified transit routes altered regional incentives and made compromise possible.",
+                "counterBy": "OSCE & bilateral diplomatic statements",
+                "counterClaim": "Direct bilateral political will without third-party mediators—reinforced by grassroots women-led peacebuilding—drove the breakthrough and sustains it locally.",
+                "sourceUrls": [
+                    "https://carnegieendowment.org/russia-eurasia/politika/2025/04/kyrgyzstan-tajikistan-border-deal",
+                    "https://www.gov.uk/government/speeches/the-uk-commends-the-historic-border-agreement-between-kyrgyzstan-and-tajikistan-uk-statement-to-the-osce",
+                    "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "2027-03",
+                "indicator": "Resolution of housing and farmland compensation claims raised by 73 relocated Zhany-Dostuk families in Batken",
+                "sourceUrl": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/"
+            },
+            {
+                "date": "2027-06",
+                "indicator": "Whether Arka and Khistevarz border bazaars reopen and bilateral trade builds past US$33.1M toward the US$500M 2030 goal",
+                "sourceUrl": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/"
+            },
+            {
+                "date": "2027-10",
+                "indicator": "Progress of joint boundary-pillar installation across remaining Ferghana Valley stretches without renewed incidents",
+                "sourceUrl": "https://en.kabar.kg/news/kyrgyzstan-and-tajikistan-installing-first-pillars-on-state-borders/"
+            }
+        ],
+        "examPrompts": [
+            "Distinguish between negative peace and positive peace in evaluating the 2025–2026 Kyrgyzstan–Tajikistan border settlement.",
+            "To what extent can top-down territorial treaties achieve durable peace without grassroots participation and local justice? Discuss with reference to the Ferghana Valley."
+        ],
+        "conceptLens": {
+            "power": "Moscow's diminished mediation leverage and Central Asian transit ambitions reshaped incentives, enabling direct bilateral compromise without external brokers.",
+            "sovereignty": "Delimiting 1,008 kilometers of disputed frontier and setting border pillars turned contested Soviet-era lines into mutually recognized state territory.",
+            "legitimacy": "National ratification ended border shelling, yet local legitimacy still hinges on fair resettlement compensation and accountability for past civilian harm.",
+            "interdependence": "Women-led cooperatives in Sumbula and stalled border bazaars show how mountain water, pastures, and commerce link communities across the new fence."
+        },
+        "essayBuilder": {
+            "prompt": "Distinguish between negative peace and positive peace in evaluating the 2025–2026 Kyrgyzstan–Tajikistan border settlement.",
+            "claim": "The Kyrgyzstan–Tajikistan treaty achieved a rapid breakthrough in negative peace by halting border artillery duels, yet positive peace remains partial while resettlement grievances, closed local bazaars, and 2022 accountability gaps persist.",
+            "evidence": "The March 2025 treaty reopened Kairagach and Kyzyl-Bel crossings, banned border drones and heavy weapons, launched joint pillars in July 2026, finished 327.5 km of fencing, and lifted trade to US$33.1M.",
+            "counterClaim": "Relocated families in Zhany-Dostuk still contest land compensation, Arka and Khistevarz bazaars remained closed in early 2026, and no public accountability followed 2022 civilian casualties—even as 62 UN grants and 44 elected women work to rebuild trust.",
+            "judgment": "State delimitation successfully stopped direct violence, but durable positive peace requires pairing physical demarcation with fair local redress and inclusive grassroots governance.",
+            "sourceUrls": [
+                "https://president.kg/ru/news/21/38920",
+                "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/",
+                "https://www.hrw.org/news/2025/03/28/kyrgyzstan-tajikistan-put-rights-center-border-deal",
+                "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan"
+            ]
+        },
+        "concepts": [
+            "Sovereignty",
+            "Legitimacy",
+            "Interdependence",
+            "Power"
+        ],
+        "ibThemes": [
+            "peace-and-conflict",
+            "rights-and-justice"
+        ],
+        "relatedCases": [
+            {
+                "caseId": "guyana-venezuela-essequibo-icj",
+                "note": "Contrast Kyrgyzstan and Tajikistan's negotiated bilateral land swaps with the unresolved legal and diplomatic standoff over Essequibo."
+            },
+            {
+                "caseId": "moldova-transnistria-energy-eu-accession",
+                "note": "Compare shifting post-Soviet Russian mediation influence in Central Asia with energy and diplomatic realignment in Moldova."
             }
         ],
         "waypoints": [
@@ -2416,7 +2927,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "A State-Level Settlement",
                 "perspectiveLabel": "National governments",
                 "perspectiveType": "local",
-                "narration": "The treaty and reopened crossings demonstrate a shift from recurring territorial confrontation toward negotiated implementation.",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2025-03-13",
+                "narration": "On 13 March 2025, barriers lifted at the Kairagach and Kyzyl-Bel checkpoints as Presidents Sadyr Japarov and Emomali Rahmon signed the final Kyrgyz–Tajik border treaty in Bishkek [1]. Both parliaments ratified the accord within days, banning drones and heavy weapons along the frontier and anchoring a 31 March Khujand tri-junction pact with Uzbekistan [7][8]. Japarov called the reciprocal land swaps a \"tough but necessary decision\" to bring lasting peace to Batken [8].\n\nPhysical demarcation moved rapidly once maps were signed. Joint survey crews set the first boundary pillars at the Uzbek tri-junction in July 2026 [6]. By late October, authorities completed 327.5 kilometers of border fencing plus 338.5 kilometers of patrol roads across Batken and Leilek [4][5]. Clarifying territorial sovereignty stopped recurring border artillery duels, yet concrete posts alone cannot resolve how split communities actually share roads and irrigation water.",
                 "focusQuestion": "Which practical measures make a signed border agreement credible to people who live beside it?"
             },
             {
@@ -2424,7 +2937,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "The Border-Community Test",
                 "perspectiveLabel": "Local communities",
                 "perspectiveType": "local",
-                "narration": "Everyday peace depends on safe movement and workable access to homes, markets, land, and water, not only an agreed line on a map.",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-10-30",
+                "narration": "Those new fences soon met a harder test in relocated villages [5]. During President Japarov's October 2026 visit to Batken, a representative from Zhany-Dostuk spoke for 73 families moved under the Dostuk land swap, pressing officials over uneven housing and farmland compensation [5][7]. Although bilateral trade climbed from US$12.2 million in 2024 to US$33.1M in 2025, border bazaars at Arka and Khistevarz had still not reopened by March 2026 [5].\n\nRights monitors warn that speed on paper has outpaced repair on the ground. Human Rights Watch documented at least 37 civilians killed and up to 121 injured in September 2022 apparent war crimes, with neither government publishing public accountability findings [7]. Families who lost homes, pastures, or relatives judge peace by fair redress and safe movement rather than summit speeches [5][7]. Lasting domestic legitimacy depends on honoring promises made to border residents.",
                 "focusQuestion": "How should governments resolve local losses or access disputes created by a national compromise?"
             },
             {
@@ -2432,7 +2947,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "Inclusive Peacebuilding",
                 "perspectiveLabel": "Women peacebuilders and UN partners",
                 "perspectiveType": "institutional",
-                "narration": "UN reporting highlights women-led dialogue and interethnic cooperation as mechanisms for rebuilding trust after violence.",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-01-19",
+                "narration": "Where state protocols leave daily friction unresolved, local women leaders have stepped in to rebuild shared livelihoods. In Batken's Sumbula municipality, ethnic Tajik local councillor Feiruza organized 15 women from neighboring communities around a joint hydroponics greenhouse funded through UN Peacebuilding Fund climate-smart grants [2]. Across seven border municipalities, 44 women won seats on local councils—raising women's representation in Sumbula from 28.5% to 38% [2].\n\nSixty-two community grants across those valleys pair clean water access, pasture care, and small enterprises so neighbors gain concrete reasons to keep peace intact [2]. Instead of treating borderlands as sealed security buffers, mixed-community cooperatives recognize that Kyrgyz and Tajik farmers depend on the same mountain streams, seasonal pastures, and cross-border markets [2][5]. Everyday interdependence turns abstract diplomatic agreements into habits families actively defend when tensions flare.",
                 "focusQuestion": "Whose participation is essential if formal peace is to become socially durable?"
             },
             {
@@ -2440,7 +2957,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "A Changing Regional System",
                 "perspectiveLabel": "Independent regional analysis",
                 "perspectiveType": "independent",
-                "narration": "The settlement reflects new incentives for Central Asian cooperation within a regional order historically shaped by Soviet borders and Russian influence.",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2025-03-27",
+                "narration": "Why did Bishkek and Dushanbe finally compromise after three decades of stalemate [3]? Carnegie analysts highlight a shifting regional power balance: Russia's war in Ukraine narrowed Moscow's traditional mediator role while Central Asian capitals sought unified transit routes, investment, and security [3]. At the OSCE Permanent Council on 27 March 2025, the European Union and the United Kingdom commended both states for settling the frontier directly without outside mediators [9][10].\n\nThat regional alignment opened diplomatic room that earlier rivalries blocked. Settling every remaining Soviet-era border dispute among Kyrgyzstan, Tajikistan, and Uzbekistan lets capitals pitch integrated trade corridors and aim for US$500 million in Kyrgyz–Tajik trade by 2030 [3][5]. Yet peace negotiated by centralized governments remains vulnerable if authoritarian decision-making silences local grievances [3][7]. Shifting regional power enabled the treaty, while inclusive governance will decide whether it endures.",
                 "focusQuestion": "Did changing external relationships make compromise more valuable than continued territorial rivalry?"
             }
         ]
@@ -2870,6 +3389,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
     {
         "id": "indonesia-nickel-development-bargain",
         "status": "active",
+        "briefingVersion": 2,
         "title": "Indonesia's Nickel Bargain",
         "subtitle": "Industrial upgrading, trade rules, local livelihoods, and environmental standards",
         "coverageRegion": "Asia-Pacific",
@@ -2899,16 +3419,16 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "Europe",
             "TechAIHub"
         ],
-        "statusSummary": "Jakarta Investment Centre reporting of Ministry of Investment and Downstreaming (BKPM) January–September 2026 data (3 November 2026) shows total investment realization reached IDR 1,539.2 trillion, with downstream industries drawing IDR 480.0 trillion led by mineral downstreaming (IDR 335.1 trillion across nickel, bauxite, iron and steel, and copper). Amid global oversupply, ANTARA News (2 November 2026) reported Energy and Mineral Resources Minister Bahlil Lahadalia citing an ~800,000-ton surplus and prices falling below US$16,000 to around US$15,000 per ton while ordering tighter nickel output controls via annual RKAB work-plan approvals. The WTO dispute record (DS592, rechecked November 2026) shows an adverse panel ruling and an unresolved appeal, while Lowy Institute analysis argues lasting gains depend on skills, community benefit, and stronger labor and environmental standards.",
-        "whyItMatters": "Indonesia is testing whether control over a strategic mineral can create broad-based industrial development while meeting trade obligations and protecting communities and ecosystems near extraction and processing sites.",
-        "updatedAt": "2026-11-17",
+        "statusSummary": "Indonesia's raw-ore export ban lifted its share of global mined nickel to 62.26% (2.2 million metric tons) and helped draw IDR 335.1T in mineral-downstreaming investment realization from January to September 2026 (within IDR 1,539.2 trillion total). Amid an ~800,000-ton surplus pushing prices near US$15,000 per ton in November 2026, Jakarta tightened annual RKAB production quotas while its WTO DS592 appeal remains frozen. Meanwhile, an August 2026 BHRRC report logged 96 allegations of human-rights and environmental abuses (90 in nickel), alongside Komnas HAM respiratory-illness findings and Raja Ampat reef-mining scrutiny.",
+        "whyItMatters": "Indonesia tests whether aggressive resource-nationalist industrial policy can build lasting domestic capability without deepening foreign-capital dependence, breaching trade norms, or shifting toxic costs onto coastal communities.",
+        "updatedAt": "2026-12-21",
         "confidence": "high",
-        "uncertainty": "Investment announcements and RKAB quota directives do not by themselves establish local welfare, output-curb effectiveness, or environmental outcomes. The WTO appeal remains procedurally unresolved, and conditions vary across mining regions and firms.",
+        "uncertainty": "Investment announcements and tighter RKAB quota directives do not guarantee local wage gains, output-curb compliance, or tailings safety; the WTO DS592 appeal remains unresolved and ESG enforcement varies sharply across regions.",
         "sensitivity": "high",
-        "editorialCaution": "Investment announcements do not by themselves establish local welfare or environmental outcomes. The WTO appeal remains procedurally unresolved, and conditions vary across mining regions and firms.",
+        "editorialCaution": "Distinguish aggregate investment realization from local community income, note that most Indonesian nickel feeds stainless steel rather than EV batteries, and attribute worker-safety and environmental tallies to named reports.",
         "featured": true,
         "reviewCadenceDays": 90,
-        "reviewBy": "2027-02-15",
+        "reviewBy": "2027-03-21",
         "coordinates": {
             "latitude": -2.996,
             "longitude": 121.948
@@ -2926,19 +3446,19 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "label": "Morowali",
                     "latitude": -2.996,
                     "longitude": 121.948,
-                    "role": "Nickel-processing region linked to tests over skills transfer, worker safety, and environmental standards"
+                    "role": "Nickel-processing hub (IMIP) linked to tailings collapses, respiratory-illness scrutiny, and local-worker debates"
                 },
                 {
                     "label": "Weda Bay",
                     "latitude": 0.474,
                     "longitude": 127.955,
-                    "role": "Industrial processing hub balancing foreign capital and capacity against community benefit"
+                    "role": "Halmahera industrial processing park (IWIP) balancing foreign capital against Indigenous land and health concerns"
                 },
                 {
                     "label": "Raja Ampat",
                     "latitude": -0.234,
                     "longitude": 130.516,
-                    "role": "Coastal area cited in scrutiny of environmental performance and local livelihoods around mining expansion"
+                    "role": "UNESCO Biosphere Reserve reef system facing permit revocations and reopened state-owned nickel mining"
                 }
             ]
         },
@@ -2950,7 +3470,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "url": "https://www.bkpm.go.id/en/info/press-release/investment-realization-reaches-idr-1-010-6-trillion-in-the-first-half-of-2026-creating-1-4-million-jobs",
                 "perspectiveType": "local",
                 "perspective": "Official Indonesian investment and downstreaming account",
-                "supports": "The government's framing of downstream mineral processing as an industrial-development priority"
+                "supports": "The government's framing of downstream mineral processing and 1.4 million H1 2026 jobs as an industrial-development priority"
             },
             {
                 "title": "DS592: Indonesia — Measures Relating to Raw Materials",
@@ -2959,7 +3479,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm",
                 "perspectiveType": "institutional",
                 "perspective": "WTO Secretariat procedural and legal summary of the dispute",
-                "supports": "The panel findings, Indonesia's appeal, and the dispute's unresolved procedural status"
+                "supports": "The adverse panel findings on Indonesia's raw-nickel export ban, Indonesia's appeal, and the unresolved Appellate Body impasse"
             },
             {
                 "title": "Indonesia: The downstreaming dilemma",
@@ -2968,7 +3488,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "url": "https://www.lowyinstitute.org/the-interpreter/indonesia-downstreaming-dilemma",
                 "perspectiveType": "independent",
                 "perspective": "Independent development analysis incorporating community and labor concerns",
-                "supports": "Trade-offs among value addition, skills, local livelihoods, environmental performance, and market access"
+                "supports": "Two-tiered Southeast Sulawesi workforce trends (9.6% processing vs. 34.2% traditional sectors), sea-cucumber fishery harm, and Western standards scrutiny"
             }
         ],
         "supplementalSources": [
@@ -2977,14 +3497,262 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publisher": "Jakarta Investment Centre (citing BKPM)",
                 "publishedAt": "2026-11-03",
                 "url": "https://invest.jakarta.go.id/news/318/indonesia-maintains-positive-investment-realization-in-q3-2026",
-                "perspective": "Regional official-data summary of BKPM January–September 2026 investment realization (IDR 1,539.2 trillion total; IDR 480.0 trillion downstreaming; IDR 335.1 trillion mineral downstreaming)"
+                "perspective": "Official-data summary of BKPM Jan–Sep 2026 investment realization (IDR 1,539.2 trillion total; IDR 480.0 trillion downstreaming; IDR 335.1T mineral downstreaming)"
             },
             {
                 "title": "Indonesia urges nickel producers to curb output amid falling prices",
                 "publisher": "ANTARA News",
                 "publishedAt": "2026-11-02",
                 "url": "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices",
-                "perspective": "State wire reporting on Minister Bahlil Lahadalia's 2 November 2026 directive to tighten nickel production via annual RKAB approvals amid an ~800,000-ton global surplus and prices around US$15,000/ton"
+                "perspective": "State wire reporting on Minister Bahlil Lahadalia's 2 November 2026 directive tightening annual RKAB approvals amid an ~800,000-ton surplus and ~US$15,000/ton prices"
+            },
+            {
+                "title": "Indonesia's nickel boom linked to rising illness and worker harm, reports find",
+                "publisher": "Mongabay",
+                "publishedAt": "2026-05-19",
+                "url": "https://news.mongabay.com/2026/05/indonesias-nickel-boom-linked-to-rising-illness-and-worker-harm-reports-find/",
+                "perspective": "Environmental reporting on Komnas HAM's April 2026 findings of 305,191 Central Sulawesi respiratory cases, smokestack-adjacent dormitories, and Lelilef Sawai illness surges"
+            },
+            {
+                "title": "Mining threat persists in Raja Ampat, Indonesia's 'Amazon of the Seas'",
+                "publisher": "Mongabay",
+                "publishedAt": "2026-08-04",
+                "url": "https://news.mongabay.com/2026/08/mining-threat-persists-in-raja-ampat-indonesias-amazon-of-the-seas/",
+                "perspective": "Conservation reporting on Raja Ampat's UNESCO Biosphere Reserve status, permit revocations, PT Gag Nikel's reopening after 24 audit issues, and EV-battery share (~4%)"
+            },
+            {
+                "title": "Indonesian coastal villages in the dark over nickel pollution",
+                "publisher": "Dialogue Earth",
+                "publishedAt": "2025-11-05",
+                "url": "https://dialogue.earth/en/pollution/indonesian-coastal-villages-in-the-dark-over-nickel-pollution/",
+                "perspective": "Field reporting from Kurisa near IMIP documenting red coastal runoff, the March 2025 tailings collapse killing three workers, and 12 million tonnes of illegal tailings"
+            },
+            {
+                "title": "Indonesia leads global tally of abuses linked to Chinese transition-mineral investments",
+                "publisher": "Mongabay",
+                "publishedAt": "2026-08-18",
+                "url": "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/",
+                "perspective": "Coverage of BHRRC's 2023–2025 database (96 Indonesian allegations, 62.26% global nickel share, 57% of death allegations) and the June 2026 ministry–WRI ESG gap study (39–51%)"
+            },
+            {
+                "title": "Global Critical Minerals Outlook 2026: Executive Summary",
+                "publisher": "International Energy Agency",
+                "publishedAt": "2026-05-14",
+                "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+                "perspective": "Global supply-chain benchmark showing Indonesia and China drove over 75% of refined supply growth as average top-refining concentration hit 72% in 2025"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "62.26%",
+                "unit": "share of global mined nickel",
+                "label": "2.2 million metric tons in 2024 (up from 5.7% in 2015), driving global supply concentration",
+                "asOf": "2026-08-18",
+                "sourceUrl": "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
+            },
+            {
+                "value": "IDR 335.1T",
+                "unit": "mineral downstreaming (Q1–Q3 2026)",
+                "label": "Led IDR 480.0 trillion in total downstreaming inside IDR 1,539.2 trillion realized investment",
+                "asOf": "2026-11-03",
+                "sourceUrl": "https://invest.jakarta.go.id/news/318/indonesia-maintains-positive-investment-realization-in-q3-2026"
+            },
+            {
+                "value": "96 allegations",
+                "unit": "abuse tallies (2023–2025)",
+                "label": "Highest global country total linked to Chinese transition-mineral projects, with 90 in nickel",
+                "asOf": "2026-08-18",
+                "sourceUrl": "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
+            }
+        ],
+        "background": "Indonesia rewrote the global nickel market by banning raw-ore exports in 2020 and requiring foreign firms to build smelters and refineries inside the country [2][3]. Mined nickel output surged from 130,000 metric tons in 2015—5.7% of world supply—to 2.2 million metric tons, or 62.26%, in 2024 [9]. By late 2026, mineral downstreaming drew IDR 335.1T in nine-month investment realization [4].\n\nThat rapid climb sparked friction across trade law and commodity markets. The European Union challenged Indonesia's export ban at the World Trade Organization (DS592), winning a 2022 panel ruling that Indonesia appealed into the paralyzed Appellate Body [2]. Meanwhile, global oversupply swelled near 800,000 tons in November 2026, pushing nickel prices toward US$15,000 per ton and prompting Jakarta to tighten annual RKAB production quotas [5].\n\nCommunities near smelting hubs in Sulawesi, Halmahera, and Raja Ampat pay steep local costs. Independent reports link booming industrial parks to rising respiratory illness, tailings collapses, red coastal runoff, and 96 documented abuse allegations between 2023 and 2025 [6][8][9]. Whether nickel wealth becomes durable development now hinges on labor, environmental, and skills enforcement [3][7].",
+        "backgroundSources": [
+            "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm",
+            "https://www.lowyinstitute.org/the-interpreter/indonesia-downstreaming-dilemma",
+            "https://invest.jakarta.go.id/news/318/indonesia-maintains-positive-investment-realization-in-q3-2026",
+            "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices",
+            "https://news.mongabay.com/2026/05/indonesias-nickel-boom-linked-to-rising-illness-and-worker-harm-reports-find/",
+            "https://news.mongabay.com/2026/08/mining-threat-persists-in-raja-ampat-indonesias-amazon-of-the-seas/",
+            "https://dialogue.earth/en/pollution/indonesian-coastal-villages-in-the-dark-over-nickel-pollution/",
+            "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
+        ],
+        "timeline": [
+            {
+                "date": "2022-12-08",
+                "label": "Indonesia appeals the adverse WTO DS592 panel ruling on its raw-nickel export ban into the stalled Appellate Body",
+                "sourceUrl": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm"
+            },
+            {
+                "date": "2025-03-22",
+                "label": "IMIP tailings collapse kills three workers before June 2025 ministry inspections uncover 12 million metric tonnes of illegal tailings",
+                "sourceUrl": "https://dialogue.earth/en/pollution/indonesian-coastal-villages-in-the-dark-over-nickel-pollution/"
+            },
+            {
+                "date": "2025-09-27",
+                "label": "Raja Ampat gains UNESCO Biosphere Reserve status as authorities reopen state-owned PT Gag Nikel after revoking four nearby permits",
+                "sourceUrl": "https://news.mongabay.com/2026/08/mining-threat-persists-in-raja-ampat-indonesias-amazon-of-the-seas/"
+            },
+            {
+                "date": "2026-05-19",
+                "label": "Reports highlight Komnas HAM's April 2026 findings of 305,191 Central Sulawesi respiratory cases and unsafe worker housing near smelters",
+                "sourceUrl": "https://news.mongabay.com/2026/05/indonesias-nickel-boom-linked-to-rising-illness-and-worker-harm-reports-find/"
+            },
+            {
+                "date": "2026-08-18",
+                "label": "BHRRC tallies 96 transition-mineral abuse allegations in Indonesia (2023–2025) alongside a 39–51% Indonesian ESG regulatory alignment study",
+                "sourceUrl": "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
+            },
+            {
+                "date": "2026-11-02",
+                "label": "Jakarta tightens annual RKAB nickel quotas amid an ~800,000-ton glut as nine-month mineral downstreaming investment hits IDR 335.1T",
+                "sourceUrl": "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices"
+            }
+        ],
+        "keyTerms": [
+            {
+                "term": "Downstreaming (Hilirisasi)",
+                "definition": "Industrial policy restricting raw-ore exports to compel domestic smelting, refining, and higher-value manufacturing inside the producing state.",
+                "sourceUrl": "https://www.lowyinstitute.org/the-interpreter/indonesia-downstreaming-dilemma"
+            },
+            {
+                "term": "HPAL (High-Pressure Acid Leaching)",
+                "definition": "Chemical refining method converting lower-grade nickel ore into battery-grade compounds while generating large volumes of acidic tailings waste.",
+                "sourceUrl": "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
+            },
+            {
+                "term": "RKAB Quota",
+                "definition": "Indonesia's annual mining work plan and budget approval used by the Energy Ministry to regulate national mineral output.",
+                "sourceUrl": "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices"
+            },
+            {
+                "term": "WTO Appellate Impasse",
+                "definition": "Procedural deadlock caused by vacancies on the WTO Appellate Body, allowing losing parties to freeze enforcement by appealing 'into the void.'",
+                "sourceUrl": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm"
+            }
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Jakarta's 2020 raw-nickel export ban reshaped global battery and stainless-steel markets, drawing Chinese smelting consortia while prompting an EU WTO complaint (DS592).",
+                "sourceUrls": [
+                    "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm",
+                    "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "Indonesia froze WTO DS592 enforcement via appeal, tightened annual RKAB output quotas in November 2026 amid an ~800,000-ton glut, and revoked four of five Raja Ampat permits in June 2025.",
+                "sourceUrls": [
+                    "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices",
+                    "https://news.mongabay.com/2026/08/mining-threat-persists-in-raja-ampat-indonesias-amazon-of-the-seas/"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Global mined-nickel share jumped to 62.26% and Jan–Sep 2026 mineral downstreaming reached IDR 335.1T, yet 96 abuse tallies, 305,191 Central Sulawesi respiratory cases, and 39–51% ESG alignment expose steep local costs.",
+                "sourceUrls": [
+                    "https://invest.jakarta.go.id/news/318/indonesia-maintains-positive-investment-realization-in-q3-2026",
+                    "https://news.mongabay.com/2026/05/indonesias-nickel-boom-linked-to-rising-illness-and-worker-harm-reports-find/",
+                    "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
+                ]
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Government of Indonesia (BKPM & Energy Ministry)",
+                "claim": "Banning raw-ore exports captured IDR 335.1T in nine-month mineral investment, lifted global nickel share to 62.26%, and gave Jakarta industrial leverage beyond raw extraction.",
+                "counterBy": "Lowy Institute & local community leaders",
+                "counterClaim": "Two-tiered hiring confines locals to manual jobs (9.6% processing vs. 34.2% farming/fishing), oversupply depressed prices to ~US$15,000/ton, and pollution damaged coastal fisheries.",
+                "sourceUrls": [
+                    "https://invest.jakarta.go.id/news/318/indonesia-maintains-positive-investment-realization-in-q3-2026",
+                    "https://www.lowyinstitute.org/the-interpreter/indonesia-downstreaming-dilemma",
+                    "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices"
+                ]
+            },
+            {
+                "claimBy": "Indonesian industrial-policy advocates",
+                "claim": "WTO bans on mineral export restrictions lock developing states into cheap raw extraction while wealthy economies subsidize their own green supply chains.",
+                "counterBy": "European Union & WTO DS592 panel",
+                "counterClaim": "Export bans breach WTO rules, concentrate 62.26% of global supply inside one jurisdiction, and distort access to critical energy-transition inputs.",
+                "sourceUrls": [
+                    "https://www.bkpm.go.id/en/info/press-release/investment-realization-reaches-idr-1-010-6-trillion-in-the-first-half-of-2026-creating-1-4-million-jobs",
+                    "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm",
+                    "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
+                ]
+            },
+            {
+                "claimBy": "Industrial-estate operators & regulators",
+                "claim": "Revoking four Raja Ampat permits, inspecting illegal tailings, and publishing IMIP's first human-rights policy show standards can tighten alongside growth.",
+                "counterBy": "Komnas HAM, BHRRC & conservation monitors",
+                "counterClaim": "With only ~4% of Indonesian nickel entering EV batteries, 39–51% ESG alignment, 96 abuse allegations, and PT Gag Nikel reopened despite 24 audit issues, enforcement lags far behind expansion.",
+                "sourceUrls": [
+                    "https://news.mongabay.com/2026/08/mining-threat-persists-in-raja-ampat-indonesias-amazon-of-the-seas/",
+                    "https://news.mongabay.com/2026/05/indonesias-nickel-boom-linked-to-rising-illness-and-worker-harm-reports-find/",
+                    "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "2027-03",
+                "indicator": "Whether tighter 2027 RKAB production quotas reduce the ~800,000-ton global nickel surplus and stabilize prices above US$15,000/ton",
+                "sourceUrl": "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices"
+            },
+            {
+                "date": "2027-06",
+                "indicator": "Tailings enforcement, respiratory-health remedies, and Indigenous consultation audits across IMIP, IWIP, and Obi Island",
+                "sourceUrl": "https://dialogue.earth/en/pollution/indonesian-coastal-villages-in-the-dark-over-nickel-pollution/"
+            },
+            {
+                "date": "2027-09",
+                "indicator": "Whether Jakarta closes the 39–51% ESG regulatory gap and permanently protects Raja Ampat's UNESCO Biosphere Reserve from new permits",
+                "sourceUrl": "https://news.mongabay.com/2026/08/mining-threat-persists-in-raja-ampat-indonesias-amazon-of-the-seas/"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate the extent to which resource nationalism strengthens a developing state's sovereignty and development outcomes, referring to Indonesia's nickel downstreaming.",
+            "To what extent do global trade rules and environmental standards constrain industrial policy in critical-mineral supply chains? Discuss with reference to Indonesia."
+        ],
+        "conceptLens": {
+            "power": "Indonesia wielded raw-ore bans and RKAB quotas to command 62.26% of global nickel supply, yet Western ESG and forced-labor screens still shape premium market access.",
+            "sovereignty": "Jakarta asserted policy autonomy by appealing WTO DS592 and forcing domestic smelting, while global gluts and foreign refining technology limit unilateral control.",
+            "legitimacy": "Rising respiratory illness, tailings collapses, and reopened Raja Ampat mining challenge both the domestic social contract and clean-tech supply-chain claims.",
+            "interdependence": "Chinese refining capital, global battery and stainless-steel demand, and coastal Sulawesi fisheries are tightly bound inside one industrial corridor."
+        },
+        "essayBuilder": {
+            "prompt": "Evaluate the extent to which resource nationalism strengthens a developing state's sovereignty and development outcomes, referring to Indonesia's nickel downstreaming.",
+            "claim": "Indonesia's nickel downstreaming proves that resource nationalism can rapidly build domestic processing scale and global market power, yet without strong labor, skills, and environmental enforcement it risks creating polluting enclaves and new foreign-capital dependencies.",
+            "evidence": "Raw-ore bans lifted Indonesia's share of global mined nickel from 5.7% to 62.26%, drew IDR 335.1T in Jan–Sep 2026 mineral downstreaming, and withstood WTO DS592 through the Appellate Body impasse.",
+            "counterClaim": "An ~800,000-ton surplus pushed prices near US$15,000/ton, BHRRC logged 96 abuse allegations (90 in nickel), Komnas HAM flagged 305,191 Central Sulawesi respiratory cases, and local processing jobs remain under 10% in Southeast Sulawesi.",
+            "judgment": "Resource nationalism expands formal state leverage over extraction, but lasting sovereign development depends on closing ESG gaps, training local technical workers, and curbing unchecked oversupply.",
+            "sourceUrls": [
+                "https://invest.jakarta.go.id/news/318/indonesia-maintains-positive-investment-realization-in-q3-2026",
+                "https://www.lowyinstitute.org/the-interpreter/indonesia-downstreaming-dilemma",
+                "https://news.mongabay.com/2026/05/indonesias-nickel-boom-linked-to-rising-illness-and-worker-harm-reports-find/",
+                "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
+            ]
+        },
+        "concepts": [
+            "Sovereignty",
+            "Interdependence",
+            "Power",
+            "Legitimacy"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "rights-and-justice"
+        ],
+        "relatedCases": [
+            {
+                "caseId": "mongolia-coal-critical-minerals-transition",
+                "note": "Compare Indonesia's mandatory domestic mineral processing with Mongolia's struggle to convert copper and coal exports into broad public benefit."
+            },
+            {
+                "caseId": "bangladesh-ldc-graduation-decision",
+                "note": "Contrast Indonesia's export-ban industrial policy with Bangladesh's effort to diversify exports while negotiating post-LDC trade preferences."
             }
         ],
         "waypoints": [
@@ -2993,7 +3761,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "The Downstreaming Strategy",
                 "perspectiveLabel": "Indonesian industrial policy",
                 "perspectiveType": "local",
-                "narration": "Indonesia uses restrictions and domestic-processing requirements to retain more mineral value and build industries beyond raw-ore extraction.",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-11-02",
+                "narration": "On 2 November 2026, Energy Minister Bahlil Lahadalia warned nickel miners to curb output as an ~800,000-ton global glut dragged prices near US$15,000 per ton [5]. Jakarta turned to annual RKAB mining work plans to tighten supply after raw-ore export bans had transformed Indonesia into the world's dominant producer [5][9]. Between January and September 2026, overall investment realization reached IDR 1,539.2 trillion, with IDR 480.0 trillion flowing into downstreaming and IDR 335.1T into mineral processing [4].\n\nOfficials frame mineral downstreaming as a sovereign break from exporting cheap raw commodities while capturing factories and jobs—citing 1.4 million jobs from first-half 2026 investment [1]. Yet independent economists note that Southeast Sulawesi's processing employment rose only from 5.1% in 2015 to 9.6% in 2024, while farming and fishing still employ 34.2% [3]. Resource sovereignty can force factories onshore, yet market gluts and shallow local linkages still test state control.",
                 "focusQuestion": "What evidence would show that downstreaming is creating durable national capability rather than a temporary investment surge?"
             },
             {
@@ -3001,7 +3771,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "Capital, Technology, and Dependence",
                 "perspectiveLabel": "Investor and supply-chain lens",
                 "perspectiveType": "independent",
-                "narration": "Chinese-linked investment has accelerated processing capacity, while concentration in ownership, technology, or markets can create new dependencies.",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-08-18",
+                "narration": "Forcing processing onshore required billions in foreign capital and high-pressure acid leaching (HPAL) technology, supplied largely by Chinese industrial consortia [9][10]. The International Energy Agency found that Indonesia for nickel and China for other key minerals drove over 75% of global refined supply growth across two years, lifting average top-country refining concentration to 72% in 2025 [10]. At complexes like Morowali's IMIP and Halmahera's IWIP, Chinese-linked firms anchor power, smelting, and exports [8][9].\n\nThat capital sped industrial scale while creating a two-tiered local economy [3]. Field interviews in Southeast Sulawesi found outsiders from Java and China holding technical and managerial roles while local residents stayed in low-paid manual jobs [3]. Meanwhile, an August 2026 Business & Human Rights Resource Centre tally logged 96 abuse allegations in Indonesia—90 in nickel—representing 57% of work-related death and 68% of injury allegations globally [9]. Deep industrial interdependence trades raw-ore reliance for new capital and governance dependencies.",
                 "focusQuestion": "How can Indonesia capture expertise and bargaining power as well as investment?"
             },
             {
@@ -3009,7 +3781,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "A Trade-Rules Challenge",
                 "perspectiveLabel": "WTO and market-access lens",
                 "perspectiveType": "institutional",
-                "narration": "The WTO panel rejected Indonesia's defense of the challenged measures, but the appeal remains unresolved because of the appellate impasse.",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2022-12-08",
+                "narration": "Jakarta's export ban also collided head-on with multilateral trade law in Geneva. In WTO dispute DS592, brought by the European Union, a panel ruled in late 2022 that Indonesia's raw-nickel restrictions violated global trade rules and rejected its mineral-conservation defense [2]. Indonesia immediately filed an appeal into the WTO's defunct Appellate Body, freezing legal enforcement indefinitely while domestic smelter capacity kept expanding [2].\n\nEven with WTO enforcement frozen, buyer standards still gatekeep premium markets [3]. Washington flagged forced-labor risks, European automakers hesitated over emissions, and environmental monitors noted only about 4% of Indonesian nickel enters EV batteries rather than stainless steel [3][7]. A June 2026 Indonesian ministry and World Resources Institute study found domestic regulations met just 39% to 51% of global ESG benchmarks [9]. Buyer compliance rules wield structural power even when multilateral trade courts stall.",
                 "focusQuestion": "How should trade rules accommodate a developing state's effort to move up a strategic supply chain?"
             },
             {
@@ -3017,7 +3791,9 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "title": "The Community and Standards Test",
                 "perspectiveLabel": "Workers and nickel-region communities",
                 "perspectiveType": "independent",
-                "narration": "Local support and access to demanding technology markets depend on skills, safer work, environmental performance, and benefits that reach nearby communities.",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-05-19",
+                "narration": "Near Morowali's IMIP complex, fisher Lukman pushed his boat three kilometers offshore after runoff stained coastal waters red [8]. A March 2025 tailings collapse killed three workers before inspectors uncovered 12 million metric tonnes of illegal tailings that June [8]. In April 2026, Indonesia's national rights commission documented a 26% jump in Central Sulawesi respiratory cases to 305,191, with dormitories sitting 50 meters from smokestacks [6].\n\nScrutiny also reached Raja Ampat, home to roughly 75% of known coral species and named a UNESCO Biosphere Reserve in September 2025 [7]. Authorities revoked four of five local permits in June 2025, yet reopened state-owned PT Gag Nikel that September despite a February 2026 ministry audit logging 24 violations [7]. Across Halmahera's IWIP, Lelilef Sawai respiratory cases jumped from 434 in 2020 to 10,579 in 2023 [6]. Without enforceable health and ecological safeguards, green-transition branding loses both local and international legitimacy.",
                 "focusQuestion": "Which safeguards make battery-mineral growth compatible with local livelihoods and credible clean-technology claims?"
             }
         ]
