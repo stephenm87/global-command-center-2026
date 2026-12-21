@@ -116,6 +116,27 @@ export const MENA_CASES_2026 = [
                 "publishedAt": "2026-11-16",
                 "url": "https://www.unocha.org/news/syrians-cannot-afford-more-instability-un-deputy-relief-chief-tells-security-council",
                 "perspective": "UN humanitarian briefing to the Security Council reporting nearly 4 million returns, camp populations, and appeal funding gaps as of November 2026"
+            },
+            {
+                "title": "Nearly 4 million Syrians return home two years after political transition",
+                "publisher": "UN News",
+                "publishedAt": "2026-12-08",
+                "url": "https://news.un.org/en/story/2026/12/1168961",
+                "perspective": "United Nations news reporting on cumulative returns and UNHCR Syria response funding falling nearly half from $789 million in 2024 to $420 million in 2026"
+            },
+            {
+                "title": "Syria: Reconstruction Deals Lack Critical Rights Framework",
+                "publisher": "Human Rights Watch",
+                "publishedAt": "2026-09-27",
+                "url": "https://www.hrw.org/news/2026/09/27/syria-reconstruction-deals-lack-critical-rights-framework",
+                "perspective": "Independent human-rights analysis noting rebuilding pledges lack property-dispute remedies and rights safeguards"
+            },
+            {
+                "title": "Syria's Post-Conflict Reconstruction Costs Estimated at $216 billion",
+                "publisher": "World Bank",
+                "publishedAt": "2025-10-21",
+                "url": "https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion",
+                "perspective": "Multilateral economic assessment estimating $216 billion in average post-conflict reconstruction costs"
             }
         ],
         "waypoints": [
@@ -136,7 +157,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-03",
-                "narration": "By end-March 2026, UNHCR recorded 1,563,898 refugees returning to Syria since December 2024, plus 1.8 million returns by internally displaced people (IDPs) [4]. Yet 15.6 million people still needed aid, against an August 2025 UN Office for the Coordination of Humanitarian Affairs (OCHA) count of 5.5 million displaced inside Syria [4]. In March alone, 221,912 people crossed from Lebanon fleeing Israeli airstrikes, pushing some Syrians home earlier than planned [4].\n\nBy 16 November 2026, OCHA told the Security Council cumulative voluntary returns approached four million, yet Syria's appeal stood one-third funded [5]. Shortfalls forced the World Food Programme to halve food aid [5]. Host conditions, conflict, and donor gaps shape returns through interdependence, showing arrivals alone do not secure reintegration.",
+                "narration": "By end-March 2026, UNHCR recorded 1,563,898 refugees returning to Syria since December 2024, plus 1.8 million returns by internally displaced people (IDPs). Yet 15.6 million people still needed aid, against an August 2025 UN Office for the Coordination of Humanitarian Affairs (OCHA) count of 5.5 million displaced inside Syria. In March alone, 221,912 people crossed from Lebanon fleeing Israeli airstrikes, pushing some Syrians home earlier than planned [4].\n\nBy 16 November 2026, OCHA told the Security Council cumulative voluntary returns approached four million, yet Syria's appeal stood one-third funded, forcing the World Food Programme to halve food aid [5]. By December, UNHCR response funding had fallen nearly half, from $789 million in 2024 to $420 million in 2026 [6]. Host conditions, conflict, and donor gaps shape returns through interdependence, showing arrivals alone do not secure reintegration.",
                 "focusQuestion": "Which indicators show whether a return is sustainable rather than temporary?"
             },
             {
@@ -146,7 +167,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-05-18",
-                "narration": "On 18 May 2026, the Council of the European Union (EU) renewed targeted sanctions on figures linked to the former al-Assad regime until 1 June 2027 [2]. Those listed face asset freezes, EU citizens and firms may not provide them funds, and individuals face travel bans [2]. That same day, the Council delisted seven entities, including Syria's Defence and Interior Ministries [2].\n\nFirst imposed in 2011, EU economic sanctions were lifted in May 2025—except security-related measures—to support recovery and reconstruction [2]. The Council kept targeted listings because former-regime networks, it assessed, retain influence that could undermine the transition [2]. Narrowing sanctions shifts external economic pressure from an entire population onto named networks, though local recovery still depends on conditions inside Syria.",
+                "narration": "On 18 May 2026, the Council of the European Union (EU) renewed targeted sanctions on figures linked to the former al-Assad regime until 1 June 2027. Those listed face asset freezes, EU citizens and firms may not provide them funds, and individuals face travel bans. That same day, the Council delisted seven entities, including Syria's Defence and Interior Ministries [2].\n\nFirst imposed in 2011, EU economic sanctions were lifted in May 2025, except security-related measures, to support recovery and reconstruction estimated by the World Bank at $216 billion on average [2, 8]. The Council kept targeted listings because former-regime networks, it assessed, retain influence that could undermine the transition [2]. Narrowing sanctions shifts external economic pressure from an entire population onto named networks, though local recovery still depends on conditions inside Syria.",
                 "focusQuestion": "Can targeted sanctions preserve accountability without obstructing wider recovery?"
             },
             {
@@ -156,7 +177,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2019-10",
-                "narration": "In October 2019, a Turkish-backed operation displaced over 176,000 people from Ras al-Ain and Tell Abyad, according to the UN Office for the Coordination of Humanitarian Affairs (OCHA) [1]. After 2024, transitional President Ahmed al-Sharaa pledged unconditional return [1]. Yet Syrians for Truth and Justice (STJ) found returns remained limited in June 2026 [1]. Seven witnesses cited closed roads, looted homes, and US$500 to US$3,000 demands to vacate [1].\n\nWitnesses told STJ that rebranded factions kept their commanders, while Raqqa's governor reportedly said the state lacked real control in Tell Abyad [1]. That divide separates legal authority (de jure sovereignty) from effective rule on the ground (de facto sovereignty). Promises of return become real only where courts and security forces can enforce property rights.",
+                "narration": "In October 2019, a Turkish-backed operation displaced over 176,000 people from Ras al-Ain and Tell Abyad, according to the UN Office for the Coordination of Humanitarian Affairs (OCHA) [1]. After 2024, transitional President Ahmed al-Sharaa pledged unconditional return. Yet Syrians for Truth and Justice (STJ) found returns remained limited in June 2026. Seven witnesses cited closed roads, looted homes, and US$500 to US$3,000 demands to vacate [1].\n\nWitnesses told STJ that rebranded factions kept their commanders, while Raqqa's governor reportedly said the state lacked real control in Tell Abyad [1]. Human Rights Watch also warned that rebuilding pledges lacked property-dispute remedies and rights safeguards [7]. That divide separates legal authority (de jure sovereignty) from effective rule on the ground (de facto sovereignty). Promises of return become real only where courts and security forces can enforce property rights.",
                 "focusQuestion": "Who should bear the cost and responsibility for rebuilding the conditions needed for return?"
             }
         ],
@@ -393,7 +414,7 @@ export const MENA_CASES_2026 = [
             "UN_OPEC",
             "Europe"
         ],
-        "statusSummary": "UN Security Council Resolution 2797 extended MINURSO through October 2026 while calling for negotiations taking Morocco's 2007 Autonomy Proposal as a basis. On 30 October 2026, Russia vetoed a US renewal draft, arguing Washington's approach would impose one-sided solutions, and a Russian rollover draft also fell short. When the mission's mandate expired on 31 October, MINURSO's 35-year peacekeeping presence ended. Morocco continues to present autonomy under Moroccan sovereignty as the most feasible solution. Meanwhile, the Polisario Front, Human Rights Watch, and Carnegie analysis highlight objections that narrowing the framework risks undercutting Sahrawi self-determination and rights safeguards.",
+        "statusSummary": "UN Security Council Resolution 2797 extended MINURSO through October 2026 while calling for negotiations taking Morocco's 2007 Autonomy Proposal as a basis. On 30 October 2026, Russia vetoed a US renewal draft, arguing Washington's approach would impose one-sided solutions, and a Russian rollover draft also fell short. When the mission's mandate expired on 31 October, MINURSO's 35-year peacekeeping presence ended. Morocco, which controls about 80 percent of the territory, continues to present autonomy under Moroccan sovereignty as the most feasible solution. Meanwhile, with at least 173,000 Sahrawi refugees in the Tindouf camps, the Polisario Front, Human Rights Watch, and Carnegie analysis highlight objections that narrowing the framework risks undercutting Sahrawi self-determination and rights safeguards.",
         "whyItMatters": "The dispute tests how international institutions reconcile territorial claims, self-determination, human rights, refugee representation, and the different meanings parties attach to an acceptable political settlement.",
         "updatedAt": "2026-11-17",
         "confidence": "medium",
@@ -538,7 +559,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2007",
-                "narration": "Morocco controls about 80 percent of Western Sahara [9]. Under its 2007 Autonomy Proposal, the territory would become self-governing under Moroccan sovereignty [8]. In Human Rights Watch's reading of the plan, Rabat would keep defence, national security, external relations, and the judiciary while ruling out independence [6]. At the General Assembly on 10 November 2026, Morocco's delegate stated: \"The Sahara was Moroccan before the 30th of October\" [4].\n\nThat position pairs de facto control on the ground with growing diplomatic backing. The United States recognized Moroccan sovereignty in December 2020, while Spain, France, and the United Kingdom back Rabat's autonomy plan [3]. Detailed rules remain scarce, however. Carnegie analyst Sarah Yerkes finds little explanation of how Rabat would govern day to day [3]. Separately, UN Personal Envoy Staffan de Mistura asked Morocco for an expanded and updated autonomy plan [6]. Autonomy becomes testable only once concrete powers and safeguards are named.",
+                "narration": "Morocco controls about 80 percent of Western Sahara [9]. Under its 2007 Autonomy Proposal, the territory would become self-governing under Moroccan sovereignty [8]. In Human Rights Watch's reading of the plan, Rabat would keep defence, national security, external relations, and the judiciary while ruling out independence [6]. At the General Assembly on 10 November 2026, Morocco's delegate stated: \"The Sahara was Moroccan before the 30th of October\" [4].\n\nThat position pairs de facto control on the ground with growing diplomatic backing. The United States recognized Moroccan sovereignty in December 2020, while Spain, France, and the United Kingdom back Rabat's autonomy plan [1, 3]. Detailed rules remain scarce, however. Carnegie analyst Sarah Yerkes finds little explanation of how Rabat would govern day to day [3]. Separately, UN Personal Envoy Staffan de Mistura asked Morocco for an expanded and updated autonomy plan [6]. Autonomy becomes testable only once concrete powers and safeguards are named.",
                 "focusQuestion": "What powers, guarantees, and accountability mechanisms would make an autonomy proposal meaningful in practice?"
             },
             {
@@ -548,7 +569,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2025-10-31",
-                "narration": "On 31 October 2025, the UN Security Council adopted Resolution 2797, asking the parties to negotiate without preconditions while \"taking as a basis Morocco's Autonomy Proposal\" [6]. UN Personal Envoy Staffan de Mistura maintained that the resolution \"provides a framework for negotiations\" and \"does not prescribe an outcome\" [6]. The Polisario Front rejected that premise [6]. It put forward a referendum proposal in 2007, issued an updated proposal in 2025, and insisted that an option for independence remain [6].\n\nThree rounds of talks in January and February 2026 ended in stalemate [9]. At the General Assembly in November, Namibia warned that the October 2026 US renewal draft would \"prejudge sovereignty\" [4]. Polisario representative Sidi Omar made the refusal clear: \"We will not exchange our right to self-determination for Minurso's presence\" [9]. Mediation struggles to win consent when one side sees its core status option ruled out before talks start.",
+                "narration": "On 31 October 2025, the UN Security Council adopted Resolution 2797, asking the parties to negotiate without preconditions while \"taking as a basis Morocco's Autonomy Proposal\" [2, 6]. UN Personal Envoy Staffan de Mistura maintained that the resolution \"provides a framework for negotiations\" and \"does not prescribe an outcome.\" The Polisario Front rejected that premise. It put forward a referendum proposal in 2007, issued an updated proposal in 2025, and insisted that an option for independence remain [6].\n\nThree rounds of talks in January and February 2026 ended in stalemate [9]. At the General Assembly in November, Namibia warned that the October 2026 US renewal draft would \"prejudge sovereignty\" [4]. Polisario representative Sidi Omar made the refusal clear: \"We will not exchange our right to self-determination for Minurso's presence\" [9]. Mediation struggles to win consent when one side sees its core status option ruled out before talks start.",
                 "focusQuestion": "Can a negotiation be mutually acceptable if one side believes a core status option has been removed in advance?"
             },
             {
@@ -558,7 +579,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-10-30",
-                "narration": "On Friday 30 October 2026, two rival renewal drafts failed in the UN Security Council [8, 9]. Eleven of 15 members backed a US text extending the mission's mandate, its formal authorization, with Morocco's autonomy plan as the basis for talks [4, 9]. Russia used its veto—a permanent member's power to block a resolution—while Moscow's competing rollover draft also fell short [4, 8, 9]. At midnight on 31 October, the 35-year mission expired [8, 9].\n\nMINURSO had stationed about 160 military observers across nine team sites without a human rights mandate, and military personnel began withdrawing [3, 8, 9]. On 1 November, the UN Secretary-General's spokesperson stressed that departure \"does not abrogate\" the right to self-determination [8]. The European Union later warned the General Assembly that ending the mission removed the only dedicated UN monitoring mechanism for the 1991 ceasefire [4]. A deadlock between veto-holding powers ended the mission; it did not settle who rules the territory [3].",
+                "narration": "On Friday 30 October 2026, two rival renewal drafts failed in the UN Security Council [8, 9]. Eleven of 15 members backed a US text extending the mission's mandate, its formal authorization, with Morocco's autonomy plan as the basis for talks [4, 9]. Russia used its veto (a permanent member's power to block a resolution), while Moscow's competing rollover draft also fell short [4, 8, 9]. At midnight on 31 October, the 35-year mission expired [5, 8, 9].\n\nMINURSO had stationed about 160 military observers across nine team sites without a human rights mandate, and military personnel began withdrawing [3, 8, 9]. On 1 November, the UN Secretary-General's spokesperson stressed that departure \"does not abrogate\" the right to self-determination [8]. The European Union later warned the General Assembly that ending the mission removed the only dedicated UN monitoring mechanism for the 1991 ceasefire [4]. A deadlock between veto-holding powers ended the mission; it did not settle who rules the territory [3].",
                 "focusQuestion": "How should mediators measure whether a settlement is both politically feasible and rights-consistent?"
             }
         ],
@@ -571,7 +592,7 @@ export const MENA_CASES_2026 = [
             "peace-and-conflict",
             "rights-and-justice"
         ],
-        "background": "Western Sahara has sat on the UN list of Non-Self-Governing Territories—places the UN considers not yet decolonized—since 1963 [6]. Spain ended its colonial administration in 1975 [6]. On 13 December 1974, the UN General Assembly had asked the International Court of Justice (ICJ) to review competing claims to the territory [7].\n\nOn 16 October 1975, the Court issued an advisory opinion: legal guidance for UN bodies that carries legal weight but binds no one [7]. Judges found historical legal ties of allegiance between the Sultan of Morocco and some tribes [7]. Still, they advised that the evidence did not establish territorial sovereignty or alter the population's right to self-determination [7].\n\nMorocco then moved in to control most of the territory [6]. In 1991, the UN brokered a ceasefire between Morocco and the Polisario Front [6]. Security Council Resolution 690 created the UN Mission for the Referendum in Western Sahara (MINURSO) to monitor that truce and organize a vote [8]. No referendum took place, Polisario declared the ceasefire over in November 2020, and failed Security Council votes ended MINURSO on 31 October 2026 [3, 8, 9].",
+        "background": "Western Sahara has sat on the UN list of Non-Self-Governing Territories, places the UN considers not yet decolonized, since 1963 [6]. Spain ended its colonial administration in 1975 [6]. On 13 December 1974, the UN General Assembly had asked the International Court of Justice (ICJ) to review competing claims to the territory [7].\n\nOn 16 October 1975, the Court issued an advisory opinion: legal guidance for UN bodies that carries legal weight but binds no one [7]. Judges found historical legal ties of allegiance between the Sultan of Morocco and some tribes [7]. Still, they advised that the evidence did not establish territorial sovereignty or alter the population's right to self-determination [7].\n\nMorocco then moved in to control most of the territory [6]. In 1991, the UN brokered a ceasefire between Morocco and the Polisario Front [6]. Security Council Resolution 690 created the UN Mission for the Referendum in Western Sahara (MINURSO) to monitor that truce and organize a vote [8]. No referendum took place, Polisario declared the ceasefire over in November 2020, and failed Security Council votes ended MINURSO on 31 October 2026 [3, 8, 9].",
         "backgroundSources": [
             "https://news.un.org/en/story/2026/11/1168717",
             "https://www.icj-cij.org/case/61",
@@ -743,6 +764,29 @@ export const MENA_CASES_2026 = [
                 "label": "Russia vetoes a United States renewal draft and a Russian draft fails; MINURSO's mandate expires the next day.",
                 "sourceUrl": "https://news.un.org/en/story/2026/11/1168717"
             }
+        ],
+        "keyFigures": [
+            {
+                "value": "35-year",
+                "unit": "UN peacekeeping presence",
+                "label": "Duration of MINURSO before its mandate expired on 31 October 2026",
+                "asOf": "31 October 2026",
+                "sourceUrl": "https://press.un.org/en/2026/ga12807.doc.htm"
+            },
+            {
+                "value": "80 percent",
+                "unit": "of territory",
+                "label": "Approximate share of Western Sahara under Moroccan control",
+                "asOf": "10 November 2026",
+                "sourceUrl": "https://passblue.com/2026/11/10/what-happens-next-with-western-sahara-no-one-knows/"
+            },
+            {
+                "value": "173,000",
+                "unit": "refugees",
+                "label": "Minimum estimate of Sahrawi refugees in the Tindouf camps in Algeria",
+                "asOf": "25 March 2026",
+                "sourceUrl": "https://www.hrw.org/news/2026/03/25/un-western-sahara-peoples-self-determination-at-risk"
+            }
         ]
     },
     {
@@ -859,6 +903,34 @@ export const MENA_CASES_2026 = [
                 "publishedAt": "2026-10-30",
                 "url": "https://unsmil.unmissions.org/en/news/security-council-renews-mandate-of-united-nations-support-mission-in-libya-for-one-year",
                 "perspective": "Official UNSMIL record of Resolution 2835 (2026) extending the mission's electoral and political-facilitation mandate through 31 October 2027"
+            },
+            {
+                "title": "UN hails Libya election deal as Security Council urges Libyans to seize the moment",
+                "publisher": "UN News",
+                "publishedAt": "2026-09-09",
+                "url": "https://news.un.org/en/story/2026/09/1168302",
+                "perspective": "United Nations news reporting on the December 2025 to June 2026 UNSMIL structured dialogue consulting 120 Libyans, 35 percent of them women"
+            },
+            {
+                "title": "World Report 2026: Libya",
+                "publisher": "Human Rights Watch",
+                "publishedAt": "2026-02-04",
+                "url": "https://www.hrw.org/world-report/2026/country-chapters/libya",
+                "perspective": "Independent human-rights documentation of Libya's east-west split since 2014 and stalled electoral laws"
+            },
+            {
+                "title": "Libya Crisis Monitoring",
+                "publisher": "International Crisis Group",
+                "publishedAt": "2026-11-30",
+                "url": "https://www.crisisgroup.org/middle-east-north-africa/north-africa/libya",
+                "perspective": "Independent conflict monitoring covering the 30 October UNSMIL 13–0–2 renewal and the November 2026 disputed Central Bank governor appointment"
+            },
+            {
+                "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+                "publisher": "Al Jazeera",
+                "publishedAt": "2026-12-20",
+                "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces",
+                "perspective": "Independent analysis examining Libya's rival armed blocs and external security engagement"
             }
         ],
         "waypoints": [
@@ -879,7 +951,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-02-08",
-                "narration": "In early February 2026, five days of UN-backed Structured Dialogue talks reviewed Libya's electoral deadlock [1]. Participants examined obstacles over the electoral framework—the laws setting how a vote runs—and completing the High National Elections Commission (HNEC) board [1]. Discussions also weighed existing draft laws from the 6+6 Committee, a joint parliamentary panel, and an advisory committee [1].\n\nThe talks issued recommendations rather than binding decisions. The United Nations Support Mission in Libya (UNSMIL) stressed the dialogue aims to build election conditions, not pick a new government, exploring legal safeguards \"to help bridge political divisions\" [1]. On 30 October 2026, the Security Council renewed UNSMIL and urged Libyan institutions to negotiate \"without preconditions and without delay\" [4]. A vote settles who governs only when major contenders accept the rules before ballots are cast.",
+                "narration": "In early February 2026, five days of UN-backed Structured Dialogue talks reviewed Libya's electoral deadlock. Participants examined obstacles over the electoral framework, the laws setting how a vote runs, and completing the High National Elections Commission (HNEC) board. Discussions also weighed existing draft laws from the 6+6 Committee, a joint parliamentary panel, and an advisory committee [1, 6].\n\nPart of a dialogue consulting 120 Libyans, 35 percent women, the talks issued recommendations rather than binding decisions [1, 5]. The United Nations Support Mission in Libya (UNSMIL) stressed the dialogue aims to build election conditions, not pick a new government, exploring legal safeguards \"to help bridge political divisions\" [1]. On 30 October 2026, the Security Council renewed UNSMIL by a 13–0–2 vote and urged Libyan institutions to negotiate \"without preconditions and without delay\" [4, 7]. A vote settles who governs only when major contenders accept the rules before ballots are cast.",
                 "focusQuestion": "Which sequencing choices are necessary for a vote to be accepted rather than simply held?"
             },
             {
@@ -889,7 +961,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2020-10-23",
-                "narration": "Libya remains split between two rival administrations [3]. In Tripoli, the Government of National Unity holds UN recognition, though Chatham House analyst Tim Eaton describes it as controlled by the Dabaiba family [3]. In Benghazi, the rival Government of National Stability aligns with Khalifa Haftar's Libyan Arab Armed Forces [3]. A ceasefire dates from 23 October 2020, alongside a 2021 plan for foreign forces and mercenaries to leave [4].\n\nSix years later, the Security Council was still calling for full ceasefire implementation and institutional reunification [4]. Recognition sits with one government, yet neither commands the country. Meanwhile, Chatham House cites audit findings that diesel consumption by state-affiliated armed groups jumped 1,527 percent from 2021 to 2024 [3]. Where armed institutions answer to rival camps, an election law reaches only as far as each side permits.",
+                "narration": "Divided east and west since 2014, Libya remains split between two rival administrations [3, 6]. In Tripoli, the Government of National Unity holds UN recognition, though Chatham House analyst Tim Eaton describes it as controlled by the Dabaiba family. In Benghazi, the rival Government of National Stability aligns with Khalifa Haftar's Libyan Arab Armed Forces, with external security ties complicating force unification [3, 8]. A ceasefire dates from 23 October 2020, alongside a 2021 plan for foreign forces and mercenaries to leave [4].\n\nSix years later, the Security Council was still calling for full ceasefire implementation and institutional reunification [4]. Recognition sits with one government, yet neither commands the country. Meanwhile, Chatham House cites audit findings that diesel consumption by state-affiliated armed groups jumped 1,527 percent from 2021 to 2024 [3]. Where armed institutions answer to rival camps, an election law reaches only as far as each side permits.",
                 "focusQuestion": "What security guarantees would allow institutions and candidates to participate without coercive advantage?"
             },
             {
@@ -899,7 +971,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-04-14",
-                "narration": "Oil spending is one area where Libya's rival camps cooperated, according to Chatham House [3]. In 2022, the United Arab Emirates brokered a leadership change at the National Oil Corporation between the Haftar and Dabaiba families [3]. Afterward, fuel import volumes more than doubled compared with 2021 while foreign suppliers fell from 17 to six [3].\n\nPart of Libya's wealth also sits under international oversight. The Libyan Investment Authority holds assets frozen under UN sanctions, and Security Council Resolution 2819 of 14 April 2026 adjusted exemptions governing those frozen reserves [2]. Chatham House analyst Tim Eaton argues that elite power-sharing could worsen corruption by removing spending restraints, noting a US-mediated April 2026 unified budget was not meaningfully implemented by July [3]. Unification helps citizens only when enforceable fiscal audits match political office.",
+                "narration": "Oil spending is one area where Libya's rival camps cooperated, according to Chatham House. In 2022, the United Arab Emirates brokered a leadership change at the National Oil Corporation between the Haftar and Dabaiba families. Afterward, fuel import volumes more than doubled compared with 2021 while foreign suppliers fell from 17 to six [3].\n\nPart of Libya's wealth also sits under international oversight. The Libyan Investment Authority holds assets frozen under UN sanctions, and Security Council Resolution 2819 of 14 April 2026 adjusted exemptions governing those frozen reserves [2]. Chatham House analyst Tim Eaton argues that elite power-sharing could worsen corruption, noting an April 2026 unified budget was not meaningfully implemented by July [3]. A disputed Central Bank governor appointment in November deepened institutional rifts [7]. Unification helps citizens only when enforceable fiscal audits match political office.",
                 "focusQuestion": "Which transparent fiscal rules would make institutional unification materially valuable to the public?"
             }
         ],
@@ -913,7 +985,7 @@ export const MENA_CASES_2026 = [
             "peace-and-conflict",
             "development-and-sustainability"
         ],
-        "background": "Libya's dispute centers on who may govern and control state spending. According to Chatham House, the country is split between a UN-recognized Government of National Unity in Tripoli and a rival Government of National Stability in Benghazi [3]. That rival administration aligns with Khalifa Haftar's Libyan Arab Armed Forces [3]. A ceasefire agreement signed on 23 October 2020 has not been fully implemented [4].\n\nUN Security Council sanctions on Libya date from Resolution 1970 in 2011 and include an assets freeze—blocking movement or sale without authorization—covering the Libyan Investment Authority [2]. Chatham House reports a 2022 leadership change at the National Oil Corporation brokered between the Haftar and Dabaiba families [3]. A fuel import bill exceeding $9 billion followed by 2024 [3].\n\nThe UN Support Mission in Libya (UNSMIL) facilitates a roadmap toward national elections [1, 4]. February 2026 Structured Dialogue talks offered recommendations on electoral laws and the election commission board, and on 30 October 2026 the Security Council extended UNSMIL's mandate to 31 October 2027 [1, 4].",
+        "background": "Libya's dispute centers on who may govern and control state spending. According to Chatham House, the country is split between a UN-recognized Government of National Unity in Tripoli and a rival Government of National Stability in Benghazi [3]. That rival administration aligns with Khalifa Haftar's Libyan Arab Armed Forces [3]. A ceasefire agreement signed on 23 October 2020 has not been fully implemented [4].\n\nUN Security Council sanctions on Libya date from Resolution 1970 in 2011 and include an assets freeze, blocking movement or sale without authorization, covering the Libyan Investment Authority [2]. Chatham House reports a 2022 leadership change at the National Oil Corporation brokered between the Haftar and Dabaiba families [3]. A fuel import bill exceeding $9 billion followed by 2024 [3].\n\nThe UN Support Mission in Libya (UNSMIL) facilitates a roadmap toward national elections [1, 4]. February 2026 Structured Dialogue talks offered recommendations on electoral laws and the election commission board, and on 30 October 2026 the Security Council extended UNSMIL's mandate to 31 October 2027 [1, 4].",
         "backgroundSources": [
             "https://www.chathamhouse.org/2026/07/why-us-plans-power-sharing-libya-will-not-work",
             "https://unsmil.unmissions.org/en/news/security-council-renews-mandate-of-united-nations-support-mission-in-libya-for-one-year",
@@ -1130,7 +1202,7 @@ export const MENA_CASES_2026 = [
             "UN_OPEC",
             "Africa"
         ],
-        "statusSummary": "The Sana'a Center describes a fragmented Yemeni trade-finance system that makes essential imports more costly and uncertain. At its 138th session on 2–6 November 2026, the International Maritime Organization Council condemned attacks on Red Sea merchant shipping and urged stronger seafarer protection. That followed the IMO Secretary-General's July 2026 statement. Chatham House analysis cautions that overlapping military and humanitarian activity increases escalation and miscalculation risks.",
+        "statusSummary": "The Sana'a Center describes a fragmented Yemeni trade-finance system that makes essential imports more costly and uncertain in a country importing about 90 percent of its food staples. At its 138th session on 2–6 November 2026, the International Maritime Organization Council condemned attacks on Red Sea merchant shipping and urged stronger seafarer protection, as the IMO tracked 61 confirmed incidents since 10 January 2024. That followed the IMO Secretary-General's July 2026 statement. Chatham House analysis cautions that overlapping military and humanitarian activity increases escalation and miscalculation risks, while fighting inside Yemen displaced more than 333,000 people between August and mid-November 2026.",
         "whyItMatters": "Treating the Red Sea only as a global shipping lane hides how maritime coercion, port access, banking fragmentation, and import costs shape food, fuel, medicine, and livelihoods for people inside Yemen and around the corridor.",
         "updatedAt": "2026-11-17",
         "confidence": "medium",
@@ -1310,7 +1382,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2025-07",
-                "narration": "In September 2025, shipping containers sat stuck on the docks in Aden [1]. A new rule barred imported goods without a permit showing how the shipment was financed, and some merchants refused to comply [1]. Yemen imports about 90 percent of its food staples, including wheat, rice, and sugar [1]. Importers rely on trade finance: bank services that guarantee payment to a foreign seller. The main tool is a letter of credit, a bank's promise to pay once the goods ship [1].\n\nWar broke that system. Oil and gas exports, Yemen's main source of foreign currency, almost stopped [1]. Foreign banks cut ties with Yemeni banks [1]. Many importers turned to hawala, informal money-transfer networks [1]. In 2024 imports were worth an estimated $15.5 billion, and 37 percent was basic food [1]. Any disruption to import financing affects food availability and prices [1]. Interdependence here is literal: a family's bread depends on foreign sellers, banks, and open sea lanes.",
+                "narration": "In September 2025, shipping containers sat stuck on the docks in Aden. A new rule barred imported goods without a permit showing how the shipment was financed, and some merchants refused to comply. Yemen imports about 90 percent of its food staples, including wheat, rice, and sugar [1]. Importers rely on trade finance: bank services that guarantee payment to a foreign seller. The main tool is a letter of credit, a bank's promise to pay once the goods ship [1].\n\nWar broke that system. Oil and gas exports, Yemen's main source of foreign currency, almost stopped. Foreign banks cut ties with Yemeni banks. Many importers turned to hawala, informal money-transfer networks [1]. In 2024 imports were worth an estimated $15.5 billion, and 37 percent was basic food. Any disruption to import financing affects food availability and prices [1]. Interdependence here is literal: a family's bread depends on foreign sellers, banks, and open sea lanes.",
                 "focusQuestion": "Which policy changes would reduce civilian import costs without financing coercive actors?"
             },
             {
@@ -1330,7 +1402,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2016-09",
-                "narration": "Yemen has two rival authorities and two central banks, the institutions that issue currency and hold foreign reserves. In September 2016 the president moved the central bank's headquarters from Houthi-held Sana'a to Aden [1]. The Aden branch has international recognition but limited control at home [1]. The Sana'a branch oversees main markets but faces international sanctions [1]. Houthi authorities banned Aden banknotes, so two versions of the rial circulate [1].\n\nHouthi-controlled Hudaydah handled 70 percent of commercial imports in July 2025, while Aden's port answers to the government [1, 12]. On 22 January 2025, the United States redesignated the Houthis a Foreign Terrorist Organization [1]. To avoid penalties, nearly all banks moved main operations to government-held areas by July [1]. When the government created an import-financing committee, Sana'a barred its banks from joining [1]. Legal sovereignty sits in Aden; control of most markets sits in Sana'a.",
+                "narration": "Yemen has two rival authorities and two central banks, the institutions that issue currency and hold foreign reserves. In September 2016 the president moved the central bank's headquarters from Houthi-held Sana'a to Aden. The Aden branch has international recognition but limited control at home. The Sana'a branch oversees main markets but faces international sanctions. Houthi authorities banned Aden banknotes, so two versions of the rial circulate [1].\n\nHouthi-controlled Hudaydah handled 70 percent of commercial imports in July 2025, while Aden's port answers to the government [1, 12]. On 22 January 2025, the United States redesignated the Houthis a Foreign Terrorist Organization. To avoid penalties, nearly all banks moved main operations to government-held areas by July. When the government created an import-financing committee, Sana'a barred its banks from joining [1]. Legal sovereignty sits in Aden; control of most markets sits in Sana'a.",
                 "focusQuestion": "What minimum coordination is required to keep essential trade moving across divided jurisdictions?"
             },
             {
@@ -1530,6 +1602,29 @@ export const MENA_CASES_2026 = [
                 "date": "2026-11-06",
                 "label": "The IMO Council ends its 138th session, condemning Houthi attacks on merchant ships and crews.",
                 "sourceUrl": "https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-council-c138-urges-stronger-protection-of-seafarers-amid-threats-to-global-shipping-.aspx"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "90 percent",
+                "unit": "of food staples",
+                "label": "Approximate share of Yemen's food staples imported from abroad",
+                "asOf": "17 February 2026",
+                "sourceUrl": "https://sanaacenter.org/publications/policy-research/26389"
+            },
+            {
+                "value": "61",
+                "unit": "incidents",
+                "label": "Confirmed Red Sea shipping incidents notified to the IMO since 10 January 2024",
+                "asOf": "19 November 2026",
+                "sourceUrl": "https://www.imo.org/en/MediaCentre/HotTopics/Pages/Red-Sea.aspx"
+            },
+            {
+                "value": "333,000",
+                "unit": "people",
+                "label": "Minimum UN humanitarian office count of people displaced in Yemen from August to mid-November 2026",
+                "asOf": "12 November 2026",
+                "sourceUrl": "https://www.aljazeera.com/news/2026/11/12/yemens-houthis-renew-strikes-on-saudi-arabia-as-unsc-extends-sanctions"
             }
         ],
         "relatedCases": [
@@ -1747,7 +1842,7 @@ export const MENA_CASES_2026 = [
         ],
         "actorMap": {
             "focusCountry": "Iraq",
-            "boundaryNote": "International borders shown come from the Natural Earth dataset. The autonomous Kurdistan Region and internal territories disputed under Article 140 of Iraq’s constitution—such as Tuz Khurmatu—are not drawn as separate borders.",
+            "boundaryNote": "International borders shown come from the Natural Earth dataset. The autonomous Kurdistan Region and internal territories disputed under Article 140 of Iraq’s constitution, such as Tuz Khurmatu, are not drawn as separate borders.",
             "terrainPatches": [
                 {
                     "url": "/assets/actor-map/iraq-region.jpg",
@@ -1873,7 +1968,7 @@ export const MENA_CASES_2026 = [
                     "id": "tuz-khurmatu-displaced",
                     "name": "Tuz Khurmatu displaced",
                     "level": "local",
-                    "role": "Displaced Kurdish, Sunni Arab, and Sunni Turkmen residents—33,856 from Tuz Khurmatu district in the December 2024 study—facing missing civil IDs, compensation backlogs, and 18 zero-return rural locations.",
+                    "role": "Displaced Kurdish, Sunni Arab, and Sunni Turkmen residents (33,856 from Tuz Khurmatu district in the December 2024 study) facing missing civil IDs, compensation backlogs, and 18 zero-return rural locations.",
                     "sourceUrl": "https://iraqdtm.iom.int/files/DurableSolutions/202412233553183_PROSPECTS%20FOR%20RESOLVING%20DISPLACEMENT%20IN%20AREAS%20IF%20LIMITED%20AND%20NO%20RETURN%20IN%20TUZ%20KHURMATU.pdf",
                     "location": {
                         "kind": "pin",
@@ -1990,7 +2085,7 @@ export const MENA_CASES_2026 = [
                     "label": "Rehabilitates university labs",
                     "type": "support",
                     "side": -0.18,
-                    "text": "Through UNDP’s multi-donor stabilization facility—backed by US$1.52 billion cumulative revenue from international donors and Iraq—Northern Technical University laboratories in Ninewa were rehabilitated alongside 38,138 housing units facility-wide.",
+                    "text": "Through UNDP’s multi-donor stabilization facility, backed by US$1.52 billion cumulative revenue from international donors and Iraq, Northern Technical University laboratories in Ninewa were rehabilitated alongside 38,138 housing units facility-wide.",
                     "sourceUrl": "https://www.undp.org/sites/g/files/zskgke326/files/2025-07/ffs_annual_progress_report_2024_final.pdf",
                     "steps": [
                         2,
@@ -2020,7 +2115,7 @@ export const MENA_CASES_2026 = [
                     "type": "movement",
                     "side": -0.08,
                     "sideFlat": -0.18,
-                    "text": "On 30 September 2026, U.S. forces completed departing Erbil Air Base—which hosted most of roughly 1,500 coalition personnel—and relocated the Coalition headquarters to Jordan for Syria operations.",
+                    "text": "On 30 September 2026, U.S. forces completed departing Erbil Air Base, which hosted most of roughly 1,500 coalition personnel, and relocated the Coalition headquarters to Jordan for Syria operations.",
                     "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4614532/us-forces-end-operation-inherent-resolve-mission-in-iraq/",
                     "steps": [
                         4,
@@ -2335,7 +2430,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2017-07",
-                "narration": "In October 2026, Waiza waited smiling at the door of her rebuilt house in Amriyat Al-Fallujah with her grandchildren around her [1]. In 2014, fighters of the Islamic State of Iraq and the Levant (ISIL) seized Mosul and wide parts of Iraq, uprooting her family with not even a mat to carry [1, 12]. In July 2017, Iraqi forces and coalition airstrikes retook Mosul after grueling urban combat [12]. Fighting displaced over 800,000 Mosul residents and left more than US$1 billion in basic rebuild needs [12]. After more than a decade away, Waiza returned home to restored power and water [1].\n\nWinning territory back militarily did not immediately restore ruined neighborhoods or essential public services [1, 12]. Sovereignty—supreme political authority within borders—divides into legal standing abroad and practical administration at home [6]. Baghdad never lost its United Nations seat, yet families in towns like Amriyat Al-Fallujah rebuilt daily life as homes, power lines, and clinics reopened [1].",
+                "narration": "In October 2026, Waiza waited smiling at the door of her rebuilt house in Amriyat Al-Fallujah with her grandchildren around her [1]. In 2014, fighters of the Islamic State of Iraq and the Levant (ISIL) seized Mosul and wide parts of Iraq, uprooting her family with not even a mat to carry [1, 12]. In July 2017, Iraqi forces and coalition airstrikes retook Mosul after grueling urban combat [12]. Fighting displaced over 800,000 Mosul residents and left more than US$1 billion in basic rebuild needs [12]. After more than a decade away, Waiza returned home to restored power and water [1].\n\nWinning territory back militarily did not immediately restore ruined neighborhoods or essential public services [1, 12]. Sovereignty, meaning supreme political authority within borders, divides into legal standing abroad and practical administration at home [6]. Baghdad never lost its United Nations seat, yet families in towns like Amriyat Al-Fallujah rebuilt daily life as homes, power lines, and clinics reopened [1].",
                 "focusQuestion": "Why does recapturing a city militarily not immediately restore full sovereignty for the families who fled it?"
             },
             {
@@ -2345,7 +2440,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2025-09",
-                "narration": "In November 2024, engineering students in Ninewa studied inside newly equipped laboratories at Northern Technical University after United Nations repairs [5]. Following the war against ISIL, Baghdad partnered with the United Nations Development Programme (UNDP) across five liberated provinces [4, 5]. International donors pooled US$1.52 billion to repair clinics, power grids, schools, and 38,138 damaged family homes [5]. By late 2025, stabilization crews had completed 3,447 community infrastructure projects ahead of an agreed national handover [4].\n\nNationwide, United Nations agencies recorded more than 4.9 million Iraqis returning or relocating, though stabilization grants rebuilt only selected damaged districts [4, 8]. Interdependence—mutual cross-border reliance for resources and shared stability—meant federal ministries depended on outside funds and engineers [5]. As external stabilization grants end in late 2026, Iraqi ministries and local councils must finance, maintain, and staff those facilities themselves [1, 5].",
+                "narration": "In November 2024, engineering students in Ninewa studied inside newly equipped laboratories at Northern Technical University after United Nations repairs [5]. Following the war against ISIL, Baghdad partnered with the United Nations Development Programme (UNDP) across five liberated provinces [4, 5]. International donors pooled US$1.52 billion to repair clinics, power grids, schools, and 38,138 damaged family homes [5]. By late 2025, stabilization crews had completed 3,447 community infrastructure projects ahead of an agreed national handover [4].\n\nNationwide, United Nations agencies recorded more than 4.9 million Iraqis returning or relocating, though stabilization grants rebuilt only selected damaged districts [4, 8]. Interdependence, or mutual cross-border reliance for resources and shared stability, meant federal ministries depended on outside funds and engineers [5]. As external stabilization grants end in late 2026, Iraqi ministries and local councils must finance, maintain, and staff those facilities themselves [1, 5].",
                 "focusQuestion": "How do Iraq's five-province UNDP totals both demonstrate recovery and depend on continuing outside money and skills?"
             },
             {
@@ -2355,7 +2450,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2024-12",
-                "narration": "Between April and May 2024, displaced Kurdish, Sunni Arab, and Sunni Turkmen residents from Tuz Khurmatu told field researchers why returning home stayed out of reach [6]. Some families lacked valid identity documents needed to pass checkpoints and enroll children in local schools. Others pointed to leveled houses, stalled war-compensation claims, and armed groups blocking eighteen rural villages. From Tuz Khurmatu district alone, 33,856 residents remained uprooted alongside roughly 1.03 million displaced citizens nationwide [6, 7].\n\nNational recovery totals hide sharp local barriers trapping families between war rubble and distrusted armed groups [6, 7]. Legitimacy—citizens' belief that public authority acts fairly—erodes when civil registries, courts, and checkpoints treat groups unequally. Even where water and clinics return in Amriyat Al-Fallujah, farmers such as Hussein still confront scarce work and climate pressure [1, 8].",
+                "narration": "Between April and May 2024, displaced Kurdish, Sunni Arab, and Sunni Turkmen residents from Tuz Khurmatu told field researchers why returning home stayed out of reach [6]. Some families lacked valid identity documents needed to pass checkpoints and enroll children in local schools. Others pointed to leveled houses, stalled war-compensation claims, and armed groups blocking eighteen rural villages. From Tuz Khurmatu district alone, 33,856 residents remained uprooted alongside roughly 1.03 million displaced citizens nationwide [6, 7].\n\nNational recovery totals hide sharp local barriers trapping families between war rubble and distrusted armed groups [6, 7]. Legitimacy, citizens' belief that public authority acts fairly, erodes when civil registries, courts, and checkpoints treat groups unequally. Even where water and clinics return in Amriyat Al-Fallujah, farmers such as Hussein still confront scarce work and climate pressure [1, 8].",
                 "focusQuestion": "Why do missing identity cards, slow compensation payments, and disputed districts matter as much as bricks and mortar?"
             },
             {
@@ -2365,7 +2460,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-09-30",
-                "narration": "On 30 September 2026, Iraqi military convoys paraded past crowds in Baghdad under Sovereignty Days banners as United States troops finished leaving Erbil Air Base [2, 11]. That departure ended Operation Inherent Resolve inside Iraq, withdrawing most of the roughly 1,500 coalition personnel from their final northern hub [2]. Coalition commanders shifted their regional headquarters to Jordan to continue operations in Syria [2]. Months earlier, the United Nations had concluded its Baghdad political mission after two decades [9, 10].\n\nClosing foreign military bases and political offices removed external missions that had long operated beside federal Iraqi authorities [2, 9]. Sovereignty—undivided governing control across national territory and airspace—requires defending cities independently after foreign partners leave. Kurdish leaders warned that losing United States air defenses left northern towns exposed after more than 1,000 strikes in 2026 [11].",
+                "narration": "On 30 September 2026, Iraqi military convoys paraded past crowds in Baghdad under Sovereignty Days banners as United States troops finished leaving Erbil Air Base [2, 11]. That departure ended Operation Inherent Resolve inside Iraq, withdrawing most of the roughly 1,500 coalition personnel from their final northern hub [2]. Coalition commanders shifted their regional headquarters to Jordan to continue operations in Syria [2]. Months earlier, the United Nations had concluded its Baghdad political mission after two decades [9, 10].\n\nClosing foreign military bases and political offices removed external missions that had long operated beside federal Iraqi authorities [2, 9]. Sovereignty, defined as undivided governing control across national territory and airspace, requires defending cities independently after foreign partners leave. Kurdish leaders warned that losing United States air defenses left northern towns exposed after more than 1,000 strikes in 2026 [11].",
                 "focusQuestion": "What changed in practice when UNAMI and coalition troops departed, and what security vulnerabilities remained?"
             },
             {
@@ -2375,7 +2470,7 @@ export const MENA_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-11-19",
-                "narration": "On 19 November 2026, Baghdad struck a compromise for Iraqi army and federal police units to deploy into militia-held Jurf al-Sakhar [3]. For twelve years after driving out ISIL, the Iran-aligned faction Kataib Hezbollah had barred regular state forces from the town [3]. Amid anti-corruption probes and oil-smuggling accusations, Prime Minister Ali al-Zaidi secured the accord, reportedly with Iranian mediation, before his deadline [3]. Staged deployments on 20 November paired regular troops with two Popular Mobilization Forces brigades [3].\n\nClearing ISIL from cities did not settle how federal ministries bargain with armed holdouts inside Iraq [3]. Power—the ability to shape choices and compel obedience—still splinters among Baghdad commanders, Kurdish forces, and militias facing a June 2027 deadline for state arms control [3, 11]. Until elected institutions control heavy weapons evenly nationwide, Iraq's post-war sovereignty remains incomplete [6].",
+                "narration": "On 19 November 2026, Baghdad struck a compromise for Iraqi army and federal police units to deploy into militia-held Jurf al-Sakhar. For twelve years after driving out ISIL, the Iran-aligned faction Kataib Hezbollah had barred regular state forces from the town. Amid anti-corruption probes and oil-smuggling accusations, Prime Minister Ali al-Zaidi secured the accord, reportedly with Iranian mediation, before his deadline. Staged deployments on 20 November paired regular troops with two Popular Mobilization Forces brigades [3].\n\nClearing ISIL from cities did not settle how federal ministries bargain with armed holdouts inside Iraq [3]. Power, the ability to shape choices and compel obedience, still splinters among Baghdad commanders, Kurdish forces, and militias facing a June 2027 deadline for state arms control [3, 11]. Until elected institutions control heavy weapons evenly nationwide, Iraq's post-war sovereignty remains incomplete [6].",
                 "focusQuestion": "Does integrating militia brigades alongside regular troops strengthen Iraq's state authority or institutionalize divided power?"
             }
         ],

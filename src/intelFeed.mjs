@@ -122,12 +122,12 @@ export function getCurrentFeedLabel(summary = {}) {
         }
         return `${summary.sourceMode === 'public-cache' ? 'CACHED CURRENT UPDATES' : 'CURRENT PROVIDER UPDATES'} (${summary.liveItemCount})`;
     }
-    if (summary.feedStatus === 'not-configured') return 'CURRENT UPDATES — NOT CONFIGURED';
-    if (['provider-error', 'unavailable'].includes(summary.feedStatus)) return 'CURRENT UPDATES — PROVIDER ERROR';
-    if (['network-error', 'store-error'].includes(summary.feedStatus)) return 'CURRENT UPDATES — CONNECTION FAILED';
-    if (summary.feedStatus === 'empty') return 'CURRENT UPDATES — NONE QUALIFIED';
-    if (summary.feedStatus === 'warming') return 'CURRENT UPDATES — WARMING';
-    return 'CURRENT UPDATES — NONE AVAILABLE';
+    if (summary.feedStatus === 'not-configured') return 'CURRENT UPDATES: NOT CONFIGURED';
+    if (['provider-error', 'unavailable'].includes(summary.feedStatus)) return 'CURRENT UPDATES: PROVIDER ERROR';
+    if (['network-error', 'store-error'].includes(summary.feedStatus)) return 'CURRENT UPDATES: CONNECTION FAILED';
+    if (summary.feedStatus === 'empty') return 'CURRENT UPDATES: NONE QUALIFIED';
+    if (summary.feedStatus === 'warming') return 'CURRENT UPDATES: WARMING';
+    return 'CURRENT UPDATES: NONE AVAILABLE';
 }
 
 export function getFeedEmptyState({

@@ -108,6 +108,34 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publishedAt": "2026-11-16",
                 "url": "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code",
                 "perspective": "Summit reporting documenting ASEAN leaders' November 2026 denunciation of violence in Myanmar and extension of the summit representation ban"
+            },
+            {
+                "title": "ASEAN: Increase Pressure on Myanmar Junta to End Abuses",
+                "publisher": "Human Rights Watch",
+                "publishedAt": "2026-11-11",
+                "url": "https://www.hrw.org/news/2026/11/11/asean-increase-pressure-on-myanmar-junta-to-end-abuses",
+                "perspective": "Independent human-rights advocacy urging ASEAN to maintain junta exclusion and expand pressure over abuses"
+            },
+            {
+                "title": "9 Years On: Accountability Needed for Myanmar Military Junta's Atrocities Against the Rohingya",
+                "publisher": "Human Rights Watch",
+                "publishedAt": "2026-08-25",
+                "url": "https://www.hrw.org/news/2026/08/25/9-years-on-accountability-needed-for-myanmar-military-juntas-atrocities-against-the",
+                "perspective": "Independent human-rights reporting documenting over 820 Rohingya deaths at sea in early 2026 amid conflict and aid cuts"
+            },
+            {
+                "title": "Myanmar: Humanitarian Needs and Response Plan 2026, Quarter 3 Dashboard (Jan-Sep 2026)",
+                "publisher": "OCHA via ReliefWeb",
+                "publishedAt": "2026-11-26",
+                "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-needs-and-response-plan-2026-quarter-3-dashboard-jan-sep-2026",
+                "perspective": "United Nations Q3 humanitarian response dashboard tracking 2026 reach and delivery gaps"
+            },
+            {
+                "title": "Myanmar Country Report: The State of the Humanitarian System 2026",
+                "publisher": "ReliefWeb / ALNAP",
+                "publishedAt": "2026-10-14",
+                "url": "https://reliefweb.int/report/myanmar/myanmar-country-report-state-humanitarian-system-2026",
+                "perspective": "Independent humanitarian system review documenting Myanmar's fractured formal and local aid architecture"
             }
         ],
         "waypoints": [
@@ -118,7 +146,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-03",
-                "narration": "On 23 June 2026, aid workers handed out rice to displaced villagers in Magway Region, in Myanmar's heartland [1]. Aid workers estimated fighting had displaced 150,000 people in Pakokku District, leaving families sheltering in the jungle short of rice and drinking water [1]. Nationwide, the United Nations Office for the Coordination of Humanitarian Affairs (OCHA) counted over 16 million people in need [2].\n\nTwo authorities claim to govern this ground. The military and an allied militia intensified offensives in late 2025, and villagers fled amid reports of arbitrary killings and arson by regime troops [1]. Anti-regime groups formed an interim Magwe Federal Unit Government in March 2026, though its deputy chief minister said clashes and scarce resources hampered relief [1]. Legitimacy—acceptance as a rightful ruler—rests partly on protection and food, so unmet need tests every claimant in Pakokku.",
+                "narration": "On 23 June 2026, aid workers handed out rice to displaced villagers in Magway Region, in Myanmar's heartland [1]. Aid workers estimated fighting had displaced 150,000 people in Pakokku District, leaving families sheltering in the jungle short of rice and drinking water [1]. Nationwide, the United Nations Office for the Coordination of Humanitarian Affairs (OCHA) counted over 16 million people in need [2].\n\nTwo authorities claim to govern this ground. The military and an allied militia intensified offensives in late 2025, and villagers fled amid reports of arbitrary killings and arson by regime troops [1]. Anti-regime groups formed an interim Magwe Federal Unit Government in March 2026, though its deputy chief minister said clashes and scarce resources hampered relief [1]. Legitimacy, or acceptance as a rightful ruler, rests partly on protection and food, so unmet need tests every claimant in Pakokku.",
                 "focusQuestion": "What does widespread humanitarian need reveal about the state's capacity and legitimacy?"
             },
             {
@@ -128,7 +156,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-05",
-                "narration": "Nearly 3.8 million people are displaced across Myanmar, many of them more than once [2]. In Magway Region alone, recent hostilities uprooted over 100,000 people across four townships, including more than 80,000 in Pakokku since mid-May 2026 [2]. Counts remain approximate as families keep fleeing, and a local observer noted villages that once hosted displaced people were later forced to run [1].\n\nRepeated uprooting leaves civilians with shrinking refuge as local aid capacity wears thin. In early June, about 900 people from Sagaing crossed into India, which imposed movement curbs on 9 June [2]. In Kayah and Shan states, OCHA noted mounting pressure on families to leave collective shelters, risking unsafe returns [2]. When host communities empty and neighbouring borders tighten, repeated flight leaves civilians with fewer safe places to turn.",
+                "narration": "Nearly 3.8 million people are displaced across Myanmar, many of them more than once [2]. In Magway Region alone, recent hostilities uprooted over 100,000 people across four townships, including more than 80,000 in Pakokku since mid-May 2026 [2]. Counts remain approximate as families keep fleeing, and a local observer noted villages that once hosted displaced people were later forced to run [1].\n\nRepeated uprooting leaves civilians with shrinking refuge as local aid capacity wears thin. In early June, about 900 people from Sagaing crossed into India, which imposed movement curbs on 9 June [2]. Over 820 Rohingya died at sea in early 2026 amid conflict and aid cuts [6]. In Kayah and Shan states, OCHA noted mounting pressure on families to leave collective shelters, risking unsafe returns [2]. When host communities empty and neighbouring borders tighten, repeated flight leaves civilians with fewer safe places to turn.",
                 "focusQuestion": "How does repeated displacement change communities' political and economic choices?"
             },
             {
@@ -138,7 +166,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2021-02-01",
-                "narration": "Since the military seized power on 1 February 2021, armed resistance has grown into a civil war across much of the country [3, 4]. Aid agencies report that hostilities, movement restrictions, and administrative requirements—the official approvals authorities demand before supplies can move—block relief [2]. Fuel rationing and high transport costs worsen delays in remote areas [2].\n\nThe shortfall shows in delivery. By end-March 2026, partners reached 1.6 million people, about one-third of the 4.9 million targeted [2]. Shelter aid hit only 3 per cent of its annual goal, and donors supplied 43 per cent of the US$890 million needed [2]. Where legal standing (de jure sovereignty) and territorial control (de facto sovereignty) sit with rival forces, every delivery depends on more than one gatekeeper.",
+                "narration": "Since the military seized power on 1 February 2021, armed resistance has grown into a civil war across much of the country [3, 4]. Aid agencies report that hostilities, movement restrictions, and administrative requirements (the official approvals authorities demand before supplies can move) block relief [2]. Fuel rationing and high transport costs worsen delays in remote areas [2].\n\nThe shortfall shows in delivery. By end-March 2026, partners reached 1.6 million of the 4.9 million people targeted, while Q3 tracking showed persistent delivery gaps [2, 7]. Shelter aid hit 3 per cent of its annual goal, donors supplied 43 per cent of the US$890 million needed, and aid delivery remains split between formal and local networks [2, 8]. Where legal standing (de jure sovereignty) and territorial control (de facto sovereignty) sit with rival forces, every delivery depends on more than one gatekeeper.",
                 "focusQuestion": "How can humanitarian actors remain neutral while negotiating access with competing authorities?"
             },
             {
@@ -148,7 +176,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-11",
-                "narration": "In Manila in November 2026, leaders of the Association of Southeast Asian Nations (ASEAN) extended a ban on Myanmar's leader attending summits [4]. Saying Myanmar failed to implement April 2021's Five-Point Consensus peace plan, leaders urged all parties to \"stop targeted attacks against civilians and civilian infrastructure\" [4]. Only lower-level career diplomats may attend summits for Myanmar [4].\n\nWithholding a seat has not ended bilateral ties. Min Aung Hlaing assumed the presidency after December 2025–January 2026 elections widely seen as rigged according to Al Jazeera, and visited several ASEAN states without bloc discouragement [4]. Meanwhile, civilians fleeing fighting in Sagaing crossed into India, while renewed hostilities in Kayin State left about 7,000 displaced people along the Myanmar–Thailand border in Myawaddy Township [2]. Regional interdependence means neighbours absorb the war's spillover while continuing to deal with its rulers.",
+                "narration": "In Manila in November 2026, leaders of the Association of Southeast Asian Nations (ASEAN) extended a ban on Myanmar's leader attending summits. Saying Myanmar failed to implement April 2021's Five-Point Consensus peace plan, leaders urged all parties to \"stop targeted attacks against civilians and civilian infrastructure.\" Only lower-level diplomats may represent Myanmar, as rights groups urged ASEAN to keep the exclusion and expand pressure over abuses [4, 5].\n\nWithholding a seat has not ended bilateral ties. Min Aung Hlaing took the presidency after December 2025–January 2026 elections widely seen as rigged according to Al Jazeera, and visited several ASEAN states without bloc discouragement [4]. Meanwhile, civilians fled Sagaing into India, and renewed fighting in Kayin State left about 7,000 displaced near Myawaddy along the Myanmar–Thailand border [2]. Regional interdependence means neighbours absorb the war's spillover while continuing to deal with its rulers.",
                 "focusQuestion": "How much can a regional organization influence a member's internal conflict when its own states keep dealing with that member's rulers?"
             }
         ],
@@ -162,7 +190,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "peace-and-conflict",
             "rights-and-justice"
         ],
-        "background": "Myanmar's military seized power on 1 February 2021 from the elected government led by Aung San Suu Kyi [3, 4]. Widespread pro-democracy protests were brutally quashed, and armed resistance grew into a civil war across much of the country [4]. In April 2021, the Association of Southeast Asian Nations (ASEAN) approved the Five-Point Consensus, a peace plan meant to ease the violence [4].\n\nAuthority has since fragmented. The military organized elections in December 2025 and January 2026—which Al Jazeera says were widely seen as rigged—and former army chief Min Aung Hlaing assumed the presidency [4]. Anti-regime organizations set up regional interim administrations, including the Magwe Federal Unit Government in March 2026, toward a federal democratic system [1].\n\nCivilians carry the cost. In a February 2026 update, the UN Human Rights Office called 2025 a record year for child deaths from airstrikes [3]. By July 2026, OCHA counted over 16 million people needing humanitarian aid—life-saving food, shelter, and health care—and nearly 3.8 million displaced [2].",
+        "background": "Myanmar's military seized power on 1 February 2021 from the elected government led by Aung San Suu Kyi [3, 4]. Widespread pro-democracy protests were brutally quashed, and armed resistance grew into a civil war across much of the country [4]. In April 2021, the Association of Southeast Asian Nations (ASEAN) approved the Five-Point Consensus, a peace plan meant to ease the violence [4].\n\nAuthority has since fragmented. The military organized elections in December 2025 and January 2026, which Al Jazeera says were widely seen as rigged, and former army chief Min Aung Hlaing assumed the presidency [4]. Anti-regime organizations set up regional interim administrations, including the Magwe Federal Unit Government in March 2026, toward a federal democratic system [1].\n\nCivilians carry the cost. In a February 2026 update, the UN Human Rights Office called 2025 a record year for child deaths from airstrikes [3]. By July 2026, OCHA counted over 16 million people needing humanitarian aid (life-saving food, shelter, and health care) and nearly 3.8 million displaced [2].",
         "backgroundSources": [
             "https://bangkok.ohchr.org/myanmar",
             "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code",
@@ -211,7 +239,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "claimBy": "Local aid workers and The Irrawaddy (Pakokku District, five townships, 2 July 2026)",
                 "claim": "Local aid workers estimated 150,000 villagers displaced by fighting in Pakokku District urgently need food, medicine and shelter. The Irrawaddy adds the exact district figure is hard to establish because families keep moving.",
                 "counterBy": "OCHA (Humanitarian Update No. 52, township-level window, 13 July 2026)",
-                "counterClaim": "Measuring a narrower timeframe across four Magway townships, OCHA reported over 100,000 displaced recently—including more than 80,000 in Pakokku Township since mid-May 2026.",
+                "counterClaim": "Measuring a narrower timeframe across four Magway townships, OCHA reported over 100,000 displaced recently, including more than 80,000 in Pakokku Township since mid-May 2026.",
                 "sourceUrls": [
                     "https://www.irrawaddy.com/news/burma/150000-people-displaced-by-fighting-in-pakokku-in-urgent-need.html",
                     "https://myanmar.un.org/en/319232-myanmar-humanitarian-update-no-52"
@@ -770,7 +798,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "China",
             "UN_OPEC"
         ],
-        "statusSummary": "Ten years after the 2016 award, the Philippine government continues to present it as a final and binding guide to maritime rights under UNCLOS, while China's government continues to reject the arbitration and award as invalid. These are attributed government positions; the underlying award addressed maritime entitlements and conduct, not sovereignty over land territory or boundary delimitation. At the November 2026 ASEAN Summit in Manila, Philippine officials reported tentative ASEAN–China agreement on roughly 80 percent of a draft Code of Conduct while saying there was no conclusion yet amid unresolved disputes over legal bindingness and alignment with international law.",
+        "statusSummary": "Ten years after the 2016 award, the Philippine government and 13 partner states, 14 governments in total, affirmed it as a final and binding guide to maritime rights under UNCLOS, including exclusive economic zones extending up to 200 nautical miles, while China's government continues to reject the arbitration and award as invalid. These are attributed government positions; the underlying award addressed maritime entitlements and conduct, not sovereignty over land territory or boundary delimitation. At the November 2026 ASEAN Summit in Manila, Philippine officials reported tentative ASEAN–China agreement on roughly 80 percent of a draft Code of Conduct while saying there was no conclusion yet amid unresolved disputes over legal bindingness and alignment with international law.",
         "whyItMatters": "The dispute offers a direct test of the relationship between formal legal decisions, state consent, material power, and peaceful management of competing maritime claims.",
         "updatedAt": "2026-11-17",
         "confidence": "high",
@@ -879,13 +907,6 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "supports": "Supports China's attributed position that the award is illegal, null and void, and without binding force, its reliance on state consent and its 2006 declaration excluding maritime delimitation from compulsory settlement, and its stated preference for negotiation with directly concerned states."
             },
             {
-                "title": "Delhi Roundtable Accentuates Abiding Relevance of South China Sea Arbitral Award on Decennial",
-                "publisher": "Department of Foreign Affairs of the Philippines",
-                "publishedAt": "2026-07-21",
-                "url": "https://newdelhipe.dfa.gov.ph/index.php/newsroom/embassy-news/1230-delhi-roundtable-accentuates-abiding-relevance-of-south-china-sea-arbitral-award-on-decennial",
-                "perspective": "Earlier Philippine Embassy in New Delhi press release (link could not be retrieved reliably on 19 November 2026; retained for reference only, not cited in briefing prose)"
-            },
-            {
                 "title": "Territorial Disputes in the South China Sea",
                 "publisher": "Council on Foreign Relations (Global Conflict Tracker)",
                 "publishedAt": "2015-12-02",
@@ -921,7 +942,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2016-07-12",
-                "narration": "On 7 May 1999, the Philippine Navy grounded a 1944 landing ship, BRP Sierra Madre, on Second Thomas Shoal [2]. Marines have lived aboard since [2, 8]. The shoal is a coral reef in the Spratly Islands, 104 nautical miles from Palawan [2]. On 12 July 2016, an international tribunal ruled on rights in these waters [2].\n\nThe case rested on the United Nations Convention on the Law of the Sea (UNCLOS), a 1982 treaty [2]. It grants each coastal state an exclusive economic zone (EEZ): up to 200 nautical miles of sea for natural resources [9]. The tribunal found Second Thomas Shoal is a low-tide elevation, exposed at low tide and submerged at high tide [2]. Such reefs generate no zone, and this one lies inside the Philippine EEZ [2]. The tribunal made no ruling on island ownership [2]. The award settles maritime rights, not land sovereignty.",
+                "narration": "On 7 May 1999, the Philippine Navy grounded a 1944 landing ship, BRP Sierra Madre, on Second Thomas Shoal [2]. Marines have lived aboard since [2, 7]. The shoal is a coral reef in the Spratly Islands, 104 nautical miles from Palawan [2]. On 12 July 2016, an international tribunal ruled on rights in these waters [2].\n\nThe case rested on the United Nations Convention on the Law of the Sea (UNCLOS), a 1982 treaty [2]. It grants each coastal state an exclusive economic zone (EEZ): up to 200 nautical miles of sea for natural resources [8]. The tribunal found Second Thomas Shoal is a low-tide elevation, exposed at low tide and submerged at high tide. Such reefs generate no zone, and this one lies inside the Philippine EEZ. The tribunal made no ruling on island ownership [2]. The award settles maritime rights, not land sovereignty.",
                 "focusQuestion": "Why does the legal scope of a ruling matter as much as its outcome?"
             },
             {
@@ -931,7 +952,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2013-01-22",
-                "narration": "On 22 January 2013, the Philippines took China to arbitration under Annex VII of UNCLOS [2]. Annex VII arbitration is the treaty's compulsory fallback: a five-member tribunal can hear a dispute even if one side refuses to appear [2]. China rejected the case and stayed away [2]. The tribunal still had to satisfy itself that each claim was well founded in fact and law [2]. It held that both states are bound by the award [2].\n\nNo world police enforces such a ruling. Its influence depends on other governments treating it as the standard. On 12 July 2026, fourteen governments, including the Philippines, the United States, and Japan, called the award \"final, legally binding, and definitive\" [1]. The ten other members of the Association of Southeast Asian Nations (ASEAN) did not sign [1]. Law at sea works through interdependence: a ruling binds in practice only as far as other states uphold it.",
+                "narration": "On 22 January 2013, the Philippines took China to arbitration under Annex VII of UNCLOS. Annex VII arbitration is the treaty's compulsory fallback: a five-member tribunal can hear a dispute even if one side refuses to appear [2]. China rejected the case and stayed away. The tribunal still had to satisfy itself that each claim was well founded in fact and law. It held that both states are bound by the award [2].\n\nNo world police enforces such a ruling. Its influence depends on other governments treating it as the standard. On 12 July 2026, fourteen governments, including the Philippines, the United States, and Japan, called the award \"final, legally binding, and definitive\" [1]. The ten other members of the Association of Southeast Asian Nations (ASEAN) did not sign [1]. Law at sea works through interdependence: a ruling binds in practice only as far as other states uphold it.",
                 "focusQuestion": "What gives an international legal decision influence when enforcement is decentralized?"
             },
             {
@@ -941,7 +962,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-07-12",
-                "narration": "China never appeared before the tribunal [2]. In a December 2014 position paper, it argued that the real dispute was territorial sovereignty over islands, which UNCLOS does not cover [2]. It also cited its 2006 declaration excluding sea-boundary disputes from compulsory settlement [2, 6]. On 12 July 2026, China's Foreign Ministry called the award \"a worthless piece of paper that is illegal, null and void\" [6].\n\nChina's objection rests on consent. Its ministry says China accepts no solution imposed by a third party and will settle disputes through talks with the states directly concerned [1, 6]. The tribunal noted that China ratified UNCLOS in 1996 and that compulsory dispute settlement is an integral part of the treaty [2]. It added that a party's absence does not stop a case [2]. The clash is about legitimacy: is consent given once, by ratifying a treaty, or dispute by dispute?",
+                "narration": "China never appeared before the tribunal [2]. In a December 2014 position paper, it argued that the real dispute was territorial sovereignty over islands, which UNCLOS does not cover [2]. It also cited its 2006 declaration excluding sea-boundary disputes from compulsory settlement [2, 6]. On 12 July 2026, China's Foreign Ministry called the award \"a worthless piece of paper that is illegal, null and void\" [4, 6].\n\nChina's objection rests on consent. Its ministry says China accepts no solution imposed by a third party and will settle disputes through talks with the states directly concerned [1, 4, 6]. The tribunal noted that China ratified UNCLOS in 1996 and that compulsory dispute settlement is an integral part of the treaty [2]. It added that a party's absence does not stop a case [2]. The clash is about legitimacy: is consent given once, by ratifying a treaty, or dispute by dispute?",
                 "focusQuestion": "How does state consent shape the legitimacy of international adjudication?"
             },
             {
@@ -951,7 +972,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-11-15",
-                "narration": "Philippine officials treat the award as settled law. Foreign Secretary Maria Theresa Lazaro compared it to a lighthouse for turbulent waters [3]. National Security Adviser Eduardo Oban Jr. said maritime rights and entitlements are determined by law, not by power or coercion [10]. Conditions at sea remain contested. An independent conflict tracker recorded three China–Philippines clashes in one week of July 2026, at Scarborough Shoal and Second Thomas Shoal [8].\n\nThe award gives Manila a legal yardstick that partners rally behind [1, 3]. It does not give control of the reefs. As ASEAN chair in 2026, the Philippines pressed for a Code of Conduct with China, an agreed rulebook for behavior at sea [5]. By the November summit in Manila, about 80 percent of a draft was tentatively agreed, Lazaro said [5]. Whether the code would be legally binding stayed unresolved [5]. Law raises the diplomatic cost of ignoring a ruling. It cannot, alone, change who patrols the water.",
+                "narration": "Philippine officials treat the award as settled law. Foreign Secretary Maria Theresa Lazaro compared it to a lighthouse for turbulent waters [3]. National Security Adviser Eduardo Oban Jr. said maritime rights and entitlements are determined by law, not by power or coercion [9]. Conditions at sea remain contested. An independent conflict tracker recorded three China–Philippines clashes in one week of July 2026, at Scarborough Shoal and Second Thomas Shoal [7].\n\nThe award gives Manila a legal yardstick that partners rally behind [1, 3]. It does not give control of the reefs. As ASEAN chair in 2026, the Philippines pressed for a Code of Conduct with China, an agreed rulebook for behavior at sea. By the November summit in Manila, about 80 percent of a draft was tentatively agreed, Lazaro said. Whether the code would be legally binding stayed unresolved [5]. Law raises the diplomatic cost of ignoring a ruling. It cannot, alone, change who patrols the water.",
                 "focusQuestion": "How can a smaller state use legal institutions to offset an asymmetry in material power?"
             }
         ],
@@ -1141,6 +1162,20 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "label": "Share tentatively agreed between ASEAN and China, according to the Philippine foreign minister",
                 "asOf": "15 November 2026 (reported 16 November 2026)",
                 "sourceUrl": "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code"
+            },
+            {
+                "value": "200 nautical miles",
+                "unit": "EEZ limit under UNCLOS",
+                "label": "Maximum seaward reach of a coastal state's exclusive economic zone from its baselines",
+                "asOf": "Reviewed 19 November 2026",
+                "sourceUrl": "https://www.noaa.gov/maritime-zones-and-boundaries"
+            },
+            {
+                "value": "14 governments",
+                "unit": "joint statement signatories",
+                "label": "States affirming the 2016 arbitral award as final, legally binding, and definitive on its tenth anniversary",
+                "asOf": "12 July 2026 (reported 13 July 2026)",
+                "sourceUrl": "https://www.inquirer.net/480412/ph-allies-affirm-arbitral-ruling-in-joint-statement/"
             }
         ],
         "relatedCases": [
@@ -1299,7 +1334,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publishedAt": "2025-05-06",
                 "url": "https://www.reuters.com/world/asia-pacific/india-advances-kashmir-hydro-projects-after-suspending-pact-with-pakistan-2025-05-06/",
                 "perspective": "Investigative reporting from Srinagar and New Delhi on fast-tracked NHPC hydropower projects on the Chenab River",
-                "supports": "Supports India expediting four Chenab hydropower projects totaling 3,014 MW—Pakal Dul (1,000 MW), Kiru (624 MW), Kwar (540 MW), and Ratle (850 MW)—built without significant storage."
+                "supports": "Supports India expediting four Chenab hydropower projects totaling 3,014 MW (Pakal Dul 1,000 MW, Kiru 624 MW, Kwar 540 MW, and Ratle 850 MW) built without significant storage."
             },
             {
                 "title": "Statement by the Spokesperson Regarding Indian Home Minister's Assertion that the Indus Waters Treaty Will Never be Restored",
@@ -1318,7 +1353,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "supports": "Supports India asserting it never recognized the Court of Arbitration's existence in law concerning the Kishenganga and Ratle projects and claiming that while the treaty is in abeyance India is not bound to perform any obligations under it."
             },
             {
-                "title": "Can India stop Pakistan's river water — and will it spark a new war?",
+                "title": "Can India stop Pakistan's river water, and will it spark a new war?",
                 "publisher": "Al Jazeera",
                 "publishedAt": "2025-07-09",
                 "url": "https://www.aljazeera.com/features/2025/7/9/can-india-stop-pakistans-river-water-and-will-it-spark-a-new",
@@ -1387,10 +1422,10 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publishedAt": "2026-11-19",
                 "url": "https://indianexpress.com/article/india/river-sharing-bilateral-ties-indus-waters-treaty-cop31-conference-antalya-bhupender-yadav-10968924/",
                 "perspective": "Indian diplomatic reporting on Indian and Pakistani statements at UN COP31 in Antalya in November 2026",
-                "supports": "Supports Indian Environment Minister Bhupender Yadav stating in India's 18 November 2026 COP31 national statement in Antalya—without mentioning the treaty—that contemporary cooperation cannot rest on 'archaic mechanisms' or ignore bilateral ties, climate, and demographic changes, and Pakistani Prime Minister Shehbaz Sharif stating at COP31 that 'Water must never be weaponised'."
+                "supports": "Supports Indian Environment Minister Bhupender Yadav stating in India's 18 November 2026 COP31 national statement in Antalya, without mentioning the treaty, that contemporary cooperation cannot rest on 'archaic mechanisms' or ignore bilateral ties, climate, and demographic changes, and Pakistani Prime Minister Shehbaz Sharif stating at COP31 that 'Water must never be weaponised'."
             }
         ],
-        "background": "Signed in Karachi on 19 September 1960 with World Bank mediation, the Indus Waters Treaty divided six rivers between India and Pakistan [10, 14]. India received the Eastern Rivers—the Sutlej, Beas, and Ravi—while Pakistan received the Western Rivers: the Indus, Jhelum, and Chenab [14]. India must let Western Rivers waters flow subject to regulated uses including run-of-the-river hydropower, small plants, and limited storage works [11, 14]. Across decades, the pact survived three wars and supported 118 bilateral commission meetings [14].\n\nStrains deepened in 2016, when Pakistan sought arbitration over India's Kishenganga and Ratle hydropower designs while India requested a technical Neutral Expert under the treaty [2]. In 2022, the World Bank lifted a six-year pause, leading to an empaneled Court of Arbitration and an appointed Neutral Expert [2, 14]. On 23 April 2025, a day after militants killed 26 civilians in Pahalgam, India placed the treaty in abeyance [3, 4].\n\nThe treaty serves more than 270 million people, mostly in Pakistan, where the Western Rivers irrigate up to 80% of total farmland [5, 10]. In late 2025, unnotified monsoon warnings and December Chenab flow drops disrupted Punjab wheat canals [1, 12]. Four UN Special Rapporteurs warned in October 2025 that flow disruptions threaten downstream human rights [14].",
+        "background": "Signed in Karachi on 19 September 1960 with World Bank mediation, the Indus Waters Treaty divided six rivers between India and Pakistan [10, 14]. India received the Eastern Rivers (the Sutlej, Beas, and Ravi), while Pakistan received the Western Rivers: the Indus, Jhelum, and Chenab [14]. India must let Western Rivers waters flow subject to regulated uses including run-of-the-river hydropower, small plants, and limited storage works [11, 14]. Across decades, the pact survived three wars and supported 118 bilateral commission meetings [14].\n\nStrains deepened in 2016, when Pakistan sought arbitration over India's Kishenganga and Ratle hydropower designs while India requested a technical Neutral Expert under the treaty [2]. In 2022, the World Bank lifted a six-year pause, leading to an empaneled Court of Arbitration and an appointed Neutral Expert [2, 14]. On 23 April 2025, a day after militants killed 26 civilians in Pahalgam, India placed the treaty in abeyance [3, 4].\n\nThe treaty serves more than 270 million people, mostly in Pakistan, where the Western Rivers irrigate up to 80% of total farmland [5, 10]. In late 2025, unnotified monsoon warnings and December Chenab flow drops disrupted Punjab wheat canals [1, 12]. Four UN Special Rapporteurs warned in October 2025 that flow disruptions threaten downstream human rights [14].",
         "backgroundSources": [
             "https://www.dawn.com/news/1961937",
             "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-6/",
@@ -1420,14 +1455,14 @@ export const ASIA_PACIFIC_CASES_2026 = [
             },
             {
                 "term": "Neutral Expert",
-                "definition": "A technical engineer appointed under Article IX and Annexure F of the Indus Waters Treaty—since October 2022, Michel Lino—to address plant-specific design differences.",
+                "definition": "A technical engineer appointed under Article IX and Annexure F of the Indus Waters Treaty (since October 2022, Michel Lino) to address plant-specific design differences.",
                 "sourceUrl": "https://pcacases.com/web/sendAttach/106086"
             }
         ],
         "debate": [
             {
                 "claimBy": "Ministry of External Affairs, Government of India (April 2025–August 2026)",
-                "claim": "Holding the 1960 treaty in abeyance exercises sovereign security rights until Pakistan credibly and irrevocably abjures—formally renounces—support for cross-border terrorism, and the Court of Arbitration was constituted in breach of the treaty [4, 9, 16].",
+                "claim": "Holding the 1960 treaty in abeyance exercises sovereign security rights until Pakistan credibly and irrevocably abjures (formally renounces) support for cross-border terrorism, and the Court of Arbitration was constituted in breach of the treaty [4, 9, 16].",
                 "counterBy": "Ministry of Foreign Affairs, Government of Pakistan (April 2025–September 2026)",
                 "counterClaim": "Islamabad denies any role in the Pahalgam attack, maintains the treaty allows no unilateral suspension, and argues rejecting a unanimous arbitral award cannot extinguish India's binding obligations [5, 8, 17].",
                 "sourceUrls": [
@@ -1454,7 +1489,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "claimBy": "Retired Indian Central Water Commission Head Kushvinder Vohra (April 2025)",
                 "claim": "Stopping hydrological data sharing leaves downstream planners without information on when or how much water is arriving while letting India pursue upstream projects freely [5].",
                 "counterBy": "King's College London Professor of Critical Geography Daanish Mustafa & Former Pakistani Permanent Indus Commission Representative Shiraz Memon (September 2025)",
-                "counterClaim": "Mustafa and Memon noted Indian releases did not cause Pakistan's 2025 monsoon floods—driven by natural rains once reservoirs filled [12]—though Al Jazeera reported Pakistani reservoirs store only about four weeks of water [10].",
+                "counterClaim": "Mustafa and Memon noted Indian releases did not cause Pakistan's 2025 monsoon floods, which were driven by natural rains once reservoirs filled [12], though Al Jazeera reported Pakistani reservoirs store only about four weeks of water [10].",
                 "sourceUrls": [
                     "https://www.reuters.com/world/asia-pacific/panic-pakistan-india-vows-cut-off-water-supply-over-kashmir-2025-04-27/",
                     "https://www.aljazeera.com/features/2025/7/9/can-india-stop-pakistans-river-water-and-will-it-spark-a-new",
@@ -1523,7 +1558,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "claim": "International arbitration clarifies legal rights and denies legitimacy to unilateral treaty suspension, yet without an enforcement arm it cannot compel an upstream power to share data or halt construction.",
             "evidence": "On 31 August 2026, a unanimous five-member Court of Arbitration rejected every ground considered for suspending or terminating the 1960 treaty and barred concreting above specified levels on the Ratle dam.",
             "counterClaim": "However, India boycotted the proceedings, declared the rulings void in Bishkek the same day, and kept abeyance in force after late-2025 flood alerts lacked detailed data and December Chenab drops left Khanewal canals dry.",
-            "judgment": "On balance, arbitral rulings give downstream states durable legal and diplomatic backing, while existing run-of-the-river dam storage limits—rather than courtroom enforcement—currently prevent permanent upstream water cutoffs.",
+            "judgment": "On balance, arbitral rulings give downstream states durable legal and diplomatic backing, while existing run-of-the-river dam storage limits, rather than courtroom enforcement, currently prevent permanent upstream water cutoffs.",
             "sourceUrls": [
                 "https://www.dawn.com/news/1961937",
                 "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2023-01-the-indus-waters-western-rivers-arbitration-islamic-republic-of-pakistan-v-republic-of-india-6/",
@@ -1686,7 +1721,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "id": "chenab-hydro-projects",
                     "name": "Four expedited dams",
                     "level": "local",
-                    "role": "Four hydropower projects in the Chenab basin—Pakal Dul, Kiru, Kwar, and the 850-megawatt Ratle project—with a combined capacity of 3,014 megawatts.",
+                    "role": "Four hydropower projects in the Chenab basin (Pakal Dul, Kiru, Kwar, and the 850-megawatt Ratle project) with a combined capacity of 3,014 megawatts.",
                     "sourceUrl": "https://www.reuters.com/world/asia-pacific/india-advances-kashmir-hydro-projects-after-suspending-pact-with-pakistan-2025-05-06/",
                     "location": {
                         "kind": "area",
@@ -2097,7 +2132,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2025-12-16",
-                "narration": "Between 9 and 18 December 2025 in Punjab, Chenab canals including the Marala-Ravi link ran dry [1]. Ameer Langra, a farmer in Khanewal, bought water from tubewell owners [1]. At Marala upstream, inflows dropped from 10,100 cubic feet per second on 9 December [1]. By 16 December, they fell to 1,800 [1]. \"Sometimes, we see a sudden rise in our watercourses and sometimes, there isn't even a drop of water in the respective canal and watercourses,\" he said, as growers missed wheat's first watering [1].\n\nThe Western Rivers irrigate up to 80% of Pakistani farmland [5, 14]. On 22 April 2025, militants killed 26 civilians in Pahalgam; India said Pakistani gunmen took part, while Islamabad denied any role [3, 5]. The next day, India put the 1960 pact in abeyance—on hold—until, it said, Pakistan credibly and permanently abandons cross-border terrorism support [4]. A former Indian water chief said data sharing would stop [5]. Pakistan urged India to halt unilateral flow manipulation [1]. Interdependence—mutual reliance across borders—exposes downstream crops when upstream coordination stops.",
+                "narration": "Between 9 and 18 December 2025 in Punjab, Chenab canals including the Marala-Ravi link ran dry. Ameer Langra, a farmer in Khanewal, bought water from tubewell owners [1]. At Marala upstream, inflows dropped from 10,100 cubic feet per second on 9 December, falling to 1,800 by 16 December. \"Sometimes, we see a sudden rise in our watercourses and sometimes, there isn't even a drop of water in the respective canal and watercourses,\" he said, as growers missed wheat's first watering [1].\n\nThe Western Rivers irrigate up to 80% of Pakistani farmland [5, 14]. On 22 April 2025, militants killed 26 civilians in Pahalgam; India said Pakistani gunmen took part, while Islamabad denied any role [3, 5]. The next day, India put the 1960 pact in abeyance (on hold) until, it said, Pakistan credibly abandons cross-border terrorism support [4]. A former Indian water chief said data sharing would stop [5]. Pakistan urged India to halt unilateral flow manipulation [1]. Cross-border interdependence exposes downstream crops whenever upstream coordination breaks down.",
                 "focusQuestion": "Why does losing upstream hydrological coordination disrupt downstream farming even when rivers are not permanently dammed?"
             },
             {
@@ -2107,7 +2142,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2025-05-05",
-                "narration": "On 5 May 2025 in Akhnoor, Chenab water fell below waist height [6]. Hundreds of villagers gathered on the exposed riverbed [6]. Unofficial sources told The Indian Express all sluice gates at upstream Salal and Baglihar dams closed on 4 May [6]. Those closures refilled reservoirs emptied for weekend silt flushing [6]. \"I have not seen the Chenab going almost dry in my lifetime,\" Mohan Singh Jamwal, a local journalist, said [6]. Police cleared the riverbed that afternoon as water rose [6].\n\nThose Chenab dams are run-of-the-river plants, meaning they generate power from flowing water without large storage reservoirs [6, 7]. They cannot hold back high summer flows for long [6, 7]. Still, after suspending the pact, India sped up four Chenab hydropower projects totaling 3,014 megawatts [7]. Those include the 850-megawatt Ratle dam [7]. New Delhi kept abeyance in force after a 10 May 2025 ceasefire ended four days of fighting [3]. Power—the ability to shape outcomes through control of resources—sits upstream here, though small reservoirs limit it.",
+                "narration": "On 5 May 2025 in Akhnoor, Chenab water fell below waist height, drawing hundreds of villagers onto the exposed riverbed. Unofficial sources told The Indian Express all sluice gates at upstream Salal and Baglihar dams closed on 4 May [6]. Those closures refilled reservoirs emptied for weekend silt flushing. \"I have not seen the Chenab going almost dry in my lifetime,\" Mohan Singh Jamwal, a local journalist, said. Police cleared the riverbed that afternoon as water rose [6].\n\nThose Chenab dams are run-of-the-river plants, meaning they generate power from flowing water without large storage reservoirs [6, 7]. They cannot hold back high summer flows for long [6, 7]. Still, after suspending the pact, India sped up four Chenab hydropower projects totaling 3,014 megawatts [7]. Those include the 850-megawatt Ratle dam [7]. New Delhi kept abeyance in force after a 10 May 2025 ceasefire ended four days of fighting [3]. Upstream geography gives India real power over timing and construction, though small run-of-the-river reservoirs still limit its reach.",
                 "focusQuestion": "How can an upstream state exert pressure through run-of-the-river dams even without large water-storage reservoirs?"
             },
             {
@@ -2117,7 +2152,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-08-31",
-                "narration": "On 31 August 2026 in The Hague, a five-member Court of Arbitration chaired by Sean D. Murphy issued two unanimous rulings [2, 13, 14]. After hearings in April 2026 that India boycotted, the court found India's decision holding the 1960 treaty in \"abeyance\" has no meaning under the treaty or international law [2, 14]. It rejected every ground considered for suspension or termination [2, 14]. An order barred concreting—pouring concrete to raise Ratle dam parts—above set levels until 90 days after a Neutral Expert ruling expected around July 2027 [2, 15].\n\nThat day in Bishkek, India's Ministry of External Affairs rejected both rulings [16]. New Delhi argued the court was illegal because the World Bank set it up in breach of the treaty [16]. Indian projects, it added, would continue unaffected [16]. On 2 September in Islamabad, Pakistan's Foreign Ministry welcomed the award [17]. Rejection, it said, cannot extinguish binding duties [8, 17]. Sovereignty—a state's authority to govern itself without outside control—is invoked here both for security choices and ratified commitments.",
+                "narration": "On 31 August 2026 in The Hague, a five-member Court of Arbitration chaired by Sean D. Murphy issued two unanimous rulings [2, 13, 14]. After hearings in April 2026 that India boycotted, the court found India's decision holding the 1960 treaty in \"abeyance\" has no meaning under the treaty or international law [2, 14]. It rejected every ground considered for suspension or termination [2, 14]. An order barred concreting (pouring concrete to raise Ratle dam parts) above set levels until 90 days after a Neutral Expert ruling expected around July 2027 [2, 15].\n\nThat day in Bishkek, India's Ministry of External Affairs rejected both rulings. New Delhi argued the court was illegal because the World Bank set it up in breach of the treaty. Indian projects, it added, would continue unaffected [16]. On 2 September in Islamabad, Pakistan's Foreign Ministry welcomed the award [17]. Rejection, it said, cannot extinguish binding duties [8, 17]. Both capitals invoke sovereignty here, weighing security autonomy against binding ratified treaty commitments.",
                 "focusQuestion": "What does an international arbitral award achieve when the losing state boycotts the court and rejects its authority?"
             },
             {
@@ -2127,7 +2162,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-11-18",
-                "narration": "On 18 November 2026 at UN climate talks in Antalya, Bhupender Yadav, India's environment minister, spoke without naming the Indus treaty [18]. Water cooperation, he argued, cannot rest on \"archaic mechanisms\" or ignore wider bilateral ties [18]. Climate and demographic shifts also matter [18]. Shehbaz Sharif, Pakistan's prime minister, said, \"Water must never be weaponised,\" urging states to honour water pacts [18].\n\nAfter monsoon rains began in late June 2025, regional reservoirs filled by late August [12]. In late August and early September, India's mission in Islamabad sent four humanitarian flood notices lacking detailed flow data [12]. As of 5 September 2025, floods had killed at least 884 people in Pakistan [12]. India's toll passed 100 [12]. Daanish Mustafa, a geography professor, and Shiraz Memon, a former Pakistani representative on the bilateral water commission, attributed the flooding to natural rains rather than Indian releases [12]. Legitimacy—acceptance that shared rules rightly bind every side—strains when ad-hoc notices lack detailed treaty data.",
+                "narration": "On 18 November 2026 at UN climate talks in Antalya, Bhupender Yadav, India's environment minister, spoke without naming the Indus treaty. Water cooperation, he argued, cannot rest on \"archaic mechanisms\" or ignore wider bilateral ties [18]. Climate and demographic shifts also matter. Shehbaz Sharif, Pakistan's prime minister, said, \"Water must never be weaponised,\" urging states to honour water pacts [18].\n\nAfter monsoon rains began in late June 2025, regional reservoirs filled by late August. In late August and early September, India's mission in Islamabad sent four humanitarian flood notices lacking detailed flow data [12]. As of 5 September 2025, floods had killed at least 884 people in Pakistan while India's toll passed 100. Daanish Mustafa, a geography professor, and Shiraz Memon, a former Pakistani representative on the bilateral water commission, attributed the flooding to natural rains rather than Indian releases [12]. Shared rules lose legitimacy when ad-hoc diplomatic notices replace detailed hydrological data required by treaty.",
                 "focusQuestion": "Why do ad-hoc humanitarian flood warnings without detailed flow figures fall short of formal treaty obligations?"
             }
         ],
@@ -2179,7 +2214,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
         "whyItMatters": "Graduation signals decades of development gains while exposing how trade preferences, patent waivers, and buyer standards tie factory wages and medicine prices to global economic rules.",
         "updatedAt": "2026-12-21",
         "confidence": "high",
-        "uncertainty": "Whether the extended window through 24 Nov 2029 delivers verifiable banking, tax, and logistics reforms—and whether Brussels grants GSP+ or a bilateral trade agreement before Everything But Arms transitions expire—remains open.",
+        "uncertainty": "Whether the extended window through 24 Nov 2029 delivers verifiable banking, tax, and logistics reforms, and whether Brussels grants GSP+ or a bilateral trade agreement before Everything But Arms transitions expire, remains open.",
         "sensitivity": "standard",
         "editorialCaution": "Distinguish UN graduation eligibility from readiness for tariff and patent adjustments, and attribute modeled export-loss estimates to their publishing institutions.",
         "featured": true,
@@ -2325,7 +2360,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "sourceUrl": "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411"
             }
         ],
-        "background": "Bangladesh entered the United Nations Least Developed Country (LDC) category in December 1975, four years after independence [3]. Decades of garment manufacturing, agriculture, remittances, and gains in schooling and health lifted the country past all three UN graduation thresholds—income per capita, human assets, and economic vulnerability—in 2018 and 2021 [3][8]. After COVID-19 disruptions, the General Assembly initially granted a five-year transition ending 24 November 2026 [8].\n\nFollowing the 2024 political uprising, banking-sector distress, and global trade shocks, Dhaka requested an extension under the UN crisis-response mechanism in February 2026 [2][5]. On 29 October 2026, the General Assembly unanimously adopted resolution A/RES/81/8 postponing graduation to 24 November 2029 [2][4]. The resolution paired that reprieve with annual reform reporting to the Committee for Development Policy [4].\n\nLeaving LDC status changes more than diplomatic labels. Duty-free access in European and other markets covers roughly three-quarters of exports, while WTO patent waivers let domestic firms produce affordable generic medicines [7][9]. Whether garment workers and patients absorb higher costs after 2029 depends on how Dhaka uses three borrowed years [8][10].",
+        "background": "Bangladesh entered the United Nations Least Developed Country (LDC) category in December 1975, four years after independence [3]. Decades of garment manufacturing, agriculture, remittances, and gains in schooling and health lifted the country past all three UN graduation thresholds (income per capita, human assets, and economic vulnerability) in 2018 and 2021 [3][8]. After COVID-19 disruptions, the General Assembly initially granted a five-year transition ending 24 November 2026 [8].\n\nFollowing the 2024 political uprising, banking-sector distress, and global trade shocks, Dhaka requested an extension under the UN crisis-response mechanism in February 2026 [2][5]. On 29 October 2026, the General Assembly unanimously adopted resolution A/RES/81/8 postponing graduation to 24 November 2029 [2][4]. The resolution paired that reprieve with annual reform reporting to the Committee for Development Policy [4].\n\nLeaving LDC status changes more than diplomatic labels. Duty-free access in European and other markets covers roughly three-quarters of exports, while WTO patent waivers let domestic firms produce affordable generic medicines [7][9]. Whether garment workers and patients absorb higher costs after 2029 depends on how Dhaka uses three borrowed years [8][10].",
         "backgroundSources": [
             "https://www.un.org/ldcportal/en/content/bangladesh-graduation-status",
             "https://cpd.org.bd/deferring-bangladeshs-ldc-graduation-and-the-road-ahead/",
@@ -2485,7 +2520,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "claim": "Bangladesh's deferred 2029 graduation shows that while UN crisis mechanisms grant valuable breathing room, WTO patent deadlines and asymmetric EU tariff rules tightly constrain post-LDC development options unless paired with domestic reform.",
             "evidence": "UNGA resolution A/RES/81/8 postponed graduation to 24 November 2029, preserving Everything But Arms access (58% of exports) and TRIPS medicine waivers while Dhaka opened EU FTA talks in December 2026.",
             "counterClaim": "EU GSP+ apparel safeguard caps currently block Bangladesh, WTO warns of up to US$8B in annual preference losses, and Bangladesh ranks 105th of 139 in WIPO's 2026 Global Innovation Index.",
-            "judgment": "Multilateral rules do not prevent development upgrading, but they raise compliance costs sharply—making domestic banking, tax, and export-diversification reforms decisive before 2029.",
+            "judgment": "Multilateral rules do not prevent development upgrading, but they raise compliance costs sharply, making domestic banking, tax, and export-diversification reforms decisive before 2029.",
             "sourceUrls": [
                 "https://policy.desa.un.org/themes/cdp-news-and-events/news/general-assembly-resolution-on-the-graduation-of-bangladesh-and?language_content_entity=en",
                 "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411",
@@ -2541,7 +2576,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-12-15",
-                "narration": "Even with a 2029 deadline, tariff bargaining with Europe could not wait. From 15 to 17 December 2026, Bangladeshi and European negotiators opened preliminary free-trade talks in Brussels, scheduling a second round in Dhaka for April 2027 [6]. The asymmetry is stark: EU buyers absorbed €21.2B of Bangladesh's goods in 2025—roughly 94% textiles and apparel—yet Bangladesh supplied only 0.5% of total EU goods imports [6].\n\nUnder Everything But Arms, 58% of Bangladesh's total exports and over 64% of its garments enter Europe duty-free. WTO estimates warn that losing preferences could cost up to US$8B annually, roughly 14% of exports, with standard tariffs jumping to 9–12% [7]. Qualifying for Europe's GSP+ successor demands enforcing 32 international conventions and clearing apparel safeguard caps that currently disqualify Bangladesh [7]. Market size hands major buyers quiet structural power over smaller exporters' domestic labor and environmental rules.",
+                "narration": "Even with a 2029 deadline, tariff bargaining with Europe could not wait. From 15 to 17 December 2026, Bangladeshi and European negotiators opened preliminary free-trade talks in Brussels, scheduling a second round in Dhaka for April 2027 [6]. The asymmetry is stark: EU buyers absorbed €21.2B of Bangladesh's goods in 2025 (roughly 94% textiles and apparel), yet Bangladesh supplied only 0.5% of total EU goods imports [6].\n\nUnder Everything But Arms, 58% of Bangladesh's total exports and over 64% of its garments enter Europe duty-free. WTO estimates warn that losing preferences could cost up to US$8B annually, roughly 14% of exports, with standard tariffs jumping to 9–12% [7]. Qualifying for Europe's GSP+ successor demands enforcing 32 international conventions and clearing apparel safeguard caps that currently disqualify Bangladesh [7]. Market size hands major buyers quiet structural power over smaller exporters' domestic labor and environmental rules.",
                 "focusQuestion": "Who should carry the cost of meeting new standards: firms, workers, the state, or trading partners?"
             },
             {
@@ -2551,7 +2586,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2029-11-24",
-                "narration": "Beyond garments, graduation reshapes the legal rules behind everyday medicine [8]. Under WTO TRIPS Article 66.1, least developed countries hold a pharmaceutical patent waiver running until 1 January 2033—or only until a country leaves the LDC list [9]. Postponing graduation to 24 November 2029 gives Bangladeshi generic drugmakers three extra years to prepare for full patent compliance and higher licensing costs [8][9]. Without domestic active-ingredient capacity, patients could face steeper prices for newer patented therapies [8].\n\nAdjustment also stretches across finance, ports, and factory floors. Bangladesh ratified all 10 fundamental International Labour Organization conventions, yet garment leaders warn that buyers' stricter rules of origin and green standards will squeeze margins unless energy and logistics improve [6][8]. Concessional loans will gradually harden alongside shifting trade terms, demanding broader domestic tax revenue [8]. Deep global interdependence links Geneva patent clauses and Brussels customs forms directly to wages and medicine prices in Dhaka.",
+                "narration": "Beyond garments, graduation reshapes the legal rules behind everyday medicine [8]. Under WTO TRIPS Article 66.1, least developed countries hold a pharmaceutical patent waiver running until 1 January 2033, or only until a country leaves the LDC list [9]. Postponing graduation to 24 November 2029 gives Bangladeshi generic drugmakers three extra years to prepare for full patent compliance and higher licensing costs [8][9]. Without domestic active-ingredient capacity, patients could face steeper prices for newer patented therapies [8].\n\nAdjustment also stretches across finance, ports, and factory floors. Bangladesh ratified all 10 fundamental International Labour Organization conventions, yet garment leaders warn that buyers' stricter rules of origin and green standards will squeeze margins unless energy and logistics improve [6][8]. Concessional loans will gradually harden alongside shifting trade terms, demanding broader domestic tax revenue [8]. Deep global interdependence links Geneva patent clauses and Brussels customs forms directly to wages and medicine prices in Dhaka.",
                 "focusQuestion": "How can graduation preserve development gains for workers and patients as formal preferences change?"
             }
         ]
@@ -2794,7 +2829,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             },
             {
                 "term": "Track-Three Peacebuilding",
-                "definition": "Grassroots community initiatives—such as women-led local councils and shared farming cooperatives—that repair everyday social cohesion after conflict.",
+                "definition": "Grassroots community initiatives, such as women-led local councils and shared farming cooperatives, that repair everyday social cohesion after conflict.",
                 "sourceUrl": "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan"
             }
         ],
@@ -2853,7 +2888,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "claimBy": "Regional analysts (Carnegie)",
                 "claim": "Russia's preoccupation in Ukraine and shared Central Asian ambitions for unified transit routes altered regional incentives and made compromise possible.",
                 "counterBy": "OSCE & bilateral diplomatic statements",
-                "counterClaim": "Direct bilateral political will without third-party mediators—reinforced by grassroots women-led peacebuilding—drove the breakthrough and sustains it locally.",
+                "counterClaim": "Direct bilateral political will without third-party mediators, reinforced by grassroots women-led peacebuilding, drove the breakthrough and sustains it locally.",
                 "sourceUrls": [
                     "https://carnegieendowment.org/russia-eurasia/politika/2025/04/kyrgyzstan-tajikistan-border-deal",
                     "https://www.gov.uk/government/speeches/the-uk-commends-the-historic-border-agreement-between-kyrgyzstan-and-tajikistan-uk-statement-to-the-osce",
@@ -2892,7 +2927,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "prompt": "Distinguish between negative peace and positive peace in evaluating the 2025–2026 Kyrgyzstan–Tajikistan border settlement.",
             "claim": "The Kyrgyzstan–Tajikistan treaty achieved a rapid breakthrough in negative peace by halting border artillery duels, yet positive peace remains partial while resettlement grievances, closed local bazaars, and 2022 accountability gaps persist.",
             "evidence": "The March 2025 treaty reopened Kairagach and Kyzyl-Bel crossings, banned border drones and heavy weapons, launched joint pillars in July 2026, finished 327.5 km of fencing, and lifted trade to US$33.1M.",
-            "counterClaim": "Relocated families in Zhany-Dostuk still contest land compensation, Arka and Khistevarz bazaars remained closed in early 2026, and no public accountability followed 2022 civilian casualties—even as 62 UN grants and 44 elected women work to rebuild trust.",
+            "counterClaim": "Relocated families in Zhany-Dostuk still contest land compensation, Arka and Khistevarz bazaars remained closed in early 2026, and no public accountability followed 2022 civilian casualties, even as 62 UN grants and 44 elected women work to rebuild trust.",
             "judgment": "State delimitation successfully stopped direct violence, but durable positive peace requires pairing physical demarcation with fair local redress and inclusive grassroots governance.",
             "sourceUrls": [
                 "https://president.kg/ru/news/21/38920",
@@ -2949,7 +2984,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-01-19",
-                "narration": "Where state protocols leave daily friction unresolved, local women leaders have stepped in to rebuild shared livelihoods. In Batken's Sumbula municipality, ethnic Tajik local councillor Feiruza organized 15 women from neighboring communities around a joint hydroponics greenhouse funded through UN Peacebuilding Fund climate-smart grants [2]. Across seven border municipalities, 44 women won seats on local councils—raising women's representation in Sumbula from 28.5% to 38% [2].\n\nSixty-two community grants across those valleys pair clean water access, pasture care, and small enterprises so neighbors gain concrete reasons to keep peace intact [2]. Instead of treating borderlands as sealed security buffers, mixed-community cooperatives recognize that Kyrgyz and Tajik farmers depend on the same mountain streams, seasonal pastures, and cross-border markets [2][5]. Everyday interdependence turns abstract diplomatic agreements into habits families actively defend when tensions flare.",
+                "narration": "Where state protocols leave daily friction unresolved, local women leaders have stepped in to rebuild shared livelihoods. In Batken's Sumbula municipality, ethnic Tajik local councillor Feiruza organized 15 women from neighboring communities around a joint hydroponics greenhouse funded through UN Peacebuilding Fund climate-smart grants [2]. Across seven border municipalities, 44 women won seats on local councils, raising women's representation in Sumbula from 28.5% to 38% [2].\n\nSixty-two community grants across those valleys pair clean water access, pasture care, and small enterprises so neighbors gain concrete reasons to keep peace intact [2]. Instead of treating borderlands as sealed security buffers, mixed-community cooperatives recognize that Kyrgyz and Tajik farmers depend on the same mountain streams, seasonal pastures, and cross-border markets [2][5]. Everyday interdependence turns abstract diplomatic agreements into habits families actively defend when tensions flare.",
                 "focusQuestion": "Whose participation is essential if formal peace is to become socially durable?"
             },
             {
@@ -3092,7 +3127,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspective": "Multilateral macroeconomic assessment covering 2025 growth (6.8%), coal price declines, copper export surge, 12.0% inflation, and fiscal risks"
             },
             {
-                "title": "Mongolia's Coal: Record Volumes, Tough Prices — 2025 Review & 2026 Outlook",
+                "title": "Mongolia's Coal: Record Volumes, Tough Prices (2025 Review & 2026 Outlook)",
                 "publisher": "Capital Markets Mongolia",
                 "publishedAt": "2026-01-19",
                 "url": "https://capitalmarkets.mn/insights/mongolia-s-coal-record-volumes-tough-prices-2025-review-2026-outlook",
@@ -3106,7 +3141,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspective": "State wire reporting on completion of track laying on the 9.91-km Ganqmod–Gashuunsukhait dual-gauge rail link rated for 30 million tonnes annually"
             },
             {
-                "title": "Chinggis Khaan Sovereign Wealth Fund — Our Funds",
+                "title": "Chinggis Khaan Sovereign Wealth Fund: Our Funds",
                 "publisher": "Chinggis Khaan Sovereign Wealth Fund LLC",
                 "publishedAt": null,
                 "sourceType": "living-reference",
@@ -3115,7 +3150,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspective": "Official fund disclosures detailing the Future Heritage Fund (US$1.336 billion), Savings Fund mortgage investments, and Development Fund rules"
             },
             {
-                "title": "Global Critical Minerals Outlook 2026 — Executive Summary",
+                "title": "Global Critical Minerals Outlook 2026: Executive Summary",
                 "publisher": "International Energy Agency",
                 "publishedAt": null,
                 "sourceType": "living-reference",
@@ -3152,7 +3187,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-12",
-                "narration": "Legal certainty at home still runs into Mongolia's southern geography. On 8 December 2026, crews laid the final rails on the 9.91-kilometre Gashuunsukhait–Ganqmod link—only the second China–Mongolia cross-border railway since 1956 [8]. Built for both broad and standard track gauges, the line is designed to move 30 million tonnes of freight a year when operations open in 2027 [8].\n\nGreater throughput does not give a price-taker market leverage. In 2025, Mongolia shipped a record 89.7 million tonnes of coal, almost all to China, yet weaker Chinese steel demand cut export value by 34 per cent to US$5.8 billion [7]. Rising Oyu Tolgoi copper cushioned the blow as copper prices surged, but China also controls half of global copper smelting [6, 10]. In asymmetric trade, structural power rests with the neighbor that sets both border demand and downstream refining capacity.",
+                "narration": "Legal certainty at home still runs into Mongolia's southern geography. On 8 December 2026, crews laid the final rails on the 9.91-kilometre Gashuunsukhait–Ganqmod link, only the second China–Mongolia cross-border railway since 1956 [8]. Built for both broad and standard track gauges, the line is designed to move 30 million tonnes of freight a year when operations open in 2027 [8].\n\nGreater throughput does not give a price-taker market leverage. In 2025, Mongolia shipped a record 89.7 million tonnes of coal, almost all to China, yet weaker Chinese steel demand cut export value by 34 per cent to US$5.8 billion [7]. Rising Oyu Tolgoi copper cushioned the blow as copper prices surged, but China also controls half of global copper smelting [6, 10]. In asymmetric trade, structural power rests with the neighbor that sets both border demand and downstream refining capacity.",
                 "focusQuestion": "How much bargaining power can a landlocked exporter build when one neighbor buys nearly all its coal and dominates copper smelting?"
             },
             {
@@ -3176,7 +3211,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "development-and-sustainability",
             "rights-and-justice"
         ],
-        "background": "Mongolia's modern mining economy took shape after its 1990 democratic transition, anchored by the 2006 Minerals Law that allowed the state to claim 34 to 50 per cent equity in designated strategic deposits [3]. Parliament listed 16 such sites in 2007—including Tavan Tolgoi coal and Oyu Tolgoi copper—turning southern Gobi mines into the backbone of exports and public budgets [1, 7].\n\nResource governance has swung between attracting foreign investment and asserting national control. Policy shifts in 2009, 2012, 2019, and 2024 raised investor concerns even as China remained the buyer for nearly all Mongolian coal and half of global copper smelting [3, 7, 10]. In 2024, Parliament created the Chinggis Khaan Sovereign Wealth Fund to channel royalties into citizen savings, housing mortgages, and long-term reserves locked until 2030 [1, 9].\n\nOrdinary Mongolians absorb the volatility. Coal price drops forced mid-year budget cuts in 2025, inflation reached 12.0 per cent in June 2026, and Gobi herders without land titles face drying springs and shrinking pastures around expanding mines [4, 5, 6].",
+        "background": "Mongolia's modern mining economy took shape after its 1990 democratic transition, anchored by the 2006 Minerals Law that allowed the state to claim 34 to 50 per cent equity in designated strategic deposits [3]. Parliament listed 16 such sites in 2007, including Tavan Tolgoi coal and Oyu Tolgoi copper, turning southern Gobi mines into the backbone of exports and public budgets [1, 7].\n\nResource governance has swung between attracting foreign investment and asserting national control. Policy shifts in 2009, 2012, 2019, and 2024 raised investor concerns even as China remained the buyer for nearly all Mongolian coal and half of global copper smelting [3, 7, 10]. In 2024, Parliament created the Chinggis Khaan Sovereign Wealth Fund to channel royalties into citizen savings, housing mortgages, and long-term reserves locked until 2030 [1, 9].\n\nOrdinary Mongolians absorb the volatility. Coal price drops forced mid-year budget cuts in 2025, inflation reached 12.0 per cent in June 2026, and Gobi herders without land titles face drying springs and shrinking pastures around expanding mines [4, 5, 6].",
         "backgroundSources": [
             "https://mongolia.gov.mn/news/view/27582",
             "https://thinkmongol.mn/en/post/policybrief-7",
@@ -3238,7 +3273,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             },
             {
                 "claimBy": "Oyu Tolgoi compliance tracking (2017 agreement progress)",
-                "claim": "Two-thirds of the 60 commitments negotiated in 2017—including compensation, scholarships, and tree planting—were reported complete or in progress.",
+                "claim": "Two-thirds of the 60 commitments negotiated in 2017, including compensation, scholarships, and tree planting, were reported complete or in progress.",
                 "counterBy": "Khanbogd herders and Oyu Tolgoi Watch (reported by Mongabay, 28 August 2024)",
                 "counterClaim": "Paper completion fails herders when only 12 of 75-plus recommended wells are built, the Undai River diversion disrupted winter water, and fewer than half of 250 compensated families still herd.",
                 "sourceUrls": [
@@ -3254,7 +3289,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             },
             {
                 "date": "2026–2027 Parliamentary sessions (prior to 2027 presidential election)",
-                "indicator": "Check whether Parliament enacts the 60 per cent strategic-deposit benefit bill, revised Minerals Law, and Foreign Investment Law—and whether it expands the 16-deposit strategic list.",
+                "indicator": "Check whether Parliament enacts the 60 per cent strategic-deposit benefit bill, revised Minerals Law, and Foreign Investment Law, and whether it expands the 16-deposit strategic list.",
                 "sourceUrl": "https://mongolia.gov.mn/news/view/27582"
             },
             {
@@ -3301,7 +3336,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "power": "Structural market power tilts heavily toward China, which buys nearly all Mongolian coal and accounts for 50 per cent of global copper smelting, leaving Mongolia exposed to border price swings even at record volumes.",
             "sovereignty": "Mongolia asserts resource sovereignty through its 16 strategic deposits and 60 per cent public-benefit target, yet investor caution and IMF warnings show that domestic fiscal autonomy still depends on credible legal rules.",
             "legitimacy": "Citizen wealth accounts and mortgage subsidies build broad national backing for mining, but unmet well commitments in Khanbogd and drying springs in Noyon test whether pastoral communities see extraction as fair.",
-            "interdependence": "Landlocked between China's mineral markets and Russian fuel supply links, Mongolia feels global energy and commodity shocks directly—from Middle East fuel spikes to the projected 2035 global copper deficit."
+            "interdependence": "Landlocked between China's mineral markets and Russian fuel supply links, Mongolia feels global energy and commodity shocks directly, from Middle East fuel spikes to the projected 2035 global copper deficit."
         },
         "essayBuilder": {
             "prompt": "To what extent can sovereign wealth funds and benefit-sharing laws overcome the political vulnerabilities of export dependence?",
@@ -3473,7 +3508,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "supports": "The government's framing of downstream mineral processing and 1.4 million H1 2026 jobs as an industrial-development priority"
             },
             {
-                "title": "DS592: Indonesia — Measures Relating to Raw Materials",
+                "title": "DS592: Indonesia (Measures Relating to Raw Materials)",
                 "publisher": "World Trade Organization",
                 "publishedAt": "2022-12-08",
                 "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm",
@@ -3565,7 +3600,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "sourceUrl": "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
             }
         ],
-        "background": "Indonesia rewrote the global nickel market by banning raw-ore exports in 2020 and requiring foreign firms to build smelters and refineries inside the country [2][3]. Mined nickel output surged from 130,000 metric tons in 2015—5.7% of world supply—to 2.2 million metric tons, or 62.26%, in 2024 [9]. By late 2026, mineral downstreaming drew IDR 335.1T in nine-month investment realization [4].\n\nThat rapid climb sparked friction across trade law and commodity markets. The European Union challenged Indonesia's export ban at the World Trade Organization (DS592), winning a 2022 panel ruling that Indonesia appealed into the paralyzed Appellate Body [2]. Meanwhile, global oversupply swelled near 800,000 tons in November 2026, pushing nickel prices toward US$15,000 per ton and prompting Jakarta to tighten annual RKAB production quotas [5].\n\nCommunities near smelting hubs in Sulawesi, Halmahera, and Raja Ampat pay steep local costs. Independent reports link booming industrial parks to rising respiratory illness, tailings collapses, red coastal runoff, and 96 documented abuse allegations between 2023 and 2025 [6][8][9]. Whether nickel wealth becomes durable development now hinges on labor, environmental, and skills enforcement [3][7].",
+        "background": "Indonesia rewrote the global nickel market by banning raw-ore exports in 2020 and requiring foreign firms to build smelters and refineries inside the country [2][3]. Mined nickel output surged from 130,000 metric tons in 2015 (5.7% of world supply) to 2.2 million metric tons, or 62.26%, in 2024 [9]. By late 2026, mineral downstreaming drew IDR 335.1T in nine-month investment realization [4].\n\nThat rapid climb sparked friction across trade law and commodity markets. The European Union challenged Indonesia's export ban at the World Trade Organization (DS592), winning a 2022 panel ruling that Indonesia appealed into the paralyzed Appellate Body [2]. Meanwhile, global oversupply swelled near 800,000 tons in November 2026, pushing nickel prices toward US$15,000 per ton and prompting Jakarta to tighten annual RKAB production quotas [5].\n\nCommunities near smelting hubs in Sulawesi, Halmahera, and Raja Ampat pay steep local costs. Independent reports link booming industrial parks to rising respiratory illness, tailings collapses, red coastal runoff, and 96 documented abuse allegations between 2023 and 2025 [6][8][9]. Whether nickel wealth becomes durable development now hinges on labor, environmental, and skills enforcement [3][7].",
         "backgroundSources": [
             "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm",
             "https://www.lowyinstitute.org/the-interpreter/indonesia-downstreaming-dilemma",
@@ -3763,7 +3798,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-11-02",
-                "narration": "On 2 November 2026, Energy Minister Bahlil Lahadalia warned nickel miners to curb output as an ~800,000-ton global glut dragged prices near US$15,000 per ton [5]. Jakarta turned to annual RKAB mining work plans to tighten supply after raw-ore export bans had transformed Indonesia into the world's dominant producer [5][9]. Between January and September 2026, overall investment realization reached IDR 1,539.2 trillion, with IDR 480.0 trillion flowing into downstreaming and IDR 335.1T into mineral processing [4].\n\nOfficials frame mineral downstreaming as a sovereign break from exporting cheap raw commodities while capturing factories and jobs—citing 1.4 million jobs from first-half 2026 investment [1]. Yet independent economists note that Southeast Sulawesi's processing employment rose only from 5.1% in 2015 to 9.6% in 2024, while farming and fishing still employ 34.2% [3]. Resource sovereignty can force factories onshore, yet market gluts and shallow local linkages still test state control.",
+                "narration": "On 2 November 2026, Energy Minister Bahlil Lahadalia warned nickel miners to curb output as an ~800,000-ton global glut dragged prices near US$15,000 per ton [5]. Jakarta turned to annual RKAB mining work plans to tighten supply after raw-ore export bans had transformed Indonesia into the world's dominant producer [5][9]. Between January and September 2026, overall investment realization reached IDR 1,539.2 trillion, with IDR 480.0 trillion flowing into downstreaming and IDR 335.1T into mineral processing [4].\n\nOfficials frame mineral downstreaming as a sovereign break from exporting cheap raw commodities while capturing factories and jobs, citing 1.4 million jobs from first-half 2026 investment [1]. Yet independent economists note that Southeast Sulawesi's processing employment rose only from 5.1% in 2015 to 9.6% in 2024, while farming and fishing still employ 34.2% [3]. Resource sovereignty can force factories onshore, yet market gluts and shallow local linkages still test state control.",
                 "focusQuestion": "What evidence would show that downstreaming is creating durable national capability rather than a temporary investment surge?"
             },
             {
@@ -3773,7 +3808,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-08-18",
-                "narration": "Forcing processing onshore required billions in foreign capital and high-pressure acid leaching (HPAL) technology, supplied largely by Chinese industrial consortia [9][10]. The International Energy Agency found that Indonesia for nickel and China for other key minerals drove over 75% of global refined supply growth across two years, lifting average top-country refining concentration to 72% in 2025 [10]. At complexes like Morowali's IMIP and Halmahera's IWIP, Chinese-linked firms anchor power, smelting, and exports [8][9].\n\nThat capital sped industrial scale while creating a two-tiered local economy [3]. Field interviews in Southeast Sulawesi found outsiders from Java and China holding technical and managerial roles while local residents stayed in low-paid manual jobs [3]. Meanwhile, an August 2026 Business & Human Rights Resource Centre tally logged 96 abuse allegations in Indonesia—90 in nickel—representing 57% of work-related death and 68% of injury allegations globally [9]. Deep industrial interdependence trades raw-ore reliance for new capital and governance dependencies.",
+                "narration": "Forcing processing onshore required billions in foreign capital and high-pressure acid leaching (HPAL) technology, supplied largely by Chinese industrial consortia [9][10]. The International Energy Agency found that Indonesia for nickel and China for other key minerals drove over 75% of global refined supply growth across two years, lifting average top-country refining concentration to 72% in 2025 [10]. At complexes like Morowali's IMIP and Halmahera's IWIP, Chinese-linked firms anchor power, smelting, and exports [8][9].\n\nThat capital sped industrial scale while creating a two-tiered local economy [3]. Field interviews in Southeast Sulawesi found outsiders from Java and China holding technical and managerial roles while local residents stayed in low-paid manual jobs [3]. Meanwhile, an August 2026 Business & Human Rights Resource Centre tally logged 96 abuse allegations in Indonesia (90 in nickel), representing 57% of work-related death and 68% of injury allegations globally [9]. Deep industrial interdependence trades raw-ore reliance for new capital and governance dependencies.",
                 "focusQuestion": "How can Indonesia capture expertise and bargaining power as well as investment?"
             },
             {
@@ -3831,11 +3866,11 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "UN_OPEC",
             "TechAIHub"
         ],
-        "statusSummary": "Sediment reaching Viet Nam's Mekong Delta has fallen from roughly 143 million metric tons two decades ago to an estimated 32 million tons, while saline intrusion has cost delta farmers an estimated US$2.8 billion over the past decade. Upstream, Laos sells around 80 per cent of its electricity—generating about US$2.6 billion, largely from hydropower—even as 2026 monitoring showed cumulative dry-season dam releases from China and Laos eroding Cambodia's Stung Treng flooded forest and sand mining halving wet-season reverse flows into Tonle Sap Lake. Chairing the Mekong River Commission Council in 2026 after the September 2025 joint mainstream-dam monitoring plan, Viet Nam pressed for stronger data sharing alongside a regional shift toward cross-border wind and solar alternatives.",
+        "statusSummary": "Sediment reaching Viet Nam's Mekong Delta has fallen from roughly 143 million metric tons two decades ago to an estimated 32 million tons, while saline intrusion has cost delta farmers an estimated US$2.8 billion over the past decade. Upstream, Laos sells around 80 per cent of its electricity, generating about US$2.6 billion largely from hydropower, even as 2026 monitoring showed cumulative dry-season dam releases from China and Laos eroding Cambodia's Stung Treng flooded forest and sand mining halving wet-season reverse flows into Tonle Sap Lake. Chairing the Mekong River Commission Council in 2026 after the September 2025 joint mainstream-dam monitoring plan, Viet Nam pressed for stronger data sharing alongside a regional shift toward cross-border wind and solar alternatives.",
         "whyItMatters": "Electricity and dredging choices upstream reshape fisheries, rice fields, and coastlines downstream, testing whether basin institutions can balance national energy revenue against shared ecological security.",
         "updatedAt": "2026-12-21",
         "confidence": "high",
-        "uncertainty": "Ecological losses reflect overlapping pressures—upstream dams, downstream sand mining, sea-level rise, and El Niño droughts—making single-project attribution difficult. Operational release data from China's largest Lancang dams are not routinely public, and new wind and floating-solar agreements remain at early study or ramp-up stages.",
+        "uncertainty": "Ecological losses reflect overlapping pressures (upstream dams, downstream sand mining, sea-level rise, and El Niño droughts), making single-project attribution difficult. Operational release data from China's largest Lancang dams are not routinely public, and new wind and floating-solar agreements remain at early study or ramp-up stages.",
         "sensitivity": "standard",
         "editorialCaution": "Distinguish cumulative basin impacts from single-dam effects, attribute China's hydrological data sharing accurately alongside independent assessments of its limits, and avoid treating monitoring plans as binding enforcement.",
         "featured": true,
@@ -3979,7 +4014,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-09",
-                "narration": "Upstream from the delta, water represents export revenue rather than farmland. Laos sells roughly 80 per cent of its electricity—mostly hydropower—to neighbours, earning about US$2.6 billion a year for one of mainland Southeast Asia's poorest economies [8]. When dry-season manufacturing pushed Viet Nam's power demand sharply higher in early 2026, electricity imports from Laos jumped nearly 120 per cent year-on-year [8].\n\nNational sovereignty over rivers still drives project approval, even where cross-border finance shapes the grid. Thailand's power purchase agreements anchored Laos's first mainstream dam at Xayaburi, while Chinese firms hold majority stakes in planned multibillion-dollar dams such as Pak Beng and Sanakham [8]. Yet Cambodia imposed a ten-year moratorium on new Mekong mainstream dams in 2020, and Lao state utility disputes over unpaid bills show sovereign energy bets carry steep financial as well as ecological risk [8].",
+                "narration": "Upstream from the delta, water represents export revenue rather than farmland. Laos sells roughly 80 per cent of its electricity, mostly hydropower, to neighbours, earning about US$2.6 billion a year for one of mainland Southeast Asia's poorest economies [8]. When dry-season manufacturing pushed Viet Nam's power demand sharply higher in early 2026, electricity imports from Laos jumped nearly 120 per cent year-on-year [8].\n\nNational sovereignty over rivers still drives project approval, even where cross-border finance shapes the grid. Thailand's power purchase agreements anchored Laos's first mainstream dam at Xayaburi, while Chinese firms hold majority stakes in planned multibillion-dollar dams such as Pak Beng and Sanakham [8]. Yet Cambodia imposed a ten-year moratorium on new Mekong mainstream dams in 2020, and Lao state utility disputes over unpaid bills show sovereign energy bets carry steep financial as well as ecological risk [8].",
                 "focusQuestion": "How do cross-border power purchase agreements and foreign loans reshape a state's sovereign energy choices?"
             },
             {
@@ -4023,7 +4058,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "development-and-sustainability",
             "rights-and-justice"
         ],
-        "background": "Rising on the Tibetan Plateau, the Mekong flows through China—where it is called the Lancang—and five Southeast Asian nations before reaching southern Viet Nam [4, 11]. In 1995, Cambodia, Laos, Thailand, and Viet Nam created the Mekong River Commission to coordinate water use, while China and Myanmar remained dialogue partners rather than full members [2, 11].\n\nHydropower surged after 2008 as China completed mega-dams like Xiaowan and Nuozhadu and Laos courted Thai buyers and Chinese developers to become Southeast Asia's electricity exporter [7, 8]. Today, 190 dams operate across the basin with dozens more under construction or proposed, while urban construction boomed on dredged river sand in Cambodia and Viet Nam [3, 6].\n\nDownstream communities absorb the cumulative bill. Roughly 17 million people live in Viet Nam's low-lying Mekong Delta, sitting only about 80 centimetres above sea level [9]. Sediment inflows have dropped by over three-quarters, saltwater intrusion cost delta farmers an estimated US$2.8 billion over ten years, and Tonle Sap's vital flood pulse has weakened sharply [4, 5, 6].",
+        "background": "Rising on the Tibetan Plateau, the Mekong flows through China, where it is called the Lancang, and five Southeast Asian nations before reaching southern Viet Nam [4, 11]. In 1995, Cambodia, Laos, Thailand, and Viet Nam created the Mekong River Commission to coordinate water use, while China and Myanmar remained dialogue partners rather than full members [2, 11].\n\nHydropower surged after 2008 as China completed mega-dams like Xiaowan and Nuozhadu and Laos courted Thai buyers and Chinese developers to become Southeast Asia's electricity exporter [7, 8]. Today, 190 dams operate across the basin with dozens more under construction or proposed, while urban construction boomed on dredged river sand in Cambodia and Viet Nam [3, 6].\n\nDownstream communities absorb the cumulative bill. Roughly 17 million people live in Viet Nam's low-lying Mekong Delta, sitting only about 80 centimetres above sea level [9]. Sediment inflows have dropped by over three-quarters, saltwater intrusion cost delta farmers an estimated US$2.8 billion over ten years, and Tonle Sap's vital flood pulse has weakened sharply [4, 5, 6].",
         "backgroundSources": [
             "https://news.un.org/en/story/2026/10/1168545",
             "https://english.www.gov.cn/statecouncil/ministries/202011/30/content_WS5fc502bfc6d0f72576940ec8.html",
@@ -4053,7 +4088,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             },
             {
                 "term": "Power Purchase Agreement (PPA)",
-                "definition": "A long-term contract committing a buyer utility—such as Thailand's or Viet Nam's—to buy electricity from a proposed dam or wind farm, making financing possible.",
+                "definition": "A long-term contract committing a buyer utility, such as Thailand's or Viet Nam's, to buy electricity from a proposed dam or wind farm, making financing possible.",
                 "sourceUrl": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/"
             },
             {
@@ -4065,7 +4100,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
         "debate": [
             {
                 "claimBy": "Upstream hydropower and export planners (Laos and regional power buyers, 2026)",
-                "claim": "Electricity exports—roughly 80 per cent of Lao output, worth about US$2.6 billion—supply lower-carbon baseload power to manufacturing hubs in Thailand and Viet Nam while funding Lao development.",
+                "claim": "Electricity exports (roughly 80 per cent of Lao output, worth about US$2.6 billion) supply lower-carbon baseload power to manufacturing hubs in Thailand and Viet Nam while funding Lao development.",
                 "counterBy": "Stimson Center and Thai/Cambodian civil society (2025–2026)",
                 "counterClaim": "Mainstream and tributary dams trap sediment, erase dry-season lows needed by Stung Treng's flooded forest, and act as a \"false climate solution\" when floating solar and wind can meet dry-season demand.",
                 "sourceUrls": [
@@ -4103,7 +4138,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             },
             {
                 "date": "2026–2027 MRC Joint Environmental Monitoring reporting",
-                "indicator": "Track whether the MRC's pilot monitoring of Xayaburi and Don Sahong yields publicly accessible sediment and fisheries data—and whether China shares routine dam-release schedules.",
+                "indicator": "Track whether the MRC's pilot monitoring of Xayaburi and Don Sahong yields publicly accessible sediment and fisheries data, and whether China shares routine dam-release schedules.",
                 "sourceUrl": "https://www.mrcmekong.org/publications/an-inception-report-on-piloting-a-joint-environmental-monitoring-programme-on-two-mekong-mainstream-dams-don-sahong-hydropower-project-and-xayaburi-hydropower-project-6/"
             },
             {
@@ -4148,10 +4183,10 @@ export const ASIA_PACIFIC_CASES_2026 = [
             }
         ],
         "conceptLens": {
-            "power": "Upstream states controlling 42 cubic km of active storage—and buyers signing multibillion-dollar PPAs—exercise quiet structural power over downstream flows, while China's non-disclosure of dam operating curves deepens information asymmetry.",
+            "power": "Upstream states controlling 42 cubic km of active storage, alongside buyers signing multibillion-dollar PPAs, exercise quiet structural power over downstream flows, while China's non-disclosure of dam operating curves deepens information asymmetry.",
             "sovereignty": "Each riparian state claims sovereign authority to license dams or dredge sand inside its territory, yet sovereign infrastructure choices produce immediate ecological spillovers across borders.",
             "legitimacy": "Both the MRC and national adaptation plans face a credibility gap when monitoring reports and nature-based pledges coexist with continuing mainstream dam builds, leaking sluice gates, and unregulated sand dredging.",
-            "interdependence": "Electricity grids, rice exports, fisheries, and rising seas bind all six basin states together—meaning Laos's power exports and Thailand's or Viet Nam's solar and wind investments directly shape delta food security."
+            "interdependence": "Electricity grids, rice exports, fisheries, and rising seas bind all six basin states together, meaning Laos's power exports and Thailand's or Viet Nam's solar and wind investments directly shape delta food security."
         },
         "essayBuilder": {
             "prompt": "To what extent do intergovernmental river commissions reduce power asymmetries between upstream and downstream states?",
@@ -4216,7 +4251,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             {
                 "value": "80 per cent",
                 "unit": "of Lao electricity exported",
-                "label": "Share of Laos's power generation—largely hydropower—sold to neighbours, earning roughly US$2.6 billion",
+                "label": "Share of Laos's power generation, largely hydropower, sold to neighbours, earning roughly US$2.6 billion",
                 "asOf": "4 September 2026",
                 "sourceUrl": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/"
             }
@@ -4519,7 +4554,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "id": "kurunegala-households",
                     "name": "Households & commuters",
                     "level": "local",
-                    "role": "Sri Lankan families and commuters—including Kurunegala NGO director Sumika Perera, whose son waited five days for diesel, and Colombo taxi driver Chandana Vijith Kumara, kept from his trip home to Mahiyangana—hit by 2022 fuel limits.",
+                    "role": "Sri Lankan families and commuters (including Kurunegala NGO director Sumika Perera, whose son waited five days for diesel, and Colombo taxi driver Chandana Vijith Kumara, kept from his trip home to Mahiyangana) hit by 2022 fuel limits.",
                     "sourceUrl": "https://www.aljazeera.com/news/2022/7/27/how-can-we-cope-ask-sri-lankans-as-govt-limits-fuel-imports",
                     "location": {
                         "kind": "area",
@@ -4594,7 +4629,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "side": -0.24,
                     "sideFlat": 0.24,
                     "noShadow": true,
-                    "text": "Limiting fuel imports in July 2022, authorities imposed a 16-litre weekly petrol quota for small cars—later raised to 20 litres—leaving families and taxi drivers waiting days in fuel queues.",
+                    "text": "Limiting fuel imports in July 2022, authorities imposed a 16-litre weekly petrol quota for small cars, later raised to 20 litres, leaving families and taxi drivers waiting days in fuel queues.",
                     "sourceUrl": "https://www.aljazeera.com/news/2022/7/27/how-can-we-cope-ask-sri-lankans-as-govt-limits-fuel-imports",
                     "steps": [
                         1,
@@ -4935,7 +4970,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2022-05",
-                "narration": "In July 2022, Sumika Perera spoke from Kurunegala of her son waiting five days for diesel while teachers reported children fainting from skipped meals [3]. In Colombo, fuel queues kept taxi driver Chandana Vijith Kumara from his monthly trip home to Mahiyangana, and a 16-litre weekly petrol quota—later raised to twenty litres—remained inadequate for work [3]. Sri Lanka had defaulted on its foreign debt in May after running short of dollars for fuel, food, and medicine [4, 15]. Mass street protests then forced President Gotabaya Rajapaksa from office [15].\n\nWhen a state fails to secure everyday fuel and groceries, public trust fractures swiftly. Legitimacy—citizens' belief that elected rulers hold authority rightfully—depends on daily competence alongside election wins [6]. Even before International Monetary Fund (IMF) conditions began, sovereign bankruptcy had already stripped Colombo of everyday economic independence [4, 15].",
+                "narration": "In July 2022, Sumika Perera spoke from Kurunegala of her son waiting five days for diesel while teachers reported children fainting from skipped meals [3]. In Colombo, fuel queues kept taxi driver Chandana Vijith Kumara from his monthly trip home to Mahiyangana, and a 16-litre weekly petrol quota (later raised to twenty litres) remained inadequate for work [3]. Sri Lanka had defaulted on its foreign debt in May after running short of dollars for fuel, food, and medicine [4, 15]. Mass street protests then forced President Gotabaya Rajapaksa from office [15].\n\nWhen a state fails to secure everyday fuel and groceries, public trust fractures swiftly. Legitimacy, citizens' belief that elected rulers hold authority rightfully, depends on daily competence alongside election wins [6]. Even before International Monetary Fund (IMF) conditions began, sovereign bankruptcy had already stripped Colombo of everyday economic independence [4, 15].",
                 "focusQuestion": "How did foreign-exchange exhaustion and fuel shortages shatter state legitimacy before the IMF bailout even began?"
             },
             {
@@ -4945,7 +4980,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2024-01",
-                "narration": "On New Year's Day 2024, shoppers across Sri Lanka faced an 18% Value Added Tax rate, up sharply from pandemic cuts [8, 9]. Under the US$3 billion IMF Extended Fund Facility approved in March 2023, revenue and utility targets governed emergency loan payouts [2, 7]. Ministers broadened indirect taxes on goods and services, which supply more than half of state revenue [1, 8]. Later IMF reviews also required restoring cost-recovery electricity pricing and automatic quarterly tariff adjustments [7, 10].\n\nThe IMF enacted no Sri Lankan statutes, yet regular program reviews shaped national budgets and monthly household utility bills [2, 10]. Power—the ability to steer public decisions and human behavior—operated through conditional cash releases rather than open coercion [2]. Elected ministers and lawmakers still drafted tax bills, while external lenders defined the fiscal boundaries [6].",
+                "narration": "On New Year's Day 2024, shoppers across Sri Lanka faced an 18% Value Added Tax rate, up sharply from pandemic cuts [8, 9]. Under the US$3 billion IMF Extended Fund Facility approved in March 2023, revenue and utility targets governed emergency loan payouts [2, 7]. Ministers broadened indirect taxes on goods and services, which supply more than half of state revenue [1, 8]. Later IMF reviews also required restoring cost-recovery electricity pricing and automatic quarterly tariff adjustments [7, 10].\n\nThe IMF enacted no Sri Lankan statutes, yet regular program reviews shaped national budgets and monthly household utility bills [2, 10]. Power, the ability to steer public decisions and human behavior, operated through conditional cash releases rather than open coercion [2]. Elected ministers and lawmakers still drafted tax bills, while external lenders defined the fiscal boundaries [6].",
                 "focusQuestion": "How can an international lender shape taxes and utility bills in a democratic state without passing a single domestic law?"
             },
             {
@@ -4955,7 +4990,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2024-11",
-                "narration": "On 14 November 2024, voters handed newly elected President Anura Kumara Dissanayake a sweeping parliamentary majority behind promises to ease living costs [5, 6]. His coalition won 159 seats in Parliament while the Rajapaksa family party collapsed to three [6]. Days before September's presidential election, outgoing officials had sealed an agreement in principle for a US$12.5 billion international bond rework carrying a 27% nominal creditor loss [4, 5]. Once inaugurated, Dissanayake finalized that bond swap and pursued core IMF fiscal targets [6, 7].\n\nChanging governing parties tested whether democratic election mandates can rewrite painful rescue bargains after sovereign default [5]. Sovereignty—supreme national authority over domestic policy—meets hard material limits when indebted governments need foreign credit and bondholder approval [4, 15]. Even so, the government announced the withdrawal of a proposed lower VAT registration threshold in Parliament in June 2026 [9].",
+                "narration": "On 14 November 2024, voters handed newly elected President Anura Kumara Dissanayake a sweeping parliamentary majority behind promises to ease living costs [5, 6]. His coalition won 159 seats in Parliament while the Rajapaksa family party collapsed to three [6]. Days before September's presidential election, outgoing officials had sealed an agreement in principle for a US$12.5 billion international bond rework carrying a 27% nominal creditor loss [4, 5]. Once inaugurated, Dissanayake finalized that bond swap and pursued core IMF fiscal targets [6, 7].\n\nChanging governing parties tested whether democratic election mandates can rewrite painful rescue bargains after sovereign default [5]. Sovereignty, supreme national authority over domestic policy, meets hard material limits when indebted governments need foreign credit and bondholder approval [4, 15]. Even so, the government announced the withdrawal of a proposed lower VAT registration threshold in Parliament in June 2026 [9].",
                 "focusQuestion": "Why did a government elected with 159 seats keep IMF primary-surplus (when revenue exceeds spending before debt interest) and debt-rework commitments instead of tearing them up?"
             },
             {
@@ -4965,7 +5000,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2025-12",
-                "narration": "By early March 2026, more than 153,000 Sri Lankans in camps, host homes, and rented rooms across the island still waited for permanent shelter after Cyclone Ditwah [11]. As of late December, disaster officials recorded 646 confirmed fatalities alongside 173 people missing nationwide [11]. World Bank assessors estimated direct physical storm damage at US$4.1 billion, even as national output later regained pre-crisis size [12, 14]. By 2025, household poverty nonetheless stood at 16.9%, well above pre-crash norms, as child stunting worsened [13].\n\nExternal shocks expose how national output growth hides fragile wages and household disaster vulnerability [13]. Interdependence—mutual vulnerability linking local livelihoods to global markets and climate hazards—meant floods and Middle East fuel spikes squeezed families swiftly [13, 15]. Healthy central-bank reserves offered little immediate relief where damaged roads and informal tenures slowed grants [2, 11].",
+                "narration": "By early March 2026, more than 153,000 Sri Lankans in camps, host homes, and rented rooms across the island still waited for permanent shelter after Cyclone Ditwah [11]. As of late December, disaster officials recorded 646 confirmed fatalities alongside 173 people missing nationwide [11]. World Bank assessors estimated direct physical storm damage at US$4.1 billion, even as national output later regained pre-crisis size [12, 14]. By 2025, household poverty nonetheless stood at 16.9%, well above pre-crash norms, as child stunting worsened [13].\n\nExternal shocks expose how national output growth hides fragile wages and household disaster vulnerability [13]. Interdependence, the mutual vulnerability linking local livelihoods to global markets and climate hazards, meant floods and Middle East fuel spikes squeezed families swiftly [13, 15]. Healthy central-bank reserves offered little immediate relief where damaged roads and informal tenures slowed grants [2, 11].",
                 "focusQuestion": "How can Sri Lanka's GDP regain pre-crisis size while 2025 poverty was estimated at 16.9% and national child stunting worsened?"
             },
             {
@@ -4975,7 +5010,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-11",
-                "narration": "On 20 November 2026, Sri Lanka's Parliament passed the second reading of its upcoming national budget ahead of final debates [16]. Lawmakers backed President Anura Kumara Dissanayake's government spending plan by 157 votes to 60 before the IMF program's scheduled end [1, 16]. Debt interest still consumes Rs. 2,643 billion, roughly 43% of projected revenue, leaving scarce room for household relief [1]. Meanwhile, Middle East shipping disruptions pushed Colombo inflation to 8.3%, prompting targeted fuel and power subsidies [15].\n\nGraduating from IMF oversight in March 2027 would reduce lender conditions over domestic taxes and energy pricing [1]. Sovereignty—a state's rightful control over domestic policymaking—shrinks whenever heavy debt compels governments to satisfy international creditors. Parliament kept its lawmaking power throughout, yet former central-bank deputy governor W. A. Wijewardena warned commercial bond borrowing could cost 11% or 12% [15].",
+                "narration": "On 20 November 2026, Sri Lanka's Parliament passed the second reading of its upcoming national budget ahead of final debates [16]. Lawmakers backed President Anura Kumara Dissanayake's government spending plan by 157 votes to 60 before the IMF program's scheduled end [1, 16]. Debt interest still consumes Rs. 2,643 billion, roughly 43% of projected revenue, leaving scarce room for household relief [1]. Meanwhile, Middle East shipping disruptions pushed Colombo inflation to 8.3%, prompting targeted fuel and power subsidies [15].\n\nGraduating from IMF oversight in March 2027 would reduce lender conditions over domestic taxes and energy pricing [1]. Sovereignty, a state's rightful control over domestic policymaking, shrinks whenever heavy debt compels governments to satisfy international creditors. Parliament kept its lawmaking power throughout, yet former central-bank deputy governor W. A. Wijewardena warned commercial bond borrowing could cost 11% or 12% [15].",
                 "focusQuestion": "Does ending the IMF bailout in March 2027 restore Sri Lanka's economic sovereignty, or swap multilateral conditions for expensive bond markets?"
             }
         ],
@@ -5011,7 +5046,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             },
             {
                 "term": "Conditionality",
-                "definition": "Policy reforms—such as tax increases, deficit targets, and cost-recovery utility tariffs—required by the IMF before releasing successive loan installments.",
+                "definition": "Policy reforms, such as tax increases, deficit targets, and cost-recovery utility tariffs, required by the IMF before releasing successive loan installments.",
                 "sourceUrl": "https://www.imf.org/en/news/articles/2025/02/28/pr25053-sri-lanka-imf-completes-the-3rd-rev-under-the-eff"
             },
             {
@@ -5098,7 +5133,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             {
                 "stage": "The formal decision",
                 "rating": "MIXED",
-                "evidence": "Parliament—where Dissanayake's coalition won 159 of 225 seats—backed Budget 2027 157–60 after Dissanayake finalized the US$12.5 billion bond rework, while the utility regulator restored cost-recovery tariffs in June 2025 and the government withdrew a lower VAT threshold in June 2026.",
+                "evidence": "Parliament, where Dissanayake's coalition won 159 of 225 seats, backed Budget 2027 157–60 after Dissanayake finalized the US$12.5 billion bond rework, while the utility regulator restored cost-recovery tariffs in June 2025 and the government withdrew a lower VAT threshold in June 2026.",
                 "sourceUrls": [
                     "https://www.imf.org/en/news/articles/2025/02/28/pr25053-sri-lanka-imf-completes-the-3rd-rev-under-the-eff",
                     "https://www.imf.org/en/news/articles/2025/07/02/pr24235-sri-lanka-imf-executive-board-completes-the-fourth-review-under-the-eff",
@@ -5127,7 +5162,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "prompt": "Evaluate the extent to which conditional multilateral bailouts constrain the economic sovereignty of indebted states.",
             "claim": "Sri Lanka's 2023–2027 IMF program substantially constrained domestic fiscal autonomy in practice while leaving constitutional authority intact.",
             "evidence": "Cumulative IMF payouts would reach roughly US$2.7 billion upon seventh-review Board approval alongside the completed US$12.5 billion bond exchange. Governments also raised VAT to 18%, restored cost-recovery power tariffs through the regulator, and pursued fiscal targets after winning 159 seats.",
-            "counterClaim": "However, sovereign default—not the IMF alone—initially removed economic choice in May 2022, and the government still announced it would withdraw a proposed lower VAT registration threshold in June 2026 alongside targeted fuel subsidies late in the year.",
+            "counterClaim": "However, sovereign default, not the IMF alone, initially removed economic choice in May 2022, and the government still announced it would withdraw a proposed lower VAT registration threshold in June 2026 alongside targeted fuel subsidies late in the year.",
             "judgment": "On balance, conditional bailouts trade short-term fiscal discretion for external liquidity and creditor confidence, showing that indebted states share budget sovereignty with lenders long after election day.",
             "sourceUrls": [
                 "https://www.imf.org/en/news/articles/2026/10/04/pr26318-sri-lanka-imf-reaches-sla-on-7th-review-under-the-eff",
@@ -5432,7 +5467,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2021-02-18",
-                "narration": "On 18 February 2021, Australians opened Facebook and saw blank pages after the company blocked local news ahead of a planned law [2, 12]. That eight-day ban also removed emergency bushfire warnings, health clinic updates, and support pages for victims of sexual violence [5, 11, 15]. Regional newspaper manager Bruce Ellen later called the shutdown \"the worst calculation they could ever have done,\" because public anger hardened political support for reform [5].\n\nControl over private software allowed a California company to cut off trusted public information across an entire democracy overnight. After ministers promised early warning before designating—or officially naming—a platform to require fee talks, Parliament passed the News Media Bargaining Code on 25 February 2021, and news returned to Facebook the next day [2, 6]. Power—the ability to make others change what they do—shifted between Facebook's control over feeds and Australia's elected lawmakers.",
+                "narration": "On 18 February 2021, Australians opened Facebook and saw blank pages after the company blocked local news ahead of a planned law [2, 12]. That eight-day ban also removed emergency bushfire warnings, health clinic updates, and support pages for victims of sexual violence [5, 11, 15]. Regional newspaper manager Bruce Ellen later called the shutdown \"the worst calculation they could ever have done,\" because public anger hardened political support for reform [5].\n\nControl over private software allowed a California company to cut off trusted public information across an entire democracy overnight. After ministers promised early warning before designating, or officially naming, a platform to require fee talks, Parliament passed the News Media Bargaining Code on 25 February 2021, and news returned to Facebook the next day [2, 6]. Bargaining power shifted between Facebook's control over digital feeds and Australia's elected lawmakers.",
                 "focusQuestion": "How did Facebook's control over news feeds disrupt emergency information yet help push Parliament to pass the 2021 law?"
             },
             {
@@ -5442,7 +5477,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2021-08-05",
-                "narration": "On 5 August 2021, Australia's competition watchdog allowed Country Press Australia's small town newspapers to negotiate together with big tech firms after the code took effect in March [6, 14]. To avoid formal designation, Google and Facebook signed over thirty private deals paying about A$200 million a year to national and local newsrooms. However, public broadcaster Special Broadcasting Service (SBS) received money from Google while Facebook left it out [5].\n\nOnline sharing tied Australian newsrooms and US tech firms together, though news links formed under 4% of Facebook feeds [2]. Small local papers relied heavily on those feeds to reach readers [5, 15]. In October 2021, Facebook's parent company changed its name to Meta while the Facebook app kept its name [4]. Interdependence—when actors in different countries rely on one another—often gives stronger bargaining power to whichever side can walk away easily.",
+                "narration": "On 5 August 2021, Australia's competition watchdog allowed Country Press Australia's small town newspapers to negotiate together with big tech firms after the code took effect in March [6, 14]. To avoid formal designation, Google and Facebook signed over thirty private deals paying about A$200 million a year to national and local newsrooms. However, public broadcaster Special Broadcasting Service (SBS) received money from Google while Facebook left it out [5].\n\nOnline sharing tied Australian newsrooms and US tech firms together, though news links formed under 4% of Facebook feeds [2]. Small local papers relied heavily on those feeds to reach readers [5, 15]. In October 2021, Facebook's parent company changed its name to Meta while the Facebook app kept its name [4]. Cross-border interdependence often gives stronger leverage to whichever side can walk away more easily.",
                 "focusQuestion": "Why did mutual reliance between newsrooms and platforms still leave publishers weaker once pressure eased?"
             },
             {
@@ -5452,7 +5487,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2024-03-01",
-                "narration": "On 1 March 2024, Meta told Australian newsrooms and ministers it would close its Facebook News tab in April and stop renewing publisher contracts. Letting thirteen expiring deals lapse cut about A$70 million a year in payments to city broadcasters and regional newsrooms [4, 7, 15]. Regular users could still post news links, though Meta had already blocked all news in Canada in 2023 [10].\n\nMeta executives would not rule out blocking Australian news, as in Canada, if officials designated the company so an independent arbitrator sets fair news fees [7, 15]. Communications Minister Michelle Rowland and Assistant Treasurer Stephen Jones attacked the decision as failing public journalism and began preparing a new tax [4, 13]. Sovereignty—a government's highest legal authority inside its own borders—could not force an American company to keep a news product inside private software.",
+                "narration": "On 1 March 2024, Meta told Australian newsrooms and ministers it would close its Facebook News tab in April and stop renewing publisher contracts. Letting thirteen expiring deals lapse cut about A$70 million a year in payments to city broadcasters and regional newsrooms [4, 7, 15]. Regular users could still post news links, though Meta had already blocked all news in Canada in 2023 [10].\n\nMeta executives would not rule out blocking Australian news, as in Canada, if officials designated the company so an independent arbitrator sets fair news fees [7, 15]. Communications Minister Michelle Rowland and Assistant Treasurer Stephen Jones attacked the decision as failing public journalism and began preparing a new tax [4, 13]. Even domestic legal sovereignty could not force an American company to keep a news product inside private software.",
                 "focusQuestion": "Why can a multinational company escape rules about news content simply by switching off a feature?"
             },
             {
@@ -5462,7 +5497,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-08-27",
-                "narration": "On 20 August 2026, Australia's Senate passed the News Bargaining Incentive (NBI), backed by Communications Minister Anika Wells and regional newspaper groups [13, 14]. Taking effect days later, the new tax charges 2.75% on tech companies earning over A$250 million in Australian digital ad sales. Covered companies run social sites with over 5 million monthly Australian users or search tools with over 10 million. Firms can lower their tax bill by signing paid news deals across eight media groups [1, 8, 9].\n\nLawmakers argued that taxing local ad sales fairly protects the community news reporting voters rely on [13, 14]. Meta criticized an earlier June proposal as an unfair, backward-looking tax breaching the Australia–United States Free Trade Agreement (AUSFTA) [3, 10, 16]. Legitimacy—whether the public and affected businesses accept rules as fair—remained disputed as platforms weighed paying the tax against signing new contracts.",
+                "narration": "On 20 August 2026, Australia's Senate passed the News Bargaining Incentive (NBI), backed by Communications Minister Anika Wells and regional newspaper groups [13, 14]. Taking effect days later, the new tax charges 2.75% on tech companies earning over A$250 million in Australian digital ad sales. Covered companies run social sites with over 5 million monthly Australian users or search tools with over 10 million. Firms can lower their tax bill by signing paid news deals across eight media groups [1, 8, 9].\n\nLawmakers argued that taxing local ad sales fairly protects the community news reporting voters rely on [13, 14]. Meta criticized an earlier June proposal as an unfair, backward-looking tax breaching the Australia–United States Free Trade Agreement (AUSFTA) [3, 10, 16]. Public and industry legitimacy remained disputed as platforms weighed paying the tax against signing new contracts.",
                 "focusQuestion": "Why does taxing local ad money close loopholes left by earlier rules, and why does Meta dispute its fairness?"
             }
         ],
@@ -5493,7 +5528,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             },
             {
                 "term": "News Media Bargaining Code (2021)",
-                "definition": "Australia's 2021 law allowing ministers to designate—or officially name—major platforms so they must negotiate news fees with publishers or let an independent arbitrator choose between their final offers.",
+                "definition": "Australia's 2021 law allowing ministers to designate, or officially name, major platforms so they must negotiate news fees with publishers or let an independent arbitrator choose between their final offers.",
                 "sourceUrl": "https://www.accc.gov.au/by-industry/digital-platforms-and-services/news-media-bargaining-code/news-media-bargaining-code"
             },
             {
@@ -5605,7 +5640,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "claim": "Even when global platforms switch off features to dodge content rules, elected governments still hold tax power whenever foreign companies earn large incomes inside their country.",
             "evidence": "Australia's 2021 Bargaining Code pushed Google and Facebook to sign over 30 deals paying about A$200 million a year. However, Meta announced in March 2024 it would close its Australian News tab in April and let about A$70 million in yearly deals expire.",
             "counterClaim": "Canberra answered in August 2026 with a 2.75% tax on large digital ad platforms making over A$250 million locally, even if they stop carrying news links. Platforms must fund eight news groups or pay, though Meta warns such rules break Australia–United States trade commitments.",
-            "judgment": "Overall, Australia shows that shutting down a feature can beat content rules, pushing governments to tax local ad sales—though success depends on trade limits and whether firms pay the tax or sign news deals to lower their bill.",
+            "judgment": "Overall, Australia shows that shutting down a feature can beat content rules, pushing governments to tax local ad sales, though success depends on trade limits and whether firms pay the tax or sign news deals to lower their bill.",
             "sourceUrls": [
                 "https://www.cjr.org/business_of_news/australia-pressured-google-and-facebook-to-pay-for-journalism-is-america-next.php",
                 "https://www.aljazeera.com/economy/2024/3/1/facebook-owner-meta-to-end-deals-funding-news-in-australia-germany-france",

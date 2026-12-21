@@ -23,7 +23,7 @@ export function extractContextCardTargets(html) {
         targets.push({
             id: `context-cards:citation:${index}`,
             caseStudyId: 'context-cards',
-            caseStudyTitle: 'Context Cards: Field Agents — Republican China',
+            caseStudyTitle: 'Context Cards: Field Agents in Republican China',
             sourceTitle: label || `Context Card Citation ${index + 1}`,
             publisher,
             group: 'static-page',

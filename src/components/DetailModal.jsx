@@ -192,7 +192,7 @@ export default function DetailModal({
                                     )}
                                 </p>
                             )}
-                            <small>Funding labels describe organizational support—not editorial endorsement or neutrality.</small>
+                            <small>Funding labels describe organizational support, not editorial endorsement or neutrality.</small>
                         </section>
                     )}
 
@@ -362,7 +362,7 @@ export default function DetailModal({
                                             )}
                                             {aiSummary.cuiBono && (
                                                 <div className="brief-summary" style={{ borderLeftColor: '#ff6600' }}>
-                                                    <span className="brief-row-label">🎯 CUI BONO — WHO BENEFITS?</span>
+                                                    <span className="brief-row-label">🎯 CUI BONO: WHO BENEFITS?</span>
                                                     <p className="summary-text" style={{ color: '#ff9966' }}>{aiSummary.cuiBono}</p>
                                                 </div>
                                             )}
@@ -401,19 +401,19 @@ export default function DetailModal({
                                                     <div style={{ padding: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
                                                         {aiSummary.paper2Prompts.identify && (
                                                             <div style={{ borderLeft: '2px solid #00ddff', paddingLeft: '8px' }}>
-                                                                <span style={{ fontSize: '0.55rem', color: '#00ddff', letterSpacing: '1px', fontWeight: 700 }}>SL — IDENTIFY</span>
+                                                                <span style={{ fontSize: '0.55rem', color: '#00ddff', letterSpacing: '1px', fontWeight: 700 }}>SL: IDENTIFY</span>
                                                                 <p className="summary-text" style={{ fontSize: '0.7rem' }}>{aiSummary.paper2Prompts.identify}</p>
                                                             </div>
                                                         )}
                                                         {aiSummary.paper2Prompts.explain && (
                                                             <div style={{ borderLeft: '2px solid #ff9900', paddingLeft: '8px' }}>
-                                                                <span style={{ fontSize: '0.55rem', color: '#ff9900', letterSpacing: '1px', fontWeight: 700 }}>HL — EXPLAIN</span>
+                                                                <span style={{ fontSize: '0.55rem', color: '#ff9900', letterSpacing: '1px', fontWeight: 700 }}>HL: EXPLAIN</span>
                                                                 <p className="summary-text" style={{ fontSize: '0.7rem' }}>{aiSummary.paper2Prompts.explain}</p>
                                                             </div>
                                                         )}
                                                         {aiSummary.paper2Prompts.evaluate && (
                                                             <div style={{ borderLeft: '2px solid #ff3366', paddingLeft: '8px' }}>
-                                                                <span style={{ fontSize: '0.55rem', color: '#ff3366', letterSpacing: '1px', fontWeight: 700 }}>HL — EVALUATE</span>
+                                                                <span style={{ fontSize: '0.55rem', color: '#ff3366', letterSpacing: '1px', fontWeight: 700 }}>HL: EVALUATE</span>
                                                                 <p className="summary-text" style={{ fontSize: '0.7rem' }}>{aiSummary.paper2Prompts.evaluate}</p>
                                                             </div>
                                                         )}

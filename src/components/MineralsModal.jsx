@@ -60,8 +60,8 @@ export default function MineralsModal({ open, minerals = {}, modalRef, onClose }
                                                 )}
                                             </span>
                                         </td>
-                                        <td className="origins-cell">{entry.origins || '—'}</td>
-                                        <td className="players-cell">{entry.players || '—'}</td>
+                                        <td className="origins-cell">{entry.origins || 'N/A'}</td>
+                                        <td className="players-cell">{entry.players || 'N/A'}</td>
                                     </tr>
                                 );
                             })}
@@ -69,7 +69,7 @@ export default function MineralsModal({ open, minerals = {}, modalRef, onClose }
                     </table>
                     <div className="minerals-footer">
                         <span>
-                            📊 {criticalMineralsCatalog.asOf} reference baselines —{' '}
+                            📊 {criticalMineralsCatalog.asOf} reference baselines:{' '}
                             <a href={criticalMineralsCatalog.sourceUrl} target="_blank" rel="noopener noreferrer" style={{ color: '#5eead4' }}>
                                 {criticalMineralsCatalog.sourceLabel} ↗
                             </a>

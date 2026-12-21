@@ -124,7 +124,7 @@ export function auditCaseVoice(caseStudy, { strictBudgets = false } = {}) {
                     push(
                         'repeated-citation-run',
                         pLabel,
-                        `repeats [${cite}] on 3+ consecutive sentences — group once at the end of the shared point`,
+                        `repeats [${cite}] on 3+ consecutive sentences; group once at the end of the shared point`,
                     );
                 }
             }
@@ -135,7 +135,7 @@ export function auditCaseVoice(caseStudy, { strictBudgets = false } = {}) {
                 push(
                     'staccato-paragraph',
                     pLabel,
-                    `all ${lengths.length} sentences are <=${STACCATO_MAX_WORDS} words (max ${Math.max(...lengths)}w) — add a linking sentence for flow`,
+                    `all ${lengths.length} sentences are <=${STACCATO_MAX_WORDS} words (max ${Math.max(...lengths)}w); add a linking sentence for flow`,
                 );
             }
             lengths.forEach((len, sIdx) => {
@@ -145,7 +145,7 @@ export function auditCaseVoice(caseStudy, { strictBudgets = false } = {}) {
             });
         });
 
-        // 3. Repeated formulaic "Concept—definition—" closing sentences
+        // 3. Repeated formulaic "Concept (em/en dash) definition" closing sentences
         const lastPara = paragraphs[paragraphs.length - 1] || '';
         const lastSentences = splitSentences(lastPara);
         const closing = stripCitationMarkers(lastSentences[lastSentences.length - 1] || '').trim();
@@ -156,7 +156,7 @@ export function auditCaseVoice(caseStudy, { strictBudgets = false } = {}) {
                 push(
                     'formulaic-concept-closings',
                     stepLabel,
-                    'repeats "Concept—definition—" em-dash closing template on consecutive steps — vary natural phrasing',
+                    'repeats formulaic concept-definition dash closing template on consecutive steps; vary natural phrasing',
                 );
             }
         } else {
@@ -168,7 +168,7 @@ export function auditCaseVoice(caseStudy, { strictBudgets = false } = {}) {
         push(
             'formulaic-concept-closings',
             'waypoints',
-            `uses "Concept—definition—" em-dash closing template on ${totalFormulaicClosings} steps — vary phrasing`,
+            `uses formulaic concept-definition dash closing template on ${totalFormulaicClosings} steps; vary phrasing`,
         );
     }
 
@@ -216,6 +216,25 @@ export function auditCaseVoice(caseStudy, { strictBudgets = false } = {}) {
             );
         }
     });
+
+    // 6. Zero em dashes (U+2014) anywhere in case-study text fields
+    const scanForEmDash = (value, fieldPath) => {
+        if (typeof value === 'string') {
+            if (value.includes('\u2014')) {
+                push('no-em-dash', fieldPath, 'contains an em dash (U+2014); replace with natural punctuation');
+            }
+        } else if (Array.isArray(value)) {
+            value.forEach((entry, idx) => scanForEmDash(entry, `${fieldPath}[${idx}]`));
+        } else if (value && typeof value === 'object') {
+            for (const [k, v] of Object.entries(value)) {
+                if (k === 'url' || k === 'sourceUrl' || k === 'sourceUrls' || k === 'alternateUrls' || k === 'backgroundSources') {
+                    continue;
+                }
+                scanForEmDash(v, fieldPath ? `${fieldPath}.${k}` : k);
+            }
+        }
+    };
+    scanForEmDash(caseStudy, '');
 
     return { id: caseStudy.id, briefingVersion: 2, issues };
 }

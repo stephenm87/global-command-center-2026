@@ -1,11 +1,11 @@
-// eventAnalysis.js — Generates 5W1H analysis and Global Challenges from event data
+// eventAnalysis.js: Generates 5W1H analysis and Global Challenges from event data
 // Parallels the GloPo Companion case library format
 import { getCaseReviewNotice } from './navigationState.mjs';
 
 // Map Broad_Category → relevant IB HL Global Challenges
 const CATEGORY_CHALLENGES = {
     'Geopolitics & Conflict': {
-        Security: (event) => `This event directly relates to global security dynamics. ${event['Entity/Subject'] || 'The actors involved'} demonstrate how geopolitical tensions create security dilemmas—where one actor's defensive measures are perceived as offensive by others, potentially escalating conflict.`,
+        Security: (event) => `This event directly relates to global security dynamics. ${event['Entity/Subject'] || 'The actors involved'} demonstrate how geopolitical tensions create security dilemmas, where one actor's defensive measures are perceived as offensive by others, potentially escalating conflict.`,
         Borders: (event) => `${event['Entity/Subject'] || 'This situation'} raises critical questions about territorial sovereignty and border integrity. In an interconnected world, ${event['Key Player/Organization'] || 'major powers'} must navigate the tension between national borders and transnational security threats.`,
         Identity: (event) => `The conflict involving ${event['Entity/Subject'] || 'these actors'} is deeply tied to questions of national and cultural identity. Competing narratives about who 'belongs' and who has legitimate claims shape both the causes and the potential resolution of this dispute.`
     },
@@ -32,7 +32,7 @@ const CATEGORY_CHALLENGES = {
     'Environment & Energy': {
         Environment: (event) => `${event['Entity/Subject'] || 'This environmental issue'} is a defining challenge of our era. Climate change and resource depletion do not respect borders, making this fundamentally a question of global governance and collective action.`,
         Security: (event) => `Environmental changes around ${event['Entity/Subject'] || 'this issue'} have direct security implications. Resource scarcity, climate-driven migration, and competition for energy sources are increasingly recognized as threats to national and human security.`,
-        Poverty: (event) => `Environmental degradation disproportionately impacts the world's poorest communities. ${event['Entity/Subject'] || 'This development'} illustrates how environmental challenges and poverty are interlinked—those who contribute least to the problem often suffer the most.`
+        Poverty: (event) => `Environmental degradation disproportionately impacts the world's poorest communities. ${event['Entity/Subject'] || 'This development'} illustrates how environmental challenges and poverty are interlinked: those who contribute least to the problem often suffer the most.`
     },
     'Culture & Entertainment': {
         Identity: (event) => `${event['Entity/Subject'] || 'This cultural development'} reflects how globalization both homogenizes and fragments cultural identities. Soft power through culture shapes how nations are perceived and how citizens understand their place in the world.`,
@@ -113,8 +113,8 @@ export function generate5W1H(event, referenceDate) {
             ? `${topic}${effectiveImpact ? '. ' + effectiveImpact.substring(0, 200) : ''}`
             : (topic || entity),
         where: hasValidCoords
-            ? `Geolocation: ${parseFloat(event.Latitude).toFixed(1)}°, ${parseFloat(event.Longitude).toFixed(1)}°${event.coverage?.matchedPlace ? ` (${event.coverage.matchedPlace})` : ''} — ${entity}`
-            : `Global / Transnational (no single map pin) — ${entity}`,
+            ? `Geolocation: ${parseFloat(event.Latitude).toFixed(1)}°, ${parseFloat(event.Longitude).toFixed(1)}°${event.coverage?.matchedPlace ? ` (${event.coverage.matchedPlace})` : ''} · ${entity}`
+            : `Global / Transnational (no single map pin) · ${entity}`,
         when: timeline,
         why: generateWhy(category, entity, effectiveImpact),
         how: generateHow(category, analyticalActors, effectiveImpact)
@@ -170,7 +170,7 @@ export function getGlobalChallenges(event) {
             prompts.push(['Environment', `${title} connects environmental change or resource policy to questions of consent, justice, and long-term governance. ${reviewed}${uncertainty}`]);
         }
         if (/humanitarian|displacement|local participation|asymmetric|industrial|trade/.test(issueText)) {
-            prompts.push(['Equality', `${title} invites analysis of who receives protection, bargaining power, economic benefit, and voice—and who bears the costs. ${reviewed}${uncertainty}`]);
+            prompts.push(['Equality', `${title} invites analysis of who receives protection, bargaining power, economic benefit, and voice, and who bears the costs. ${reviewed}${uncertainty}`]);
         }
         if (/technology|mineral|supply-chain/.test(issueText)) {
             prompts.push(['Technology', `${title} shows how infrastructure, production networks, or strategic materials can redistribute political and economic power. ${reviewed}${uncertainty}`]);

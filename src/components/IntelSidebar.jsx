@@ -141,7 +141,7 @@ export default function IntelSidebar({
                     const overdueNotice = forecast.isCaseStudy ? getCaseReviewNotice(forecast) : null;
                     const itemAuthor = forecast.author || forecast.coverage?.author || '';
                     const isAnalysisItem = forecast.isLive && forecast.coverage?.contentType === 'analysis';
-                    const liveDateLabel = forecast.publishedAt || String(forecast.Timeline || '').replace(/^CURRENT\s*—\s*/i, '');
+                    const liveDateLabel = forecast.publishedAt || String(forecast.Timeline || '').replace(/^CURRENT\s*(?:[:|-]|\u2014)\s*/i, '');
                     return (
                     <article
                         key={`${forecast.caseStudyId || forecast.url || forecast['Entity/Subject'] || forecast['Topic/Sector'] || 'forecast'}-${idx}`}

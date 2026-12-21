@@ -175,7 +175,7 @@ export function AuthModal({ onClose, initialError = '' }) {
                         <div className="gcc-auth-success-icon" aria-hidden="true">📬</div>
                         <h3 id="gcc-auth-heading">TRANSMISSION SENT</h3>
                         <p>A sign-in link was dispatched to <strong>{email}</strong>.<br />
-                            Click it to authenticate — no password required.</p>
+                            Click it to authenticate, no password required.</p>
                     </div>
                 )}
             </div>
@@ -183,7 +183,7 @@ export function AuthModal({ onClose, initialError = '' }) {
     );
 }
 
-// ── useAuth hook — call this once in App ──────────────────────────
+// ── useAuth hook: call this once in App ──────────────────────────
 export function useAuth() {
     const [user, setUser] = useState(null);
     const [showModal, setShowModal] = useState(false);
