@@ -77,4 +77,8 @@ test('GuidedBriefings C4 depth panels preserve [hidden] display:none and constra
         !/\.(?:influence-steps|key-figures-grid|debate-pair|go-deeper-panel)[^{]*\{[^}]*grid-template-columns:\s*1fr\b/.test(briefingsCss),
         'C4 grid containers must use minmax(0, 1fr) rather than bare 1fr across desktop and mobile rules',
     );
+    const desktopKeyFiguresIdx = briefingsCss.indexOf('.key-figures-grid {\n    display: grid;');
+    const mobileKeyFiguresIdx = briefingsCss.lastIndexOf('.key-figures-grid { grid-template-columns: minmax(0, 1fr); }');
+    assert.ok(desktopKeyFiguresIdx > -1 && mobileKeyFiguresIdx > desktopKeyFiguresIdx,
+        '.key-figures-grid mobile single-column @media rule must appear after the 3-column desktop rule so cards stack on phones');
 });

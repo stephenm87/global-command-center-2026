@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "caseStudyCount": 40,
   "staticPageCount": 1,
-  "targetCount": 512,
+  "targetCount": 531,
   "targets": [
     {
       "id": "sudan-displacement-regional-spillover:core:0",
@@ -2398,6 +2398,83 @@
       "url": "https://cpd.org.bd/deferring-bangladeshs-ldc-graduation-and-the-road-ahead/"
     },
     {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:0",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "General Assembly resolution on the graduation of Bangladesh and Nepal from the LDC category",
+      "publisher": "UN DESA Economic Analysis and Policy Division",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://policy.desa.un.org/themes/cdp-news-and-events/news/general-assembly-resolution-on-the-graduation-of-bangladesh-and?language_content_entity=en"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:1",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "UN approves 3-year extension for Bangladesh's LDC graduation",
+      "publisher": "Prothom Alo",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://en.prothomalo.com/bangladesh/addcsizr3s"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:2",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "Bangladesh–EU FTA talks begin in Brussels as Dhaka braces for post-LDC trade realities",
+      "publisher": "Prothom Alo",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://en.prothomalo.com/business/local/21zjbf1i2n"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:3",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "EU's GSP+ lifeline: What Bangladesh must win before 2029",
+      "publisher": "The Daily Star",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:4",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "Bangladesh gets 3 more years before LDC graduation",
+      "publisher": "The Business Standard",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.tbsnews.net/bangladesh/bangladesh-gets-3-more-years-ldc-graduation-1587421"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:5",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "Intellectual property (TRIPS): Responding to least developed countries' special needs",
+      "publisher": "World Trade Organization",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.wto.org/english/tratop_e/trips_e/ldc_e.htm"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:6",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "LDC graduation: Bangladesh cannot graduate on low-cost labour alone",
+      "publisher": "The Business Standard",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.tbsnews.net/thoughts/ldc-graduation-bangladesh-cannot-graduate-low-cost-labour-alone-1608981"
+    },
+    {
       "id": "kyrgyzstan-tajikistan-border-peace:core:0",
       "caseStudyId": "kyrgyzstan-tajikistan-border-peace",
       "caseStudyTitle": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
@@ -2462,6 +2539,50 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://en.kabar.kg/news/kyrgyzstan-and-tajikistan-installing-first-pillars-on-state-borders/"
+    },
+    {
+      "id": "kyrgyzstan-tajikistan-border-peace:supplemental:3",
+      "caseStudyId": "kyrgyzstan-tajikistan-border-peace",
+      "caseStudyTitle": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
+      "sourceTitle": "Kyrgyzstan, Tajikistan: Put Rights at Center of Border Deal",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2025/03/28/kyrgyzstan-tajikistan-put-rights-center-border-deal"
+    },
+    {
+      "id": "kyrgyzstan-tajikistan-border-peace:supplemental:4",
+      "caseStudyId": "kyrgyzstan-tajikistan-border-peace",
+      "caseStudyTitle": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
+      "sourceTitle": "A New Chapter of Peace and Cooperation in Central Asia: The Kyrgyz-Tajik Border Agreement",
+      "publisher": "The Times of Central Asia",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://timesca.com/a-new-chapter-of-peace-and-cooperation-in-central-asia-the-kyrgyz-tajik-border-agreement/"
+    },
+    {
+      "id": "kyrgyzstan-tajikistan-border-peace:supplemental:5",
+      "caseStudyId": "kyrgyzstan-tajikistan-border-peace",
+      "caseStudyTitle": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
+      "sourceTitle": "OSCE Permanent Council No. 1514: EU Statement on the Kyrgyz–Tajik State Border Agreement",
+      "publisher": "European External Action Service",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/osce-permanent-council-no-1514-vienna-27-march-2025-1_en"
+    },
+    {
+      "id": "kyrgyzstan-tajikistan-border-peace:supplemental:6",
+      "caseStudyId": "kyrgyzstan-tajikistan-border-peace",
+      "caseStudyTitle": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
+      "sourceTitle": "The UK commends the historic border agreement between Kyrgyzstan and Tajikistan: UK statement to the OSCE",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.gov.uk/government/speeches/the-uk-commends-the-historic-border-agreement-between-kyrgyzstan-and-tajikistan-uk-statement-to-the-osce"
     },
     {
       "id": "mongolia-coal-critical-minerals-transition:core:0",
@@ -2627,6 +2748,61 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices"
+    },
+    {
+      "id": "indonesia-nickel-development-bargain:supplemental:2",
+      "caseStudyId": "indonesia-nickel-development-bargain",
+      "caseStudyTitle": "Indonesia's Nickel Bargain",
+      "sourceTitle": "Indonesia's nickel boom linked to rising illness and worker harm, reports find",
+      "publisher": "Mongabay",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.mongabay.com/2026/05/indonesias-nickel-boom-linked-to-rising-illness-and-worker-harm-reports-find/"
+    },
+    {
+      "id": "indonesia-nickel-development-bargain:supplemental:3",
+      "caseStudyId": "indonesia-nickel-development-bargain",
+      "caseStudyTitle": "Indonesia's Nickel Bargain",
+      "sourceTitle": "Mining threat persists in Raja Ampat, Indonesia's 'Amazon of the Seas'",
+      "publisher": "Mongabay",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.mongabay.com/2026/08/mining-threat-persists-in-raja-ampat-indonesias-amazon-of-the-seas/"
+    },
+    {
+      "id": "indonesia-nickel-development-bargain:supplemental:4",
+      "caseStudyId": "indonesia-nickel-development-bargain",
+      "caseStudyTitle": "Indonesia's Nickel Bargain",
+      "sourceTitle": "Indonesian coastal villages in the dark over nickel pollution",
+      "publisher": "Dialogue Earth",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://dialogue.earth/en/pollution/indonesian-coastal-villages-in-the-dark-over-nickel-pollution/"
+    },
+    {
+      "id": "indonesia-nickel-development-bargain:supplemental:5",
+      "caseStudyId": "indonesia-nickel-development-bargain",
+      "caseStudyTitle": "Indonesia's Nickel Bargain",
+      "sourceTitle": "Indonesia leads global tally of abuses linked to Chinese transition-mineral investments",
+      "publisher": "Mongabay",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
+    },
+    {
+      "id": "indonesia-nickel-development-bargain:supplemental:6",
+      "caseStudyId": "indonesia-nickel-development-bargain",
+      "caseStudyTitle": "Indonesia's Nickel Bargain",
+      "sourceTitle": "Global Critical Minerals Outlook 2026: Executive Summary",
+      "publisher": "International Energy Agency",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
     },
     {
       "id": "mekong-energy-food-bargain:core:0",
@@ -3188,6 +3364,39 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://www.texastribune.org/2025/05/15/texas-water-rio-grande-valley-drought/"
+    },
+    {
+      "id": "rio-bravo-rio-grande-water-treaty:supplemental:3",
+      "caseStudyId": "rio-bravo-rio-grande-water-treaty",
+      "caseStudyTitle": "Rio Bravo / Rio Grande: Sharing Water Under Extreme Drought",
+      "sourceTitle": "'Both sides are running out of water': U.S. and Mexico's deal amid historic drought",
+      "publisher": "Texas Public Radio",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.tpr.org/news/2026-02-22/both-sides-are-running-out-of-water-us-and-mexicos-deal-amid-historic-drought"
+    },
+    {
+      "id": "rio-bravo-rio-grande-water-treaty:supplemental:4",
+      "caseStudyId": "rio-bravo-rio-grande-water-treaty",
+      "caseStudyTitle": "Rio Bravo / Rio Grande: Sharing Water Under Extreme Drought",
+      "sourceTitle": "Mexico Agrees to Meet Water Treaty Obligations for Farmers in the American Southwest",
+      "publisher": "U.S. Department of Agriculture",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest"
+    },
+    {
+      "id": "rio-bravo-rio-grande-water-treaty:supplemental:5",
+      "caseStudyId": "rio-bravo-rio-grande-water-treaty",
+      "caseStudyTitle": "Rio Bravo / Rio Grande: Sharing Water Under Extreme Drought",
+      "sourceTitle": "The Other Border Dispute Is Over an 80-Year-Old Water Treaty",
+      "publisher": "Circle of Blue",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.circleofblue.org/2024/supply/the-other-border-dispute-is-over-an-80-year-old-water-treaty/"
     },
     {
       "id": "moldova-transnistria-energy-eu-accession:core:0",

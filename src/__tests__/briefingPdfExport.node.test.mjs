@@ -188,8 +188,24 @@ test('CaseBriefingPrintContent omits sections a case lacks, aligns source number
     const { CaseBriefingPrintContent } = await vite.ssrLoadModule('/src/components/PrintBriefingDocument.jsx');
     const { GUIDED_TOURS } = await vite.ssrLoadModule('/src/nexusTours.js');
 
-    const v1Tour = GUIDED_TOURS.find(item => item.briefingVersion !== 2);
-    assert.ok(v1Tour, 'Expected an active v1 tour for omission check');
+    const baseTour = GUIDED_TOURS[0];
+    assert.ok(baseTour, 'Expected at least one active tour');
+    const v1Tour = {
+        ...baseTour,
+        briefingVersion: 1,
+        background: undefined,
+        backgroundSources: undefined,
+        timeline: undefined,
+        keyFigures: undefined,
+        influenceCheck: undefined,
+        debate: undefined,
+        watchFor: undefined,
+        examPrompts: undefined,
+        essayBuilder: undefined,
+        keyTerms: undefined,
+        conceptLens: undefined,
+        relatedCases: undefined,
+    };
     const v1Markup = renderToStaticMarkup(React.createElement(CaseBriefingPrintContent, {
         tour: v1Tour,
         exportedAt: '22 November 2026',

@@ -107,18 +107,22 @@ test('parseCliArgs and auditBriefingPortfolio run cleanly across the live 40-cas
     });
 
     const report = auditBriefingPortfolio(CASE_STUDIES_2026);
-    assert.equal(report.checkedCount, 36, 'advisory audit should inspect all 36 active v2 briefings');
+    assert.equal(report.checkedCount, 40, 'advisory audit should inspect all 40 active v2 briefings');
     assert.equal(report.cleanCount + report.flaggedCount, report.checkedCount);
 
-    const batch3Report = auditBriefingPortfolio(CASE_STUDIES_2026, {
+    const batch3And4Report = auditBriefingPortfolio(CASE_STUDIES_2026, {
         caseIds: [
             'mongolia-coal-critical-minerals-transition',
             'mekong-energy-food-bargain',
             'amazon-indigenous-co-governance',
             'guyana-venezuela-essequibo-icj',
+            'bangladesh-ldc-graduation-decision',
+            'kyrgyzstan-tajikistan-border-peace',
+            'indonesia-nickel-development-bargain',
+            'rio-bravo-rio-grande-water-treaty',
         ],
         strictBudgets: true,
     });
-    assert.equal(batch3Report.checkedCount, 4);
-    assert.equal(batch3Report.totalIssues, 0, 'Batch 3 upgraded briefings must pass strict voice check with 0 issues');
+    assert.equal(batch3And4Report.checkedCount, 8);
+    assert.equal(batch3And4Report.totalIssues, 0, 'Batch 3 and Batch 4 upgraded briefings must pass strict voice check with 0 issues');
 });
