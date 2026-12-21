@@ -2448,7 +2448,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
     {
         "id": "mongolia-coal-critical-minerals-transition",
         "status": "active",
-        "reviewStatus": "update-in-progress",
+        "briefingVersion": 2,
         "title": "Mongolia Between Coal and Critical Minerals",
         "subtitle": "Resource dependence, public benefit, and a just energy transition",
         "coverageRegion": "Asia-Pacific",
@@ -2467,10 +2467,10 @@ export const ASIA_PACIFIC_CASES_2026 = [
         ],
         "actors": [
             "Government of Mongolia",
-            "Mongolian mining communities",
-            "Chinese buyers and investors",
-            "Russian energy suppliers",
-            "UNDP"
+            "Gobi herder communities",
+            "Oyu Tolgoi and private mining firms",
+            "Chinese buyers and rail operators",
+            "IMF and UNDP"
         ],
         "nexusNodeIds": [
             "AsiaPacific",
@@ -2478,16 +2478,16 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "Russia",
             "UN_OPEC"
         ],
-        "statusSummary": "Mongolia adopted a Just Energy Transition Framework in December 2025 while continuing to rely heavily on mining and coal. In May 2026, the government presented reforms intended to direct more value from strategic deposits to citizens, while independent Mongolian analysis argued that the strategic-deposit framework still creates governance and investment tensions.",
-        "whyItMatters": "Mongolia must seek public value from mineral demand and improve energy security without allowing export concentration, coal dependence, or unstable rules to narrow its development options.",
-        "updatedAt": "2026-08-09",
-        "confidence": "medium",
-        "uncertainty": "Government benefit-sharing proposals may change during implementation, investment outcomes remain uncertain, and the pace of coal and power-sector transition depends on infrastructure and external demand.",
+        "statusSummary": "Mongolia's 2025 coal shipments reached a record 89.7 million tonnes, yet export value fell 34 per cent to US$5.8 billion as Chinese prices slumped, prompting emergency mid-year spending cuts while surging Oyu Tolgoi copper helped lift GDP growth to 6.8 per cent. In May 2026, Prime Minister N. Uchral moved to codify a 60 per cent citizen benefit floor from strategic deposits into the Chinggis Khaan Sovereign Wealth Fund, even as independent analysts warned that ownership uncertainty deters critical-mineral investment. Track laying finished on 8 December 2026 on a second China–Mongolia cross-border railway built for 30 million tonnes a year, deepening southern trade links alongside Mongolia's December 2025 Just Energy Transition Framework.",
+        "whyItMatters": "Mongolia tests whether a landlocked democracy can turn volatile coal and copper rents into durable public wealth and cleaner energy without losing policy autonomy or Gobi pastoral livelihoods.",
+        "updatedAt": "2026-12-21",
+        "confidence": "high",
+        "uncertainty": "Parliamentary passage of the strategic-deposit benefit bill and revised Minerals Law remains unfinished, coal prices remain tied to China's steel cycle, and fuel costs still depend on Russian supply links. Local water and pasture outcomes around major mines vary sharply by district and require continued independent monitoring.",
         "sensitivity": "standard",
-        "editorialCaution": "Government benefit-sharing proposals may change during implementation, investment outcomes remain uncertain, and the pace of coal and power-sector transition depends on infrastructure and external demand.",
+        "editorialCaution": "Distinguish official benefit-sharing targets and sovereign wealth fund balances from realized household outcomes, and note that Gobi herders lack formal pasture land titles or FPIC rights under Mongolian law.",
         "featured": true,
-        "reviewCadenceDays": 45,
-        "reviewBy": "2026-09-23",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-06-19",
         "coordinates": {
             "latitude": 47.8864,
             "longitude": 106.9057
@@ -2499,37 +2499,37 @@ export const ASIA_PACIFIC_CASES_2026 = [
                     "label": "Ulaanbaatar",
                     "latitude": 47.8864,
                     "longitude": 106.9057,
-                    "role": "Capital setting strategic-deposit benefit reforms and the 2025 Just Energy Transition Framework"
+                    "role": "Capital setting strategic-deposit legislation, the Chinggis Khaan Sovereign Wealth Fund, and the 2025 Just Energy Transition Framework"
                 },
                 {
-                    "label": "Oyu Tolgoi",
+                    "label": "Oyu Tolgoi (Khanbogd)",
                     "latitude": 43.008,
                     "longitude": 106.843,
-                    "role": "Strategic mineral-sector site tied to domestic ownership, governance, and investor-confidence debates"
+                    "role": "Flagship South Gobi copper-gold mine driving export shifts and herder water-and-pasture accountability disputes"
                 },
                 {
-                    "label": "Sainshand",
-                    "latitude": 44.89,
-                    "longitude": 110.136,
-                    "role": "Regional hub tied to coal-to-clean-energy transition and grid-reliability planning"
+                    "label": "Gashuunsukhait",
+                    "latitude": 42.58,
+                    "longitude": 107.47,
+                    "role": "Southern border port where track laying finished in December 2026 on a second China–Mongolia freight railway"
                 },
                 {
-                    "label": "Zamyn-Uud",
-                    "latitude": 43.715,
-                    "longitude": 111.904,
-                    "role": "Southern border crossing connecting Mongolia's mineral economy to Chinese market access"
+                    "label": "Noyon District, Umnugovi",
+                    "latitude": 43.1,
+                    "longitude": 102.1,
+                    "role": "South Gobi herding district where families adapt to vanishing springs and prolonged drought"
                 }
             ]
         },
         "sources": [
             {
-                "title": "Strategic-deposit reforms create an opportunity to increase benefits for citizens",
+                "title": "Strategic-deposit reforms create an opportunity to deliver at least 60% of benefits to citizens",
                 "publisher": "Government of Mongolia",
                 "publishedAt": "2026-05-11",
                 "url": "https://mongolia.gov.mn/news/view/27582",
                 "perspectiveType": "local",
-                "perspective": "Official Mongolian resource-benefit and ownership policy",
-                "supports": "The government's stated effort to direct more strategic-deposit value to the public"
+                "perspective": "Official Mongolian resource-benefit and sovereign-wealth-fund policy statement",
+                "supports": "Prime Minister N. Uchral's May 2026 draft law codifying a 60% citizen benefit share from 16 strategic deposits and rising e-Mongolia citizen savings payouts"
             },
             {
                 "title": "Just Energy Transition Framework",
@@ -2537,8 +2537,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publishedAt": "2025-12-16",
                 "url": "https://www.undp.org/mongolia/publications/just-energy-transition-framework",
                 "perspectiveType": "institutional",
-                "perspective": "UNDP and national-policy framework for an inclusive energy transition",
-                "supports": "Coal dependence, energy-system reform, social inclusion, and sequencing of transition policies"
+                "perspective": "Joint Ministry of Energy and UNDP transition roadmap aligned with Vision-2050 and NDC 3.0",
+                "supports": "Policy sequencing for moving from coal dependence toward clean energy while protecting vulnerable households"
             },
             {
                 "title": "Mongolia's Strategic Deposits: A Framework Under Strain in the Critical Minerals Race",
@@ -2546,42 +2546,324 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publishedAt": "2026-05-07",
                 "url": "https://thinkmongol.mn/en/post/policybrief-7",
                 "perspectiveType": "independent",
-                "perspective": "Independent Mongolian analysis of minerals governance and investment risk",
-                "supports": "Tensions between strategic control, predictable rules, investment, and long-term public value"
+                "perspective": "Independent Mongolian policy analysis of mining governance and investor risk",
+                "supports": "How the 2006 strategic-deposit regime (34–50% state equity) and potential expansion from 16 to 63 deposits deter foreign capital"
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "Water, weather and a way of life: Herders adapt to a changing climate in Mongolia's Gobi",
+                "publisher": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
+                "publishedAt": "2026-11-17",
+                "url": "https://www.ifrc.org/article/water-weather-and-way-life-herders-adapt-changing-climate-mongolias-gobi",
+                "perspective": "Field reporting from Noyon District, Umnugovi Province, documenting South Gobi herder adaptation to drying springs and drought"
+            },
+            {
+                "title": "Rio Tinto-linked mine still not fulfilling promises to Mongolian herders",
+                "publisher": "Mongabay",
+                "publishedAt": "2024-08-28",
+                "url": "https://news.mongabay.com/2024/08/rio-tinto-linked-mine-still-not-fulfilling-promises-to-mongolian-herders/",
+                "perspective": "Investigative reporting on Khanbogd herders' 2017 Oyu Tolgoi agreement, water wells, Undai River diversion, and lack of land titles"
+            },
+            {
+                "title": "IMF Executive Board Concludes 2026 Article IV Consultation with Mongolia (Press Release No. 26/274)",
+                "publisher": "International Monetary Fund",
+                "publishedAt": "2026-08-06",
+                "url": "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation",
+                "perspective": "Multilateral macroeconomic assessment covering 2025 growth (6.8%), coal price declines, copper export surge, 12.0% inflation, and fiscal risks"
+            },
+            {
+                "title": "Mongolia's Coal: Record Volumes, Tough Prices — 2025 Review & 2026 Outlook",
+                "publisher": "Capital Markets Mongolia",
+                "publishedAt": "2026-01-19",
+                "url": "https://capitalmarkets.mn/insights/mongolia-s-coal-record-volumes-tough-prices-2025-review-2026-outlook",
+                "perspective": "Market analysis documenting 2025 record 89.7 Mt coal exports, 34% value drop to US$5.8 billion, and reliance on Chinese steel demand"
+            },
+            {
+                "title": "Track laying completed on 2nd China–Mongolia cross-border railway",
+                "publisher": "Global Times (Xinhua)",
+                "publishedAt": "2026-12-09",
+                "url": "https://www.globaltimes.cn/page/202612/1375908.shtml",
+                "perspective": "State wire reporting on completion of track laying on the 9.91-km Ganqmod–Gashuunsukhait dual-gauge rail link rated for 30 million tonnes annually"
+            },
+            {
+                "title": "Chinggis Khaan Sovereign Wealth Fund — Our Funds",
+                "publisher": "Chinggis Khaan Sovereign Wealth Fund LLC",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-12-21",
+                "url": "https://swf.gov.mn/en/funds",
+                "perspective": "Official fund disclosures detailing the Future Heritage Fund (US$1.336 billion), Savings Fund mortgage investments, and Development Fund rules"
+            },
+            {
+                "title": "Global Critical Minerals Outlook 2026 — Executive Summary",
+                "publisher": "International Energy Agency",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-12-21",
+                "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+                "perspective": "Global supply-chain assessment tracking rising copper prices, a projected 25% copper supply deficit by 2035, and China's 50% share of copper smelting"
             }
         ],
         "waypoints": [
             {
                 "nodeId": "AsiaPacific",
-                "title": "Who Benefits From the Resource Base?",
-                "perspectiveLabel": "Mongolian public policy",
+                "title": "Steppe Water Under Mining Pressure",
+                "perspectiveLabel": "South Gobi herders and local communities",
                 "perspectiveType": "local",
-                "narration": "The government frames strategic-deposit reform as a route to broader citizen benefit, while implementation will determine how ownership translates into durable public value.",
-                "focusQuestion": "Which institutions can turn volatile mining revenue into transparent, long-term public benefit?"
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-11",
+                "narration": "Before sunrise in Noyon District, Umnugovi Province, herders Oyungerel and Munkhchuluun milk their goats beside a dry spring that once watered their 280 animals [4]. After five years of drought from 2018 to 2023 forced temporary relocation, they joined August 2026 Red Cross resilience meetings to stay on ancestral pasture rather than move to town [4]. Farther east in Khanbogd, herders near the giant Oyu Tolgoi copper mine face a sharper squeeze [5].\n\nAlthough a 2017 agreement bound Oyu Tolgoi to 60 community commitments, researchers found only 12 of more than 75 recommended wells built, and fewer than half of 250 compensated households still herd [5]. Because Mongolian law gives nomadic herders neither land titles nor free, prior, and informed consent, extraction often outruns local consent [5]. When mineral wealth arrives faster than water security, public acceptance of state-backed mining erodes from the ground up.",
+                "focusQuestion": "How can a democratic state maintain local legitimacy when national mineral revenues outpace water and pasture safeguards?"
+            },
+            {
+                "nodeId": "AsiaPacific",
+                "title": "Who Controls Strategic Deposits?",
+                "perspectiveLabel": "Ulaanbaatar lawmakers and policy analysts",
+                "perspectiveType": "local",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-05",
+                "narration": "Those South Gobi tensions meet an older contest in Ulaanbaatar over who owns Mongolia's subsoil. On 11 May 2026, Prime Minister N. Uchral met major mining firms to advance urgent legislation guaranteeing citizens at least 60 per cent of benefits from 16 strategic deposits [1]. Under the 2024 Sovereign Wealth Fund law, citizen savings dividends rose from MNT 178,000 in 2024 to MNT 306,000 in 2025, while the Future Heritage Fund reached US$1.336 billion [1, 9].\n\nIndependent analysts warn that the same ownership tool scares away new capital. Introduced in 2006, the strategic-deposit rule lets the state take up to 34–50 per cent equity, and proposals to expand the list from 16 to 63 deposits have stalled fresh exploration [3]. The International Monetary Fund likewise urged Parliament to enact clearer Minerals and Foreign Investment laws to stabilize growth [6]. Sovereignty over subsoil is easy to proclaim in statute, yet harder to exercise when changing rules deter the capital needed to develop new mines.",
+                "focusQuestion": "Where should a resource-rich state draw the line between maximizing public ownership and keeping rules predictable for investors?"
             },
             {
                 "nodeId": "China",
-                "title": "The Export-Concentration Constraint",
-                "perspectiveLabel": "Trade and investment system",
+                "title": "The Southern Rail Corridor",
+                "perspectiveLabel": "China–Mongolia trade and critical-mineral markets",
                 "perspectiveType": "independent",
-                "narration": "Geography makes access to Chinese markets central to Mongolia's mineral economy, increasing both opportunity and exposure to concentrated demand.",
-                "focusQuestion": "How much diversification is economically realistic for a landlocked mineral exporter?"
-            },
-            {
-                "nodeId": "Russia",
-                "title": "Energy Security During Transition",
-                "perspectiveLabel": "Regional energy dependence",
-                "perspectiveType": "independent",
-                "narration": "A transition away from coal must also account for grid reliability and energy links shaped by Mongolia's two large neighbors.",
-                "focusQuestion": "What sequence of investment reduces emissions without creating a new form of external dependence?"
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-12",
+                "narration": "Legal certainty at home still runs into Mongolia's southern geography. On 8 December 2026, crews laid the final rails on the 9.91-kilometre Gashuunsukhait–Ganqmod link—only the second China–Mongolia cross-border railway since 1956 [8]. Built for both broad and standard track gauges, the line is designed to move 30 million tonnes of freight a year when operations open in 2027 [8].\n\nGreater throughput does not give a price-taker market leverage. In 2025, Mongolia shipped a record 89.7 million tonnes of coal, almost all to China, yet weaker Chinese steel demand cut export value by 34 per cent to US$5.8 billion [7]. Rising Oyu Tolgoi copper cushioned the blow as copper prices surged, but China also controls half of global copper smelting [6, 10]. In asymmetric trade, structural power rests with the neighbor that sets both border demand and downstream refining capacity.",
+                "focusQuestion": "How much bargaining power can a landlocked exporter build when one neighbor buys nearly all its coal and dominates copper smelting?"
             },
             {
                 "nodeId": "UN_OPEC",
-                "title": "A Just Transition Test",
-                "perspectiveLabel": "UNDP transition framework",
+                "title": "Energy Security and a Just Transition",
+                "perspectiveLabel": "UNDP, IMF, and northern-border energy ties",
                 "perspectiveType": "institutional",
-                "narration": "The transition framework emphasizes policy reform, consultation, and protection for people and places tied to the existing energy economy.",
-                "focusQuestion": "How should transition policy distribute near-term costs and future gains across regions and generations?"
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2025-12",
+                "narration": "Mongolia's reliance on southern buyers is mirrored by energy vulnerability to its north and beyond. In June 2026, headline inflation rebounded to 12.0 per cent as meat and imported fuel prices climbed, even while Russian supply agreements cushioned household gasoline [6]. After coal prices fell in 2025, the government cut spending mid-year and dipped into reserves, leaving narrow buffers ahead of 2027 elections [6].\n\nTo break that boom-bust cycle, the Ministry of Energy and the United Nations Development Programme published Mongolia's Just Energy Transition Framework in December 2025 [2]. The plan links Vision-2050 and national climate pledges to phased coal transition, grid modernization, and social protection for workers and low-income families [2]. Because fuel imports, export revenues, and global copper deficits all move across borders at once, interdependence turns Mongolia's domestic climate transition into a test of regional security and fiscal discipline [6, 10].",
+                "focusQuestion": "How can Mongolia reduce coal dependence without replacing export exposure to China with deeper energy vulnerability to external fuel and grid shocks?"
+            }
+        ],
+        "concepts": [
+            "Legitimacy",
+            "Sovereignty",
+            "Power",
+            "Interdependence"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "rights-and-justice"
+        ],
+        "background": "Mongolia's modern mining economy took shape after its 1990 democratic transition, anchored by the 2006 Minerals Law that allowed the state to claim 34 to 50 per cent equity in designated strategic deposits [3]. Parliament listed 16 such sites in 2007—including Tavan Tolgoi coal and Oyu Tolgoi copper—turning southern Gobi mines into the backbone of exports and public budgets [1, 7].\n\nResource governance has swung between attracting foreign investment and asserting national control. Policy shifts in 2009, 2012, 2019, and 2024 raised investor concerns even as China remained the buyer for nearly all Mongolian coal and half of global copper smelting [3, 7, 10]. In 2024, Parliament created the Chinggis Khaan Sovereign Wealth Fund to channel royalties into citizen savings, housing mortgages, and long-term reserves locked until 2030 [1, 9].\n\nOrdinary Mongolians absorb the volatility. Coal price drops forced mid-year budget cuts in 2025, inflation reached 12.0 per cent in June 2026, and Gobi herders without land titles face drying springs and shrinking pastures around expanding mines [4, 5, 6].",
+        "backgroundSources": [
+            "https://mongolia.gov.mn/news/view/27582",
+            "https://thinkmongol.mn/en/post/policybrief-7",
+            "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation",
+            "https://capitalmarkets.mn/insights/mongolia-s-coal-record-volumes-tough-prices-2025-review-2026-outlook",
+            "https://swf.gov.mn/en/funds",
+            "https://www.ifrc.org/article/water-weather-and-way-life-herders-adapt-changing-climate-mongolias-gobi",
+            "https://news.mongabay.com/2024/08/rio-tinto-linked-mine-still-not-fulfilling-promises-to-mongolian-herders/",
+            "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
+        ],
+        "keyTerms": [
+            {
+                "term": "Strategic mineral deposit",
+                "definition": "A mineral deposit designated under Mongolia's 2006 Minerals Law as vital to national security and economic development, allowing the state up to 34–50 per cent ownership.",
+                "sourceUrl": "https://thinkmongol.mn/en/post/policybrief-7"
+            },
+            {
+                "term": "Chinggis Khaan Sovereign Wealth Fund",
+                "definition": "Mongolia's three-tier sovereign wealth fund comprising the Future Heritage Fund (locked until 2030), the Savings Fund for citizen accounts and housing, and the Development Fund.",
+                "sourceUrl": "https://swf.gov.mn/en/funds"
+            },
+            {
+                "term": "Just Energy Transition Framework (JETF)",
+                "definition": "The December 2025 strategy developed by Mongolia's Ministry of Energy and UNDP to phase down coal reliance while safeguarding vulnerable households and energy security.",
+                "sourceUrl": "https://www.undp.org/mongolia/publications/just-energy-transition-framework"
+            },
+            {
+                "term": "Dual-gauge cross-border railway",
+                "definition": "A rail link accommodating both Mongolia's 1,520 mm broad gauge and China's 1,435 mm standard gauge, used on the Gashuunsukhait–Ganqmod line to cut border transshipment delays.",
+                "sourceUrl": "https://www.globaltimes.cn/page/202612/1375908.shtml"
+            },
+            {
+                "term": "Resource-price volatility",
+                "definition": "Sharp swings in export earnings even when volumes rise, shown in 2025 when Mongolian coal shipments grew 7 per cent to 89.7 million tonnes while revenue dropped 34 per cent.",
+                "sourceUrl": "https://capitalmarkets.mn/insights/mongolia-s-coal-record-volumes-tough-prices-2025-review-2026-outlook"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Government of Mongolia (Prime Minister N. Uchral, 11 May 2026)",
+                "claim": "Codifying a 60 per cent citizen benefit floor and replacing contested state equity shares with a clear special royalty will grow citizen wealth accounts while giving investors a stable legal framework.",
+                "counterBy": "Think Mongol Institute (Policy Brief 7, 7 May 2026)",
+                "counterClaim": "Repeated rule changes since 2006 and proposals to expand strategic deposits from 16 to as many as 63 remain the \"elephant in the room\" deterring new critical-mineral capital.",
+                "sourceUrls": [
+                    "https://mongolia.gov.mn/news/view/27582",
+                    "https://thinkmongol.mn/en/post/policybrief-7"
+                ]
+            },
+            {
+                "claimBy": "Mining and fiscal advocates (Mongolia 2026 budget and rail expansion)",
+                "claim": "Expanding rail capacity to 30 million tonnes at Gashuunsukhait and ramping up Oyu Tolgoi copper sustains 6.8 per cent growth and funds citizen savings accounts and mortgage support.",
+                "counterBy": "International Monetary Fund (Article IV Consultation, 6 August 2026)",
+                "counterClaim": "Mining booms mask fiscal fragility: cutting non-mining taxes while raising permanent wages and pensions erodes buffers against China coal slumps and 12.0 per cent inflation.",
+                "sourceUrls": [
+                    "https://www.globaltimes.cn/page/202612/1375908.shtml",
+                    "https://swf.gov.mn/en/funds",
+                    "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation"
+                ]
+            },
+            {
+                "claimBy": "Oyu Tolgoi compliance tracking (2017 agreement progress)",
+                "claim": "Two-thirds of the 60 commitments negotiated in 2017—including compensation, scholarships, and tree planting—were reported complete or in progress.",
+                "counterBy": "Khanbogd herders and Oyu Tolgoi Watch (reported by Mongabay, 28 August 2024)",
+                "counterClaim": "Paper completion fails herders when only 12 of 75-plus recommended wells are built, the Undai River diversion disrupted winter water, and fewer than half of 250 compensated families still herd.",
+                "sourceUrls": [
+                    "https://news.mongabay.com/2024/08/rio-tinto-linked-mine-still-not-fulfilling-promises-to-mongolian-herders/"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "2027 (scheduled railway opening)",
+                "indicator": "China Railway Construction Corporation scheduled the Ganqmod–Gashuunsukhait dual-gauge railway to enter service in 2027. Track actual freight volumes, coal prices, and whether copper concentrate uses the corridor.",
+                "sourceUrl": "https://www.globaltimes.cn/page/202612/1375908.shtml"
+            },
+            {
+                "date": "2026–2027 Parliamentary sessions (prior to 2027 presidential election)",
+                "indicator": "Check whether Parliament enacts the 60 per cent strategic-deposit benefit bill, revised Minerals Law, and Foreign Investment Law—and whether it expands the 16-deposit strategic list.",
+                "sourceUrl": "https://mongolia.gov.mn/news/view/27582"
+            },
+            {
+                "date": "2027 IMF Article IV review and 2026 fiscal outturns",
+                "indicator": "Monitor whether Mongolia rebuilds foreign-exchange reserves above adequacy thresholds, curbs inflation from June 2026's 12.0 per cent level, and avoids supplementary budget cash shortages.",
+                "sourceUrl": "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation"
+            }
+        ],
+        "examPrompts": [
+            "To what extent can sovereign wealth funds and benefit-sharing laws overcome the political vulnerabilities of export dependence?",
+            "Evaluate the tension between national resource sovereignty and local community rights in developing states."
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Ulaanbaatar placed citizen benefit sharing and energy transition at the center of policy via the 2024 Sovereign Wealth Fund Law, the December 2025 Just Energy Transition Framework, and the May 2026 strategic-deposit bill.",
+                "sourceUrls": [
+                    "https://mongolia.gov.mn/news/view/27582",
+                    "https://www.undp.org/mongolia/publications/just-energy-transition-framework"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "MIXED",
+                "evidence": "The Future Heritage Fund held US$1.336 billion in foreign central-bank deposits by end-2025 and the Savings Fund helped finance housing for 7,822 households, yet core Minerals and Foreign Investment Law revisions remained pending in 2026.",
+                "sourceUrls": [
+                    "https://swf.gov.mn/en/funds",
+                    "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Copper exports helped sustain 6.8 per cent GDP growth in 2025 despite a 34 per cent drop in coal export value, but Gobi herders still report unmet water commitments and new rail capacity deepens dependence on Chinese demand.",
+                "sourceUrls": [
+                    "https://capitalmarkets.mn/insights/mongolia-s-coal-record-volumes-tough-prices-2025-review-2026-outlook",
+                    "https://news.mongabay.com/2024/08/rio-tinto-linked-mine-still-not-fulfilling-promises-to-mongolian-herders/",
+                    "https://www.globaltimes.cn/page/202612/1375908.shtml"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "Structural market power tilts heavily toward China, which buys nearly all Mongolian coal and accounts for 50 per cent of global copper smelting, leaving Mongolia exposed to border price swings even at record volumes.",
+            "sovereignty": "Mongolia asserts resource sovereignty through its 16 strategic deposits and 60 per cent public-benefit target, yet investor caution and IMF warnings show that domestic fiscal autonomy still depends on credible legal rules.",
+            "legitimacy": "Citizen wealth accounts and mortgage subsidies build broad national backing for mining, but unmet well commitments in Khanbogd and drying springs in Noyon test whether pastoral communities see extraction as fair.",
+            "interdependence": "Landlocked between China's mineral markets and Russian fuel supply links, Mongolia feels global energy and commodity shocks directly—from Middle East fuel spikes to the projected 2035 global copper deficit."
+        },
+        "essayBuilder": {
+            "prompt": "To what extent can sovereign wealth funds and benefit-sharing laws overcome the political vulnerabilities of export dependence?",
+            "claim": "Mongolia's sovereign wealth rules distribute mining revenues more transparently than before, but they cannot insulate the state from single-buyer price shocks or local water grievances.",
+            "evidence": "By end-2025, the Future Heritage Fund held US$1.336 billion locked until 2030, the Savings Fund backed housing for 7,822 households, and e-Mongolia citizen accounts grew from MNT 178,000 in 2024 to MNT 306,000 in 2025. Yet in 2025, record 89.7 million-tonne coal exports still fell 34 per cent in value to US$5.8 billion as Chinese demand softened, prompting IMF warnings over shrinking fiscal buffers.",
+            "counterClaim": "Higher-grade copper from Oyu Tolgoi and the May 2026 move to replace disputed equity stakes with a predictable special royalty show that diversification into critical minerals and clearer rules could stabilize revenues over time.",
+            "judgment": "On balance, benefit-sharing institutions improve domestic equity more than they reduce external exposure; until Mongolia pairs transparent mining laws with non-mining tax revenue and enforceable local water protection, export concentration will keep dictating its policy room.",
+            "sourceUrls": [
+                "https://swf.gov.mn/en/funds",
+                "https://mongolia.gov.mn/news/view/27582",
+                "https://capitalmarkets.mn/insights/mongolia-s-coal-record-volumes-tough-prices-2025-review-2026-outlook",
+                "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation"
+            ]
+        },
+        "timeline": [
+            {
+                "date": "2006",
+                "label": "Mongolia enacts the Minerals Law introducing the strategic-deposit framework (up to 34–50% state ownership); Parliament lists 16 strategic deposits in 2007.",
+                "sourceUrl": "https://thinkmongol.mn/en/post/policybrief-7"
+            },
+            {
+                "date": "2024",
+                "label": "Parliament adopts the Sovereign Wealth Fund Law establishing the Chinggis Khaan fund's three tiers; Mongabay reports slow delivery on Oyu Tolgoi's 2017 herder water commitments.",
+                "sourceUrl": "https://news.mongabay.com/2024/08/rio-tinto-linked-mine-still-not-fulfilling-promises-to-mongolian-herders/"
+            },
+            {
+                "date": "2025-12",
+                "label": "Ministry of Energy and UNDP launch Mongolia's Just Energy Transition Framework; 2025 coal exports hit 89.7 million tonnes even as revenue falls 34 per cent.",
+                "sourceUrl": "https://www.undp.org/mongolia/publications/just-energy-transition-framework"
+            },
+            {
+                "date": "2026-05",
+                "label": "Prime Minister N. Uchral proposes urgent legislation guaranteeing citizens at least 60 per cent of benefits from strategic deposits.",
+                "sourceUrl": "https://mongolia.gov.mn/news/view/27582"
+            },
+            {
+                "date": "2026-11",
+                "label": "IFRC documents South Gobi herders in Noyon District adapting to dried springs and drought after August 2026 Red Cross resilience meetings.",
+                "sourceUrl": "https://www.ifrc.org/article/water-weather-and-way-life-herders-adapt-changing-climate-mongolias-gobi"
+            },
+            {
+                "date": "2026-12",
+                "label": "Track laying finishes on the 9.91-km Ganqmod–Gashuunsukhait dual-gauge cross-border railway designed for 30 million tonnes annually.",
+                "sourceUrl": "https://www.globaltimes.cn/page/202612/1375908.shtml"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "89.7 million tonnes",
+                "unit": "2025 coal exports",
+                "label": "Record Mongolian coal shipment volume in 2025, even as export value dropped 34 per cent to US$5.8 billion",
+                "asOf": "19 January 2026",
+                "sourceUrl": "https://capitalmarkets.mn/insights/mongolia-s-coal-record-volumes-tough-prices-2025-review-2026-outlook"
+            },
+            {
+                "value": "6.8 per cent",
+                "unit": "2025 real GDP growth",
+                "label": "Economic expansion sustained by surging Oyu Tolgoi copper exports and agricultural recovery despite falling coal prices",
+                "asOf": "6 August 2026",
+                "sourceUrl": "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation"
+            },
+            {
+                "value": "30 million tonnes",
+                "unit": "annual rail capacity",
+                "label": "Planned freight capacity of the Ganqmod–Gashuunsukhait cross-border railway whose track laying finished on 8 December 2026",
+                "asOf": "9 December 2026",
+                "sourceUrl": "https://www.globaltimes.cn/page/202612/1375908.shtml"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "indonesia-nickel-development-bargain",
+                "note": "Compare Mongolia's landlocked export concentration and strategic-deposit equity rules with Indonesia's maritime nickel downstreaming strategy."
+            },
+            {
+                "caseId": "greenland-autonomy-security-minerals",
+                "note": "Contrast Mongolia's sovereign wealth debate over coal and copper with Greenland's effort to balance critical-mineral investment against local autonomy."
+            },
+            {
+                "caseId": "zambia-electricity-reset-climate-access",
+                "note": "Compare copper-reliant transition pressures in Mongolia's South Gobi with Zambia's climate-stressed power and mining bargain."
             }
         ]
     },
@@ -2743,7 +3025,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
     {
         "id": "mekong-energy-food-bargain",
         "status": "active",
-        "reviewStatus": "update-in-progress",
+        "briefingVersion": 2,
         "title": "The Mekong Energy–Food Bargain",
         "subtitle": "Hydropower, fisheries, sediment, and the search for basin-wide evidence",
         "coverageRegion": "Asia-Pacific",
@@ -2764,8 +3046,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "Lower Mekong governments",
             "China",
             "Mekong River Commission",
-            "River communities",
-            "Energy planners"
+            "Delta farmers and Tonle Sap fishers",
+            "Regional utilities and renewable developers"
         ],
         "nexusNodeIds": [
             "AsiaPacific",
@@ -2773,16 +3055,16 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "UN_OPEC",
             "TechAIHub"
         ],
-        "statusSummary": "The Mekong River Commission published a joint environmental monitoring plan for the Xayaburi and Don Sahong mainstream dams in September 2025. Vietnam, chairing the MRC Council in 2026, called for stronger data sharing, monitoring, and coordination on hydropower and sediment. Independent analysis points to renewable alternatives that could reduce pressure on river ecology while meeting electricity needs.",
-        "whyItMatters": "Electricity choices made in one part of the basin affect fisheries, farms, sediment, flood resilience, and livelihoods elsewhere, making shared evidence and distributional fairness central to energy planning.",
-        "updatedAt": "2026-08-09",
+        "statusSummary": "Sediment reaching Viet Nam's Mekong Delta has fallen from roughly 143 million metric tons two decades ago to an estimated 32 million tons, while saline intrusion has cost delta farmers an estimated US$2.8 billion over the past decade. Upstream, Laos sells around 80 per cent of its electricity—generating about US$2.6 billion, largely from hydropower—even as 2026 monitoring showed cumulative dry-season dam releases from China and Laos eroding Cambodia's Stung Treng flooded forest and sand mining halving wet-season reverse flows into Tonle Sap Lake. Chairing the Mekong River Commission Council in 2026 after the September 2025 joint mainstream-dam monitoring plan, Viet Nam pressed for stronger data sharing alongside a regional shift toward cross-border wind and solar alternatives.",
+        "whyItMatters": "Electricity and dredging choices upstream reshape fisheries, rice fields, and coastlines downstream, testing whether basin institutions can balance national energy revenue against shared ecological security.",
+        "updatedAt": "2026-12-21",
         "confidence": "high",
-        "uncertainty": "Ecological effects are cumulative and difficult to attribute to a single dam. Monitoring plans show institutional intent, but public data quality, implementation, and government responses require continuing review.",
+        "uncertainty": "Ecological losses reflect overlapping pressures—upstream dams, downstream sand mining, sea-level rise, and El Niño droughts—making single-project attribution difficult. Operational release data from China's largest Lancang dams are not routinely public, and new wind and floating-solar agreements remain at early study or ramp-up stages.",
         "sensitivity": "standard",
-        "editorialCaution": "Ecological effects are cumulative and difficult to attribute to a single dam. Monitoring plans show institutional intent, but public data quality, implementation, and government responses require continuing review.",
+        "editorialCaution": "Distinguish cumulative basin impacts from single-dam effects, attribute China's hydrological data sharing accurately alongside independent assessments of its limits, and avoid treating monitoring plans as binding enforcement.",
         "featured": true,
-        "reviewCadenceDays": 45,
-        "reviewBy": "2026-09-23",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-06-19",
         "coordinates": {
             "latitude": 14.5,
             "longitude": 105.5
@@ -2791,28 +3073,28 @@ export const ASIA_PACIFIC_CASES_2026 = [
             "mode": "route",
             "locations": [
                 {
-                    "label": "Vientiane",
-                    "latitude": 17.9757,
-                    "longitude": 102.6331,
-                    "role": "Mekong River Commission Secretariat headquarters coordinating joint mainstream dam monitoring and data sharing"
-                },
-                {
                     "label": "Xayaburi",
                     "latitude": 19.25,
                     "longitude": 101.75,
-                    "role": "Mainstream Mekong hydropower dam covered by the MRC's September 2025 joint environmental monitoring plan"
+                    "role": "Laos's first Mekong mainstream dam (nearly 1.3 GW), piloted under the MRC's September 2025 joint environmental monitoring plan"
                 },
                 {
-                    "label": "Tonle Sap",
-                    "latitude": 12.876,
-                    "longitude": 104.067,
-                    "role": "Downstream basin water system affected by upstream hydropower flows, sediment changes, and fisheries pressures"
+                    "label": "Vientiane",
+                    "latitude": 17.9757,
+                    "longitude": 102.6331,
+                    "role": "Mekong River Commission Secretariat seat and Lao capital signing new cross-border wind and power-export agreements"
                 },
                 {
-                    "label": "Can Tho and the Mekong Delta",
-                    "latitude": 10.0452,
-                    "longitude": 105.7469,
-                    "role": "Downstream Vietnamese farming and fisheries region dependent on basin sediment, flow, and flood resilience"
+                    "label": "Stung Treng and Tonle Sap",
+                    "latitude": 13.525,
+                    "longitude": 105.968,
+                    "role": "Cambodian flooded forests and freshwater lake hit by reversed dry-season dam releases and riverbed sand mining"
+                },
+                {
+                    "label": "Bến Tre and the Mekong Delta",
+                    "latitude": 10.2433,
+                    "longitude": 106.3756,
+                    "role": "Downstream Vietnamese farming delta confronting saltwater intrusion, sediment loss, and brackish-water crop adaptation"
                 }
             ]
         },
@@ -2823,8 +3105,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publishedAt": "2025-11-27",
                 "url": "https://en.mae.gov.vn/Pages/chi-tiet-tin-Eng.aspx?ItemID=9133",
                 "perspectiveType": "local",
-                "perspective": "Vietnamese government and downstream-state priorities for the 2026 MRC chairmanship",
-                "supports": "Calls for data sharing, basin monitoring, and coordination on hydropower and sediment"
+                "perspective": "Downstream Vietnamese government priorities for the 2026 MRC chairmanship",
+                "supports": "Calls for basin-wide data sharing, joint environmental monitoring, and coordinated hydropower and sediment governance"
             },
             {
                 "title": "An inception report on piloting a Joint Environmental Monitoring Programme on two Mekong Mainstream Dams",
@@ -2832,8 +3114,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publishedAt": "2025-09-03",
                 "url": "https://www.mrcmekong.org/publications/an-inception-report-on-piloting-a-joint-environmental-monitoring-programme-on-two-mekong-mainstream-dams-don-sahong-hydropower-project-and-xayaburi-hydropower-project-6/",
                 "perspectiveType": "institutional",
-                "perspective": "Intergovernmental basin-monitoring framework",
-                "supports": "Planned joint monitoring of hydrology, sediment, water quality, ecology, and fisheries"
+                "perspective": "Intergovernmental framework for piloting joint monitoring on the Xayaburi and Don Sahong mainstream dams",
+                "supports": "Coordinated tracking of hydrology, sediment transport, water quality, aquatic ecology, and fisheries"
             },
             {
                 "title": "Balancing Energy and Ecology: Floating Solar in the 3S River Basin",
@@ -2841,42 +3123,340 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "publishedAt": "2025-02-24",
                 "url": "https://www.stimson.org/2025/balancing-energy-and-ecology-floating-solar-in-the-3s-river-basin/",
                 "perspectiveType": "independent",
-                "perspective": "Independent regional energy-policy analysis",
-                "supports": "Renewable alternatives and trade-offs between electricity security and river ecology"
+                "perspective": "Independent regional energy analysis evaluating non-dam alternatives across Cambodia, Laos, and Viet Nam",
+                "supports": "Basin dam totals (190 existing, 19 under construction, 287 proposed) and how floating solar on existing reservoirs can substitute for high-impact dams like Sekong A"
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "In the Mekong Delta, a push to grow food with saltwater",
+                "publisher": "United Nations News",
+                "publishedAt": "2026-10-10",
+                "url": "https://news.un.org/en/story/2026/10/1168545",
+                "perspective": "Field and scientific reporting on sediment collapse (143 million to 32 million metric tons), sluice-gate trade-offs, and rice-shrimp farming across >100,000 hectares in An Giang"
+            },
+            {
+                "title": "The Mekong Delta's climate defenses are failing",
+                "publisher": "Mekong Eye",
+                "publishedAt": "2025-05-19",
+                "url": "https://www.mekongeye.com/2025/05/19/the-mekong-deltas-climate-defenses-are-failing",
+                "perspective": "Local Vietnamese reporting from Bến Tre documenting farmer losses, US$2.8 billion decade salinity costs, and hard-infrastructure dominance despite Resolution 120"
+            },
+            {
+                "title": "Mekong sand mining risks collapse of SE Asia's largest freshwater lake, study finds",
+                "publisher": "Mongabay",
+                "publishedAt": "2025-12-23",
+                "url": "https://news.mongabay.com/2025/12/mekong-sand-mining-risks-collapse-of-se-asias-largest-freshwater-lake-study-finds/",
+                "perspective": "Science reporting on Nature Sustainability findings showing riverbed incision of 2–3 meters halving Tonle Sap wet-season inflows and cutting dry-season outflows by up to 59%"
+            },
+            {
+                "title": "Engineering the Mekong: How Upstream Dams are Reshaping Cambodia's Flooded Forests",
+                "publisher": "Stimson Center",
+                "publishedAt": "2026-04-21",
+                "url": "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/",
+                "perspective": "Remote-sensing analysis showing 38 dams above Pakse hold 42 cubic km of active storage, lifting dry-season flows and shrinking Stung Treng flooded forest by at least 18%"
+            },
+            {
+                "title": "Explainer: How Laos' role as Southeast Asia's 'battery' is changing",
+                "publisher": "Dialogue Earth",
+                "publishedAt": "2026-09-04",
+                "url": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/",
+                "perspective": "Regional energy reporting on Laos's US$2.6 billion power exports, Thai solar expansion, Viet Nam's 2026 power-import surge, Monsoon wind, and the LTMS-PIP regional grid"
+            },
+            {
+                "title": "Strengthening salinity intrusion data sharing and forecasting for adaptation to climate change impacts in the Mekong Delta of Viet Nam",
+                "publisher": "UNEP-DHI Centre on Water and Environment",
+                "publishedAt": "2026-06-01",
+                "url": "https://unepdhi.org/strengthening-salinity-intrusion-data-sharing-and-forecasting-for-adaptation-to-climate-change-impacts-in-the-mekong-delta-of-viet-nam/",
+                "perspective": "Technical adaptation brief detailing the 2026–2027 CTCN salinity-forecasting platform for Viet Nam's 17-million-person delta"
+            },
+            {
+                "title": "Laos Signs Development Agreement for 1,275 MW Vilatsaphone Wind Power Project in Savannakhet",
+                "publisher": "Lao News Agency (KPL)",
+                "publishedAt": "2026-11-18",
+                "url": "https://kpl.gov.la/En/detail.aspx?id=111836",
+                "perspective": "Official Lao press report on the 17 November 2026 agreement positioning cross-border wind power within Laos's export strategy"
+            },
+            {
+                "title": "Hydrological data sharing portal for Lancang-Mekong countries launched",
+                "publisher": "State Council of the People's Republic of China (Xinhua)",
+                "publishedAt": "2020-11-30",
+                "url": "https://english.www.gov.cn/statecouncil/ministries/202011/30/content_WS5fc502bfc6d0f72576940ec8.html",
+                "perspective": "Official Chinese record of launching the Lancang-Mekong Water Resources Cooperation Information Sharing Platform and dry-season hydrological data sharing"
             }
         ],
         "waypoints": [
             {
                 "nodeId": "AsiaPacific",
-                "title": "Electricity and Development",
-                "perspectiveLabel": "Lower Mekong energy planners",
+                "title": "Farming Where Salt Meets the River",
+                "perspectiveLabel": "Mekong Delta farmers and Cambodian fishers",
                 "perspectiveType": "local",
-                "narration": "Hydropower offers electricity and revenue, especially for states seeking export earnings and wider access to power.",
-                "focusQuestion": "How should regional planning compare immediate electricity gains with long-term basin costs?"
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-10",
+                "narration": "In Viet Nam's Bến Tre province, 75-year-old rambutan grower Võ Văn Kêu pumped brackish canal water onto his orchard after newly built sluice gates leaked during the 2024 dry season [5]. Across the Mekong Delta, annual sediment fell from roughly 143 million metric tons two decades ago to an estimated 32 million tons [4]. Saline intrusion has cost delta farmers an estimated US$2.8 billion over ten years, pushing over 100,000 hectares in An Giang to alternate rice with shrimp [4, 5].\n\nFarmers cannot adapt in isolation when every canal connects to upstream choices. A December 2025 study found riverbed sand mining in Cambodia and Viet Nam lowered channels by 2–3 metres, cutting wet-season reverse flows into Tonle Sap Lake by 40–50 per cent [6]. Because dams, dredging, and rising seas travel through one shared river system, local survival depends directly on decisions taken hundreds of kilometres away [4, 6].",
+                "focusQuestion": "Why can individual farmers and provinces not solve saltwater intrusion and fishery decline on their own?"
+            },
+            {
+                "nodeId": "AsiaPacific",
+                "title": "The Battery of Southeast Asia",
+                "perspectiveLabel": "Laos, Thailand, and Viet Nam energy planners",
+                "perspectiveType": "local",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-09",
+                "narration": "Upstream from the delta, water represents export revenue rather than farmland. Laos sells roughly 80 per cent of its electricity—mostly hydropower—to neighbours, earning about US$2.6 billion a year for one of mainland Southeast Asia's poorest economies [8]. When dry-season manufacturing pushed Viet Nam's power demand sharply higher in early 2026, electricity imports from Laos jumped nearly 120 per cent year-on-year [8].\n\nNational sovereignty over rivers still drives project approval, even where cross-border finance shapes the grid. Thailand's power purchase agreements anchored Laos's first mainstream dam at Xayaburi, while Chinese firms hold majority stakes in planned multibillion-dollar dams such as Pak Beng and Sanakham [8]. Yet Cambodia imposed a ten-year moratorium on new Mekong mainstream dams in 2020, and Lao state utility disputes over unpaid bills show sovereign energy bets carry steep financial as well as ecological risk [8].",
+                "focusQuestion": "How do cross-border power purchase agreements and foreign loans reshape a state's sovereign energy choices?"
             },
             {
                 "nodeId": "China",
-                "title": "The Upstream Data Question",
-                "perspectiveLabel": "Whole-basin coordination",
+                "title": "Upstream Storage and Data Asymmetry",
+                "perspectiveLabel": "Upper Lancang dams and basin institutions",
                 "perspectiveType": "institutional",
-                "narration": "The river system extends beyond the MRC's four member countries, so useful forecasting depends on broader hydrological information and cooperation.",
-                "focusQuestion": "What information should every upstream operator share during droughts, floods, and rapid flow changes?"
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-04",
+                "narration": "River politics in the Mekong turns as much on timing and information as on total volume. An April 2026 Stimson Center study found 38 dams above Pakse hold 42 cubic kilometres of active storage, over half in China's Xiaowan and Nuozhadu reservoirs and most of the rest in Laos [7]. Releasing monsoon water during dry months pushed Pakse flows above 150 per cent of pre-dam averages for 12 weeks, shrinking Cambodia's Stung Treng flooded forest by at least 18 per cent since 2018 [7].\n\nChina launched a Lancang-Mekong hydrological sharing portal in November 2020, yet routine operational release data from China's largest dams remain unavailable to downstream planners [7, 11]. Controlling upstream storage and withholding real-time operating curves gives upstream states quiet structural power over downstream ecosystems and planting calendars [4, 7].",
+                "focusQuestion": "How does unequal access to dam-operation data shape bargaining power between upstream and downstream states?"
             },
             {
                 "nodeId": "UN_OPEC",
-                "title": "Can Shared Monitoring Build Trust?",
-                "perspectiveLabel": "Mekong River Commission",
+                "title": "Shared Monitoring or Real Restraint?",
+                "perspectiveLabel": "Mekong River Commission and Viet Nam's 2026 chair",
                 "perspectiveType": "institutional",
-                "narration": "Joint monitoring can create a common evidence base across hydrology, sediment, ecology, water quality, and fisheries, but only if results guide decisions.",
-                "focusQuestion": "What makes shared technical data politically consequential rather than merely descriptive?"
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2025-09",
+                "narration": "Downstream states rely on the Mekong River Commission (MRC) to turn scattered warnings into shared evidence. In September 2025, the MRC issued an inception plan piloting a Joint Environmental Monitoring Programme on the Xayaburi and Don Sahong mainstream dams across hydrology, sediment, water quality, and fisheries [2]. Assuming the MRC Council chair for 2026, Viet Nam pressed for tighter data sharing and basin coordination while partnering with UNEP-DHI from January 2026 on a unified delta salinity-forecasting platform [1, 9].\n\nStill, technical monitoring cannot compel compliance by itself. The MRC includes Cambodia, Laos, Thailand, and Viet Nam but excludes upstream China and Myanmar, and its prior-consultation procedure grants no veto over sovereign dams [2, 7]. An institution's legitimacy weakens whenever river communities see joint reports published after concrete is already poured and salt is already in their fields [5, 8].",
+                "focusQuestion": "What separates a river commission that publishes credible data from one that changes how dams are built and operated?"
             },
             {
                 "nodeId": "TechAIHub",
-                "title": "Alternatives to a Dam-First Path",
-                "perspectiveLabel": "Independent energy analysis",
+                "title": "Beyond a Dam-First Grid",
+                "perspectiveLabel": "Renewable planners and ASEAN grid integration",
                 "perspectiveType": "independent",
-                "narration": "Floating solar and other system-level options can be evaluated alongside hydropower rather than treating each dam as an isolated project.",
-                "focusQuestion": "Which mix of generation, storage, grids, and demand management best protects both reliability and river livelihoods?"
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-11",
+                "narration": "Grid economics are beginning to widen options that treaties alone could not force. In November 2026, Laos signed a development agreement for the 1,275-megawatt Vilatsaphone wind project in Savannakhet, building on the 600-megawatt Monsoon wind farm that began exporting power to Viet Nam in late 2025 [8, 10]. Meanwhile, Thailand's 2026 draft power plan targets nearly 51 gigawatts of new solar by 2037, and the four-country Laos–Thailand–Malaysia–Singapore grid doubled tradable capacity to 200 megawatts in January 2026 [8].\n\nIndependent energy modelers argue that pairing floating solar on existing reservoirs with storage could replace high-damage dams such as Sekong A, which threatens the lower Mekong's last free-flowing major tributary [3]. Regional grid interdependence still connects Lao exports to neighbours' decarbonization targets, but diversifying into wind and floating solar lets states trade electricity without further starving the river [3, 8, 10].",
+                "focusQuestion": "Could cheaper solar, wind, and regional power grids shift Mekong states away from new mainstream dams faster than water diplomacy?"
+            }
+        ],
+        "concepts": [
+            "Interdependence",
+            "Sovereignty",
+            "Power",
+            "Legitimacy"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "rights-and-justice"
+        ],
+        "background": "Rising on the Tibetan Plateau, the Mekong flows through China—where it is called the Lancang—and five Southeast Asian nations before reaching southern Viet Nam [4, 11]. In 1995, Cambodia, Laos, Thailand, and Viet Nam created the Mekong River Commission to coordinate water use, while China and Myanmar remained dialogue partners rather than full members [2, 11].\n\nHydropower surged after 2008 as China completed mega-dams like Xiaowan and Nuozhadu and Laos courted Thai buyers and Chinese developers to become Southeast Asia's electricity exporter [7, 8]. Today, 190 dams operate across the basin with dozens more under construction or proposed, while urban construction boomed on dredged river sand in Cambodia and Viet Nam [3, 6].\n\nDownstream communities absorb the cumulative bill. Roughly 17 million people live in Viet Nam's low-lying Mekong Delta, sitting only about 80 centimetres above sea level [9]. Sediment inflows have dropped by over three-quarters, saltwater intrusion cost delta farmers an estimated US$2.8 billion over ten years, and Tonle Sap's vital flood pulse has weakened sharply [4, 5, 6].",
+        "backgroundSources": [
+            "https://news.un.org/en/story/2026/10/1168545",
+            "https://english.www.gov.cn/statecouncil/ministries/202011/30/content_WS5fc502bfc6d0f72576940ec8.html",
+            "https://www.mrcmekong.org/publications/an-inception-report-on-piloting-a-joint-environmental-monitoring-programme-on-two-mekong-mainstream-dams-don-sahong-hydropower-project-and-xayaburi-hydropower-project-6/",
+            "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/",
+            "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/",
+            "https://www.stimson.org/2025/balancing-energy-and-ecology-floating-solar-in-the-3s-river-basin/",
+            "https://news.mongabay.com/2025/12/mekong-sand-mining-risks-collapse-of-se-asias-largest-freshwater-lake-study-finds/",
+            "https://www.mekongeye.com/2025/05/19/the-mekong-deltas-climate-defenses-are-failing",
+            "https://unepdhi.org/strengthening-salinity-intrusion-data-sharing-and-forecasting-for-adaptation-to-climate-change-impacts-in-the-mekong-delta-of-viet-nam/"
+        ],
+        "keyTerms": [
+            {
+                "term": "Flood pulse (Tonle Sap reverse flow)",
+                "definition": "The annual monsoon surge that reverses the Tonle Sap River and expands Cambodia's lake up to fivefold, sustaining over 300 fish species and dry-season flows to the Mekong Delta.",
+                "sourceUrl": "https://news.mongabay.com/2025/12/mekong-sand-mining-risks-collapse-of-se-asias-largest-freshwater-lake-study-finds/"
+            },
+            {
+                "term": "Active reservoir storage",
+                "definition": "The variable volume of water dams can hold during the wet season and release in the dry season; 38 large dams above Pakse hold at least 42 cubic km, flattening seasonal lows.",
+                "sourceUrl": "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/"
+            },
+            {
+                "term": "Saltwater intrusion",
+                "definition": "Inland encroachment of seawater into rivers, canals, and groundwater during dry seasons as sea levels rise and freshwater flows weaken, reaching up to 125 km inland in Viet Nam in 2019–2020.",
+                "sourceUrl": "https://unepdhi.org/strengthening-salinity-intrusion-data-sharing-and-forecasting-for-adaptation-to-climate-change-impacts-in-the-mekong-delta-of-viet-nam/"
+            },
+            {
+                "term": "Power Purchase Agreement (PPA)",
+                "definition": "A long-term contract committing a buyer utility—such as Thailand's or Viet Nam's—to buy electricity from a proposed dam or wind farm, making financing possible.",
+                "sourceUrl": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/"
+            },
+            {
+                "term": "Floating solar photovoltaic (FPV)",
+                "definition": "Solar panels installed on existing hydropower reservoirs to generate dry-season power without land competition or new river barriers, complementing hydro generation.",
+                "sourceUrl": "https://www.stimson.org/2025/balancing-energy-and-ecology-floating-solar-in-the-3s-river-basin/"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Upstream hydropower and export planners (Laos and regional power buyers, 2026)",
+                "claim": "Electricity exports—roughly 80 per cent of Lao output, worth about US$2.6 billion—supply lower-carbon baseload power to manufacturing hubs in Thailand and Viet Nam while funding Lao development.",
+                "counterBy": "Stimson Center and Thai/Cambodian civil society (2025–2026)",
+                "counterClaim": "Mainstream and tributary dams trap sediment, erase dry-season lows needed by Stung Treng's flooded forest, and act as a \"false climate solution\" when floating solar and wind can meet dry-season demand.",
+                "sourceUrls": [
+                    "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/",
+                    "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/",
+                    "https://www.stimson.org/2025/balancing-energy-and-ecology-floating-solar-in-the-3s-river-basin/"
+                ]
+            },
+            {
+                "claimBy": "Upstream-dam focus in basin diplomacy",
+                "claim": "Upstream hydropower cascades in China and Laos drive flow alteration and sediment starvation across Cambodia and Viet Nam's delta.",
+                "counterBy": "Quan Le and Steve Darby (Nature Sustainability study reported by Mongabay, 23 December 2025)",
+                "counterClaim": "Upstream dams have a measurable effect, yet extensive downstream sand mining in Cambodia and Viet Nam lowered riverbeds 2–3 metres and is the primary driver halving Tonle Sap's wet-season inflow.",
+                "sourceUrls": [
+                    "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/",
+                    "https://news.mongabay.com/2025/12/mekong-sand-mining-risks-collapse-of-se-asias-largest-freshwater-lake-study-finds/"
+                ]
+            },
+            {
+                "claimBy": "Hard-engineering delta planners (sluice gates and sea dikes)",
+                "claim": "Large irrigation and salinity-control gates shield freshwater rice and fruit zones from encroaching seas; roughly 80 per cent of Viet Nam's agricultural budget still funds such infrastructure.",
+                "counterBy": "Delta researchers and UNU-EHS ecologist Jack O'Connor (2025–2026)",
+                "counterClaim": "Hard gates often leak or push salinity inland while locking communities into debt; lasting resilience requires collective adaptation like rice-shrimp systems, mangrove restoration, and shared forecasting.",
+                "sourceUrls": [
+                    "https://www.mekongeye.com/2025/05/19/the-mekong-deltas-climate-defenses-are-failing",
+                    "https://news.un.org/en/story/2026/10/1168545"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "January 2027 (CTCN salinity platform completion)",
+                "indicator": "UNEP-DHI and the Viet Nam National Mekong Committee are scheduled to finish their unified delta salinity data-sharing and forecasting platform in January 2027. Check whether provincial agencies operationalize near-real-time warnings.",
+                "sourceUrl": "https://unepdhi.org/strengthening-salinity-intrusion-data-sharing-and-forecasting-for-adaptation-to-climate-change-impacts-in-the-mekong-delta-of-viet-nam/"
+            },
+            {
+                "date": "2026–2027 MRC Joint Environmental Monitoring reporting",
+                "indicator": "Track whether the MRC's pilot monitoring of Xayaburi and Don Sahong yields publicly accessible sediment and fisheries data—and whether China shares routine dam-release schedules.",
+                "sourceUrl": "https://www.mrcmekong.org/publications/an-inception-report-on-piloting-a-joint-environmental-monitoring-programme-on-two-mekong-mainstream-dams-don-sahong-hydropower-project-and-xayaburi-hydropower-project-6/"
+            },
+            {
+                "date": "2027–2028 (Laos wind feasibility and Luang Prabang dam build)",
+                "indicator": "Monitor the 24-month feasibility phase for Laos's 1,275 MW Vilatsaphone wind project alongside construction progress and UNESCO heritage scrutiny on the 1.5 GW Luang Prabang dam.",
+                "sourceUrl": "https://kpl.gov.la/En/detail.aspx?id=111836"
+            }
+        ],
+        "examPrompts": [
+            "To what extent do intergovernmental river commissions reduce power asymmetries between upstream and downstream states?",
+            "Evaluate the view that regional energy trade creates greater ecological risk than national self-sufficiency."
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "The MRC's September 2025 monitoring plan, Viet Nam's 2026 Council chairmanship, and independent satellite trackers like the Mekong Dam Monitor put sediment, flooded-forest loss, and data transparency at the center of regional debate.",
+                "sourceUrls": [
+                    "https://en.mae.gov.vn/Pages/chi-tiet-tin-Eng.aspx?ItemID=9133",
+                    "https://www.mrcmekong.org/publications/an-inception-report-on-piloting-a-joint-environmental-monitoring-programme-on-two-mekong-mainstream-dams-don-sahong-hydropower-project-and-xayaburi-hydropower-project-6/",
+                    "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "MIXED",
+                "evidence": "Cambodia paused new mainstream dams for ten years and Laos approved large cross-border wind projects in 2025–2026, yet major mainstream dams including Luang Prabang continue advancing without binding basin vetoes.",
+                "sourceUrls": [
+                    "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/",
+                    "https://kpl.gov.la/En/detail.aspx?id=111836"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "WEAK",
+                "evidence": "Stung Treng's flooded forest shrank at least 18 per cent between 2018 and 2026, Tonle Sap's reverse flow fell 40–50 per cent under sand mining, and delta sediment remains down to roughly 32 million metric tons.",
+                "sourceUrls": [
+                    "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/",
+                    "https://news.mongabay.com/2025/12/mekong-sand-mining-risks-collapse-of-se-asias-largest-freshwater-lake-study-finds/",
+                    "https://news.un.org/en/story/2026/10/1168545"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "Upstream states controlling 42 cubic km of active storage—and buyers signing multibillion-dollar PPAs—exercise quiet structural power over downstream flows, while China's non-disclosure of dam operating curves deepens information asymmetry.",
+            "sovereignty": "Each riparian state claims sovereign authority to license dams or dredge sand inside its territory, yet sovereign infrastructure choices produce immediate ecological spillovers across borders.",
+            "legitimacy": "Both the MRC and national adaptation plans face a credibility gap when monitoring reports and nature-based pledges coexist with continuing mainstream dam builds, leaking sluice gates, and unregulated sand dredging.",
+            "interdependence": "Electricity grids, rice exports, fisheries, and rising seas bind all six basin states together—meaning Laos's power exports and Thailand's or Viet Nam's solar and wind investments directly shape delta food security."
+        },
+        "essayBuilder": {
+            "prompt": "To what extent do intergovernmental river commissions reduce power asymmetries between upstream and downstream states?",
+            "claim": "The Mekong River Commission improves shared scientific evidence and diplomatic dialogue, but it cannot override upstream hydrological control or bilateral power-finance incentives.",
+            "evidence": "In September 2025, the MRC launched a joint monitoring pilot for Xayaburi and Don Sahong, and Viet Nam used its 2026 Council chair to press for basin-wide sediment and hydropower coordination. Yet China sits outside MRC membership and withholds routine dam-release data, while 38 upstream dams in China and Laos still lifted dry-season Pakse flows above 150 per cent of historical averages, shrinking Cambodia's Stung Treng flooded forest by at least 18 per cent.",
+            "counterClaim": "Even without binding vetoes, MRC assessments and public trackers have slowed destructive proposals like Sekong A, reinforced Cambodia's 2020 mainstream dam moratorium, and aligned with market shifts toward cross-border wind and solar power.",
+            "judgment": "On balance, river commissions narrow information gaps more effectively than they constrain upstream sovereignty; meaningful restraint occurs mainly when technical scrutiny coincides with cheaper clean-energy alternatives for importing utilities.",
+            "sourceUrls": [
+                "https://www.mrcmekong.org/publications/an-inception-report-on-piloting-a-joint-environmental-monitoring-programme-on-two-mekong-mainstream-dams-don-sahong-hydropower-project-and-xayaburi-hydropower-project-6/",
+                "https://en.mae.gov.vn/Pages/chi-tiet-tin-Eng.aspx?ItemID=9133",
+                "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/",
+                "https://www.stimson.org/2025/balancing-energy-and-ecology-floating-solar-in-the-3s-river-basin/"
+            ]
+        },
+        "timeline": [
+            {
+                "date": "2020-11",
+                "label": "China launches the Lancang-Mekong hydrological data-sharing portal; Cambodia institutes a ten-year moratorium on new Mekong mainstream dams.",
+                "sourceUrl": "https://english.www.gov.cn/statecouncil/ministries/202011/30/content_WS5fc502bfc6d0f72576940ec8.html"
+            },
+            {
+                "date": "2025-09",
+                "label": "MRC publishes its inception report piloting Joint Environmental Monitoring on the Xayaburi and Don Sahong mainstream dams.",
+                "sourceUrl": "https://www.mrcmekong.org/publications/an-inception-report-on-piloting-a-joint-environmental-monitoring-programme-on-two-mekong-mainstream-dams-don-sahong-hydropower-project-and-xayaburi-hydropower-project-6/"
+            },
+            {
+                "date": "2026-04",
+                "label": "Stimson Center documents at least an 18 per cent decline in Stung Treng's flooded forest driven by dry-season dam releases from China and Laos.",
+                "sourceUrl": "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/"
+            },
+            {
+                "date": "2026-09",
+                "label": "Regional grid reporting highlights Laos's US$2.6 billion power exports, Viet Nam's 120 per cent Q1 import surge, and Thailand's 51 GW solar plan.",
+                "sourceUrl": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/"
+            },
+            {
+                "date": "2026-10",
+                "label": "UN reporting highlights Mekong Delta sediment falling to 32 million tons and over 100,000 hectares shifting to rice-shrimp farming amid severe sand-mining erosion.",
+                "sourceUrl": "https://news.un.org/en/story/2026/10/1168545"
+            },
+            {
+                "date": "2026-11",
+                "label": "Laos signs a Project Development Agreement in Vientiane for the 1,275 MW Vilatsaphone Wind Power Project in Savannakhet.",
+                "sourceUrl": "https://kpl.gov.la/En/detail.aspx?id=111836"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "32 million tons",
+                "unit": "annual delta sediment",
+                "label": "Estimated annual sediment reaching Viet Nam's Mekong Delta, down from roughly 143 million metric tons two decades ago",
+                "asOf": "10 October 2026",
+                "sourceUrl": "https://news.un.org/en/story/2026/10/1168545"
+            },
+            {
+                "value": "US$2.8 billion",
+                "unit": "decade salinity losses",
+                "label": "Estimated agricultural losses suffered by Mekong Delta farmers from saltwater intrusion over the past ten years",
+                "asOf": "19 May 2025",
+                "sourceUrl": "https://www.mekongeye.com/2025/05/19/the-mekong-deltas-climate-defenses-are-failing"
+            },
+            {
+                "value": "80 per cent",
+                "unit": "of Lao electricity exported",
+                "label": "Share of Laos's power generation—largely hydropower—sold to neighbours, earning roughly US$2.6 billion",
+                "asOf": "4 September 2026",
+                "sourceUrl": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "indus-water-regime-under-strain",
+                "note": "Compare the Mekong's non-binding commission and upstream data gaps with the legal suspension pressures confronting the 1960 Indus Waters Treaty."
+            },
+            {
+                "caseId": "rio-bravo-rio-grande-water-treaty",
+                "note": "Contrast Southeast Asian hydropower-versus-food trade-offs with binational drought-allocation tensions on the US–Mexico border."
+            },
+            {
+                "caseId": "zambia-electricity-reset-climate-access",
+                "note": "Compare Mekong hydropower vulnerability and floating-solar options with Zambia's drought-driven electricity reset."
             }
         ]
     },
