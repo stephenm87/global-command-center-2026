@@ -2,8 +2,9 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
     {
         "id": "guyana-venezuela-essequibo-icj",
         "status": "active",
+        "briefingVersion": 2,
         "title": "Guyana–Venezuela: Essequibo Before the ICJ",
-        "subtitle": "A territorial controversy moves through international adjudication",
+        "subtitle": "Oil wealth, competing histories, and a binding world-court test",
         "coverageRegion": "Americas & Caribbean",
         "regionTags": [
             "Latin America",
@@ -19,25 +20,27 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             "Peaceful dispute settlement"
         ],
         "actors": [
-            "Guyana",
-            "Venezuela",
+            "Government of Guyana",
+            "Government of Venezuela",
+            "Essequibo Amerindian communities",
             "International Court of Justice",
-            "CARICOM"
+            "CARICOM and offshore oil consortium"
         ],
         "nexusNodeIds": [
             "LatinAmerica",
-            "UN_OPEC"
+            "UN_OPEC",
+            "USA"
         ],
-        "statusSummary": "As reviewed on 16 November 2026, the International Court of Justice docket's latest development remained the conclusion of merits hearings held from 4 to 11 May 2026; the merits judgment was still pending. CARICOM's 10 July communiqué reaffirmed support for the judicial process and for Guyana's sovereignty and territorial integrity. In the May 2026 public sittings before the Court, Venezuela reiterated that it does not recognize the Court's jurisdiction in this matter and regards the 1966 Geneva Agreement as the valid route to resolution.",
-        "whyItMatters": "The case tests whether international adjudication and regional diplomacy can manage a high-stakes territorial controversy without coercive alteration of the status quo.",
-        "updatedAt": "2026-11-16",
+        "statusSummary": "As reviewed on 21 December 2026, the International Court of Justice had concluded public merits hearings (4–11 May 2026) over the 159,500 square kilometres of the Essequibo region—roughly two-thirds of Guyana's territory—with its final judgment still pending. At the Hague hearings, Guyana asked judges to confirm the 1899 Arbitral Award as binding, while Venezuelan acting President Delcy Rodríguez maintained Caracas does not accept compulsory ICJ jurisdiction and favors bilateral talks under the 1966 Geneva Agreement. Offshore stakes kept climbing in late 2026 as Stabroek block production crossed 1 billion barrels in September and November's Uaru startup set installed capacity on track for 1.1 million barrels per day, while Guyana's foreign minister ruled out bilateral territorial talks in November after CARICOM reaffirmed support for the judicial process.",
+        "whyItMatters": "The dispute tests whether international adjudication and regional solidarity can settle a resource-rich border conflict when one party rejects the court's authority and domestic politics reward nationalist claims.",
+        "updatedAt": "2026-12-21",
         "confidence": "high",
-        "uncertainty": "The Court has not announced a judgment date. Timing estimates from officials or media must not be presented as a Court schedule, and neither side's prediction of the merits outcome should be treated as fact. CARICOM's support for Guyana and Venezuela's jurisdictional objection remain attributed policy positions.",
+        "uncertainty": "The International Court of Justice has not announced a judgment date; timing remarks from Guyanese officials or media reports are estimates rather than a Court schedule. Neither side's legal claims should be treated as findings, and compliance after any ruling remains uncertain given Venezuela's jurisdictional objection.",
         "sensitivity": "high",
-        "editorialCaution": "Attribute each government and regional institution's legal position, do not treat advocacy as the Court's finding, and do not forecast the judgment or imply a Court timetable.",
+        "editorialCaution": "Attribute each government's and regional bloc's legal arguments accurately, avoid forecasting the ICJ's merits judgment or timeline, and represent Essequibo Indigenous communities and Venezuelan civic perspectives without caricature.",
         "featured": false,
         "reviewCadenceDays": 90,
-        "reviewBy": "2027-02-14",
+        "reviewBy": "2027-03-21",
         "coordinates": {
             "latitude": 6.4,
             "longitude": -59
@@ -49,38 +52,50 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "label": "Georgetown",
                     "latitude": 6.8013,
                     "longitude": -58.1551,
-                    "role": "Guyana government and affected-country reference point"
+                    "role": "Guyana's capital pursuing binding ICJ adjudication and ruling out bilateral territorial bargaining"
+                },
+                {
+                    "label": "Upper Mazaruni (Essequibo)",
+                    "latitude": 5.75,
+                    "longitude": -60.58,
+                    "role": "Forested interior home to Amerindian villages holding collective Guyanese land titles inside the disputed 159,500 sq km territory"
+                },
+                {
+                    "label": "Stabroek Offshore Block",
+                    "latitude": 8.05,
+                    "longitude": -56.9,
+                    "role": "Deepwater oil basin operated by ExxonMobil, Chevron-Hess, and CNOOC surpassing 1 billion cumulative barrels in September 2026"
                 },
                 {
                     "label": "Caracas",
                     "latitude": 10.4806,
                     "longitude": -66.9036,
-                    "role": "Venezuela government reference point"
+                    "role": "Venezuela's capital rejecting compulsory ICJ jurisdiction and pressing for talks under the 1966 Geneva Agreement"
                 },
                 {
                     "label": "The Hague",
                     "latitude": 52.0809,
                     "longitude": 4.313,
-                    "role": "International Court of Justice proceedings"
+                    "role": "Seat of the International Court of Justice, which held merits oral hearings from 4 to 11 May 2026"
                 }
             ]
         },
         "sources": [
             {
                 "title": "Communiqué: Fifty-First Regular Meeting of the Conference of Heads of Government of CARICOM",
-                "publisher": "Caribbean Community",
+                "publisher": "Caribbean Community (CARICOM)",
                 "publishedAt": "2026-07-10",
                 "url": "https://caricom.org/communique-fifty-first-regular-meeting-of-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-saint-lucia/",
                 "perspectiveType": "local",
-                "perspective": "Official CARICOM proceeding summary and regional policy position supporting Guyana",
-                "supports": "The Caribbean regional-security and peaceful-settlement perspective"
+                "perspective": "Official CARICOM regional policy statement supporting Guyana's territorial integrity and ICJ adjudication",
+                "supports": "Caribbean solidarity behind peaceful judicial settlement and concern over cross-border attacks on Guyanese security personnel"
             },
             {
                 "title": "Arbitral Award of 3 October 1899 (Guyana v. Venezuela)",
                 "publisher": "International Court of Justice",
                 "publishedAt": null,
                 "sourceType": "living-reference",
-                "reviewedAt": "2026-11-16",
+                "reviewedAt": "2026-12-21",
                 "milestoneDate": "2026-05-11",
                 "milestoneLabel": "Merits hearings concluded",
                 "url": "https://www.icj-cij.org/case/171",
@@ -91,8 +106,8 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     }
                 ],
                 "perspectiveType": "institutional",
-                "perspective": "Official Court docket and procedural record; the page is updated as the case develops",
-                "supports": "The Court's jurisdiction, orders, filings, hearings, and eventual merits judgment"
+                "perspective": "Official Court docket and procedural record updated as proceedings advance",
+                "supports": "Jurisdiction judgments (2020, 2023), provisional measures orders (2023, 2025), May 2026 merits hearings, and pending final judgment"
             },
             {
                 "title": "Guyana and Venezuela return to UN court to settle historic dispute over valuable border region",
@@ -100,51 +115,336 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "publishedAt": "2026-05-04",
                 "url": "https://apnews.com/article/2c9d13b0dbcf7f92d6f53264003ce626",
                 "perspectiveType": "independent",
-                "perspective": "Independent reporting presenting the core Guyanese and Venezuelan arguments",
-                "supports": "The historical, resource, sovereignty, and jurisdictional stakes presented at the merits hearings"
+                "perspective": "Independent wire coverage opening the May 2026 ICJ merits proceedings",
+                "supports": "Historical, territorial, resource, and jurisdictional positions of both governments at The Hague"
             }
         ],
         "supplementalSources": [
             {
-                "title": "Verbatim Record CR 2026/28 — Public sitting held on Friday 8 May 2026 (Arbitral Award of 3 October 1899, Guyana v. Venezuela)",
+                "title": "Verbatim Record CR 2026/28 — Public sitting held on Friday 8 May 2026 (Guyana v. Venezuela)",
                 "publisher": "International Court of Justice",
                 "publishedAt": "2026-05-08",
                 "url": "https://www.icj-cij.org/sites/default/files/case-related/171/171-20260508-ora-01-00-bi.pdf",
-                "perspective": "Official ICJ verbatim transcript of Venezuela's oral intervention contesting the Court's jurisdiction and invoking the 1966 Geneva Agreement"
+                "perspective": "Official ICJ verbatim transcript from the second round of oral merits arguments in The Hague"
+            },
+            {
+                "title": "Press Release: Oral Hearings on the Merits of the Case Concerning the Arbitral Award of 3 October 1899",
+                "publisher": "Ministry of Foreign Affairs and International Cooperation, Guyana",
+                "publishedAt": "2026-05-07",
+                "url": "https://www.minfor.gov.gy/press-release-oral-hearings-merits-case-concerning-arbitral-award-3-october-1899-guyana-vs",
+                "perspective": "Official Guyanese summary of both parties' May 2026 oral submissions on the 1899 Award and 1966 Geneva Agreement"
+            },
+            {
+                "title": "Venezuela says ICJ should not rubber-stamp colonial-era Essequibo award",
+                "publisher": "Courthouse News Service",
+                "publishedAt": "2026-05-11",
+                "url": "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/",
+                "perspective": "Courtroom reporting on the final day of merits hearings, including acting President Delcy Rodríguez's address and counsel arguments on both sides"
+            },
+            {
+                "title": "Venezuela rejects UN ruling to refrain from holding election in disputed region",
+                "publisher": "The Guardian",
+                "publishedAt": "2025-05-02",
+                "url": "https://www.theguardian.com/world/2025/may/02/venezuela-election-un-ruling-essequibo-guyana",
+                "perspective": "Coverage of the ICJ's 1 May 2025 provisional measures order and Caracas's rejection of judicial limits on its planned 25 May 2025 Essequibo vote"
+            },
+            {
+                "title": "Borders and ballots: Why Essequibo is controversial in Venezuela's election",
+                "publisher": "Al Jazeera",
+                "publishedAt": "2025-05-23",
+                "url": "https://www.aljazeera.com/news/longform/2025/5/23/borders-and-ballots-why-essequibo-is-controversial-in-venezuelas-election",
+                "perspective": "Reporting from Venezuela documenting textbook maps, the 2006 flag star, government candidates, and opposition voices backing ICJ adjudication"
+            },
+            {
+                "title": "Guyana Amerindian communities fear Venezuela's move to annex oil-rich region",
+                "publisher": "Mongabay",
+                "publishedAt": "2024-01-17",
+                "url": "https://news.mongabay.com/2024/01/guyana-amerindian-communities-fear-venezuelas-move-to-annex-oil-rich-region/",
+                "perspective": "Local reporting from Upper Mazaruni and Amerindian village leaders on collective land titles, mining tensions, and security fears inside Essequibo"
+            },
+            {
+                "title": "One billion barrels: Guyana's remarkable journey continues",
+                "publisher": "ExxonMobil Guyana",
+                "publishedAt": "2026-09-28",
+                "url": "https://corporate.exxonmobil.com/locations/guyana/guyana-newsroom/2026/one-billion-barrels-guyanas-remarkable-journey-continues",
+                "perspective": "Operator announcement documenting 1 billion cumulative barrels produced from Stabroek since December 2019 across four FPSO developments"
+            },
+            {
+                "title": "Guyana to Reach 1.1 MMbpd of Oil Production as Uaru Starts Up",
+                "publisher": "Rigzone",
+                "publishedAt": "2026-11-17",
+                "url": "https://www.rigzone.com/news/guyana_to_reach_11_mmbpd_of_oil_production_as_uaru_starts_up-17-nov-2026-185098-article/",
+                "perspective": "Energy industry reporting on Uaru's November 2026 startup lifting Stabroek capacity toward 1.1 million barrels per day and detailing the ExxonMobil–Chevron–CNOOC consortium"
+            },
+            {
+                "title": "Guyana says 'no bilateral talks with Venezuela over Essequibo' as the ICJ ruling could come in early 2027",
+                "publisher": "Canada-Caribbean Institute",
+                "publishedAt": "2026-11-23",
+                "url": "https://canadacaribbeaninstitute.org/2026/11/23/guyana-says-no-bilateral-talks-with-venezuela-over-essequibo-as-the-icj-ruling-could-come-in-early-2027/",
+                "perspective": "Regional policy brief documenting Foreign Minister Hugh Todd's November 2026 rejection of bilateral territorial talks following reported informal US back-channel discussions"
             }
         ],
         "waypoints": [
             {
                 "nodeId": "LatinAmerica",
-                "title": "A Regional Territorial Controversy",
-                "perspectiveLabel": "Guyana and Venezuela",
-                "perspectiveType": "synthesis",
-                "narration": "Guyana pursues adjudication before the International Court of Justice, while Venezuela appeared at the 2026 hearings but maintains that it does not recognize the Court's jurisdiction in this matter.",
-                "focusQuestion": "Why might states choose adjudication instead of bilateral bargaining?"
+                "title": "Whose Homeland Is on the Map?",
+                "perspectiveLabel": "Essequibo villages and Venezuelan voters",
+                "perspectiveType": "local",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2025-05",
+                "narration": "In Upper Mazaruni's Kako village, Amerindian leaders hold collective Guyanese land titles inside a territory that Venezuelan schoolbooks shade as their own [8, 9]. Covering 159,500 square kilometres—roughly two-thirds of Guyana—Essequibo is home to about 125,000 of Guyana's 800,000 people and most of the country's 100-plus Indigenous land titles [7, 9, 12]. When Caracas moved to create a \"Guayana Esequiba\" state and hold May 2025 regional elections for it, Kako residents feared decades-long land-titling struggles would vanish overnight [7, 9].\n\nAcross the border, Essequibo holds deep symbolic weight—represented since 2006 by an eighth star on Venezuela's flag—yet Venezuelans divide over method [8]. Government candidates called the 2025 vote an honor, while Venezuelan opposition rights advocate Orlando Moreno argued the claim should be pursued by jurists at the world court without armed conflict [8]. Competing historical narratives collide with the lived citizenship of Essequibo residents, leaving any unilateral annexation short of local legitimacy.",
+                "focusQuestion": "How should the rights and citizenship of Essequibo's 125,000 residents weigh against competing nineteenth- and twentieth-century territorial claims?"
             },
             {
                 "nodeId": "UN_OPEC",
-                "title": "The Merits Heard",
-                "perspectiveLabel": "International Court of Justice",
+                "title": "1899 Versus 1966 at the Peace Palace",
+                "perspectiveLabel": "International Court of Justice merits hearings",
                 "perspectiveType": "institutional",
-                "narration": "CARICOM reported that the Court heard two rounds of oral argument from 4 to 11 May 2026.",
-                "focusQuestion": "What can an international court resolve, and what political work remains outside the courtroom?"
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-05",
+                "narration": "Those clashing narratives met under oath in The Hague from 4 to 11 May 2026, when the International Court of Justice (ICJ) heard two rounds of merits arguments [2, 3, 4]. Guyana asked judges to affirm the 3 October 1899 Arbitral Award as a final settlement that Venezuela accepted and demarcated for over sixty years [5]. Its counsel warned that reopening settled post-colonial borders could unsettle boundaries far beyond South America [6].\n\nVenezuela appeared in court while insisting it rejects compulsory jurisdiction [4, 6]. Counsel argued the 1899 arbitration reflected imperial pressure between Britain and the United States and was superseded by the 1966 Geneva Agreement's call for negotiated settlement [5, 6]. On the final day, acting President Delcy Rodríguez cited Venezuela's 2023 referendum in telling judges Caracas seeks peace and international law without surrendering its claim [6]. Here, sovereignty pulls in two directions: Guyana seeks binding legal finality, while Venezuela claims the right to refuse third-party adjudication.",
+                "focusQuestion": "Why does Guyana rely on binding judicial settlement while Venezuela insists that sovereignty requires bilateral negotiation?"
+            },
+            {
+                "nodeId": "USA",
+                "title": "A Billion Barrels Offshore",
+                "perspectiveLabel": "Energy consortium and great-power stakes",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-11",
+                "narration": "What kept a century-old border row dormant for decades changed off Guyana's coast. In September 2026, the Stabroek consortium crossed 1 billion cumulative barrels of crude less than seven years after first oil [10]. ExxonMobil operates the block at 45 per cent alongside Chevron's Hess unit (30 per cent) and China's CNOOC (25 per cent). November's Uaru startup puts installed capacity on track for 1.1 million barrels per day in early 2027 [11].\n\nThose barrels transformed Guyana's economy and drew global powers into the boundary dispute [9, 11]. After November 2026 reports that a former US official had floated partial Venezuelan control in informal meetings, Washington reaffirmed its formal support for the recognized boundary [12]. Guyana's foreign minister replied with \"no bilateral talks,\" showing how global energy interdependence raises the stakes of every diplomatic signal [12].",
+                "focusQuestion": "How do multinational oil consortia involving US and Chinese firms alter the strategic calculus of both Guyana and Venezuela?"
             },
             {
                 "nodeId": "LatinAmerica",
-                "title": "CARICOM's Position",
-                "perspectiveLabel": "Caribbean Community",
+                "title": "CARICOM Solidarity and the Enforcement Gap",
+                "perspectiveLabel": "Caribbean Community and post-hearing diplomacy",
                 "perspectiveType": "local",
-                "narration": "CARICOM supports the judicial process and has explicitly reaffirmed its support for Guyana's sovereignty and territorial integrity.",
-                "focusQuestion": "How can regional solidarity affect a dispute without deciding its legal merits?"
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-07",
+                "narration": "As judges deliberate behind closed doors, regional diplomacy fills the space between law and power. In its 10 July 2026 Saint Lucia communiqué, the Caribbean Community (CARICOM) reaffirmed full support for the ICJ process and for Guyana's territorial integrity [1]. Caribbean leaders also expressed concern that Venezuelan territory had been used to launch attacks on Guyanese security personnel, urging Caracas to prosecute perpetrators [1].\n\nThat collective stance amplifies a small state's diplomatic weight against a far larger military neighbor, yet it exposes international law's familiar enforcement gap [1, 8]. Caracas defied the Court's 1 May 2025 provisional order by holding its symbolic Essequibo vote anyway, and the ICJ has announced no date for its final judgment [2, 7]. When hard power favors a larger claimant, a smaller state's security rests on pooling institutional authority, regional solidarity, and external deterrence.",
+                "focusQuestion": "What tools can international courts and regional blocs like CARICOM use if a state refuses to comply with a binding ICJ judgment?"
+            }
+        ],
+        "concepts": [
+            "Legitimacy",
+            "Sovereignty",
+            "Interdependence",
+            "Power"
+        ],
+        "ibThemes": [
+            "peace-and-conflict",
+            "rights-and-justice"
+        ],
+        "background": "In 1899, an international arbitration tribunal in Paris drew the boundary between Venezuela and British Guiana, placing roughly 159,500 square kilometres west of the Essequibo River inside what became Guyana [5, 6, 12]. Venezuela later challenged the ruling as the product of imperial pressure, leading Britain, Venezuela, and soon-to-be-independent Guyana to sign the 1966 Geneva Agreement seeking a peaceful settlement [5, 6].\n\nAfter decades of deadlocked mediation—and major offshore oil discoveries in 2015—the United Nations Secretary-General referred the controversy to the International Court of Justice in 2018 [2, 6, 9]. Judges upheld jurisdiction in 2020 and 2023 and issued provisional orders in 2023 and May 2025 barring unilateral changes [2, 6]. Even so, Caracas held a 2023 referendum and May 2025 regional elections for a claimed \"Guayana Esequiba\" state [6, 7].\n\nLocal communities live with the tension. About 125,000 Guyanese citizens—including Amerindian villages holding most of Guyana's 100-plus collective land titles—face annexation rhetoric and border security incidents even as offshore oil booms [1, 7, 9].",
+        "backgroundSources": [
+            "https://www.icj-cij.org/case/171",
+            "https://www.minfor.gov.gy/press-release-oral-hearings-merits-case-concerning-arbitral-award-3-october-1899-guyana-vs",
+            "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/",
+            "https://www.theguardian.com/world/2025/may/02/venezuela-election-un-ruling-essequibo-guyana",
+            "https://news.mongabay.com/2024/01/guyana-amerindian-communities-fear-venezuelas-move-to-annex-oil-rich-region/",
+            "https://caricom.org/communique-fifty-first-regular-meeting-of-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-saint-lucia/",
+            "https://canadacaribbeaninstitute.org/2026/11/23/guyana-says-no-bilateral-talks-with-venezuela-over-essequibo-as-the-icj-ruling-could-come-in-early-2027/"
+        ],
+        "keyTerms": [
+            {
+                "term": "1899 Arbitral Award",
+                "definition": "The unanimous Paris tribunal decision demarcating the boundary between British Guiana and Venezuela, which Guyana seeks to affirm as final and Venezuela contends was invalidated by colonial collusion.",
+                "sourceUrl": "https://www.minfor.gov.gy/press-release-oral-hearings-merits-case-concerning-arbitral-award-3-october-1899-guyana-vs"
             },
             {
-                "nodeId": "UN_OPEC",
-                "title": "Judgment Pending",
-                "perspectiveLabel": "Court record and editorial caution",
-                "perspectiveType": "synthesis",
-                "narration": "The Court has not yet delivered its merits judgment, so the outcome remains open.",
-                "focusQuestion": "What should responsible analysis avoid while a binding judgment is still pending?"
+                "term": "1966 Geneva Agreement",
+                "definition": "Treaty signed by the United Kingdom, Venezuela, and British Guiana creating mechanisms to resolve the Essequibo controversy; Venezuela says it mandates bilateral talks, while Guyana relies on its UN referral clause.",
+                "sourceUrl": "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/"
+            },
+            {
+                "term": "Provisional measures (ICJ)",
+                "definition": "Binding interim orders issued by the World Court—in December 2023 and May 2025—directing Venezuela to refrain from actions altering Guyana's administration of Essequibo pending final judgment.",
+                "sourceUrl": "https://www.theguardian.com/world/2025/may/02/venezuela-election-un-ruling-essequibo-guyana"
+            },
+            {
+                "term": "Stabroek Block",
+                "definition": "Guyana's deepwater offshore oil area estimated at nearly 11 billion oil-equivalent barrels, operated by ExxonMobil (45%) with Chevron's Hess unit (30%) and China's CNOOC (25%).",
+                "sourceUrl": "https://www.rigzone.com/news/guyana_to_reach_11_mmbpd_of_oil_production_as_uaru_starts_up-17-nov-2026-185098-article/"
+            },
+            {
+                "term": "Amerindian collective land title",
+                "definition": "Legal land tenure held by more than 100 Indigenous villages across Guyana—most inside Essequibo—which local leaders fear annexation could erase even as they press Georgetown on demarcation delays.",
+                "sourceUrl": "https://news.mongabay.com/2024/01/guyana-amerindian-communities-fear-venezuelas-move-to-annex-oil-rich-region/"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Government of Guyana (ICJ merits hearings, 4–8 May 2026)",
+                "claim": "The 1899 Arbitral Award was a \"full, perfect and final\" boundary settlement demarcated in 1905 and recognized by Venezuela for over 60 years; reopening it would destabilize post-colonial borders worldwide.",
+                "counterBy": "Government of Venezuela (ICJ merits hearings, 6–11 May 2026)",
+                "counterClaim": "The 1899 Award stemmed from imperial pressure without Venezuelan arbitrators, and the 1966 Geneva Agreement replaced judicial finality with a duty to reach a mutually satisfactory negotiated settlement.",
+                "sourceUrls": [
+                    "https://www.minfor.gov.gy/press-release-oral-hearings-merits-case-concerning-arbitral-award-3-october-1899-guyana-vs",
+                    "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/",
+                    "https://www.icj-cij.org/sites/default/files/case-related/171/171-20260508-ora-01-00-bi.pdf"
+                ]
+            },
+            {
+                "claimBy": "CARICOM Heads of Government (51st Communiqué, 10 July 2026)",
+                "claim": "The ICJ process is the lawful, peaceful, and final mechanism to resolve the dispute and uphold Guyana's sovereignty and territorial integrity.",
+                "counterBy": "Venezuelan government statements (May 2025 & May 2026)",
+                "counterClaim": "Caracas never consented to compulsory ICJ jurisdiction, citing its 2023 referendum and arguing that no foreign tribunal may prohibit sovereign domestic acts or impose a winner-takes-all ruling.",
+                "sourceUrls": [
+                    "https://caricom.org/communique-fifty-first-regular-meeting-of-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-saint-lucia/",
+                    "https://www.theguardian.com/world/2025/may/02/venezuela-election-un-ruling-essequibo-guyana",
+                    "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/"
+                ]
+            },
+            {
+                "claimBy": "Venezuelan electoral supporters (Al Jazeera reporting, 23 May 2025)",
+                "claim": "Electing Essequibo representatives defends historical sovereignty and resists US oil firms extracting wealth from disputed waters.",
+                "counterBy": "Essequibo Amerindian leaders and Venezuelan opposition jurists (2024–2025)",
+                "counterClaim": "Essequibo residents hold Guyanese citizenship and Indigenous land titles they cannot vote on in Venezuela; even Venezuelan opposition voices favor expert ICJ litigation over nationalist escalation.",
+                "sourceUrls": [
+                    "https://www.aljazeera.com/news/longform/2025/5/23/borders-and-ballots-why-essequibo-is-controversial-in-venezuelas-election",
+                    "https://news.mongabay.com/2024/01/guyana-amerindian-communities-fear-venezuelas-move-to-annex-oil-rich-region/"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "ICJ merits judgment (no date announced by the Court)",
+                "indicator": "Watch the official ICJ docket for the public reading of the final merits judgment—and monitor whether Venezuela complies with, contests, or ignores the ruling.",
+                "sourceUrl": "https://www.icj-cij.org/case/171"
+            },
+            {
+                "date": "Early 2027 (Uaru ramp-up and CARICOM 52nd Meeting in Suriname)",
+                "indicator": "Track whether Stabroek offshore output reaches 1.1 million barrels per day without maritime incidents and whether CARICOM maintains unified backing for Guyana at its February 2027 summit.",
+                "sourceUrl": "https://www.rigzone.com/news/guyana_to_reach_11_mmbpd_of_oil_production_as_uaru_starts_up-17-nov-2026-185098-article/"
+            },
+            {
+                "date": "2027 US and regional diplomacy",
+                "indicator": "Watch whether Washington keeps its formal policy backing the recognized boundary and ICJ process or revives informal mediation proposals rejected by Georgetown in November 2026.",
+                "sourceUrl": "https://canadacaribbeaninstitute.org/2026/11/23/guyana-says-no-bilateral-talks-with-venezuela-over-essequibo-as-the-icj-ruling-could-come-in-early-2027/"
+            }
+        ],
+        "examPrompts": [
+            "To what extent can international courts resolve territorial disputes when one state rejects their jurisdiction?",
+            "Evaluate how natural-resource discoveries change power dynamics and diplomatic choices in long-standing border disputes."
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "The UN referral in 2018 and ICJ jurisdiction judgments in 2020 and 2023 placed the Essequibo controversy firmly inside binding legal proceedings, bringing both states to The Hague in May 2026 despite Caracas's objections.",
+                "sourceUrls": [
+                    "https://www.icj-cij.org/case/171",
+                    "https://apnews.com/article/2c9d13b0dbcf7f92d6f53264003ce626"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "MIXED",
+                "evidence": "The ICJ issued binding provisional measures orders in December 2023 and May 2025 and completed merits hearings in May 2026, yet its final merits judgment remains pending and Caracas explicitly rejects compulsory jurisdiction.",
+                "sourceUrls": [
+                    "https://www.icj-cij.org/case/171",
+                    "https://www.theguardian.com/world/2025/may/02/venezuela-election-un-ruling-essequibo-guyana",
+                    "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Guyana retains administrative control over Essequibo and offshore oil output surpassed 1 billion barrels without interstate war, yet Venezuela still held its May 2025 Essequibo vote and CARICOM flagged border attacks in July 2026.",
+                "sourceUrls": [
+                    "https://corporate.exxonmobil.com/locations/guyana/guyana-newsroom/2026/one-billion-barrels-guyanas-remarkable-journey-continues",
+                    "https://www.aljazeera.com/news/longform/2025/5/23/borders-and-ballots-why-essequibo-is-controversial-in-venezuelas-election",
+                    "https://caricom.org/communique-fifty-first-regular-meeting-of-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-saint-lucia/"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "Venezuela holds far greater conventional military size, yet Guyana offsets that asymmetry by mobilizing ICJ legal authority, CARICOM solidarity, and global energy interests invested in Stabroek.",
+            "sovereignty": "Guyana equates sovereignty with legally settled post-colonial borders confirmed by the 1899 Award, whereas Venezuela frames compulsory adjudication itself as an infringement on sovereign consent.",
+            "legitimacy": "Domestic nationalist consensus in Venezuela clashes with the lived citizenship of 125,000 Guyanese residents in Essequibo—including Amerindian villages whose land titles rest on Guyanese law.",
+            "interdependence": "A multinational consortium uniting US (ExxonMobil, Chevron-Hess) and Chinese (CNOOC) partners has turned a bilateral border row into a global energy-security stake surpassing 1 billion barrels produced."
+        },
+        "essayBuilder": {
+            "prompt": "To what extent can international courts resolve territorial disputes when one state rejects their jurisdiction?",
+            "claim": "The International Court of Justice can clarify legal title and strengthen a smaller state's diplomatic shield, but it cannot guarantee political compliance on its own.",
+            "evidence": "After affirming jurisdiction in 2020 and 2023, the ICJ heard full merits arguments from both Guyana and Venezuela from 4 to 11 May 2026, while CARICOM's July 2026 communiqué rallied behind binding judicial settlement. However, Venezuela defied the Court's 1 May 2025 provisional order by holding regional elections for Essequibo and reiterated at the May 2026 hearings that it does not recognize compulsory ICJ authority.",
+            "counterClaim": "Even without voluntary Venezuelan submission, Venezuela still sent a high-level delegation led by acting President Delcy Rodríguez to argue at The Hague, showing that the Court's standing imposes real reputational and diplomatic costs.",
+            "judgment": "On balance, adjudication narrows legal ambiguity and anchors regional deterrence, yet lasting border stability will still depend on diplomatic backing and external restraint after the final ruling arrives.",
+            "sourceUrls": [
+                "https://www.icj-cij.org/case/171",
+                "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/",
+                "https://www.theguardian.com/world/2025/may/02/venezuela-election-un-ruling-essequibo-guyana",
+                "https://caricom.org/communique-fifty-first-regular-meeting-of-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-saint-lucia/"
+            ]
+        },
+        "timeline": [
+            {
+                "date": "1899-10",
+                "label": "Paris Arbitral Tribunal issues the 3 October 1899 Award placing Essequibo in British Guiana; the 1966 Geneva Agreement later establishes a dispute framework.",
+                "sourceUrl": "https://www.minfor.gov.gy/press-release-oral-hearings-merits-case-concerning-arbitral-award-3-october-1899-guyana-vs"
+            },
+            {
+                "date": "2018-03",
+                "label": "Following a UN Secretary-General referral, Guyana files its ICJ application; the Court upholds jurisdiction in December 2020 and April 2023.",
+                "sourceUrl": "https://www.icj-cij.org/case/171"
+            },
+            {
+                "date": "2025-05",
+                "label": "The ICJ orders Venezuela on 1 May to refrain from holding Essequibo elections; Caracas rejects the order and proceeds with its 25 May regional vote.",
+                "sourceUrl": "https://www.theguardian.com/world/2025/may/02/venezuela-election-un-ruling-essequibo-guyana"
+            },
+            {
+                "date": "2026-05",
+                "label": "The ICJ holds two rounds of public merits hearings in The Hague (4–11 May), with both governments presenting full oral arguments before deliberations begin.",
+                "sourceUrl": "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/"
+            },
+            {
+                "date": "2026-07",
+                "label": "CARICOM's 51st Summit in Saint Lucia reaffirms support for the ICJ process and Guyana's sovereignty while flagging cross-border attacks on Guyanese forces.",
+                "sourceUrl": "https://caricom.org/communique-fifty-first-regular-meeting-of-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-saint-lucia/"
+            },
+            {
+                "date": "2026-11",
+                "label": "Uaru starts up after Stabroek crosses 1 billion barrels in September, lifting capacity toward 1.1 million bpd; Guyana rejects bilateral talks over Essequibo.",
+                "sourceUrl": "https://www.rigzone.com/news/guyana_to_reach_11_mmbpd_of_oil_production_as_uaru_starts_up-17-nov-2026-185098-article/"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "159,500 square kilometres",
+                "unit": "disputed territory",
+                "label": "Area of the Essequibo region—roughly two-thirds of Guyana's landmass, home to about 125,000 of its 800,000 citizens",
+                "asOf": "23 November 2026",
+                "sourceUrl": "https://canadacaribbeaninstitute.org/2026/11/23/guyana-says-no-bilateral-talks-with-venezuela-over-essequibo-as-the-icj-ruling-could-come-in-early-2027/"
+            },
+            {
+                "value": "1 billion barrels",
+                "unit": "cumulative offshore oil",
+                "label": "Total crude produced from Guyana's Stabroek block between December 2019 and September 2026",
+                "asOf": "28 September 2026",
+                "sourceUrl": "https://corporate.exxonmobil.com/locations/guyana/guyana-newsroom/2026/one-billion-barrels-guyanas-remarkable-journey-continues"
+            },
+            {
+                "value": "1.1 million barrels per day",
+                "unit": "installed offshore capacity",
+                "label": "Projected Stabroek block capacity by early 2027 following Uaru's November 2026 startup",
+                "asOf": "17 November 2026",
+                "sourceUrl": "https://www.rigzone.com/news/guyana_to_reach_11_mmbpd_of_oil_production_as_uaru_starts_up-17-nov-2026-185098-article/"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "south-china-sea-arbitral-award-ten-years",
+                "note": "Compare Venezuela's rejection of ICJ jurisdiction in Essequibo with China's non-recognition of the 2016 South China Sea arbitral award."
+            },
+            {
+                "caseId": "western-sahara-autonomy-self-determination",
+                "note": "Contrast legal title and local self-determination in Essequibo with competing sovereignty and UN frameworks in Western Sahara."
+            },
+            {
+                "caseId": "amazon-indigenous-co-governance",
+                "note": "Connect Amerindian land-title anxieties inside Guyana's Essequibo forests with broader Indigenous territorial governance across the Amazon basin."
             }
         ]
     },
@@ -969,7 +1269,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
     {
         "id": "amazon-indigenous-co-governance",
         "status": "active",
-        "reviewStatus": "update-in-progress",
+        "briefingVersion": 2,
         "title": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
         "subtitle": "Turning regional recognition into durable authority, finance, and territorial protection",
         "coverageRegion": "Americas & Caribbean",
@@ -987,26 +1287,26 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             "Regional cooperation"
         ],
         "actors": [
-            "Amazon Indigenous peoples and organizations",
-            "COICA",
-            "Amazon Cooperation Treaty Organization",
+            "Amazon Indigenous peoples and COICA",
+            "Amazon Cooperation Treaty Organization (ACTO)",
             "Amazonian national governments",
-            "Climate and conservation funders"
+            "Tropical Forest Forever Facility (TFFF) sponsors",
+            "State and foreign oil operators"
         ],
         "nexusNodeIds": [
             "LatinAmerica",
             "UN_OPEC"
         ],
-        "statusSummary": "The eight Amazon Cooperation Treaty states adopted the Bogotá Declaration on 22 August 2025, calling for coordinated Amazon protection, social participation, and integration of scientific and traditional knowledge. One day earlier, COICA welcomed the consensus approval of the Amazonian Mechanism of Indigenous Peoples (MAPI), describing a co-presidency structure with governmental and Indigenous delegates. WRI Brasil argues that implementation also depends on finance reaching forest protection, restoration, Indigenous peoples, and local communities.",
-        "whyItMatters": "The case moves beyond symbolic inclusion to ask whether Indigenous representatives receive continuing agenda-setting power, direct resources, and influence over decisions affecting territories and livelihoods.",
-        "updatedAt": "2026-08-09",
+        "statusSummary": "In August 2025, the eight Amazon Cooperation Treaty Organization (ACTO) states approved the Amazonian Indigenous Peoples Mechanism (MAPI) with a co-presidency pairing government and Indigenous delegates, one day before adopting the Bogotá Declaration. At COP30 in Belém in November 2025, 66 countries endorsed the Tropical Forest Forever Facility (TFFF) with over US$6.7 billion in announced pledges and a mandatory 20 per cent direct allocation for Indigenous peoples and local communities—still far below Brazil's initial US$25 billion sovereign target. On the ground in late 2026, extractive pressure persisted as Ecuador prepared bidding for Southeast Oil Round blocks overlapping 2.12 million hectares of Indigenous territory and Brazilian Indigenous nations challenged Petrobras offshore exploration.",
+        "whyItMatters": "The Amazon tests whether historic seats at regional and climate tables translate into direct funding, enforceable consent, and real authority over territories facing new oil and mining concessions.",
+        "updatedAt": "2026-12-21",
         "confidence": "high",
-        "uncertainty": "MAPI procedures, national implementation, funding channels, and participation practices may evolve. Regional declarations and recommendations should not be described as automatically binding domestic law.",
+        "uncertainty": "MAPI's operational procedures remain early-stage, TFFF capitalization is still short of its full target and conditional on donor disbursements, and regional declarations do not automatically override domestic hydrocarbon or mining permits.",
         "sensitivity": "standard",
-        "editorialCaution": "Indigenous peoples and organizations hold diverse positions and governance traditions. Avoid pan-Indigenous generalizations, obtain community-specific attribution, distinguish consultation from consent, and do not expose sensitive territorial information.",
+        "editorialCaution": "Amazonian Indigenous nations hold diverse governance traditions and positions; attribute claims to specific peoples or coalitions, distinguish consultation from free, prior, and informed consent, and avoid treating regional declarations as domestic law.",
         "featured": true,
-        "reviewCadenceDays": 90,
-        "reviewBy": "2026-11-07",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-06-19",
         "coordinates": {
             "latitude": -3.4653,
             "longitude": -62.2159
@@ -1015,28 +1315,28 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             "mode": "regional",
             "locations": [
                 {
-                    "label": "Leticia, Colombia",
-                    "latitude": -4.215,
-                    "longitude": -69.9406,
-                    "role": "Tri-border Amazon cooperation and Indigenous participation"
+                    "label": "Bogotá, Colombia",
+                    "latitude": 4.711,
+                    "longitude": -74.0721,
+                    "role": "Host of the August 2025 ACTO Summit where foreign ministers approved MAPI and presidents adopted the Bogotá Declaration"
                 },
                 {
-                    "label": "Manaus, Brazil",
-                    "latitude": -3.119,
-                    "longitude": -60.0217,
-                    "role": "Urban, research, river, and forest-economy nexus"
+                    "label": "Belém, Brazil",
+                    "latitude": -1.4558,
+                    "longitude": -48.4902,
+                    "role": "COP30 host city where 66 countries endorsed the Tropical Forest Forever Facility with a 20 per cent Indigenous allocation"
                 },
                 {
-                    "label": "Puyo, Ecuador",
-                    "latitude": -1.4924,
-                    "longitude": -78.002,
-                    "role": "Amazon Indigenous organizational perspective"
+                    "label": "Sarayaku and Pastaza, Ecuador",
+                    "latitude": -1.733,
+                    "longitude": -77.483,
+                    "role": "Kichwa territory and southeastern Amazon region confronting 2.12 million hectares of overlapping Southeast Oil Round blocks"
                 },
                 {
-                    "label": "Iquitos, Peru",
-                    "latitude": -3.7437,
-                    "longitude": -73.2516,
-                    "role": "River-dependent communities and Peruvian Amazon governance"
+                    "label": "Oiapoque, Brazil",
+                    "latitude": 3.8408,
+                    "longitude": -51.835,
+                    "role": "Northern Brazilian coast where Galibi Marworno and Karipuna leaders challenge state-backed Petrobras offshore exploration"
                 }
             ]
         },
@@ -1047,71 +1347,351 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "publishedAt": "2025-08-21",
                 "url": "https://coicamazonia.org/13933-2/",
                 "perspectiveType": "local",
-                "perspective": "Amazon-wide Indigenous organizational assessment of MAPI's design, legitimacy, and potential",
-                "supports": [
-                    "COICA says MAPI was approved by consensus after 18 negotiating sessions.",
-                    "COICA describes governmental and Indigenous co-presidency and a mandate to make recommendations on forests, territories, biodiversity, languages, and knowledge."
-                ]
+                "perspective": "Pan-Amazon Indigenous umbrella coalition representing over 500 Indigenous peoples",
+                "supports": "Consensus approval of MAPI after 18 negotiating sessions, paired governmental-Indigenous co-presidency, and mandate across forests, territories, languages, and biodiversity"
             },
             {
                 "title": "Bogotá Declaration: V Meeting of Presidents of the States Parties of the Amazon Cooperation Treaty",
-                "publisher": "Amazon Cooperation Treaty Organization",
+                "publisher": "Amazon Cooperation Treaty Organization (ACTO / OTCA)",
                 "publishedAt": "2025-08-22",
                 "url": "https://otca.org/en/wp-content/uploads/2025/08/BOGOTA-DECLARATION_Presidential-Summit.pdf",
                 "perspectiveType": "institutional",
-                "perspective": "Joint intergovernmental commitments of the eight Amazon Cooperation Treaty states",
-                "supports": [
-                    "The declaration calls for coordinated Amazon protection grounded in national sovereignty and regional cooperation.",
-                    "It recognizes Indigenous and local knowledge, participation, territorial protection, climate action, biodiversity, and sustainable livelihoods."
-                ]
+                "perspective": "Official intergovernmental summit declaration of the eight Amazon Cooperation Treaty states",
+                "supports": "Joint pledges linking national sovereignty, forest conservation, scientific and traditional knowledge, and regional climate-finance mobilization"
             },
             {
                 "title": "Principais temas para acompanhar na COP30",
                 "publisher": "WRI Brasil",
                 "publishedAt": null,
                 "sourceType": "living-reference",
-                "reviewedAt": "2026-08-09",
+                "reviewedAt": "2026-12-21",
                 "url": "https://www.wribrasil.org.br/cop30/principais-temas",
                 "perspectiveType": "independent",
-                "perspective": "Independent policy analysis connecting nature protection, food systems, adaptation, finance, and Indigenous and local-community roles",
-                "supports": [
-                    "The analysis argues that climate commitments require implementation through finance, adaptation, and national and subnational action.",
-                    "It identifies Indigenous peoples and local communities as vital to forest protection and calls for stronger tenure and nature-finance support."
-                ]
+                "perspective": "Independent policy analysis tracking climate implementation, nature finance, and Indigenous territorial tenure around COP30",
+                "supports": "Implementation gap between high-level climate pledges and direct finance reaching Indigenous and local forest stewards"
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "OTCA Gives Historic Green Light to Indigenous Rights in the Amazon",
+                "publisher": "Amazon Cooperation Treaty Organization (OTCA)",
+                "publishedAt": "2025-08-22",
+                "url": "https://otca.org/en/otca-gives-historic-green-light-to-indigenous-rights-in-the-amazon/",
+                "perspective": "Official ACTO release detailing MAPI's co-presidency parity and quoting Indigenous Affairs Coordinator Freddy Mamani and Brazil's Minister Sônia Guajajara"
+            },
+            {
+                "title": "Amazonian Presidents Approve the Bogotá Declaration, with Initiatives to Strengthen Forest Preservation",
+                "publisher": "Amazon Cooperation Treaty Organization (OTCA)",
+                "publishedAt": "2025-08-23",
+                "url": "https://otca.org/en/amazonian-presidents-approve-the-bogota-declaration-with-initiatives-to-strengthen-forest-preservation/",
+                "perspective": "Summit summary citing ACTO Secretary-General Martín von Hildebran's warning that 17% of the Amazon is deforested near the 25% collapse threshold"
+            },
+            {
+                "title": "Indigenous people gain formal role in Amazon Cooperation Treaty Organization",
+                "publisher": "Mongabay",
+                "publishedAt": "2025-08-28",
+                "url": "https://news.mongabay.com/short-article/2025/08/indigenous-people-gain-formal-role-in-amazon-cooperation-treaty-organization/",
+                "perspective": "Independent reporting on ACTO's first formal Indigenous body and Indigenous leaders asserting they are climate and environmental authorities"
+            },
+            {
+                "title": "Over USD 5.5 billion Announced for Tropical Forest Forever Facility as 53 Countries Endorse the Historic TFFF Launch Declaration",
+                "publisher": "COP30 Brasil Presidency",
+                "publishedAt": "2025-11-06",
+                "url": "https://cop30.br/en/news-about-cop30/2025/nov25/over-usd-5-5-billion-announced-for-tropical-forest-forever-facility-as-53-countries-endorse-the-historic-tfff-launch-declaration",
+                "perspective": "Official COP30 launch announcement detailing TFFF's US$125 billion target, World Bank trustee role, fossil-fuel exclusion, and mandatory 20% IPLC share"
+            },
+            {
+                "title": "COP30 ends with over US$ 6.7 billion for the TFFF",
+                "publisher": "Tropical Forest Forever Facility (TFFF)",
+                "publishedAt": "2025-11-27",
+                "url": "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/",
+                "perspective": "Post-summit tally confirming >US$6.7 billion in announced contributions and 66 country endorsements by the close of COP30"
+            },
+            {
+                "title": "The Amazon Spoke. Did World Leaders at COP30 Listen?",
+                "publisher": "Rainforest Foundation US",
+                "publishedAt": "2025-11-25",
+                "url": "https://rainforestfoundation.org/the-amazon-spoke-did-world-leaders-at-cop30-listen/",
+                "perspective": "Civil-society assessment balancing Brazil's 17-million-acre land-tenure package and US$1.8 billion tenure pledge against TFFF shortfalls and missing fossil-fuel roadmaps"
+            },
+            {
+                "title": "The Amazonian Community That Beat Big Oil Is Sharing Its Secrets",
+                "publisher": "Inside Climate News",
+                "publishedAt": "2026-11-01",
+                "url": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/",
+                "perspective": "Field reporting from Sarayaku, Ecuador, as Brazilian Galibi Marworno and Karipuna leaders study Kichwa legal resistance against state oil expansion"
+            },
+            {
+                "title": "Southeast Round threatens more than 2.12 million hectares of Indigenous territories in the Amazon",
+                "publisher": "Amazon Frontlines",
+                "publishedAt": "2026-11-06",
+                "url": "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/",
+                "perspective": "Territorial analysis of Ecuador's 14-block Southeast Oil Round (December 2026–January 2027 bidding) and the Ombudsman's October 2026 finding on Block 22"
             }
         ],
         "waypoints": [
             {
                 "nodeId": "LatinAmerica",
-                "title": "Treat Participation as Governance",
-                "perspectiveLabel": "COICA and Amazon Indigenous organizations",
+                "title": "From Guardians to Co-Governors",
+                "perspectiveLabel": "COICA and the eight ACTO member states",
                 "perspectiveType": "local",
-                "narration": "COICA presents MAPI as a permanent co-governance channel with paired governmental and Indigenous representation, while emphasizing that the mechanism must be strengthened in practice.",
-                "focusQuestion": "What authority, selection rules, and accountability would make co-governance meaningful across distinct peoples and states?"
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2025-08-21",
+                "narration": "In Bogotá on 21 August 2025, foreign ministers of all eight Amazon Cooperation Treaty Organization (ACTO) states approved by consensus the Amazonian Indigenous Peoples Mechanism (MAPI) [1, 4]. After 18 negotiating sessions, governments created a co-presidency pairing one state delegate and one Indigenous delegate from each member country to advise on deforestation, wildlife trafficking, languages, and ancestral knowledge [1, 4]. A coalition of basin Indigenous peoples declared at the summit: \"We are not only guardians: We are climate and environmental authorities\" [6].\n\nOne day later, presidents adopted the Bogotá Declaration as ACTO Secretary-General Martín von Hildebran warned that 17 per cent of the Amazon is already deforested—close to a 25 per cent collapse threshold [2, 5]. Formal seats mark a break from decades of state-only diplomacy, yet MAPI issues recommendations rather than binding orders [1, 6]. Co-governance earns lasting legitimacy only when Indigenous representatives shape policy before states issue permits.",
+                "focusQuestion": "What distinguishes an advisory seat inside a treaty organization from genuine shared governing authority?"
             },
             {
                 "nodeId": "UN_OPEC",
-                "title": "Translate a Regional Declaration",
-                "perspectiveLabel": "Amazon treaty institutions",
+                "title": "Follow the Forest Finance",
+                "perspectiveLabel": "COP30 Belém and the Tropical Forest Forever Facility",
                 "perspectiveType": "institutional",
-                "narration": "The Bogotá Declaration joins forest, water, biodiversity, climate, social participation, and sustainable-development commitments within an intergovernmental framework that still relies on national implementation.",
-                "focusQuestion": "Which commitments require common regional delivery, and which depend on enforceable domestic policy?"
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2025-11",
+                "narration": "Three months after Bogotá, regional pledges met global climate finance at COP30 in Belém, where more than 900 Indigenous delegates joined official debates [9]. On 6 November 2025, Brazil launched the Tropical Forest Forever Facility (TFFF) with the World Bank as trustee [7]. Its rules mandate that at least 20 per cent of payments go directly to Indigenous peoples and local communities, and by 22 November 66 countries had pledged over US$6.7 billion [7, 8].\n\nStill, donor pledges fell well short of Brazil's initial US$25 billion sovereign target meant to leverage US$100 billion in private capital, pushing organizers toward a revised US$10 billion goal for end-2026 [7, 9]. Brazil also advanced tenure across over 17 million acres alongside a renewed US$1.8 billion global tenure pledge [9]. Because global rainfall and carbon stability depend on standing Amazon forest, financial interdependence stalls whenever donor capital lags behind local stewardship [3, 9].",
+                "focusQuestion": "Why has direct climate finance to Indigenous communities lagged behind international pledges, and could the TFFF's 20 per cent rule change that?"
             },
             {
                 "nodeId": "LatinAmerica",
-                "title": "Follow Authority and Finance",
-                "perspectiveLabel": "Independent implementation analysis",
+                "title": "Subsoil Sovereignty Versus Ancestral Territory",
+                "perspectiveLabel": "Ecuador's Southeast Oil Round and Brazil's northern coast",
                 "perspectiveType": "independent",
-                "narration": "WRI Brasil's implementation lens highlights a practical test: whether finance and policy reach the communities protecting forests rather than stopping at high-level commitments.",
-                "focusQuestion": "How should funding, tenure outcomes, and community control be tracked without imposing a single outside model?"
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-11",
+                "narration": "Even as diplomats celebrated MAPI and TFFF, state oil agendas pressed directly onto Indigenous maps. On 6 November 2026, Amazon Frontlines warned that Ecuador's planned December 2026–January 2027 Southeast Oil Round overlaps 2.12 million hectares of Indigenous territory [11]. Covering 97 per cent of 13 blocks, the plan affects more than 521 communities, including 100 per cent of Andwa and Shiwiar lands, weeks after Ecuador's Ombudsman ruled unconsulted Block 22 planning violated Waorani rights [11].\n\nSimilar pressures surfaced in northern Brazil, where state-backed Petrobras began offshore exploration near Galibi Marworno and Karipuna territories around Oiapoque [10]. Across the Amazon, governments claim subsoil ownership even where communities hold formal surface titles, overlapping over 76.5 million acres of Indigenous land with oil and gas blocks [9, 10]. Overlapping claims turn sovereignty into a daily legal contest between state resource rights and Indigenous territorial self-determination.",
+                "focusQuestion": "How does state ownership of subsurface minerals and oil limit the territorial autonomy of titled Indigenous communities?"
             },
             {
                 "nodeId": "LatinAmerica",
-                "title": "Protect Difference Within the Amazon",
-                "perspectiveLabel": "Territorial and community diversity",
+                "title": "Transnational Indigenous Legal Power",
+                "perspectiveLabel": "Sarayaku and cross-border community alliances",
                 "perspectiveType": "local",
-                "narration": "A basin-wide mechanism can coordinate shared concerns, but it cannot substitute for the distinct rights, institutions, and consent processes of peoples in particular territories.",
-                "focusQuestion": "How can regional coordination preserve community-specific authority and free, prior, and informed participation?"
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-08",
+                "narration": "Confronted with state oil backing, Indigenous nations are pooling legal strategies across borders. In August 2026, Brazilian chiefs Guisel Marworno and Wagner Karipuna traveled up Ecuador's Bobonaza River to visit the Kichwa community of Sarayaku. Sarayaku expelled an oil company in 2003 and won a landmark 2012 Inter-American Court ruling on free, prior, and informed consultation [10]. Having sued over Brazil's offshore drilling plans in 2025, the visitors studied Sarayaku's \"Kawsak Sacha\" (Living Forest) framework and joined its August 2026 court follow-up [10].\n\nGrassroots networks cannot match state treasuries or oil majors dollar for dollar, and defenders face rising intimidation—Brazil ranked second-deadliest globally for environmental defenders the prior year [10]. Yet by linking regional human-rights courts, national ombudsmen, and transnational alliances, Indigenous communities turn legal precedent and moral authority into durable countervailing power [10, 11].",
+                "focusQuestion": "When can regional human-rights courts and cross-border Indigenous alliances effectively check state-backed extraction?"
+            }
+        ],
+        "concepts": [
+            "Legitimacy",
+            "Interdependence",
+            "Sovereignty",
+            "Power"
+        ],
+        "ibThemes": [
+            "rights-and-justice",
+            "development-and-sustainability"
+        ],
+        "background": "Signed in 1978 by Bolivia, Brazil, Colombia, Ecuador, Guyana, Peru, Suriname, and Venezuela, the Amazon Cooperation Treaty created ACTO to coordinate basin development around national sovereignty [2, 6]. For decades, foreign ministries dominated its agenda while more than 500 Indigenous peoples living across the rainforest lacked a permanent institutional seat [1, 6].\n\nThat exclusion narrowed in August 2025 when ACTO ministers approved MAPI by consensus and presidents endorsed the Bogotá Declaration ahead of COP30 in Belém [1, 4, 5]. In November 2025, Brazil and 65 partners launched the Tropical Forest Forever Facility with over US$6.7 billion pledged and 20 per cent reserved for Indigenous and local stewards [7, 8]. Still, COP30 omitted binding fossil-fuel and deforestation phaseout roadmaps [9].\n\nCommunities still carry frontline risk. Nearly 17 per cent of the Amazon is deforested near a projected 25 per cent tipping point, while over 76.5 million acres of Indigenous land overlap oil and gas blocks [5, 9]. Defenders confronting those projects also face rising intimidation and violence [10].",
+        "backgroundSources": [
+            "https://coicamazonia.org/13933-2/",
+            "https://otca.org/en/wp-content/uploads/2025/08/BOGOTA-DECLARATION_Presidential-Summit.pdf",
+            "https://otca.org/en/otca-gives-historic-green-light-to-indigenous-rights-in-the-amazon/",
+            "https://otca.org/en/amazonian-presidents-approve-the-bogota-declaration-with-initiatives-to-strengthen-forest-preservation/",
+            "https://news.mongabay.com/short-article/2025/08/indigenous-people-gain-formal-role-in-amazon-cooperation-treaty-organization/",
+            "https://cop30.br/en/news-about-cop30/2025/nov25/over-usd-5-5-billion-announced-for-tropical-forest-forever-facility-as-53-countries-endorse-the-historic-tfff-launch-declaration",
+            "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/",
+            "https://rainforestfoundation.org/the-amazon-spoke-did-world-leaders-at-cop30-listen/",
+            "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/"
+        ],
+        "keyTerms": [
+            {
+                "term": "Amazonian Indigenous Peoples Mechanism (MAPI)",
+                "definition": "Permanent ACTO body approved by consensus on 21 August 2025 with a co-presidency pairing one government delegate and one Indigenous delegate per member country to issue recommendations on forests, territories, and ancestral knowledge.",
+                "sourceUrl": "https://otca.org/en/otca-gives-historic-green-light-to-indigenous-rights-in-the-amazon/"
+            },
+            {
+                "term": "Tropical Forest Forever Facility (TFFF)",
+                "definition": "Blended-finance conservation fund launched at COP30 in Belém with the World Bank as trustee to pay countries for standing tropical forest, reserving at least 20 per cent directly for Indigenous peoples and local communities.",
+                "sourceUrl": "https://cop30.br/en/news-about-cop30/2025/nov25/over-usd-5-5-billion-announced-for-tropical-forest-forever-facility-as-53-countries-endorse-the-historic-tfff-launch-declaration"
+            },
+            {
+                "term": "Free, prior, and informed consent (FPIC)",
+                "definition": "International standard requiring states to consult Indigenous peoples before planning or approving projects affecting their lands—cited by Ecuador's Ombudsman in finding Block 22 planning violated Waorani rights.",
+                "sourceUrl": "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/"
+            },
+            {
+                "term": "Kawsak Sacha (Living Forest)",
+                "definition": "Sarayaku Kichwa declaration treating the entire rainforest—rivers, animals, plants, and spiritual beings—as a living subject with rights rather than exploitable resources.",
+                "sourceUrl": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/"
+            },
+            {
+                "term": "Amazon tipping point",
+                "definition": "Ecological threshold around 25 per cent deforestation—compared with roughly 17 per cent already cleared—beyond which large swaths of rainforest risk irreversible shift toward drier savanna.",
+                "sourceUrl": "https://otca.org/en/amazonian-presidents-approve-the-bogota-declaration-with-initiatives-to-strengthen-forest-preservation/"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "ACTO governments and COP30 Brasil Presidency (August–November 2025)",
+                "claim": "Creating MAPI's parity co-presidency and launching the TFFF with a mandatory 20 per cent Indigenous share marks a historic shift toward permanent co-governance and direct conservation finance.",
+                "counterBy": "Rainforest Foundation US and WRI Brasil (2025–2026)",
+                "counterClaim": "Pledges of US$6.7 billion fell far below Brazil's US$25 billion sovereign target, COP30 omitted binding fossil-fuel and deforestation roadmaps, and past climate funds stalled in intermediaries before reaching frontline communities.",
+                "sourceUrls": [
+                    "https://otca.org/en/otca-gives-historic-green-light-to-indigenous-rights-in-the-amazon/",
+                    "https://cop30.br/en/news-about-cop30/2025/nov25/over-usd-5-5-billion-announced-for-tropical-forest-forever-facility-as-53-countries-endorse-the-historic-tfff-launch-declaration",
+                    "https://rainforestfoundation.org/the-amazon-spoke-did-world-leaders-at-cop30-listen/",
+                    "https://www.wribrasil.org.br/cop30/principais-temas"
+                ]
+            },
+            {
+                "claimBy": "National extractive planners and state oil firms (Ecuador and Brazil, 2025–2026)",
+                "claim": "Subsurface hydrocarbon revenues fund national budgets and economic development; Petrobras states it held public meetings and maintains dialogue channels near Oiapoque.",
+                "counterBy": "Amazon Frontlines, Ecuador's Ombudsman, and Brazilian Indigenous lawyers (2026)",
+                "counterClaim": "Early oil bidding across 2.12 million hectares without consultation violates collective rights, and northern Amazon communities already sustain local bioeconomies rather than living in an \"economic vacuum\".",
+                "sourceUrls": [
+                    "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/",
+                    "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/"
+                ]
+            },
+            {
+                "claimBy": "Basin-wide institutional advocates (COICA and ACTO, August 2025)",
+                "claim": "A single permanent basin-wide forum gives more than 500 Indigenous peoples coordinated leverage across all eight ACTO member states.",
+                "counterBy": "Community-level defenders (Sarayaku and Oiapoque delegations, 2026)",
+                "counterClaim": "Regional councils cannot substitute for territory-specific consent, enforceable court rulings, and protection against local criminalization and violence.",
+                "sourceUrls": [
+                    "https://coicamazonia.org/13933-2/",
+                    "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "December 2026 – January 2027 (Ecuador Southeast Oil Round bidding window)",
+                "indicator": "Track whether Quito proceeds with bidding on the 14 Southeast Oil Round blocks despite the Ombudsman's October 2026 consultation finding and Indigenous legal challenges.",
+                "sourceUrl": "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/"
+            },
+            {
+                "date": "Late 2026 – 2027 (TFFF US$10 billion sovereign capitalization target)",
+                "indicator": "Monitor whether non-pledging major economies join Norway, Germany, Brazil, and Indonesia to reach Brazil's revised US$10 billion start-up threshold and operationalize direct 20 per cent IPLC disbursements.",
+                "sourceUrl": "https://rainforestfoundation.org/the-amazon-spoke-did-world-leaders-at-cop30-listen/"
+            },
+            {
+                "date": "2027 (6th Summit of Amazonian Presidents in Ecuador)",
+                "indicator": "Check whether MAPI holds regular annual co-chaired sessions ahead of Ecuador's 2027 summit and whether member states adopt binding follow-up on its recommendations.",
+                "sourceUrl": "https://otca.org/en/amazonian-presidents-approve-the-bogota-declaration-with-initiatives-to-strengthen-forest-preservation/"
+            }
+        ],
+        "examPrompts": [
+            "To what extent do intergovernmental conservation funds and co-governance bodies empower Indigenous peoples against state-backed resource extraction?",
+            "Evaluate the tension between national sovereignty over natural resources and the collective rights of Indigenous peoples."
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Over 900 Indigenous delegates shaped COP30 debates in Belém, COICA secured consensus approval for MAPI inside ACTO, and standing-forest finance became a headline outcome of the Bogotá and Belém summits.",
+                "sourceUrls": [
+                    "https://coicamazonia.org/13933-2/",
+                    "https://rainforestfoundation.org/the-amazon-spoke-did-world-leaders-at-cop30-listen/"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "MIXED",
+                "evidence": "Eight ACTO states created MAPI's co-presidency, 66 countries endorsed the TFFF with a 20 per cent Indigenous allocation, and Brazil expanded land tenure across 17 million acres—yet COP30 dropped binding fossil-fuel and deforestation roadmaps.",
+                "sourceUrls": [
+                    "https://otca.org/en/otca-gives-historic-green-light-to-indigenous-rights-in-the-amazon/",
+                    "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/",
+                    "https://rainforestfoundation.org/the-amazon-spoke-did-world-leaders-at-cop30-listen/"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "WEAK",
+                "evidence": "TFFF pledges reached US$6.7 billion—far below the initial US$25 billion sovereign target—while Ecuador moved toward late-2026 bidding on oil blocks overlapping 2.12 million hectares of Indigenous land and Petrobras advanced exploration near Oiapoque.",
+                "sourceUrls": [
+                    "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/",
+                    "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/",
+                    "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "National governments and oil majors wield licensing, budget, and security power over subsurface resources, while Indigenous nations counter through regional human-rights rulings, domestic ombudsmen, and global climate visibility.",
+            "sovereignty": "Amazonian states invoke territorial sovereignty over oil and forests in the Bogotá Declaration, colliding with Indigenous demands for territorial autonomy and free, prior, and informed consent.",
+            "legitimacy": "ACTO's creation of MAPI and Brazil's 20 per cent TFFF rule recognize that forest governance lacks legitimacy without Indigenous authority—yet proceeding with oil rounds without consultation undercuts that claim.",
+            "interdependence": "With 17 per cent of the Amazon deforested near a 25 per cent collapse threshold, global climate stability depends on local Indigenous stewardship, while local conservation depends on reliable international finance."
+        },
+        "essayBuilder": {
+            "prompt": "To what extent do intergovernmental conservation funds and co-governance bodies empower Indigenous peoples against state-backed resource extraction?",
+            "claim": "New basin and climate institutions give Indigenous peoples formal standing and dedicated funding rules, but they remain too weak to halt state-licensed oil expansion without domestic legal enforcement.",
+            "evidence": "In August 2025, ACTO created MAPI with equal government and Indigenous co-presidency, and COP30 closed with 66 countries backing the TFFF's mandatory 20 per cent direct share for Indigenous and local communities alongside US$6.7 billion in pledges. Yet by November 2026, Ecuador scheduled bidding on Southeast Oil Round blocks overlapping 2.12 million hectares of Indigenous territory, and Petrobras explored off northern Brazil near Indigenous coastal lands.",
+            "counterClaim": "Formal recognition still shifts bargaining leverage: Brazil advanced Indigenous tenure across 17 million acres at COP30, Ecuador's Ombudsman ruled unconsulted Block 22 planning violated Waorani rights, and Sarayaku's 2012 Inter-American Court precedent continues guiding cross-border lawsuits.",
+            "judgment": "On balance, intergovernmental bodies elevate Indigenous voices and create financial benchmarks, yet stopping unwanted extraction still depends on enforceable national courts, domestic land titles, and sustained community mobilization.",
+            "sourceUrls": [
+                "https://otca.org/en/otca-gives-historic-green-light-to-indigenous-rights-in-the-amazon/",
+                "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/",
+                "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/",
+                "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/"
+            ]
+        },
+        "timeline": [
+            {
+                "date": "2012",
+                "label": "The Inter-American Court of Human Rights rules Ecuador violated Sarayaku's rights by permitting oil exploration without consultation, setting a regional FPIC precedent.",
+                "sourceUrl": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/"
+            },
+            {
+                "date": "2025-08-21",
+                "label": "ACTO foreign ministers approve MAPI by consensus after 18 sessions; Amazonian presidents adopt the Bogotá Declaration the next day.",
+                "sourceUrl": "https://otca.org/en/otca-gives-historic-green-light-to-indigenous-rights-in-the-amazon/"
+            },
+            {
+                "date": "2025-11",
+                "label": "COP30 in Belém launches the Tropical Forest Forever Facility with 66 country endorsements, over US$6.7 billion pledged, and a mandatory 20 per cent Indigenous allocation.",
+                "sourceUrl": "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/"
+            },
+            {
+                "date": "2026-08",
+                "label": "Brazilian Galibi Marworno and Karipuna chiefs visit Sarayaku to study anti-oil legal resistance as Sarayaku petitions the Inter-American Court on Living Forest recognition.",
+                "sourceUrl": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/"
+            },
+            {
+                "date": "2026-10",
+                "label": "Ecuador's Ombudsman finds that early Hydrocarbon Roadmap planning for Block 22 without consultation violated Waorani collective rights.",
+                "sourceUrl": "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/"
+            },
+            {
+                "date": "2026-11",
+                "label": "Amazon Frontlines warns Ecuador's planned December 2026–January 2027 Southeast Oil Round overlaps 2.12 million hectares of Indigenous territory.",
+                "sourceUrl": "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "US$6.7 billion",
+                "unit": "announced TFFF pledges",
+                "label": "Contributions announced for the Tropical Forest Forever Facility by the end of COP30, against Brazil's initial US$25 billion sovereign target",
+                "asOf": "27 November 2025",
+                "sourceUrl": "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/"
+            },
+            {
+                "value": "20 per cent",
+                "unit": "mandatory Indigenous share",
+                "label": "Minimum share of Tropical Forest Forever Facility conservation payments reserved directly for Indigenous peoples and local communities",
+                "asOf": "6 November 2025",
+                "sourceUrl": "https://cop30.br/en/news-about-cop30/2025/nov25/over-usd-5-5-billion-announced-for-tropical-forest-forever-facility-as-53-countries-endorse-the-historic-tfff-launch-declaration"
+            },
+            {
+                "value": "2.12 million hectares",
+                "unit": "overlapping Indigenous land",
+                "label": "Indigenous Amazonian territory in Ecuador overlapping 13 planned Southeast Oil Round blocks scheduled for late-2026/early-2027 bidding",
+                "asOf": "6 November 2026",
+                "sourceUrl": "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "guyana-venezuela-essequibo-icj",
+                "note": "Compare pan-Amazon Indigenous co-governance and oil-block resistance with Amerindian land-title anxieties inside Guyana's disputed Essequibo region."
+            },
+            {
+                "caseId": "colombia-peace-accord-ten-year-test",
+                "note": "Contrast regional Amazon conservation governance with local land, security, and implementation barriers in rural Colombia."
+            },
+            {
+                "caseId": "vanuatu-pacific-icj-climate-opinion",
+                "note": "Compare Indigenous legal advocacy at the Inter-American Court with Pacific small-island states using international law for climate accountability."
             }
         ]
     },
