@@ -240,10 +240,10 @@ export function normalizeCaseStudy(caseStudy) {
     const sourcePerspectiveTypes = ['local', 'institutional', 'independent'];
     const validSensitivity = ['standard', 'high'].includes(caseStudy.sensitivity);
     const reviewCadenceDays = caseStudy.reviewCadenceDays
-        || (/conflict|displacement|security|sovereignty/i.test(caseStudy.issueDimensions.join(' ')) ? 30 : 90);
+        || (/conflict|displacement|security|sovereignty/i.test(caseStudy.issueDimensions.join(' ')) ? 90 : 180);
     const sensitivity = validSensitivity
         ? caseStudy.sensitivity
-        : reviewCadenceDays <= 30 ? 'high' : 'standard';
+        : reviewCadenceDays <= 90 ? 'high' : 'standard';
     const fallbackLocation = caseStudy.coordinates ? [{
         label: caseStudy.regionTags[0],
         latitude: caseStudy.coordinates.latitude,

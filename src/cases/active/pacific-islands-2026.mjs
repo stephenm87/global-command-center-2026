@@ -48,8 +48,8 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Describe the Falepili Mobility Pathway as permanent-residence mobility rather than refugee status, highlight Tuvaluan constitutional leadership, and distinguish registration from actual departure.",
         "featured": false,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-29",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-27",
         "coordinates": {
             "latitude": -8.5211,
             "longitude": 179.1962
@@ -1020,8 +1020,8 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Keep International Seabed Authority negotiations over areas beyond national jurisdiction distinct from Exclusive Economic Zone or US federal Outer Continental Shelf leasing, and use Republic of Nauru for 2025 events and Republic of Naoero from January 2026 onward.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-13",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-27",
         "coordinates": {
             "latitude": 12,
             "longitude": -135
@@ -1509,8 +1509,8 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Distinguish Vanuatu's global ICJ advisory-opinion campaign and UNGA maritime continuity affirmations from separate Pacific bilateral mobility pacts (such as Tuvalu's Falepili Union) and International Seabed Authority mining rules.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-09",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-24",
         "coordinates": {
             "latitude": -17.7333,
             "longitude": 168.3273

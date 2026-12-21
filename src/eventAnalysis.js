@@ -41,6 +41,26 @@ const CATEGORY_CHALLENGES = {
     }
 };
 
+const PUBLISHER_DOMAIN_PATTERN = /\b[a-z0-9-]+\.(?:com|org|net|int|edu|gov|co\.[a-z]{2})\b/i;
+
+export function isPublisherOnlyActor(event) {
+    if (!event || event.isCaseStudy) return false;
+    const players = String(event['Key Player/Organization'] || '').trim();
+    const source = String(event.Source || '').trim();
+    if (!players) return true;
+    if (source && players.toLowerCase() === source.toLowerCase()) return true;
+    if (event.isLive && (PUBLISHER_DOMAIN_PATTERN.test(players) || /^(news source|un news|reliefweb|allafrica)$/i.test(players))) {
+        return true;
+    }
+    return false;
+}
+
+function cleanLiveImpact(impact) {
+    const raw = String(impact || '').trim();
+    if (!raw || /open link to read full report at source/i.test(raw)) return '';
+    return raw;
+}
+
 /**
  * Generate 5W1H analysis from event data fields
  * Extracts structured Who/What/When/Where/Why/How from the event's CSV/live fields
@@ -79,15 +99,25 @@ export function generate5W1H(event, referenceDate) {
         && Number.isFinite(Number.parseFloat(event.Longitude))
         && event.coverage?.locationPrecision !== 'global-unmapped';
 
+    const publisherOnly = isPublisherOnlyActor(event);
+    const analyticalActors = publisherOnly ? 'The state and non-state actors involved' : players;
+    const effectiveImpact = event.isLive ? cleanLiveImpact(impact) : impact;
+    const sourceName = event.Source || players;
+    const regionLabel = event.coverage?.region ? ` · ${event.coverage.region}` : '';
+
     return {
-        who: `Primary actors: ${entity}. Key players: ${players}.`,
-        what: `${topic}${impact ? '. ' + impact.substring(0, 200) : ''}`,
+        who: publisherOnly
+            ? `Reported by ${sourceName}${regionLabel}. Open the source article to identify the named state and non-state actors.`
+            : `Primary actors: ${entity}. Key players: ${players}.`,
+        what: effectiveImpact && effectiveImpact !== topic
+            ? `${topic}${effectiveImpact ? '. ' + effectiveImpact.substring(0, 200) : ''}`
+            : (topic || entity),
         where: hasValidCoords
-            ? `Geolocation: ${parseFloat(event.Latitude).toFixed(1)}°, ${parseFloat(event.Longitude).toFixed(1)}° — ${entity}`
+            ? `Geolocation: ${parseFloat(event.Latitude).toFixed(1)}°, ${parseFloat(event.Longitude).toFixed(1)}°${event.coverage?.matchedPlace ? ` (${event.coverage.matchedPlace})` : ''} — ${entity}`
             : `Global / Transnational (no single map pin) — ${entity}`,
         when: timeline,
-        why: generateWhy(category, entity, impact),
-        how: generateHow(category, players, impact)
+        why: generateWhy(category, entity, effectiveImpact),
+        how: generateHow(category, analyticalActors, effectiveImpact)
     };
 }
 
@@ -150,10 +180,13 @@ export function getGlobalChallenges(event) {
     }
     const category = event.Broad_Category;
     const challengeGenerators = CATEGORY_CHALLENGES[category] || {};
+    const normalizedEvent = isPublisherOnlyActor(event)
+        ? { ...event, 'Key Player/Organization': 'the state and non-state actors involved' }
+        : event;
 
     const result = {};
     Object.entries(challengeGenerators).forEach(([challenge, generator]) => {
-        result[challenge] = generator(event);
+        result[challenge] = generator(normalizedEvent);
     });
     return result;
 }

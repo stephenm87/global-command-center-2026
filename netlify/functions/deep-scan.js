@@ -138,8 +138,15 @@ exports.handler = async (event) => {
 
     const headers = security.headers;
 
+    let parsedBody;
     try {
-        const { url } = JSON.parse(event.body || '{}');
+        parsedBody = JSON.parse(event.body || '{}');
+    } catch {
+        return { statusCode: 400, headers, body: JSON.stringify({ error: 'Invalid JSON request body.' }) };
+    }
+
+    try {
+        const { url } = parsedBody && typeof parsedBody === 'object' ? parsedBody : {};
         if (typeof url !== 'string' || !url.trim()) {
             return { statusCode: 400, headers, body: JSON.stringify({ error: 'URL required' }) };
         }

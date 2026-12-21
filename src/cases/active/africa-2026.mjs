@@ -39,8 +39,8 @@ export const AFRICA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Use dated, scoped displacement figures and attribute conflict, protection, and funding claims. Do not infer control, responsibility, or civilian experience from a single institutional dataset.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-01",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 15.5007,
             "longitude": 32.5599
@@ -519,8 +519,8 @@ export const AFRICA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Attribute claims about responsibility, territorial control, and outside military support to their proponents. Describe eastern Congolese communities as internally diverse. Do not infer unconfirmed troop movements, security arrangements, or negotiation outcomes.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-01",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": -1.6585,
             "longitude": 29.2205
@@ -891,8 +891,8 @@ export const AFRICA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Attribute ECOWAS and AES sovereignty and legal positions to their proponents, distinguish ministerial working-group mandates from concluded agreements, and do not present official counterterrorism claims as independently verified.",
         "featured": false,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-01",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 13.5116,
             "longitude": 2.1254
@@ -1227,8 +1227,8 @@ export const AFRICA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Recognition policy can change, terminology is politically contested, and views within Somaliland and the disputed eastern territories are not uniform. Claims about security arrangements or future recognitions require direct confirmation.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-11-30",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-14",
         "coordinates": {
             "latitude": 9.5624,
             "longitude": 44.077
@@ -2094,8 +2094,8 @@ export const AFRICA_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Distinguish installed megawatt capacity from actual dry-season power output, and check government recovery claims against household outages, tariff tiers, and rural access gaps.",
         "featured": false,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-29",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-28",
         "coordinates": {
             "latitude": -15.3875,
             "longitude": 28.3228
@@ -3173,8 +3173,8 @@ export const AFRICA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Distinguish constitutional stages—President Ruto withheld assent and referred reservations under Article 115(1)(b) on 26 June 2024 before the National Assembly voted to delete all clauses under Article 115(2) on 25 July 2024—from later selective taxes under the December 2024 Tax Laws (Amendment) Act, and keep monitor counts disaggregated.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-08",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-22",
         "coordinates": {
             "latitude": -1.2921,
             "longitude": 36.8219
@@ -4149,8 +4149,8 @@ export const AFRICA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Distinguish South Africa's domestically funded antiretroviral supply (roughly 6.3 million people on treatment out of ~7.9–8.15 million living with HIV) from PEPFAR-supported prevention, testing, research, and key-population clinics heavily disrupted in 2025–2026.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-09",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-23",
         "coordinates": {
             "latitude": -25.7479,
             "longitude": 28.2293

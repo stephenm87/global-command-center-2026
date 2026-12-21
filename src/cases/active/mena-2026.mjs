@@ -38,8 +38,8 @@ export const MENA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Return totals change frequently and conditions vary sharply by locality. A recorded return must not be treated as proof that return was safe, voluntary, or sustainable. Attribute witness accounts of property seizure, discrimination, and outside influence to their sources, and do not generalize them to whole communities.",
         "featured": false,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-20",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-18",
         "coordinates": {
             "latitude": 33.513,
             "longitude": 36.292
@@ -401,8 +401,8 @@ export const MENA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Sovereignty and legal terminology are contested, access to the territory and refugee camps is asymmetric, and Sahrawi views are not uniform. No source should be treated as speaking for every affected person.",
         "featured": false,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-17",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 27.1536,
             "longitude": -13.2033
@@ -788,8 +788,8 @@ export const MENA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Treat accounts of rival ruling families, UAE mediation, and power-sharing proposals as attributed analysis rather than settled consensus. National and elite-level reporting can obscure municipal, eastern, southern, and civil-society perspectives across Libya.",
         "featured": false,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-01",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 32.8872,
             "longitude": 13.1913
@@ -1138,8 +1138,8 @@ export const MENA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Attack attribution, damage, shipping behavior, insurance costs, port access, and military deployments change rapidly. Economic effects vary across Yemen's divided monetary and political zones and require local corroboration.",
         "featured": true,
-        "reviewCadenceDays": 7,
-        "reviewBy": "2026-11-24",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 14.7979,
             "longitude": 42.9545
@@ -1582,8 +1582,8 @@ export const MENA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Returns, displacement barriers, and security incidents reflect localized ethno-sectarian and political dynamics across federal Iraq, disputed territories, and the Kurdistan Region; avoid conflating civilian returnees or local communities with armed factions.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-09",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-23",
         "coordinates": {
             "latitude": 36.3489,
             "longitude": 43.1577

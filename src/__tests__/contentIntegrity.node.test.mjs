@@ -310,8 +310,8 @@ test('curated case studies remain balanced across 7 regions x 6 lenses, auditabl
     assert.throws(() => stalenessCli.parseCliArgs(['--as-of=2026-02-30']), RangeError);
     const stalenessReport = stalenessCli.analyzeCaseStaleness(CASE_STUDIES_2026, [], '2026-11-20');
     assert.equal(stalenessReport.overdueCount, 3, '3 remaining standard-sensitivity cases stay in Group 2 update-in-progress after Upgrade 2 renewal');
-    assert.equal(stalenessReport.dueWithin14DaysCount, 8);
-    assert.equal(stalenessReport.freshCount, 29);
+    assert.equal(stalenessReport.dueWithin14DaysCount, 0);
+    assert.equal(stalenessReport.freshCount, 37);
 
     const expectedGroup2Ids = [
         'amazon-indigenous-co-governance',

@@ -1,5 +1,6 @@
 import { useId, useState } from 'react';
 import { readStoredJson, writeStoredJson } from '../localState.mjs';
+import { safeHttpUrl } from '../navigationState.mjs';
 
 export const GO_DEEPER_STORAGE_KEY = 'gcc.briefings.goDeeperOpen';
 
@@ -107,13 +108,19 @@ export function SourceLinks({ urls, sourceIndex, label = 'Source' }) {
             {list.map((url, index) => {
                 const source = sourceIndex.get(url);
                 const prefix = source?.number ? `[${source.number}] ` : '';
+                const safeUrl = safeHttpUrl(url);
+                const text = source ? `${prefix}${source.publisher}${source.dateLabel ? `, ${source.dateLabel}` : ''}` : 'Open source';
                 return (
                     <span key={url}>
                         {index > 0 && '; '}
-                        <a href={url} target="_blank" rel="noopener noreferrer">
-                            {source ? `${prefix}${source.publisher}${source.dateLabel ? `, ${source.dateLabel}` : ''}` : 'Open source'}
-                            <span className="sr-only"> (opens in a new tab)</span>
-                        </a>
+                        {safeUrl ? (
+                            <a href={safeUrl} target="_blank" rel="noopener noreferrer">
+                                {text}
+                                <span className="sr-only"> (opens in a new tab)</span>
+                            </a>
+                        ) : (
+                            <span>{text}</span>
+                        )}
                     </span>
                 );
             })}

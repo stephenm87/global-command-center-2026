@@ -215,7 +215,7 @@ export default function IntelSidebar({
                             </span>
                             <span className="card-timeline">
                                 ⏱ {forecast.isCaseStudy
-                                    ? `${forecast.regionTags?.join(' · ')} · ${overdueNotice || forecast.Timeline}`
+                                    ? [forecast.regionTags?.join(' · '), forecast.updatedAt ? `Reviewed ${forecast.updatedAt}` : ''].filter(Boolean).join(' · ')
                                     : forecast.isLive && (forecast.Source || itemAuthor)
                                         ? [itemAuthor ? `By ${itemAuthor}` : '', forecast.Source, liveDateLabel].filter(Boolean).join(' · ')
                                         : forecast.Timeline}

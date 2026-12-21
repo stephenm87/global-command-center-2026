@@ -26,6 +26,7 @@ export default function DetailModal({
     const activeTheory = theories[activeTheoryKey];
     const validReportUrl = safeHttpUrl(selectedForecast.url);
     const overdueNotice = selectedForecast.isCaseStudy ? getCaseReviewNotice(selectedForecast) : null;
+    const isUpdateInProgress = selectedForecast.reviewStatus === 'update-in-progress';
     const itemAuthor = selectedForecast.author || selectedForecast.coverage?.author || '';
     const isAnalysisItem = selectedForecast.isLive && selectedForecast.coverage?.contentType === 'analysis';
 
@@ -67,7 +68,7 @@ export default function DetailModal({
                         <section className="case-study-overview" aria-label="Verified case-study evidence">
                             {overdueNotice && (
                                 <div className="case-study-update-notice" role="status">
-                                    <strong>Editorial review notice:</strong> {overdueNotice} (scheduled review {selectedForecast.reviewBy}).
+                                    <strong>{isUpdateInProgress ? 'Editorial review notice:' : 'Snapshot note:'}</strong> {overdueNotice} (scheduled review {selectedForecast.reviewBy}).
                                 </div>
                             )}
                             <div className="case-study-meta">
@@ -76,10 +77,10 @@ export default function DetailModal({
                                 <span>{selectedForecast.confidence} source confidence</span>
                                 {selectedForecast.reviewBy && (
                                     <time
-                                        className={isReviewOverdue(selectedForecast.reviewBy) ? 'review-overdue' : ''}
+                                        className={isUpdateInProgress && isReviewOverdue(selectedForecast.reviewBy) ? 'review-overdue' : ''}
                                         dateTime={selectedForecast.reviewBy}
                                     >
-                                        {overdueNotice || `Review by ${selectedForecast.reviewBy}`}
+                                        {`Scheduled review ${selectedForecast.reviewBy}`}
                                     </time>
                                 )}
                             </div>
@@ -99,6 +100,7 @@ export default function DetailModal({
                                     <ul>
                                         {selectedForecast.sources.map(source => {
                                             const sourceHref = safeHttpUrl(source.url);
+                                            const supportsText = typeof source.supports === 'string' ? source.supports.trim() : '';
                                             return (
                                                 <li key={source.url || source.title}>
                                                     {source.perspectiveType && (
@@ -114,7 +116,11 @@ export default function DetailModal({
                                                         {source.dateLabel ? ` · ${source.dateLabel}` : ''}
                                                         {source.perspective ? ` · ${source.perspective}` : ''}
                                                     </span>
-                                                    {source.supports && <small>Supports: {source.supports}</small>}
+                                                    {supportsText && (
+                                                        <small>
+                                                            {/^supports\b/i.test(supportsText) ? supportsText : `Supports: ${supportsText}`}
+                                                        </small>
+                                                    )}
                                                 </li>
                                             );
                                         })}
@@ -437,7 +443,20 @@ export default function DetailModal({
                             )}
 
                             {deepScanResult?.error && (
-                                <div className={`scan-error${deepScanResult.requiresAuth ? ' scan-error--auth' : ''}`} role="alert">
+                                <div
+                                    ref={el => {
+                                        if (el && typeof el.scrollIntoView === 'function') {
+                                            const reduceMotion = typeof window !== 'undefined'
+                                                && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+                                            el.scrollIntoView({
+                                                behavior: reduceMotion ? 'auto' : 'smooth',
+                                                block: 'nearest',
+                                            });
+                                        }
+                                    }}
+                                    className={`scan-error${deepScanResult.requiresAuth ? ' scan-error--auth' : ''}`}
+                                    role="alert"
+                                >
                                     <span>{deepScanResult.requiresAuth ? '🔒' : '⚠'} {deepScanResult.error}</span>
                                     {deepScanResult.requiresAuth && (
                                         <button

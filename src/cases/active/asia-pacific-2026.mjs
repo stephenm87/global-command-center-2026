@@ -37,8 +37,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Access constraints limit independent observation, so casualty counts, local control, and new displacement estimates require cautious attribution and frequent updates.",
         "featured": false,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-17",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 19.745,
             "longitude": 96.1297
@@ -778,8 +778,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Official descriptions of incidents and legal meaning are contested. Each state claim should remain attributed, and operational developments at sea require separate, incident-specific verification.",
         "featured": false,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-17",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 10.377,
             "longitude": 114.366
@@ -1198,8 +1198,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Attribute Indian security and jurisdictional claims and Pakistani treaty-law claims directly to each government, and distinguish temporary flow swings from permanent river diversion.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-13",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-27",
         "coordinates": {
             "latitude": 32.5,
             "longitude": 73.5
@@ -2181,8 +2181,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Whether the extended preparatory window through 24 November 2029 translates into durable export diversification, domestic institutional reform, and negotiated post-graduation trade terms with major partners remains contested.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-16",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-15",
         "coordinates": {
             "latitude": 23.8103,
             "longitude": 90.4125
@@ -2323,8 +2323,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "The treaty reduces formal territorial uncertainty, but local implementation, property access, compensation questions, infrastructure, and public acceptance remain uneven and less visible than national ceremonies.",
         "featured": true,
-        "reviewCadenceDays": 60,
-        "reviewBy": "2027-01-16",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 40.0626,
             "longitude": 70.8194
@@ -2625,8 +2625,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Investment announcements do not by themselves establish local welfare or environmental outcomes. The WTO appeal remains procedurally unresolved, and conditions vary across mining regions and firms.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-17",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": -2.996,
             "longitude": 121.948
@@ -2920,8 +2920,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Distinguish macroeconomic stabilization indicators such as primary fiscal surpluses and reserve accumulation from uneven household poverty, child nutrition, and district-level disaster losses across provinces and the estate sector.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-09",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-23",
         "coordinates": {
             "latitude": 6.9271,
             "longitude": 79.8612
@@ -3898,8 +3898,8 @@ export const ASIA_PACIFIC_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Distinguish Australia's 2021 News Media Bargaining Code (which pressured designated platforms carrying news into fee talks) from its August 2026 News Bargaining Incentive tax charge (which applies even when platforms drop news links); figures reflect Australian dollar thresholds.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-26",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-25",
         "coordinates": {
             "latitude": -35.2809,
             "longitude": 149.13

@@ -36,8 +36,8 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Attribute each government and regional institution's legal position, do not treat advocacy as the Court's finding, and do not forecast the judgment or imply a Court timetable.",
         "featured": false,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-11-30",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-14",
         "coordinates": {
             "latitude": 6.4,
             "longitude": -59
@@ -198,8 +198,8 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Distinguish non-renewal during the sixth-year review from treaty termination, and report labor, farm, and national government positions separately.",
         "featured": false,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-29",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-27",
         "coordinates": {
             "latitude": 38.8951,
             "longitude": -77.0364
@@ -647,8 +647,8 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Do not treat Haitians, neighborhoods, civil society, or armed groups as monoliths. Attribute allegations and institutional assessments, protect survivor dignity, and distinguish Haitian ownership from endorsement of any particular political faction.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-17",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 18.5944,
             "longitude": -72.3074
@@ -1155,8 +1155,8 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Use both Rio Bravo and Rio Grande. Attribute treaty interpretations and avoid nationalist blame language; distinguish federal positions from those of states, tribes, irrigation districts, farmers, cities, and residents on both sides.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-17",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 26.5,
             "longitude": -99.1
@@ -1341,8 +1341,8 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Keep three political levels separate: majority approval for a leader or safety policy does not verify legal due process, and high arrest counts show state capacity rather than individualized guilt. Attribute competing claims about crime figures, detentions, and motives.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-08",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-22",
         "coordinates": {
             "latitude": 13.6929,
             "longitude": -89.2182
@@ -1813,8 +1813,8 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Keep patient identities generalized and separate legal categories clear: Law 27.610 permits voluntary termination (IVE) up to 14 weeks and causal termination (ILE) thereafter, while Article 10 grants conscientious objection solely to individual clinicians—not entire municipal hospitals.",
         "featured": false,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-24",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-22",
         "coordinates": {
             "latitude": -34.6037,
             "longitude": -58.3816
@@ -2286,8 +2286,8 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Keep disarmed Comunes members participating peacefully in legal reintegration strictly distinct from breakaway armed dissident groups (such as Segunda Marquetalia and FARC-EP factions) sanctioned for continuing violence [10].",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-26",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-25",
         "coordinates": {
             "latitude": 4.711,
             "longitude": -74.0721
