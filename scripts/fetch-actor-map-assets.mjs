@@ -388,6 +388,62 @@ const TEXTURES = [
         height: 1152,
         quality: 74,
     },
+    {
+        file: 'usmca-region.jpg',
+        bbox: [-126, 12, -58, 58],
+        width: 2040,
+        height: 1380,
+        quality: 75,
+    },
+    {
+        file: 'usmca-local.jpg',
+        bbox: [-106, 16, -70, 48],
+        width: 1800,
+        height: 1600,
+        quality: 74,
+    },
+    {
+        file: 'mekong-region.jpg',
+        bbox: [92, 4, 116, 30],
+        width: 1920,
+        height: 2080,
+        quality: 74,
+    },
+    {
+        file: 'mekong-local.jpg',
+        bbox: [98, 8, 110, 22],
+        width: 1920,
+        height: 2240,
+        quality: 74,
+    },
+    {
+        file: 'amazon-region.jpg',
+        bbox: [-84, -14, -40, 12],
+        width: 2200,
+        height: 1300,
+        quality: 75,
+    },
+    {
+        file: 'amazon-local.jpg',
+        bbox: [-81, -8, -45, 8],
+        width: 2160,
+        height: 960,
+        quality: 75,
+    },
+    {
+        file: 'rio-bravo-region.jpg',
+        bbox: [-118, 14, -88, 38],
+        width: 2100,
+        height: 1680,
+        quality: 75,
+    },
+    {
+        file: 'rio-bravo-local.jpg',
+        bbox: [-109, 23, -95, 34],
+        width: 2100,
+        height: 1650,
+        quality: 74,
+    },
 ];
 
 // Matches the mockup's Canvas 2D compositing pass byte-for-byte:
