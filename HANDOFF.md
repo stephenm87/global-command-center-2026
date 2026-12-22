@@ -2,6 +2,20 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-12-21 - Antigravity - PR #81 Batch 4 Actor Maps (`feat/actor-map-rollout-4`; DO NOT MERGE - awaiting owner sign-off) & PR #80 Source-Link Audit (`fix/source-link-health-audit`; DO NOT MERGE)
+- **Track 2 (`feat/actor-map-rollout-4`, PR #81; data, terrain assets, and `expectedActorMaps.mjs` registry only - `0` component/test assertion edits, `KNOWN_MAIN_PLACE_GRAZES` and `countries-50m.json` untouched):**
+  - Added 4 interactive 3D/2D `actorMap` rollouts (`14 -> 18` of 40 active briefings), each with 4 guided steps + `all`, GeoNames-verified coordinates, single-source `sourceUrl` per actor/connection, neutral disputed-border `boundaryNote`, and `0` clusters in numbered steps:
+    - `sudan-displacement-regional-spillover` (`src/cases/active/africa-2026.mjs`): `9` actors, `9` connections, `sudan-conflict-cluster` in `step all`, `sudan-{region,local}.{jpg,webp}` (`<= 409 KB` JPG / `221 KB` WebP).
+    - `sahel-after-ecowas-regional-order` (`src/cases/active/africa-2026.mjs`): `8` actors, `9` connections, AES `bloc`, `aes-sahel-cluster` in `step all`, `sahel-{region,local}.{jpg,webp}` (`<= 307 KB` JPG / `123 KB` WebP).
+    - `red-sea-yemen-humanitarian-economy` (`src/cases/active/mena-2026.mjs`): `7` actors, `10` connections, `yemen-corridor-cluster` in `step all`, `red-sea-{region,local}.{jpg,webp}` (`<= 452 KB` JPG / `252 KB` WebP).
+    - `south-china-sea-arbitral-award-ten-years` (`src/cases/active/asia-pacific-2026.mjs`): `7` actors, `9` connections, ASEAN `bloc`, `philippines-eez-cluster` in `step all`, `south-china-sea-{region,local}.{jpg,webp}` (`<= 406 KB` JPG / `197 KB` WebP).
+  - Updated `scripts/fetch-actor-map-assets.mjs` (8 new NASA Blue Marble terrain specs) and `src/__tests__/_helpers/expectedActorMaps.mjs` (`14 -> 18`).
+  - **Verified:** `npm run sources:manifest` (`550` targets / `40` cases), `npm run content:voice-check` (`40/40` clean, `0` issues), `npm test` (`108/108` passing, including strict 1440px/390px 3D & flat geometry, zero overlaps, zero U+2014 em dashes), `npm run build` (`✓ built in 10.00s`).
+- **Track 3 (`fix/source-link-health-audit`, PR #80, commit `189e7b3`; DO NOT MERGE - awaiting owner sign-off):**
+  - Audited all `550` live briefing source links across the `40` active v2 briefings (`https://github.com/stephenm87/global-command-center-2026/pull/80`, Deploy Preview `https://deploy-preview-80--globalcommandcenter2026.netlify.app`).
+  - Repaired dead/timed-out/502 URLs and added verified HTTP-200 open mirrors for paywalled core sources; regenerated `netlify/functions/source-health-targets.json` (`557` targets / `40` cases). All CI and Netlify checks green (`build`, `trufflehog`, Deploy Preview, Headers, Redirects).
+- **Unfinished / Next:** Complete Deploy Preview #81 (and #80) browser QA across `1440x900` and `390x844`; hold both PR #80 and PR #81 until explicit owner sign-off.
+
 ## 2026-12-21 — Antigravity — PR #72 Synced With `main` (`feat/actor-map-rollout-3`; DO NOT MERGE — awaiting owner sign-off)
 - **Sync:** Merged latest `main` (`0bea692`, including 40/40 polished `v2` briefings and zero-em-dash guards) into `feat/actor-map-rollout-3`, resolved `HANDOFF.md` chronologically, and removed the 3 em dashes inside the new El Salvador, Argentina, and Ottawa `actorMap` text/role strings without changing any map coordinates, arcs, terrain assets, or briefing narrations.
 - **Verified:** `npm run content:voice-check` (`40/40` clean, `0` issues), `npm test` (`107/107`, including all 14 actor-map geometry, clearance, and zero-em-dash tests), `npm run build` (`550` targets / `40` cases).

@@ -220,6 +220,62 @@ const TEXTURES = [
         height: 2160,
         quality: 76,
     },
+    {
+        file: 'sudan-region.jpg',
+        bbox: [12, 2, 58, 34],
+        width: 2300,
+        height: 1600,
+        quality: 76,
+    },
+    {
+        file: 'sudan-local.jpg',
+        bbox: [20, 8, 40, 23],
+        width: 2200,
+        height: 1650,
+        quality: 76,
+    },
+    {
+        file: 'sahel-region.jpg',
+        bbox: [-22, 0, 18, 28],
+        width: 2200,
+        height: 1540,
+        quality: 76,
+    },
+    {
+        file: 'sahel-local.jpg',
+        bbox: [-12, 6, 10, 20],
+        width: 2200,
+        height: 1400,
+        quality: 76,
+    },
+    {
+        file: 'red-sea-region.jpg',
+        bbox: [28, 6, 60, 32],
+        width: 2240,
+        height: 1820,
+        quality: 76,
+    },
+    {
+        file: 'red-sea-local.jpg',
+        bbox: [40, 10, 52, 19],
+        width: 2160,
+        height: 1620,
+        quality: 76,
+    },
+    {
+        file: 'south-china-sea-region.jpg',
+        bbox: [98, 0, 138, 43],
+        width: 2000,
+        height: 2150,
+        quality: 76,
+    },
+    {
+        file: 'south-china-sea-local.jpg',
+        bbox: [108, 6, 125, 22],
+        width: 2040,
+        height: 1920,
+        quality: 76,
+    },
 ];
 
 // Matches the mockup's Canvas 2D compositing pass byte-for-byte:

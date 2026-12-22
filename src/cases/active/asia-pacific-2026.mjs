@@ -1183,7 +1183,382 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "caseId": "indus-water-regime-under-strain",
                 "note": "Compare Beijing's rejection of the 2016 South China Sea award with New Delhi's boycott and rejection of the 2026 Hague Indus ruling."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Philippines",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on territorial sovereignty or maritime claims in the South China Sea.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/south-china-sea-region.jpg",
+                    "bounds": [98, 0, 138, 43],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/south-china-sea-local.jpg",
+                    "bounds": [108, 6, 125, 22],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "bloc": {
+                "name": "ASEAN member states",
+                "members": [
+                    "Brunei",
+                    "Cambodia",
+                    "Indonesia",
+                    "Laos",
+                    "Malaysia",
+                    "Myanmar",
+                    "Philippines",
+                    "Singapore",
+                    "Thailand",
+                    "Timor-Leste",
+                    "Vietnam"
+                ]
+            },
+            "contextLabels": [
+                {
+                    "name": "Philippines",
+                    "latitude": 13.0,
+                    "longitude": 122.0,
+                    "gazetteer": "GeoNames 1694008 (Republic of the Philippines)"
+                },
+                {
+                    "name": "China",
+                    "latitude": 35.0,
+                    "longitude": 105.0,
+                    "gazetteer": "GeoNames 1814991 (People's Republic of China)"
+                },
+                {
+                    "name": "Vietnam",
+                    "latitude": 16.0,
+                    "longitude": 107.8,
+                    "gazetteer": "GeoNames 1562822 (Socialist Republic of Vietnam)"
+                },
+                {
+                    "name": "Malaysia",
+                    "latitude": 4.2,
+                    "longitude": 102.0,
+                    "gazetteer": "GeoNames 1733045 (Malaysia)"
+                },
+                {
+                    "name": "Japan",
+                    "latitude": 36.0,
+                    "longitude": 138.0,
+                    "gazetteer": "GeoNames 1861060 (Japan)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "philippines-manila",
+                    "name": "Philippines",
+                    "level": "state",
+                    "role": "Brought the 2013 UNCLOS arbitration, treats the 2016 award as settled law, and chaired ASEAN Code of Conduct talks in Manila in November 2026.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Manila",
+                        "latitude": 14.5995,
+                        "longitude": 120.9842,
+                        "gazetteer": "GeoNames 1701668 (Manila, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "palawan-eez",
+                    "name": "Palawan EEZ",
+                    "level": "local",
+                    "role": "Western Philippine baseline 104 nautical miles east of Second Thomas Shoal, where Marines maintain a presence aboard BRP Sierra Madre inside the Philippine EEZ.",
+                    "sourceUrl": "https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Puerto Princesa, Palawan",
+                        "latitude": 9.7392,
+                        "longitude": 118.7353,
+                        "gazetteer": "GeoNames 1692683 (Puerto Princesa, Palawan)"
+                    }
+                },
+                {
+                    "id": "china-beijing",
+                    "name": "China",
+                    "level": "state",
+                    "role": "Boycotted the arbitration and calls the 2016 award null and void, citing its 2006 UNCLOS declaration and preferring talks with directly concerned states.",
+                    "sourceUrl": "https://news.cgtn.com/news/2026-07-12/China-issues-statement-over-South-China-Sea-arbitration-award-hype-1OINoe5qMGk/p.html",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Beijing",
+                        "latitude": 39.9075,
+                        "longitude": 116.3972,
+                        "gazetteer": "GeoNames 1816670 (Beijing)"
+                    }
+                },
+                {
+                    "id": "vietnam-claimant",
+                    "name": "Vietnam",
+                    "level": "state",
+                    "role": "Southeast Asian coastal state and ASEAN member participating in the unfinished ASEAN-China Code of Conduct negotiations.",
+                    "sourceUrl": "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea",
+                    "location": {
+                        "kind": "area",
+                        "label": "Vietnam",
+                        "countries": ["Vietnam"],
+                        "anchor": {
+                            "latitude": 16.0,
+                            "longitude": 107.8,
+                            "gazetteer": "GeoNames 1562822 (Socialist Republic of Vietnam)"
+                        }
+                    }
+                },
+                {
+                    "id": "japan-partner",
+                    "name": "Japan",
+                    "level": "state",
+                    "role": "Joined the Philippines, the United States, and 11 other governments on 12 July 2026 in calling the 2016 award final and legally binding.",
+                    "sourceUrl": "https://www.inquirer.net/480412/ph-allies-affirm-arbitral-ruling-in-joint-statement/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Japan",
+                        "countries": ["Japan"],
+                        "anchor": {
+                            "latitude": 36.0,
+                            "longitude": 138.0,
+                            "gazetteer": "GeoNames 1861060 (Japan)"
+                        }
+                    }
+                },
+                {
+                    "id": "annex-vii-tribunal",
+                    "name": "UNCLOS tribunal",
+                    "level": "global",
+                    "role": "Five-member UNCLOS tribunal whose unanimous 12 July 2016 award ruled on maritime entitlements and conduct without ruling on land sovereignty.",
+                    "sourceUrl": "https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "partner-coalition-14",
+                    "name": "14-state group",
+                    "level": "global",
+                    "role": "Fourteen states affirming the award as final, legally binding, and definitive on its tenth anniversary; the ten other ASEAN members did not sign.",
+                    "sourceUrl": "https://www.inquirer.net/480412/ph-allies-affirm-arbitral-ruling-in-joint-statement/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "tribunal-rules-eez",
+                    "from": "annex-vii-tribunal",
+                    "to": "palawan-eez",
+                    "label": "Upholds 200-nm EEZ rights",
+                    "type": "support",
+                    "side": -0.02,
+                    "noShadow": true,
+                    "text": "The 2016 UNCLOS tribunal ruled that Second Thomas Shoal and Mischief Reef are low-tide elevations inside the Philippines' exclusive economic zone.",
+                    "sourceUrl": "https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "manila-supplies-eez",
+                    "from": "philippines-manila",
+                    "to": "palawan-eez",
+                    "label": "Maintains Spratly EEZ outpost",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Philippine Marines remain stationed aboard the grounded BRP Sierra Madre at Second Thomas Shoal, 104 nautical miles from Palawan.",
+                    "sourceUrl": "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "philippines-arbitrates-china",
+                    "from": "philippines-manila",
+                    "to": "china-beijing",
+                    "label": "Invokes UNCLOS Annex VII",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "On 22 January 2013, the Philippines initiated compulsory UNCLOS Annex VII arbitration, which proceeded even though China declined to appear.",
+                    "sourceUrl": "https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "partners-affirm-award",
+                    "from": "partner-coalition-14",
+                    "to": "philippines-manila",
+                    "label": "14 states affirm award",
+                    "type": "support",
+                    "side": 0.06,
+                    "noShadow": true,
+                    "text": "Fourteen governments issued a 12 July 2026 joint statement calling the 2016 arbitral award final, legally binding, and definitive.",
+                    "sourceUrl": "https://www.inquirer.net/480412/ph-allies-affirm-arbitral-ruling-in-joint-statement/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "japan-joins-statement",
+                    "from": "japan-partner",
+                    "to": "philippines-manila",
+                    "label": "Backs 2016 award standard",
+                    "type": "support",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "Japan joined the Philippines, the United States, and 11 other partners in endorsing the 2016 award as a binding guide to maritime rights.",
+                    "sourceUrl": "https://www.inquirer.net/480412/ph-allies-affirm-arbitral-ruling-in-joint-statement/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "china-rejects-ruling",
+                    "from": "china-beijing",
+                    "to": "palawan-eez",
+                    "label": "Rejects award; reef clashes",
+                    "type": "conflict",
+                    "side": -0.28,
+                    "noShadow": true,
+                    "text": "Beijing called the award null and void in July 2026 while an independent tracker logged three China-Philippines clashes at Scarborough and Second Thomas Shoals.",
+                    "sourceUrl": "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "china-presses-bilateral",
+                    "from": "china-beijing",
+                    "to": "vietnam-claimant",
+                    "label": "Prefers direct state talks",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "China's Foreign Ministry says it rejects third-party arbitration and prefers negotiating disputes directly with concerned coastal states.",
+                    "sourceUrl": "https://news.cgtn.com/news/2026-07-12/China-issues-statement-over-South-China-Sea-arbitration-award-hype-1OINoe5qMGk/p.html",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "manila-chairs-asean-coc",
+                    "from": "philippines-manila",
+                    "to": "vietnam-claimant",
+                    "label": "Chairs ASEAN summit talks",
+                    "type": "support",
+                    "side": -0.46,
+                    "noShadow": true,
+                    "text": "As 2026 ASEAN chair in Manila, the Philippines led Southeast Asian states in Code of Conduct talks with China.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "china-asean-draft-coc",
+                    "from": "china-beijing",
+                    "to": "philippines-manila",
+                    "label": "80% draft Code talks",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "At the November 2026 Manila summit, Philippine officials said roughly 80 percent of a draft Code of Conduct was tentatively agreed, with legal bindingness unresolved.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Tribunal award",
+                    "note": "Not drawn: The tribunal found no Spratly feature (including Itu Aba) generates a 200-nm EEZ and ruled China's historic nine-dash-line claims had no lawful effect beyond UNCLOS.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 12.2, "lng": 118.2, "dist": 0.24, "tilt": 24 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "annex-vii-tribunal" },
+                        { "id": "philippines-manila", "preferredSide": "r", "note": "Manila diplomatic seat" },
+                        { "id": "palawan-eez", "preferredSide": "b", "note": "104 nm to shoal" }
+                    ],
+                    "connections": ["tribunal-rules-eez", "manila-supplies-eez"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Law & partners",
+                    "note": "Not drawn: The ten other ASEAN members did not sign the 12 July 2026 joint statement, illustrating decentralized enforcement under UNCLOS.",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 27.5, "lng": 124.5, "dist": 0.78, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "partner-coalition-14" },
+                        { "id": "philippines-manila", "preferredSide": "b", "note": "14-state statement" },
+                        { "id": "china-beijing", "preferredSide": "l", "note": "Declined to appear" },
+                        { "id": "japan-partner", "preferredSide": "r", "note": "Affirmed award" }
+                    ],
+                    "connections": ["philippines-arbitrates-china", "partners-affirm-award", "japan-joins-statement"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "China's rejection",
+                    "note": "Not drawn: China cited its 2006 UNCLOS declaration excluding maritime delimitation from compulsory settlement, while the tribunal noted China ratified UNCLOS in 1996.",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 24.5, "lng": 114.2, "dist": 0.74, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "china-beijing", "preferredSide": "t", "note": "Calls award null & void" },
+                        { "id": "palawan-eez", "preferredSide": "r", "note": "July 2026 reef clashes" },
+                        { "id": "vietnam-claimant", "preferredSide": "l", "note": "Coastal claimant" }
+                    ],
+                    "connections": ["china-rejects-ruling", "china-presses-bilateral"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Code of Conduct",
+                    "note": "Not drawn: Philippine officials hoped Code of Conduct talks could conclude under Singapore's incoming ASEAN chairmanship, while clashes persisted at Scarborough and Second Thomas Shoals.",
+                    "levels": ["state"],
+                    "cam": { "lat": 24.8, "lng": 115.2, "dist": 0.76, "tilt": 18 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "philippines-manila", "preferredSide": "r", "note": "2026 ASEAN chair" },
+                        { "id": "china-beijing", "preferredSide": "t", "note": "Draft code talks" },
+                        { "id": "vietnam-claimant", "preferredSide": "l", "note": "ASEAN member" }
+                    ],
+                    "connections": ["manila-chairs-asean-coc", "china-asean-draft-coc"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking the Philippines, Palawan's EEZ, China, ASEAN coastal states, Japan, the 14-government statement, and the 2016 Annex VII tribunal.",
+                    "note": "Not drawn: Separate operational incidents at sea require incident-specific verification beyond official government statements.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 25.0, "lng": 120.5, "dist": 0.92, "tilt": 14 },
+                    "bloc": true,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "philippines-eez-cluster",
+                            "name": "Philippines & Palawan: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 12.2,
+                            "lng": 119.8,
+                            "preferredSide": "b",
+                            "memberIds": ["philippines-manila", "palawan-eez"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "annex-vii-tribunal" },
+                        { "id": "partner-coalition-14" },
+                        { "id": "philippines-manila" },
+                        { "id": "palawan-eez" },
+                        { "id": "china-beijing", "preferredSide": "t" },
+                        { "id": "vietnam-claimant", "preferredSide": "l" },
+                        { "id": "japan-partner", "preferredSide": "r" }
+                    ],
+                    "connections": [
+                        "tribunal-rules-eez",
+                        "manila-supplies-eez",
+                        "philippines-arbitrates-china",
+                        "partners-affirm-award",
+                        "japan-joins-statement",
+                        "china-rejects-ruling",
+                        "china-presses-bilateral",
+                        "manila-chairs-asean-coc",
+                        "china-asean-draft-coc"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "indus-water-regime-under-strain",

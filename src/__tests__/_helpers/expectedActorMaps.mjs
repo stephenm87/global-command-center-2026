@@ -13,6 +13,10 @@ export const EXPECTED_ACTOR_MAP_IDS = Object.freeze([
     'argentina-abortion-law-budget-implementation',
     'south-africa-hiv-constitutional-court-pepfar',
     'ottawa-mine-ban-treaty-exits',
+    'sudan-displacement-regional-spillover',
+    'sahel-after-ecowas-regional-order',
+    'red-sea-yemen-humanitarian-economy',
+    'south-china-sea-arbitral-award-ten-years',
 ]);
 
 export const EXPECTED_ACTOR_MAP_ID_SET = new Set(EXPECTED_ACTOR_MAP_IDS);

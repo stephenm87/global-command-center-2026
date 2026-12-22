@@ -1632,7 +1632,367 @@ export const MENA_CASES_2026 = [
                 "caseId": "ilo-seafarers-global-wage-floor",
                 "note": "Contrast wartime Red Sea attacks on merchant crews with peacetime ILO minimum wage and abandonment rules at sea."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Yemen",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on territorial claims or recognition, including Somaliland and maritime zones in the Red Sea.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/red-sea-region.jpg",
+                    "bounds": [28, 6, 60, 32],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/red-sea-local.jpg",
+                    "bounds": [40, 10, 52, 19],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Yemen",
+                    "latitude": 15.5,
+                    "longitude": 47.5,
+                    "gazetteer": "GeoNames 69543 (Republic of Yemen)"
+                },
+                {
+                    "name": "Saudi Arabia",
+                    "latitude": 24.0,
+                    "longitude": 45.0,
+                    "gazetteer": "GeoNames 102358 (Kingdom of Saudi Arabia)"
+                },
+                {
+                    "name": "Djibouti",
+                    "latitude": 11.825,
+                    "longitude": 42.59,
+                    "gazetteer": "GeoNames 223816 (Republic of Djibouti)"
+                },
+                {
+                    "name": "Somalia",
+                    "latitude": 6.0,
+                    "longitude": 46.0,
+                    "gazetteer": "GeoNames 51537 (Somalia)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "houthi-sanaa",
+                    "name": "Houthis (Sana'a)",
+                    "level": "local",
+                    "role": "Ansar Allah armed movement holding Sana'a and major markets, running a rival central bank branch and announcing a maritime blockade on Saudi Arabia in July 2026.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/7/29/saudi-arabia-seeks-international-coalition-against-houthis-in-red-sea",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Sana'a",
+                        "latitude": 15.3694,
+                        "longitude": 44.191,
+                        "gazetteer": "GeoNames 71137 (Sanaa, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "hudaydah-port",
+                    "name": "Hudaydah port",
+                    "level": "local",
+                    "role": "Houthi-controlled Red Sea port handling 70 percent of commercial imports and 80 percent of aid as of July 2025, hit by Saudi air strikes in July 2026.",
+                    "sourceUrl": "https://news.un.org/en/story/2025/07/1165395",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Hudaydah",
+                        "latitude": 14.7979,
+                        "longitude": 42.9545,
+                        "gazetteer": "GeoNames 79415 (Al Hudaydah, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "yemen-gov-aden",
+                    "name": "Yemen gov (Aden)",
+                    "level": "state",
+                    "role": "Internationally recognized Yemeni government and Aden central bank branch imposing 2025 import-financing permit rules while holding limited territorial reach.",
+                    "sourceUrl": "https://sanaacenter.org/publications/policy-research/26389",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Aden",
+                        "latitude": 12.7855,
+                        "longitude": 45.0187,
+                        "gazetteer": "GeoNames 415189 (Aden, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "bab-el-mandeb-shipping",
+                    "name": "Bab el-Mandeb",
+                    "level": "regional",
+                    "role": "Narrow maritime chokepoint linking the Red Sea and Arabian Sea where the IMO tracked 61 confirmed incidents since January 2024.",
+                    "sourceUrl": "https://www.imo.org/en/MediaCentre/HotTopics/Pages/Red-Sea.aspx",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Bab el-Mandeb",
+                        "latitude": 12.5833,
+                        "longitude": 43.3333,
+                        "gazetteer": "GeoNames 54365 (Bab el Mandeb, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "saudi-arabia",
+                    "name": "Saudi Arabia",
+                    "level": "state",
+                    "role": "Targeted by the Houthis' July 2026 blockade threat, bombed sites at Hudaydah port, and sought an international coalition to protect shipping.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/7/29/saudi-arabia-seeks-international-coalition-against-houthis-in-red-sea",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Riyadh",
+                        "latitude": 24.6877,
+                        "longitude": 46.7219,
+                        "gazetteer": "GeoNames 108410 (Riyadh)"
+                    }
+                },
+                {
+                    "id": "imo-unsc",
+                    "name": "IMO & UNSC",
+                    "level": "global",
+                    "role": "IMO Council condemned merchant-shipping attacks in November 2026 while Security Council Resolution 2826 extended monthly attack monitoring to January 2027.",
+                    "sourceUrl": "https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-council-c138-urges-stronger-protection-of-seafarers-amid-threats-to-global-shipping-.aspx",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "eu-aspides",
+                    "name": "EU Aspides",
+                    "level": "global",
+                    "role": "Defensive European Union naval mission operating in the Red Sea corridor to safeguard unimpeded navigation.",
+                    "sourceUrl": "https://www.eeas.europa.eu/eeas/statement-high-representative-houthi-threats-against-kingdom-saudi-arabia-and-freedom-navigation_en",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "shipping-feeds-hudaydah",
+                    "from": "bab-el-mandeb-shipping",
+                    "to": "hudaydah-port",
+                    "label": "70% of commercial imports",
+                    "type": "movement",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "UN News reported that Hudaydah handled 70 percent of Yemen's commercial imports and 80 percent of humanitarian deliveries in a country importing about 90 percent of food staples.",
+                    "sourceUrl": "https://news.un.org/en/story/2025/07/1165395",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "aden-permit-friction",
+                    "from": "yemen-gov-aden",
+                    "to": "hudaydah-port",
+                    "label": "Split central-bank permit rules",
+                    "type": "pressure",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "The Sana'a Center documents how divided central banks, lost correspondent-bank ties, and 2025 import-permit disputes raised food-import costs and delays.",
+                    "sourceUrl": "https://sanaacenter.org/publications/policy-research/26389",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "houthis-blockade-saudi",
+                    "from": "houthi-sanaa",
+                    "to": "saudi-arabia",
+                    "label": "Announces Saudi blockade",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "On 20 July 2026, Ansar Allah announced a maritime blockade on Saudi Arabia while saying it did not close the Bab el-Mandeb strait.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/7/29/saudi-arabia-seeks-international-coalition-against-houthis-in-red-sea",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "saudi-strikes-hudaydah",
+                    "from": "saudi-arabia",
+                    "to": "hudaydah-port",
+                    "label": "Strikes Hudaydah port sites",
+                    "type": "conflict",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Following the blockade announcement, Saudi Arabia struck what it called Houthi military facilities at Hudaydah port.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/7/29/saudi-arabia-seeks-international-coalition-against-houthis-in-red-sea",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "houthis-threaten-strait",
+                    "from": "houthi-sanaa",
+                    "to": "bab-el-mandeb-shipping",
+                    "label": "Attacks merchant vessels",
+                    "type": "conflict",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "From November 2023 onward, attacks hit Red Sea merchant ships and crews, including a deadly August 2026 strike on the cargo ship Tihamah off Al Mokha.",
+                    "sourceUrl": "https://www.imo.org/en/mediacentre/pressbriefings/pages/statement-on-deadly-ship-attack-in-the-red-sea.aspx",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "aden-shifts-banks",
+                    "from": "yemen-gov-aden",
+                    "to": "houthi-sanaa",
+                    "label": "Banks shift after FTO",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "After the January 2025 US Foreign Terrorist Organization redesignation, nearly all Yemeni banks moved main operations to government-held areas by July 2025.",
+                    "sourceUrl": "https://sanaacenter.org/publications/policy-research/26389",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "sanaa-blocks-aden-committee",
+                    "from": "houthi-sanaa",
+                    "to": "yemen-gov-aden",
+                    "label": "Bars banks from committee",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Sana'a banned Aden-issued banknotes and barred banks in its zone from joining the government's national import-financing committee.",
+                    "sourceUrl": "https://sanaacenter.org/publications/policy-research/26389",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "imo-unsc-condemns",
+                    "from": "imo-unsc",
+                    "to": "bab-el-mandeb-shipping",
+                    "label": "Condemns attacks & monitors",
+                    "type": "support",
+                    "side": -0.2,
+                    "noShadow": true,
+                    "text": "The IMO Council condemned Red Sea shipping attacks in November 2026 while UN Security Council Resolution 2826 kept monthly monitoring running to January 2027.",
+                    "sourceUrl": "https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-council-c138-urges-stronger-protection-of-seafarers-amid-threats-to-global-shipping-.aspx",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "eu-aspides-defends",
+                    "from": "eu-aspides",
+                    "to": "bab-el-mandeb-shipping",
+                    "label": "Defensive naval patrol",
+                    "type": "support",
+                    "side": -0.32,
+                    "noShadow": true,
+                    "text": "The European Union maintained its defensive naval operation Aspides in the Red Sea to protect navigation while warning against escalation.",
+                    "sourceUrl": "https://www.eeas.europa.eu/eeas/statement-high-representative-houthi-threats-against-kingdom-saudi-arabia-and-freedom-navigation_en",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "saudi-seeks-coalition",
+                    "from": "saudi-arabia",
+                    "to": "bab-el-mandeb-shipping",
+                    "label": "Seeks shipping coalition",
+                    "type": "pressure",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "Saudi Arabia sought an international coalition to secure Red Sea shipping as Chatham House warned overlapping missions heighten miscalculation risks.",
+                    "sourceUrl": "https://www.chathamhouse.org/2026/07/houthi-red-sea-blockade-will-collective-maritime-security-be-defended-or-break-down",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Import economy",
+                    "note": "Not drawn: Yemen imports about 90 percent of food staples ($15.5B total imports in 2024), and lost correspondent banks pushed many traders onto informal hawala networks (Sana'a Center).",
+                    "levels": ["local", "state", "regional"],
+                    "cam": { "lat": 13.7, "lng": 43.9, "dist": 0.14, "tilt": 26 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "hudaydah-port", "preferredSide": "t", "note": "70% commercial imports" },
+                        { "id": "yemen-gov-aden", "preferredSide": "r", "note": "Sept 2025 permit dispute" },
+                        { "id": "bab-el-mandeb-shipping", "preferredSide": "l", "note": "Main import corridor" }
+                    ],
+                    "connections": ["shipping-feeds-hudaydah", "aden-permit-friction"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Blockade & strikes",
+                    "note": "Not drawn: The cargo ship Tihamah was hit off Al Mokha on 12 August 2026, killing several seafarers, with the IMO naming no attacker; analysts noted inconsistent blockade enforcement.",
+                    "levels": ["local", "state", "regional"],
+                    "cam": { "lat": 18.6, "lng": 44.8, "dist": 0.42, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "houthi-sanaa", "preferredSide": "r", "note": "July 2026 blockade" },
+                        { "id": "hudaydah-port", "preferredSide": "l", "note": "Hit by air strikes" },
+                        { "id": "bab-el-mandeb-shipping", "preferredSide": "b", "note": "61 confirmed incidents" },
+                        { "id": "saudi-arabia", "preferredSide": "t", "note": "Struck port sites" }
+                    ],
+                    "connections": ["houthis-blockade-saudi", "saudi-strikes-hudaydah", "houthis-threaten-strait"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Divided banks",
+                    "note": "Not drawn: The January 2025 US Foreign Terrorist Organization redesignation accelerated bank relocations to government-held areas, while two versions of the Yemeni rial circulate after the 2016 central bank move to Aden.",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 14.1, "lng": 44.6, "dist": 0.15, "tilt": 24 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "houthi-sanaa", "preferredSide": "t", "note": "Sana'a central bank" },
+                        { "id": "yemen-gov-aden", "preferredSide": "b", "note": "Aden central bank" }
+                    ],
+                    "connections": ["aden-shifts-banks", "sanaa-blocks-aden-committee"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Maritime security",
+                    "note": "Not drawn: Inside Yemen, fighting displaced over 333,000 people between August and mid-November 2026 while the UN Security Council renewed Yemen sanctions with a humanitarian exemption.",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": 18.8, "lng": 45.0, "dist": 0.44, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "imo-unsc" },
+                        { "id": "eu-aspides" },
+                        { "id": "saudi-arabia", "preferredSide": "r", "note": "Coalition diplomacy" },
+                        { "id": "bab-el-mandeb-shipping", "preferredSide": "b", "note": "Escalation risk" }
+                    ],
+                    "connections": ["imo-unsc-condemns", "eu-aspides-defends", "saudi-seeks-coalition"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Yemen's rival authorities in Sana'a and Aden, Hudaydah port, Bab el-Mandeb shipping, Saudi Arabia, EU Aspides, and UN agencies.",
+                    "note": "Not drawn: Economic impacts vary across Yemen's divided monetary zones and require local corroboration as shipping routes shift.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 18.6, "lng": 44.8, "dist": 0.48, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "yemen-corridor-cluster",
+                            "name": "Yemen: 3 actors",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": 15.0,
+                            "lng": 45.2,
+                            "preferredSide": "r",
+                            "memberIds": ["houthi-sanaa", "hudaydah-port", "yemen-gov-aden"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "imo-unsc" },
+                        { "id": "eu-aspides" },
+                        { "id": "houthi-sanaa" },
+                        { "id": "hudaydah-port" },
+                        { "id": "yemen-gov-aden" },
+                        { "id": "bab-el-mandeb-shipping", "preferredSide": "b" },
+                        { "id": "saudi-arabia", "preferredSide": "t" }
+                    ],
+                    "connections": [
+                        "shipping-feeds-hudaydah",
+                        "aden-permit-friction",
+                        "houthis-blockade-saudi",
+                        "saudi-strikes-hudaydah",
+                        "houthis-threaten-strait",
+                        "aden-shifts-banks",
+                        "sanaa-blocks-aden-committee",
+                        "imo-unsc-condemns",
+                        "eu-aspides-defends",
+                        "saudi-seeks-coalition"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "iraq-post-isil-sovereignty-reconstruction",
