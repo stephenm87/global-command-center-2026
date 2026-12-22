@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "caseStudyCount": 40,
   "staticPageCount": 1,
-  "targetCount": 550,
+  "targetCount": 557,
   "targets": [
     {
       "id": "sudan-displacement-regional-spillover:core:0",
@@ -543,8 +543,8 @@
       "kind": "alternate",
       "lifecycle": "active",
       "primaryUrl": "https://www.icj-cij.org/case/171",
-      "label": "Open the current ICJ docket mirror",
-      "url": "https://icj-web.leman.un-icc.cloud/case/171"
+      "label": "Official ICJ Case 171 press releases and hearing notices",
+      "url": "https://www.icj-cij.org/case/171/press-releases"
     },
     {
       "id": "guyana-venezuela-essequibo-icj:core:2",
@@ -556,6 +556,19 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://apnews.com/article/2c9d13b0dbcf7f92d6f53264003ce626"
+    },
+    {
+      "id": "guyana-venezuela-essequibo-icj:core:2:alternate:0",
+      "caseStudyId": "guyana-venezuela-essequibo-icj",
+      "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
+      "sourceTitle": "Guyana and Venezuela return to UN court to settle historic dispute over valuable border region",
+      "publisher": "Associated Press",
+      "group": "core",
+      "kind": "alternate",
+      "lifecycle": "active",
+      "primaryUrl": "https://apnews.com/article/2c9d13b0dbcf7f92d6f53264003ce626",
+      "label": "Same Associated Press report as published by The Independent",
+      "url": "https://www.independent.co.uk/news/venezuela-guyana-netherlands-united-states-international-court-of-justice-b2970061.html"
     },
     {
       "id": "guyana-venezuela-essequibo-icj:supplemental:0",
@@ -1608,7 +1621,20 @@
       "group": "core",
       "kind": "primary",
       "lifecycle": "active",
-      "url": "https://dppa.dfs.un.org/en/mtg-sc-10084-asg-khiari-29-dec-2025"
+      "url": "https://dppa.un.org/en/speeches-and-statements/asg-khiari-warns-security-council-of-regional-risks-following-israels"
+    },
+    {
+      "id": "somaliland-recognition-red-sea-order:core:1:alternate:0",
+      "caseStudyId": "somaliland-recognition-red-sea-order",
+      "caseStudyTitle": "Somaliland Recognition and the Red Sea Order",
+      "sourceTitle": "Assistant Secretary-General Khiari Briefs the Security Council on Somalia",
+      "publisher": "United Nations Department of Political and Peacebuilding Affairs",
+      "group": "core",
+      "kind": "alternate",
+      "lifecycle": "active",
+      "primaryUrl": "https://dppa.un.org/en/speeches-and-statements/asg-khiari-warns-security-council-of-regional-risks-following-israels",
+      "label": "UN Security Council S/PV.10084 verbatim record (PDF)",
+      "url": "https://digitallibrary.un.org/record/4100531/files/S_PV.10084-EN.pdf"
     },
     {
       "id": "somaliland-recognition-red-sea-order:core:2",
@@ -3300,6 +3326,19 @@
       "url": "https://deep-sea-conservation.org/news/governments-fail-to-protect-the-global-commons-as-isa-meeting-ends-without-action-while-calls-for-a-deep-sea-mining-moratorium-grow/"
     },
     {
+      "id": "pacific-seabed-governance:supplemental:14:alternate:0",
+      "caseStudyId": "pacific-seabed-governance",
+      "caseStudyTitle": "Who Governs the Pacific Seabed?",
+      "sourceTitle": "Governments fail to protect the global commons as ISA meeting ends without action, while calls for a deep-sea mining moratorium grow",
+      "publisher": "Deep Sea Conservation Coalition",
+      "group": "supplemental",
+      "kind": "alternate",
+      "lifecycle": "active",
+      "primaryUrl": "https://deep-sea-conservation.org/news/governments-fail-to-protect-the-global-commons-as-isa-meeting-ends-without-action-while-calls-for-a-deep-sea-mining-moratorium-grow/",
+      "label": "Official International Seabed Authority 31st Session record",
+      "url": "https://www.isa.org.jm/sessions/31st-session-2026/"
+    },
+    {
       "id": "haiti-security-legitimacy-haitian-ownership:core:0",
       "caseStudyId": "haiti-security-legitimacy-haitian-ownership",
       "caseStudyTitle": "Haiti: Security, Legitimacy, and Haitian Ownership",
@@ -3927,6 +3966,19 @@
       "url": "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/"
     },
     {
+      "id": "high-seas-bbnj-implementation:supplemental:7:alternate:0",
+      "caseStudyId": "high-seas-bbnj-implementation",
+      "caseStudyTitle": "High Seas: Implementing the BBNJ Agreement",
+      "sourceTitle": "The High Seas Treaty reaches 100 parties, cementing momentum ahead of its first conference",
+      "publisher": "High Seas Alliance",
+      "group": "supplemental",
+      "kind": "alternate",
+      "lifecycle": "active",
+      "primaryUrl": "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/",
+      "label": "Official UN Treaty Collection BBNJ ratification status",
+      "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXI-10&chapter=21&clang=_en"
+    },
+    {
       "id": "high-seas-bbnj-implementation:supplemental:8",
       "caseStudyId": "high-seas-bbnj-implementation",
       "caseStudyTitle": "High Seas: Implementing the BBNJ Agreement",
@@ -3936,6 +3988,19 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://highseasalliance.org/2026/10/30/the-countdown-to-the-first-high-seas-cop-begins-what-happens-why-it-matters-and-whats-on-the-table/"
+    },
+    {
+      "id": "high-seas-bbnj-implementation:supplemental:8:alternate:0",
+      "caseStudyId": "high-seas-bbnj-implementation",
+      "caseStudyTitle": "High Seas: Implementing the BBNJ Agreement",
+      "sourceTitle": "The countdown to the first High Seas COP begins: what happens, why it matters, and what's on the table",
+      "publisher": "High Seas Alliance",
+      "group": "supplemental",
+      "kind": "alternate",
+      "lifecycle": "active",
+      "primaryUrl": "https://highseasalliance.org/2026/10/30/the-countdown-to-the-first-high-seas-cop-begins-what-happens-why-it-matters-and-whats-on-the-table/",
+      "label": "Official UN BBNJ Agreement implementation portal",
+      "url": "https://www.un.org/bbnjagreement/en"
     },
     {
       "id": "high-seas-bbnj-implementation:supplemental:9",
@@ -4189,6 +4254,19 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://www.reuters.com/world/americas/el-salvadors-bukele-expected-seek-unprecedented-third-term-leader-2026-11-19/"
+    },
+    {
+      "id": "el-salvador-security-legitimacy-checks:core:2:alternate:0",
+      "caseStudyId": "el-salvador-security-legitimacy-checks",
+      "caseStudyTitle": "El Salvador: Safety, Power, and Checks on Rule",
+      "sourceTitle": "El Salvador's Bukele seeks unprecedented third term as leader",
+      "publisher": "Reuters",
+      "group": "core",
+      "kind": "alternate",
+      "lifecycle": "active",
+      "primaryUrl": "https://www.reuters.com/world/americas/el-salvadors-bukele-expected-seek-unprecedented-third-term-leader-2026-11-19/",
+      "label": "Same Reuters report as published by Metro Plus",
+      "url": "https://multimetro.hk/plus/2026/11/20/el-salvadors-bukele-expected-to-seek-unprecedented-third-term-as-leader/"
     },
     {
       "id": "el-salvador-security-legitimacy-checks:supplemental:0",
@@ -4728,6 +4806,19 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://www.reuters.com/world/africa/kenyas-finance-bill-why-has-it-triggered-protests-2024-06-25/"
+    },
+    {
+      "id": "kenya-gen-z-finance-bill-protests:core:2:alternate:0",
+      "caseStudyId": "kenya-gen-z-finance-bill-protests",
+      "caseStudyTitle": "Kenya Gen Z: Tax Revolts, Police Force & Debt Pressure",
+      "sourceTitle": "Explainer: What's next after Kenya withdraws finance bill amid protests?",
+      "publisher": "Reuters",
+      "group": "core",
+      "kind": "alternate",
+      "lifecycle": "active",
+      "primaryUrl": "https://www.reuters.com/world/africa/kenyas-finance-bill-why-has-it-triggered-protests-2024-06-25/",
+      "label": "Same Reuters explainer as published by The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/africa/kenyas-finance-bill-why-has-it-triggered-protests-884406"
     },
     {
       "id": "kenya-gen-z-finance-bill-protests:supplemental:0",
