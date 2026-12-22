@@ -1288,7 +1288,364 @@ export const AFRICA_CASES_2026 = [
                 "asOf": "10 November 2026",
                 "sourceUrl": "https://allafrica.com/stories/202611100538.html"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Dem. Rep. Congo",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on sovereignty or control over contested territories in the Great Lakes region.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/drc-region.jpg",
+                    "bounds": [8, -14, 42, 10],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/drc-local.jpg",
+                    "bounds": [24, -6, 34, 4],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "DR Congo",
+                    "latitude": -2.5,
+                    "longitude": 23.0,
+                    "gazetteer": "GeoNames 203312 (Democratic Republic of the Congo)"
+                },
+                {
+                    "name": "Rwanda",
+                    "latitude": -2.0,
+                    "longitude": 30.0,
+                    "gazetteer": "GeoNames 49518 (Republic of Rwanda)"
+                },
+                {
+                    "name": "Uganda",
+                    "latitude": 1.37,
+                    "longitude": 32.29,
+                    "gazetteer": "GeoNames 226074 (Republic of Uganda)"
+                },
+                {
+                    "name": "Burundi",
+                    "latitude": -3.38,
+                    "longitude": 29.92,
+                    "gazetteer": "GeoNames 433561 (Republic of Burundi)"
+                },
+                {
+                    "name": "Angola",
+                    "latitude": -11.2,
+                    "longitude": 17.87,
+                    "gazetteer": "GeoNames 3351879 (Republic of Angola)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "drc-gov",
+                    "name": "DRC government",
+                    "level": "state",
+                    "role": "Congolese government in Kinshasa that signed the 27 June 2025 bilateral peace agreement with Rwanda and pursues Doha negotiations alongside joint MONUSCO patrols.",
+                    "sourceUrl": "https://www.presidence.cd/actualite-detail/actualite/exclusif_la_rdc_et_le_rwanda_ont_signe_un_accord_de_paix_ce_vendredi_aux_etats_unis_damerique",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Kinshasa",
+                        "latitude": -4.4419,
+                        "longitude": 15.2663,
+                        "gazetteer": "GeoNames 2314302 (Kinshasa, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "ituri-communities",
+                    "name": "Ituri civilians",
+                    "level": "local",
+                    "role": "Eastern Congolese residents facing ongoing violence despite peace deals; MONUSCO and Congolese soldiers patrolled Sengi 1 in October 2026 so farmers could reach fields.",
+                    "sourceUrl": "https://monusco.unmissions.org/en/news/meilleurs-contenus-du-mois-doctobre-2026",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Sengi (Ituri)",
+                        "latitude": 1.56,
+                        "longitude": 30.24,
+                        "gazetteer": "GeoNames 215810 (Ituri Province, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "afc-m23",
+                    "name": "AFC / M23 (FRN)",
+                    "level": "local",
+                    "role": "Armed coalition holding Goma and Bukavu since early 2025, sanctioned by a UN Security Council committee in July 2026 and regrouped as the FRN in October 2026.",
+                    "sourceUrl": "https://main.un.org/securitycouncil/en/content/alliance-fleuve-congo-afc",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Goma",
+                        "latitude": -1.6585,
+                        "longitude": 29.2205,
+                        "gazetteer": "GeoNames 216281 (Goma, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "rwanda-gov",
+                    "name": "Rwanda",
+                    "level": "state",
+                    "role": "Signed the 27 June 2025 bilateral peace agreement with the DRC and participates in the Joint Oversight Committee; ISS notes Rwandan troops fought alongside M23.",
+                    "sourceUrl": "https://www.state.gov/peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Kigali",
+                        "latitude": -1.9441,
+                        "longitude": 30.0619,
+                        "gazetteer": "GeoNames 202061 (Kigali, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "uganda-burundi",
+                    "name": "Uganda & Burundi",
+                    "level": "state",
+                    "role": "Regional neighbours whose troops also operated in eastern DRC, complicating mediation tracks framed mainly as a two-country dispute (ISS, August 2025).",
+                    "sourceUrl": "https://issafrica.org/iss-today/diplomacy-without-deterrence-won-t-bring-peace-in-eastern-drc",
+                    "location": {
+                        "kind": "area",
+                        "label": "Uganda & Burundi",
+                        "countries": ["Uganda", "Burundi"],
+                        "anchor": {
+                            "latitude": 1.37,
+                            "longitude": 32.29,
+                            "gazetteer": "GeoNames 226074 (Republic of Uganda)"
+                        }
+                    }
+                },
+                {
+                    "id": "monusco-un",
+                    "name": "MONUSCO & UN",
+                    "level": "global",
+                    "role": "UN peacekeepers running joint civilian-protection patrols in Ituri and North Kivu, while UN envoy Huang Xia warned in October 2026 that security kept worsening.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/10/14/un-official-says-window-of-opportunity-for-peace-in-dr-congo",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "us-qatar-au",
+                    "name": "US, Qatar & AU",
+                    "level": "global",
+                    "role": "Parallel mediators pairing the US-brokered DRC-Rwanda deal, Qatar's Doha talks with AFC/M23 (2 of 8 protocols signed), and Togo's AU mediation role.",
+                    "sourceUrl": "https://www.peaceau.org/en/article/joint-statement-on-the-fifth-joint-oversight-committee-for-the-peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "monusco-patrols-ituri",
+                    "from": "monusco-un",
+                    "to": "ituri-communities",
+                    "label": "Joint patrols protect farmers",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "On 19 October 2026, MONUSCO peacekeepers and Congolese soldiers patrolled Sengi 1 in Ituri so farmers could reach fields safely and sheltered four separated children.",
+                    "sourceUrl": "https://monusco.unmissions.org/en/news/meilleurs-contenus-du-mois-doctobre-2026",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "drc-patrols-ituri",
+                    "from": "drc-gov",
+                    "to": "ituri-communities",
+                    "label": "Joint FARDC-MONUSCO patrols",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Congolese soldiers conducted joint patrols with UN peacekeepers in North Kivu and Ituri during October 2026 even as eastern hostilities continued.",
+                    "sourceUrl": "https://monusco.unmissions.org/en/news/meilleurs-contenus-du-mois-doctobre-2026",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "drc-rwanda-accord",
+                    "from": "drc-gov",
+                    "to": "rwanda-gov",
+                    "label": "Signs June 2025 accord",
+                    "type": "support",
+                    "side": 0.36,
+                    "noShadow": true,
+                    "text": "On 27 June 2025, DRC and Rwandan foreign ministers signed a bilateral peace agreement in Washington incorporating the October 2024 operational concept and MONUSCO support.",
+                    "sourceUrl": "https://www.state.gov/peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "joc-reviews-accord",
+                    "from": "us-qatar-au",
+                    "to": "drc-gov",
+                    "label": "Joint Oversight Committee",
+                    "type": "support",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "On 23 April 2026, the Joint Oversight Committee pairing the DRC and Rwanda with the US, Qatar, Togo, and the AU Commission held its fifth review.",
+                    "sourceUrl": "https://www.peaceau.org/en/article/joint-statement-on-the-fifth-joint-oversight-committee-for-the-peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "rwanda-m23-alignment",
+                    "from": "rwanda-gov",
+                    "to": "afc-m23",
+                    "label": "Troops fought alongside M23",
+                    "type": "conflict",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "ISS analysis notes AFC/M23 captured Goma and Bukavu in early 2025 while fighting alongside Rwandan troops, giving the armed movement battlefield leverage.",
+                    "sourceUrl": "https://issafrica.org/iss-today/diplomacy-without-deterrence-won-t-bring-peace-in-eastern-drc",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "unsc-sanctions-afc",
+                    "from": "monusco-un",
+                    "to": "afc-m23",
+                    "label": "Lists AFC on sanctions",
+                    "type": "pressure",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "On 14 July 2026, a UN Security Council committee listed Alliance Fleuve Congo (AFC) for supporting M23 and seeking the Congolese government's overthrow.",
+                    "sourceUrl": "https://main.un.org/securitycouncil/en/content/alliance-fleuve-congo-afc",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "m23-challenges-drc",
+                    "from": "afc-m23",
+                    "to": "drc-gov",
+                    "label": "Holds Goma; warns talks",
+                    "type": "conflict",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Regrouped as the Front for the Refoundation of the Nation (FRN) in October 2026, AFC/M23 held Goma and warned mediators on 1 November that constitutional changes could derail talks.",
+                    "sourceUrl": "https://allafrica.com/stories/202611100538.html",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "doha-mediators-m23",
+                    "from": "us-qatar-au",
+                    "to": "afc-m23",
+                    "label": "2 of 8 protocols",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "In the Qatar-led Doha track between Kinshasa and the armed movement, two of eight planned protocols (ceasefire and prisoner exchange) had been signed by November 2026.",
+                    "sourceUrl": "https://allafrica.com/stories/202611100538.html",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "neighbors-eastern-drc",
+                    "from": "uganda-burundi",
+                    "to": "ituri-communities",
+                    "label": "Neighbour troops in east",
+                    "type": "pressure",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "ISS argued in August 2025 that bilateral mediation overlooks Ugandan and Burundian troops also operating in eastern DRC.",
+                    "sourceUrl": "https://issafrica.org/iss-today/diplomacy-without-deterrence-won-t-bring-peace-in-eastern-drc",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Civilian safety",
+                    "note": "Not drawn: UN Great Lakes envoy Huang Xia warned the Security Council on 13 October 2026 that humanitarian and security conditions kept worsening despite mediation progress (Al Jazeera).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -1.5, "lng": 23.5, "dist": 0.62, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "monusco-un" },
+                        { "id": "drc-gov", "preferredSide": "l", "note": "Kinshasa seat" },
+                        { "id": "ituri-communities", "preferredSide": "t", "note": "Sengi patrols" },
+                        { "id": "afc-m23", "preferredSide": "b", "note": "Holds Goma" }
+                    ],
+                    "connections": ["monusco-patrols-ituri", "drc-patrols-ituri", "m23-challenges-drc"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "State accord",
+                    "note": "Not drawn: ISS wrote in August 2025 that Kinshasa lacked oversight over key Rwanda border areas despite signing the 27 June 2025 bilateral peace agreement.",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": -3.0, "lng": 22.6, "dist": 0.56, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "us-qatar-au" },
+                        { "id": "drc-gov", "preferredSide": "l", "note": "Signed 27 Jun 2025" },
+                        { "id": "rwanda-gov", "preferredSide": "r", "note": "5th JOC review Apr 2026" }
+                    ],
+                    "connections": ["drc-rwanda-accord", "joc-reviews-accord"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Armed leverage",
+                    "note": "Not drawn: AFC/M23 also captured Bukavu in early 2025 and held 3 November 2026 talks in Goma with MONUSCO head James Swan (The New Times via AllAfrica).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -1.8, "lng": 29.6, "dist": 0.14, "tilt": 24 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "monusco-un" },
+                        { "id": "afc-m23", "preferredSide": "l", "note": "UN-sanctioned Jul 2026" },
+                        { "id": "rwanda-gov", "preferredSide": "r", "note": "Kigali" }
+                    ],
+                    "connections": ["rwanda-m23-alignment", "unsc-sanctions-afc"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Multi-track talks",
+                    "note": "Not drawn: Togo serves as AU-appointed mediator alongside the US and Qatar; UN News noted the UN welcomed the December 2025 Washington Accords amid continuing hostilities.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 0.0, "lng": 30.6, "dist": 0.36, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "us-qatar-au" },
+                        { "id": "afc-m23", "preferredSide": "l", "note": "Doha negotiating seat" },
+                        { "id": "ituri-communities", "preferredSide": "t", "note": "Ituri front" },
+                        { "id": "uganda-burundi", "preferredSide": "r", "note": "Regional deployments" }
+                    ],
+                    "connections": ["doha-mediators-m23", "neighbors-eastern-drc"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Kinshasa, eastern DRC communities, AFC/M23, Rwanda, Uganda and Burundi, MONUSCO, and US-Qatar-AU mediators.",
+                    "note": "Not drawn: Separate operational incidents require local verification across North Kivu, South Kivu, and Ituri.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -1.5, "lng": 24.0, "dist": 0.72, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "great-lakes-front-cluster",
+                            "name": "East DRC: 3 actors",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": -1.0,
+                            "lng": 29.8,
+                            "preferredSide": "b",
+                            "memberIds": ["afc-m23", "ituri-communities", "rwanda-gov"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "monusco-un" },
+                        { "id": "us-qatar-au" },
+                        { "id": "drc-gov", "preferredSide": "l" },
+                        { "id": "afc-m23" },
+                        { "id": "ituri-communities" },
+                        { "id": "rwanda-gov" },
+                        { "id": "uganda-burundi", "preferredSide": "r" }
+                    ],
+                    "connections": [
+                        "monusco-patrols-ituri",
+                        "drc-patrols-ituri",
+                        "drc-rwanda-accord",
+                        "joc-reviews-accord",
+                        "rwanda-m23-alignment",
+                        "unsc-sanctions-afc",
+                        "m23-challenges-drc",
+                        "doha-mediators-m23",
+                        "neighbors-eastern-drc"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "sahel-after-ecowas-regional-order",

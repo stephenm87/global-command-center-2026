@@ -452,7 +452,373 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "caseId": "amazon-indigenous-co-governance",
                 "note": "Connect Amerindian land-title anxieties inside Guyana's Essequibo forests with broader Indigenous territorial governance across the Amazon basin."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Guyana",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on the Essequibo territorial dispute pending before the International Court of Justice.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/guyana-region.jpg",
+                    "bounds": [-76, -4, -48, 18],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/guyana-local.jpg",
+                    "bounds": [-68, 1, -54, 12],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "bloc": {
+                "name": "CARICOM states (region)",
+                "members": [
+                    "Guyana",
+                    "Suriname",
+                    "Trinidad and Tobago",
+                    "Barbados",
+                    "Saint Lucia",
+                    "Grenada",
+                    "Dominica",
+                    "Jamaica",
+                    "Haiti",
+                    "Belize",
+                    "Bahamas"
+                ]
+            },
+            "contextLabels": [
+                {
+                    "name": "Guyana",
+                    "latitude": 5.0,
+                    "longitude": -58.9,
+                    "gazetteer": "GeoNames 3378535 (Co-operative Republic of Guyana)"
+                },
+                {
+                    "name": "Venezuela",
+                    "latitude": 7.5,
+                    "longitude": -66.0,
+                    "gazetteer": "GeoNames 3625428 (Bolivarian Republic of Venezuela)"
+                },
+                {
+                    "name": "Brazil",
+                    "latitude": 1.0,
+                    "longitude": -60.0,
+                    "gazetteer": "GeoNames 3469034 (Federative Republic of Brazil)"
+                },
+                {
+                    "name": "Suriname",
+                    "latitude": 4.0,
+                    "longitude": -56.0,
+                    "gazetteer": "GeoNames 3382998 (Republic of Suriname)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "guyana-gov",
+                    "name": "Guyana",
+                    "level": "state",
+                    "role": "Georgetown government seeking ICJ affirmation of the 1899 Arbitral Award and rejecting bilateral territorial talks in November 2026.",
+                    "sourceUrl": "https://www.minfor.gov.gy/press-release-oral-hearings-merits-case-concerning-arbitral-award-3-october-1899-guyana-vs",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Georgetown",
+                        "latitude": 6.8013,
+                        "longitude": -58.1551,
+                        "gazetteer": "GeoNames 3378644 (Georgetown, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "essequibo-communities",
+                    "name": "Essequibo villages",
+                    "level": "local",
+                    "role": "Roughly 125,000 residents and most of Guyana's 100-plus Amerindian collective land titles, including Upper Mazaruni's Kako village inside the 159,500 sq km territory.",
+                    "sourceUrl": "https://news.mongabay.com/2024/01/guyana-amerindian-communities-fear-venezuelas-move-to-annex-oil-rich-region/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Upper Mazaruni",
+                        "latitude": 5.75,
+                        "longitude": -60.58,
+                        "gazetteer": "GeoNames 3378283 (Upper Mazaruni / Essequibo, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "stabroek-consortium",
+                    "name": "Stabroek oil block",
+                    "level": "regional",
+                    "role": "ExxonMobil (45%), Chevron-Hess (30%), and CNOOC (25%) offshore consortium surpassing 1 billion cumulative barrels in September 2026 and targeting 1.1 million bpd.",
+                    "sourceUrl": "https://www.rigzone.com/news/guyana_to_reach_11_mmbpd_of_oil_production_as_uaru_starts_up-17-nov-2026-185098-article/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Stabroek Offshore Block",
+                        "latitude": 8.05,
+                        "longitude": -56.9,
+                        "gazetteer": "GeoNames 3378535 (Stabroek Offshore Block, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "venezuela-gov",
+                    "name": "Venezuela",
+                    "level": "state",
+                    "role": "Caracas government rejecting compulsory ICJ jurisdiction, citing the 1966 Geneva Agreement, and holding May 2025 elections for a claimed 'Guayana Esequiba' state.",
+                    "sourceUrl": "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Caracas",
+                        "latitude": 10.4806,
+                        "longitude": -66.9036,
+                        "gazetteer": "GeoNames 3646738 (Caracas, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "caricom-bloc",
+                    "name": "CARICOM",
+                    "level": "regional",
+                    "role": "Caribbean Community whose 10 July 2026 Saint Lucia communiqué reaffirmed full support for the ICJ process and Guyana's territorial integrity.",
+                    "sourceUrl": "https://caricom.org/communique-fifty-first-regular-meeting-of-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-saint-lucia/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Castries, Saint Lucia",
+                        "latitude": 14.0101,
+                        "longitude": -60.9875,
+                        "gazetteer": "GeoNames 3576812 (Castries, Saint Lucia)"
+                    }
+                },
+                {
+                    "id": "icj-court",
+                    "name": "ICJ (world court)",
+                    "level": "global",
+                    "role": "International Court of Justice that issued the 1 May 2025 provisional order and held merits hearings from 4 to 11 May 2026, with final judgment pending.",
+                    "sourceUrl": "https://www.icj-cij.org/case/171",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "us-diplomacy",
+                    "name": "US diplomacy",
+                    "level": "global",
+                    "role": "Reaffirmed formal support for Guyana's recognized boundary in November 2026 after reports that a former US official floated informal talks.",
+                    "sourceUrl": "https://canadacaribbeaninstitute.org/2026/11/23/guyana-says-no-bilateral-talks-with-venezuela-over-essequibo-as-the-icj-ruling-could-come-in-early-2027/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "venezuela-claims-essequibo",
+                    "from": "venezuela-gov",
+                    "to": "essequibo-communities",
+                    "label": "May 2025 Essequibo vote",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Caracas moved to create a 'Guayana Esequiba' state and held a May 2025 vote, prompting fears in Kako village that Amerindian collective land titles could be wiped out.",
+                    "sourceUrl": "https://news.mongabay.com/2024/01/guyana-amerindian-communities-fear-venezuelas-move-to-annex-oil-rich-region/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "guyana-titles-essequibo",
+                    "from": "guyana-gov",
+                    "to": "essequibo-communities",
+                    "label": "100+ Indigenous land titles",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Essequibo holds roughly 125,000 of Guyana's 800,000 residents and most of the country's 100-plus collective Amerindian land titles.",
+                    "sourceUrl": "https://news.mongabay.com/2024/01/guyana-amerindian-communities-fear-venezuelas-move-to-annex-oil-rich-region/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "guyana-argues-1899",
+                    "from": "guyana-gov",
+                    "to": "icj-court",
+                    "label": "Defends 1899 arbitral award",
+                    "type": "support",
+                    "side": 0.24,
+                    "sideFlat": -0.24,
+                    "noShadow": true,
+                    "text": "During May 2026 merits hearings, Guyana asked ICJ judges to affirm the 3 October 1899 Arbitral Award as final and binding.",
+                    "sourceUrl": "https://www.minfor.gov.gy/press-release-oral-hearings-merits-case-concerning-arbitral-award-3-october-1899-guyana-vs",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "venezuela-rejects-icj",
+                    "from": "venezuela-gov",
+                    "to": "icj-court",
+                    "label": "Rejects compulsory jurisdiction",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Venezuela appeared in May 2026 while rejecting compulsory ICJ jurisdiction, arguing the 1966 Geneva Agreement superseded the 1899 award.",
+                    "sourceUrl": "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "stabroek-lifts-guyana",
+                    "from": "stabroek-consortium",
+                    "to": "guyana-gov",
+                    "label": "1B barrels; 1.1M bpd",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "ExxonMobil, Chevron-Hess, and CNOOC crossed 1 billion cumulative barrels in September 2026, with Uaru's November startup lifting capacity toward 1.1 million bpd.",
+                    "sourceUrl": "https://corporate.exxonmobil.com/locations/guyana/guyana-newsroom/2026/one-billion-barrels-guyanas-remarkable-journey-continues",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "us-backs-boundary",
+                    "from": "us-diplomacy",
+                    "to": "guyana-gov",
+                    "label": "Reaffirms recognized boundary",
+                    "type": "support",
+                    "side": 0.22,
+                    "sideFlat": -0.3,
+                    "noShadow": true,
+                    "text": "Washington reaffirmed formal support for Guyana's recognized boundary in November 2026 as Foreign Minister Hugh Todd ruled out bilateral territorial talks.",
+                    "sourceUrl": "https://canadacaribbeaninstitute.org/2026/11/23/guyana-says-no-bilateral-talks-with-venezuela-over-essequibo-as-the-icj-ruling-could-come-in-early-2027/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "caricom-backs-guyana",
+                    "from": "caricom-bloc",
+                    "to": "guyana-gov",
+                    "label": "Saint Lucia solidarity stance",
+                    "type": "support",
+                    "side": -0.24,
+                    "sideFlat": 0.24,
+                    "noShadow": true,
+                    "text": "In its 10 July 2026 Saint Lucia communiqué, CARICOM reaffirmed full support for the ICJ process and Guyana's territorial integrity.",
+                    "sourceUrl": "https://caricom.org/communique-fifty-first-regular-meeting-of-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-saint-lucia/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "caricom-urges-caracas",
+                    "from": "caricom-bloc",
+                    "to": "venezuela-gov",
+                    "label": "Urges border-attack probes",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "CARICOM leaders expressed concern that Venezuelan territory was used to attack Guyanese security personnel and urged Caracas to prosecute perpetrators.",
+                    "sourceUrl": "https://caricom.org/communique-fifty-first-regular-meeting-of-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-saint-lucia/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "icj-provisional-order",
+                    "from": "icj-court",
+                    "to": "venezuela-gov",
+                    "label": "May 2025 order defied",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Caracas defied the ICJ's 1 May 2025 provisional measures order by proceeding with its symbolic May 2025 Essequibo election while final judgment remains pending.",
+                    "sourceUrl": "https://www.theguardian.com/world/2025/may/02/venezuela-election-un-ruling-essequibo-guyana",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Essequibo homeland",
+                    "note": "Not drawn: Venezuelan textbooks shade Essequibo and an eighth flag star represents the claim since 2006, though opposition rights advocate Orlando Moreno urged peaceful ICJ adjudication (Al Jazeera).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 7.8, "lng": -61.8, "dist": 0.34, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "venezuela-gov", "preferredSide": "l", "note": "May 2025 vote" },
+                        { "id": "essequibo-communities", "preferredSide": "b", "note": "125k residents" },
+                        { "id": "guyana-gov", "preferredSide": "r", "note": "Georgetown" }
+                    ],
+                    "connections": ["venezuela-claims-essequibo", "guyana-titles-essequibo"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "ICJ merits hearings",
+                    "note": "Not drawn: Merits hearings took place from 4 to 11 May 2026 in The Hague; acting President Delcy Rodríguez cited Venezuela's 2023 referendum on the final day (Courthouse News).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 8.6, "lng": -62.5, "dist": 0.36, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "icj-court" },
+                        { "id": "venezuela-gov", "preferredSide": "l", "note": "Cites 1966 Geneva pact" },
+                        { "id": "guyana-gov", "preferredSide": "r", "note": "Cites 1899 award" }
+                    ],
+                    "connections": ["guyana-argues-1899", "venezuela-rejects-icj"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Offshore oil boom",
+                    "note": "Not drawn: ExxonMobil (45%), Chevron-Hess (30%), and CNOOC (25%) operate Stabroek; Guyana's foreign minister replied 'no bilateral talks' after November 2026 back-channel reports.",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": 7.5, "lng": -57.6, "dist": 0.2, "tilt": 22 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "us-diplomacy" },
+                        { "id": "guyana-gov", "preferredSide": "l", "note": "No bilateral talks" },
+                        { "id": "stabroek-consortium", "preferredSide": "r", "note": "1B barrels (Sep 2026)" }
+                    ],
+                    "connections": ["stabroek-lifts-guyana", "us-backs-boundary"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "CARICOM & court",
+                    "note": "Not drawn: The ICJ has set no date for its final judgment, exposing international law's enforcement gap when a larger claimant defies provisional measures.",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": 10.6, "lng": -62.0, "dist": 0.38, "tilt": 18 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "icj-court" },
+                        { "id": "caricom-bloc", "preferredSide": "r", "note": "10 Jul 2026 communiqué" },
+                        { "id": "venezuela-gov", "preferredSide": "l", "note": "Defied May 2025 order" },
+                        { "id": "guyana-gov", "preferredSide": "b", "note": "ICJ & regional backing" }
+                    ],
+                    "connections": ["caricom-backs-guyana", "caricom-urges-caracas", "icj-provisional-order"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Guyana, Essequibo Amerindian communities, Stabroek oil operators, Venezuela, CARICOM, the ICJ, and US diplomacy.",
+                    "note": "Not drawn: Final ICJ merits judgment timing and offshore concession boundaries remain pending.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 9.8, "lng": -61.8, "dist": 0.48, "tilt": 16 },
+                    "bloc": true,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "guyana-essequibo-cluster",
+                            "name": "Guyana: 3 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 6.8,
+                            "lng": -58.4,
+                            "preferredSide": "b",
+                            "memberIds": ["guyana-gov", "essequibo-communities", "stabroek-consortium"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "icj-court" },
+                        { "id": "us-diplomacy" },
+                        { "id": "guyana-gov" },
+                        { "id": "essequibo-communities" },
+                        { "id": "stabroek-consortium" },
+                        { "id": "venezuela-gov", "preferredSide": "l" },
+                        { "id": "caricom-bloc", "preferredSide": "r" }
+                    ],
+                    "connections": [
+                        "venezuela-claims-essequibo",
+                        "guyana-titles-essequibo",
+                        "guyana-argues-1899",
+                        "venezuela-rejects-icj",
+                        "stabroek-lifts-guyana",
+                        "us-backs-boundary",
+                        "caricom-backs-guyana",
+                        "caricom-urges-caracas",
+                        "icj-provisional-order"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "usmca-2026-joint-review",

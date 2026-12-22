@@ -17,6 +17,10 @@ export const EXPECTED_ACTOR_MAP_IDS = Object.freeze([
     'sahel-after-ecowas-regional-order',
     'red-sea-yemen-humanitarian-economy',
     'south-china-sea-arbitral-award-ten-years',
+    'eastern-drc-peace-civilian-protection',
+    'syria-transition-return-sanctions',
+    'guyana-venezuela-essequibo-icj',
+    'greenland-autonomy-security-minerals',
 ]);
 
 export const EXPECTED_ACTOR_MAP_ID_SET = new Set(EXPECTED_ACTOR_MAP_IDS);

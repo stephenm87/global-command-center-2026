@@ -464,7 +464,400 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "asOf": "2021 (reported in the 2025–2029 strategy)",
                 "sourceUrl": "https://govmin.gl/publications/greenland-mineral-resources-strategy-2025-2029/"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Greenland",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on Arctic maritime claims or future constitutional status under Denmark's 2009 Self-Government Act.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/greenland-region.jpg",
+                    "bounds": [-85, 32, 24, 82],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/greenland-local.jpg",
+                    "bounds": [-64, 58, -32, 74],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Greenland",
+                    "latitude": 71.0,
+                    "longitude": -42.0,
+                    "gazetteer": "GeoNames 3425505 (Greenland)"
+                },
+                {
+                    "name": "Denmark",
+                    "latitude": 56.0,
+                    "longitude": 10.0,
+                    "gazetteer": "GeoNames 2623032 (Kingdom of Denmark)"
+                },
+                {
+                    "name": "Canada",
+                    "latitude": 60.0,
+                    "longitude": -80.0,
+                    "gazetteer": "GeoNames 6251999 (Canada)"
+                },
+                {
+                    "name": "Iceland",
+                    "latitude": 65.0,
+                    "longitude": -18.0,
+                    "gazetteer": "GeoNames 2629691 (Republic of Iceland)"
+                },
+                {
+                    "name": "Norway",
+                    "latitude": 62.0,
+                    "longitude": 10.0,
+                    "gazetteer": "GeoNames 3144096 (Kingdom of Norway)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "greenland-gov",
+                    "name": "Greenland gov",
+                    "level": "state",
+                    "role": "Self-governing Naalakkersuisut and parliament in Nuuk holding mineral licensing since 2010, rejecting takeover pressure, and backing a Section 21 legal commission.",
+                    "sourceUrl": "https://apnews.com/article/bbece2f899116788fe45525dcfe7d030",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Nuuk",
+                        "latitude": 64.1814,
+                        "longitude": -51.6941,
+                        "gazetteer": "GeoNames 3421319 (Nuuk, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "greenland-public",
+                    "name": "Greenlandic public",
+                    "level": "local",
+                    "role": "Thousands marched in Nuuk against US takeover threats in January 2026; fishing supplies over 90% of exports, and voters hold the Section 21 referendum voice.",
+                    "sourceUrl": "https://www.pbs.org/newshour/world/thousands-march-in-greenland-against-trumps-threats-to-take-over-the-arctic-island",
+                    "location": {
+                        "kind": "area",
+                        "label": "Greenland (communities & fishing economy)",
+                        "countries": ["Greenland"],
+                        "anchor": {
+                            "latitude": 69.5,
+                            "longitude": -44.0,
+                            "gazetteer": "GeoNames 3425505 (Greenland)"
+                        }
+                    }
+                },
+                {
+                    "id": "denmark-gov",
+                    "name": "Denmark",
+                    "level": "state",
+                    "role": "Holds foreign and defense policy under the 2009 Self-Government Act, pays an annual DKK 3,439.6M (2009 prices) subsidy, and declared Greenland 'not for sale'.",
+                    "sourceUrl": "https://english.stm.dk/media/4vgewyoh/gl-selvstyrelov-uk.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Copenhagen",
+                        "latitude": 55.6761,
+                        "longitude": 12.5683,
+                        "gazetteer": "GeoNames 2618425 (Copenhagen, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "europe-partners",
+                    "name": "European partners",
+                    "level": "regional",
+                    "role": "Targeted by Trump's January 2026 10% tariff threat on eight European states; Prime Minister Nielsen courted European mineral partnerships in July 2026.",
+                    "sourceUrl": "https://aa.com.tr/en/europe/greenland-s-premier-says-us-pressure-for-takeover-ongoing/3985738",
+                    "location": {
+                        "kind": "area",
+                        "label": "European partners",
+                        "countries": ["France", "Germany", "Norway"],
+                        "anchor": {
+                            "latitude": 48.8566,
+                            "longitude": 2.3522,
+                            "gazetteer": "GeoNames 2988507 (Paris, France)"
+                        }
+                    }
+                },
+                {
+                    "id": "us-gov",
+                    "name": "United States",
+                    "level": "state",
+                    "role": "President Trump pressed for US control, announced a 10% tariff on eight European states in January 2026, and linked European troop levels to Greenland in July 2026.",
+                    "sourceUrl": "https://en.mercopress.com/2026/07/08/denmark-says-greenland-not-for-sale-after-trump-renews-call-for-us-control",
+                    "location": {
+                        "kind": "area",
+                        "label": "United States",
+                        "countries": ["United States of America"],
+                        "anchor": {
+                            "latitude": 38.9072,
+                            "longitude": -77.0369,
+                            "gazetteer": "GeoNames 4140963 (Washington, matched to map.locations)"
+                        }
+                    }
+                },
+                {
+                    "id": "nato-allies",
+                    "name": "NATO allies",
+                    "level": "global",
+                    "role": "Participating in expanded 2026 military exercises around Greenland announced jointly by Greenland and Denmark on 14 January 2026.",
+                    "sourceUrl": "https://naalakkersuisut.gl/Nyheder/2026/01/1401_forsvaret?sc_lang=da",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "mineral-investors",
+                    "name": "Mineral investors",
+                    "level": "global",
+                    "role": "External rare-earth and critical-mineral developers navigating Greenland's 2025-2029 licensing strategy and October 2026 seabed-mining suspension vote.",
+                    "sourceUrl": "https://govmin.gl/publications/greenland-mineral-resources-strategy-2025-2029/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "us-pressures-greenland",
+                    "from": "us-gov",
+                    "to": "greenland-gov",
+                    "label": "Presses for US control",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "sideFlat": 0.24,
+                    "noShadow": true,
+                    "text": "President Trump repeatedly argued the United States should control Greenland and sent a special envoy to Nuuk in May 2026, while Premier Nielsen ruled out negotiating self-determination.",
+                    "sourceUrl": "https://apnews.com/article/bbece2f899116788fe45525dcfe7d030",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "public-marches-nuuk",
+                    "from": "greenland-public",
+                    "to": "greenland-gov",
+                    "label": "Marches: not for sale",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "On 17 January 2026, thousands marched through Nuuk to the US consulate chanting 'Greenland is not for sale', joined by Prime Minister Jens-Frederik Nielsen.",
+                    "sourceUrl": "https://www.pbs.org/newshour/world/thousands-march-in-greenland-against-trumps-threats-to-take-over-the-arctic-island",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "us-tariff-threat-europe",
+                    "from": "us-gov",
+                    "to": "europe-partners",
+                    "label": "10% tariff (8 states)",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "As Nuuk's 17 January 2026 march ended, President Trump announced a 10% import tax on goods from eight European countries opposing US control.",
+                    "sourceUrl": "https://www.pbs.org/newshour/world/thousands-march-in-greenland-against-trumps-threats-to-take-over-the-arctic-island",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "investors-seek-minerals",
+                    "from": "mineral-investors",
+                    "to": "greenland-gov",
+                    "label": "Seeks critical-mineral licences",
+                    "type": "pressure",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "Greenland's 2025-2029 Mineral Resources Strategy highlights critical-mineral demand while noting mining produced DKK 316 million (under 1% of the economy) in 2021.",
+                    "sourceUrl": "https://govmin.gl/publications/greenland-mineral-resources-strategy-2025-2029/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "nuuk-pauses-seabed-mining",
+                    "from": "greenland-gov",
+                    "to": "greenland-public",
+                    "label": "Pauses seabed mining (2029)",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "On 15 October 2026, parliament voted 17-0 among members present to draft a law pausing seabed mining until at least 2029 to protect fishing waters supplying over 90% of exports.",
+                    "sourceUrl": "https://news.mongabay.com/short-article/2026/10/a-decision-to-decide-greenland-moves-to-suspend-seabed-mining-until-2029/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "nuuk-courts-europe",
+                    "from": "greenland-gov",
+                    "to": "europe-partners",
+                    "label": "Pitches European mineral ties",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "In July 2026 at a forum in France, Premier Nielsen said partnering with Europe could ease mineral shortages and reduce dependence on China while keeping Greenland 'never for sale'.",
+                    "sourceUrl": "https://aa.com.tr/en/europe/greenland-s-premier-says-us-pressure-for-takeover-ongoing/3985738",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "denmark-joint-exercises",
+                    "from": "denmark-gov",
+                    "to": "greenland-gov",
+                    "label": "Expands 2026 Arctic drills",
+                    "type": "support",
+                    "side": 0.08,
+                    "noShadow": true,
+                    "text": "On 14 January 2026, Greenland's government and Denmark's defence ministry jointly announced expanded military exercises with NATO allies while Denmark affirmed Greenland is not for sale.",
+                    "sourceUrl": "https://naalakkersuisut.gl/Nyheder/2026/01/1401_forsvaret?sc_lang=da",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "nato-arctic-drills",
+                    "from": "nato-allies",
+                    "to": "greenland-gov",
+                    "label": "Allied troop, air drills",
+                    "type": "support",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Planned 2026 allied activities include guarding critical infrastructure, receiving allied troops, and deploying fighter aircraft around Greenland.",
+                    "sourceUrl": "https://naalakkersuisut.gl/Nyheder/2026/01/1401_forsvaret?sc_lang=da",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "us-links-nato-troops",
+                    "from": "us-gov",
+                    "to": "denmark-gov",
+                    "label": "Links troops to deal",
+                    "type": "pressure",
+                    "side": -0.34,
+                    "sideFlat": 0.2,
+                    "noShadow": true,
+                    "text": "In July 2026, asked about US troop withdrawals from Europe, President Trump said 'A lot's going to depend on Greenland' while Denmark's premier replied Greenland is not for sale.",
+                    "sourceUrl": "https://www.irishnews.com/news/uk/deal-on-greenland-key-to-us-troops-remaining-in-europe-says-trump-D4NHLCIBCNNXVFZNOUX56O6TGY/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "section21-subsidy-terms",
+                    "from": "denmark-gov",
+                    "to": "greenland-public",
+                    "label": "DKK 3.44B; Section 21",
+                    "type": "support",
+                    "side": 0.12,
+                    "sideFlat": -0.22,
+                    "noShadow": true,
+                    "text": "Under the 2009 Self-Government Act, Denmark pays an annual DKK 3,439.6 million subsidy (2009 prices), reduced as mineral revenue grows, and Section 21 sets the legal path to independence.",
+                    "sourceUrl": "https://english.stm.dk/media/4vgewyoh/gl-selvstyrelov-uk.pdf",
+                    "steps": [5, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Self-determination",
+                    "note": "Not drawn: The 2009 Self-Government Act recognizes Greenlanders as a people with the right of self-determination; US, Greenlandic, and Danish officials kept a trilateral working group active (AP, May 2026).",
+                    "levels": ["local", "state", "regional"],
+                    "cam": { "lat": 55.0, "lng": -40.0, "dist": 1.15, "tilt": 12 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "greenland-gov", "preferredSide": "t", "note": "Nuuk rejects sale" },
+                        { "id": "greenland-public", "preferredSide": "r", "note": "17 Jan 2026 march" },
+                        { "id": "us-gov", "preferredSide": "l", "note": "Takeover demand" },
+                        { "id": "europe-partners", "preferredSide": "r", "note": "Tariff target" }
+                    ],
+                    "connections": ["us-pressures-greenland", "public-marches-nuuk", "us-tariff-threat-europe"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Minerals vs sea",
+                    "note": "Not drawn: Mining employed about 100 full-time workers (under 1% of the economy in 2021), while Oceans North Kalaallit Nunaat called the 2029 seabed pause 'a decision to decide' (Mongabay).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 66.8, "lng": -47.5, "dist": 0.34, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "mineral-investors" },
+                        { "id": "greenland-gov", "preferredSide": "l", "note": "2025-2029 strategy" },
+                        { "id": "greenland-public", "preferredSide": "r", "note": ">90% fishing exports" }
+                    ],
+                    "connections": ["investors-seek-minerals", "nuuk-pauses-seabed-mining"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "External partners",
+                    "note": "Not drawn: Greenland's mineral strategy says reducing investor risk 'must be partly solved politically and not only by the markets'; Nuuk controls exploration and exploitation licences.",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": 58.0, "lng": -24.0, "dist": 0.82, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "mineral-investors" },
+                        { "id": "greenland-gov", "preferredSide": "l", "note": "Grants licences" },
+                        { "id": "europe-partners", "preferredSide": "r", "note": "July 2026 France forum" }
+                    ],
+                    "connections": ["nuuk-courts-europe", "investors-seek-minerals"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Arctic security",
+                    "note": "Not drawn: Under the 2009 Act, Denmark holds defence authority while Greenland co-announced the January 2026 allied exercises and promised regular public updates.",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 56.0, "lng": -32.0, "dist": 1.38, "tilt": 12 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "nato-allies" },
+                        { "id": "greenland-gov", "preferredSide": "l" },
+                        { "id": "denmark-gov", "preferredSide": "r", "note": "Defence authority" },
+                        { "id": "us-gov", "preferredSide": "l", "note": "Troop-level linkage" }
+                    ],
+                    "connections": ["denmark-joint-exercises", "nato-arctic-drills", "us-links-nato-troops"]
+                },
+                {
+                    "key": "5",
+                    "shortLabel": "Section 21 path",
+                    "note": "Not drawn: A four-person expert legal commission met on 18 March 2026 with a one-year mandate to report on activating Section 21; independence requires agreement, both parliaments, and a Greenlandic referendum.",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 62.5, "lng": -20.0, "dist": 0.84, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "greenland-gov", "preferredSide": "l", "note": "Sec. 21 legal panel" },
+                        { "id": "greenland-public", "preferredSide": "t", "note": "Referendum decision" },
+                        { "id": "denmark-gov", "preferredSide": "r", "note": "Subsidy & consent" }
+                    ],
+                    "connections": ["section21-subsidy-terms", "denmark-joint-exercises"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Greenland's government and public, Denmark, European partners, the United States, NATO allies, and mineral investors.",
+                    "note": "Not drawn: The Section 21 expert commission's legal report is due after one working year (2027), and no independence referendum is scheduled.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 52.0, "lng": -34.0, "dist": 1.28, "tilt": 12 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "greenland-actors-cluster",
+                            "name": "Greenland: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 64.1814,
+                            "lng": -51.6941,
+                            "preferredSide": "l",
+                            "memberIds": ["greenland-gov", "greenland-public"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "mineral-investors" },
+                        { "id": "nato-allies" },
+                        { "id": "greenland-gov" },
+                        { "id": "greenland-public" },
+                        { "id": "denmark-gov", "preferredSide": "t" },
+                        { "id": "europe-partners", "preferredSide": "b" },
+                        { "id": "us-gov", "preferredSide": "l" }
+                    ],
+                    "connections": [
+                        "us-pressures-greenland",
+                        "public-marches-nuuk",
+                        "us-tariff-threat-europe",
+                        "investors-seek-minerals",
+                        "nuuk-pauses-seabed-mining",
+                        "nuuk-courts-europe",
+                        "denmark-joint-exercises",
+                        "nato-arctic-drills",
+                        "us-links-nato-troops",
+                        "section21-subsidy-terms"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "eu-ai-act-transparency-implementation",
