@@ -2,7 +2,7 @@
 
 ## Purpose and current scope
 
-The case-study library is an educational editorial product, not a live intelligence service. Active regional modules live under `src/cases/active/*.mjs` (`29` baseline active cases across `7` canonical regions) and retired historical snapshots live under `src/cases/archive/archived-2026.mjs`, re-exported through `src/caseStudies2026.js`. Every active case is available as a Guided Briefing and as an Editorial Cases globe item.
+The case-study library is an educational editorial product, not a live intelligence service. Active regional modules live under `src/cases/active/*.mjs` (`40` active cases across `7` canonical regions; `29` baseline plus `4` Batch 1, `4` Batch 2, and `3` Batch 3 additions) and retired historical snapshots live under `src/cases/archive/archived-2026.mjs`, re-exported through `src/caseStudies2026.js`. Every active case is available as a Guided Briefing and as an Editorial Cases globe item.
 
 This standard applies whenever a case is added, materially revised, reviewed, or archived.
 
@@ -94,16 +94,16 @@ When a location or case-text reference stands for a state whose claimed capital 
 
 Deepened briefings (`briefingVersion: 2`) follow `docs/BRIEFING_VOICE.md` and pair layered study modules with strict source verification:
 
-- **Step narration (`90–160` words, excluding `[n]` markers):** Step 1 opens with a concrete scene. Every waypoint `narration` splits into **two short paragraphs** separated by `\n\n`, written in plain, natural classroom prose without journalist-memo clutter. Routine citations use 1-based numbered source markers (`[1]`, `[2, 5]`, ordered across `sources` followed by `supplementalSources`) linking to `#briefing-source-n`; in-sentence attribution is reserved for contested claims and one side's assertions. Optional `conceptInFocus` comes from `['Power', 'Sovereignty', 'Legitimacy', 'Interdependence']`, and optional `relatedTimelineDate` links at most one timeline event per step (`Related to this step`).
+- **Step narration (`90–160` words, excluding `[n]` markers; `120–160` words for new/upgraded `v2`):** Step 1 (and every step on new/upgraded cases) opens with a concrete scene. Every waypoint `narration` splits into **two visible paragraphs** separated by `\n\n` (both displayed open by default), written in plain, natural classroom prose without journalist-memo clutter or em dashes (`U+2014`). Routine citations use grouped 1-based numbered source markers (`[1]`, `[2, 5]`, ordered across `sources` followed by `supplementalSources`) linking to `#briefing-source-n` without repeating the same `[n]` on `3+` consecutive sentences; in-sentence attribution is reserved for contested claims and one side's assertions. Optional `conceptInFocus` comes from `['Power', 'Sovereignty', 'Legitimacy', 'Interdependence']` (varied naturally without repeated dictionary-definition closings), and optional `relatedTimelineDate` links at most one timeline event per step (`Related to this step`).
 - **`background` (`120–200` words, excluding `[n]` markers):** Split into `2–3` paragraphs (`\n\n`) explaining how the dispute developed and how key mechanisms work in plain English, backed by `[n]` markers and `backgroundSources`.
 - **`keyTerms` (`3–6` entries):** `{ term, definition, sourceUrl }`, preferring institutional sources and matching a case `source` or `supplementalSource` URL.
-- **`debate` (`2–3` entries):** `{ claim, counterClaim, claimBy, counterBy, sourceUrls }` contrasting attributed perspectives with no editorial verdict.
+- **`debate` (`2–3` entries; `3` for new/upgraded `v2`):** `{ claim, counterClaim, claimBy, counterBy, sourceUrls }` contrasting attributed perspectives with no editorial verdict.
 - **`watchFor` (`2–4` entries):** `{ date, indicator, sourceUrl }` citing scheduled events, mandates, or formal reviews (indicators only, never predictions).
 - **`examPrompts` (`2` prompts):** Original IB Global Politics Paper 2 analytical questions using syllabus command terms.
 - **`influenceCheck` (`3` stages):** `Setting the agenda`, `The formal decision`, and `What changed in practice`, each `{ stage, rating, evidence, sourceUrls }` (`STRONG` | `MIXED` | `WEAK`, displayed as an explicit editorial assessment).
 - **`conceptLens`:** Plain-English `1–2`-sentence entries under `{ power, sovereignty, legitimacy, interdependence }`, omitting any concept that does not apply (rendered `2×2` on desktop).
 - **`essayBuilder`:** `{ prompt, claim, evidence, counterClaim, judgment, sourceUrls }` worked 4-step Paper 2 paragraph answering one `examPrompts` item.
-- **C3 Tier 2 fields:** `timeline` (`3–6` `{ date, label, sourceUrl }` events; never using source publish date as event date unless reporting that day's event), `keyFigures` (`0–3` `{ value, unit, label, asOf, sourceUrl }` matching figures in `statusSummary` or `uncertainty`), `concepts` (Unit 1 core four), and `ibThemes` (`peace-and-conflict`, `rights-and-justice`, `development-and-sustainability`).
+- **C3 Tier 2 fields & credibility floor:** `timeline` (`3–6` `{ date, label, sourceUrl }` events; never using source publish date as event date unless reporting that day's event), `keyFigures` (`2–3` matching figures in `statusSummary` or `uncertainty`), `concepts` (Unit 1 core four), and `ibThemes` (`peace-and-conflict`, `rights-and-justice`, `development-and-sustainability`). Every active `v2` briefing carries **`8–12+` total verified sources** (`3` core perspectives + supplemental primary sources, no padding), cites every listed source in narration/`background` or depth modules, contains **zero em dashes (`U+2014`)**, and attaches open `alternateUrls` when a primary link returns `403`/paywall.
 - **Direct quotes & role check:** Any direct quote must be `<= 25` words, attributed, and linked; all `briefingVersion: 2` map locations must declare non-empty `role`.
 
 ## Lifecycle & non-destructive archival (`status: 'active' | 'archived'`)
@@ -121,8 +121,8 @@ Before adding or renewing a case:
 2. Open all three core URLs and confirm the title, publisher, date, HTTPS destination, and claims listed in `supports`.
 3. Check for newer local, institutional, and independent evidence, not merely a newer institutional announcement.
 4. Re-read the status, uncertainty, sensitivity, map roles, and every waypoint narration for overstatement or changed conditions.
-5. Set `updatedAt` to the date through which the status was substantively checked, select a risk-appropriate `reviewCadenceDays`, and set `reviewBy = addDays(updatedAt, reviewCadenceDays)` explicitly.
-6. Run `npm run content:staleness`, `npm test`, `npm run build`, and a browser pass through Briefings and the Editorial Cases globe layer.
+5. Set `updatedAt` to the date through which the status was substantively checked, select a risk-appropriate `reviewCadenceDays` (`90d` high-sensitivity term snapshots, `180d` standard semester snapshots), and set `reviewBy = addDays(updatedAt, reviewCadenceDays)` explicitly.
+6. Run `npm run content:staleness`, `npm run content:voice-check -- --strict --case=<id>`, `npm test`, `npm run build`, and a browser pass through Briefings and the Editorial Cases globe layer.
 
 ## Discovery behavior & link health
 
@@ -130,7 +130,7 @@ Guided Briefings search indexes case titles, subtitles, region tags, issue dimen
 
 The application performs a daily reachability check (`refresh-source-health` -> `refresh-source-health-background` when `CRON_SECRET` is configured, with a `36h` staleness safety fallback to the inline `24s` bounded check) for active core, supplemental, and alternate URLs. Archived snapshots (`status: 'archived'`) are excluded from daily link probing so their historical record stays frozen and live link-health badges are omitted; editors should attach durable institutional or repository `alternateUrls` before archiving. Sources and supplemental sources may declare `alternateUrls: [{ label, url }]` pointing to legitimate publisher, institutional, repository, or PDF mirrors. Run `npm run content:staleness` (or `--strict` in scheduled CI) to inspect overdue and upcoming `reviewBy` dates.
 
-## 29-Case Baseline Mapping (`7 Regions × 6 Issue Lenses`)
+## 40-Case Catalog Mapping (`7 Regions × 6 Issue Lenses`)
 
 | # | Case `id` | Module (`src/cases/active/`) | `coverageRegion` | `issueLens` | `broadCategory` |
 |---:|---|---|---|---|---|
@@ -163,3 +163,14 @@ The application performs a daily reachability check (`refresh-source-health` -> 
 | 27 | `moldova-transnistria-energy-eu-accession` | `europe-eurasia-2026.mjs` | `Europe & Eurasia` | `Climate & Resources` | `Environment & Energy` |
 | 28 | `high-seas-bbnj-implementation` | `global-institutions-2026.mjs` | `Global / Transnational` | `Climate & Resources` | `Environment & Energy` |
 | 29 | `who-pathogen-access-benefit-sharing` | `global-institutions-2026.mjs` | `Global / Transnational` | `Health & Human Security` | `Health & Society` |
+| 30 | `el-salvador-security-legitimacy-checks` | `americas-caribbean-2026.mjs` | `Americas & Caribbean` | `Governance & Rights` | `Governance & Rights` |
+| 31 | `argentina-abortion-law-budget-implementation` | `americas-caribbean-2026.mjs` | `Americas & Caribbean` | `Governance & Rights` | `Governance & Rights` |
+| 32 | `ottawa-mine-ban-treaty-exits` | `global-institutions-2026.mjs` | `Global / Transnational` | `Security & Diplomacy` | `Geopolitics & Conflict` |
+| 33 | `kenya-gen-z-finance-bill-protests` | `africa-2026.mjs` | `Africa` | `Governance & Rights` | `Governance & Rights` |
+| 34 | `iraq-post-isil-sovereignty-reconstruction` | `mena-2026.mjs` | `Middle East & North Africa` | `Governance & Rights` | `Governance & Rights` |
+| 35 | `sri-lanka-imf-debt-sovereignty` | `asia-pacific-2026.mjs` | `Asia-Pacific` | `Economy & Development` | `Economy & Trade` |
+| 36 | `south-africa-hiv-constitutional-court-pepfar` | `africa-2026.mjs` | `Africa` | `Health & Human Security` | `Health & Society` |
+| 37 | `vanuatu-pacific-icj-climate-opinion` | `pacific-islands-2026.mjs` | `Pacific Islands` | `Climate & Resources` | `Environment & Energy` |
+| 38 | `ilo-seafarers-global-wage-floor` | `global-institutions-2026.mjs` | `Global / Transnational` | `Economy & Development` | `Economy & Trade` |
+| 39 | `colombia-peace-accord-ten-year-test` | `americas-caribbean-2026.mjs` | `Americas & Caribbean` | `Governance & Rights` | `Governance & Rights` |
+| 40 | `australia-meta-news-bargaining-tax` | `asia-pacific-2026.mjs` | `Asia-Pacific` | `Technology & Information` | `Technology & Science` |

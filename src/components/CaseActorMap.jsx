@@ -567,7 +567,7 @@ export function ActorMapSidePanel({
                 if (!members.length) return null;
                 return (
                     <div key={cluster.id} className="actor-panel-section">
-                        <h3>Actors in cluster — {cluster.name} ({members.length})</h3>
+                        <h3>Actors in cluster: {cluster.name} ({members.length})</h3>
                         <ul className="actor-cluster-side-list">
                             {members.map(member => {
                                 const isMemberSel = selected?.kind === 'actor' && selected.id === member.id;

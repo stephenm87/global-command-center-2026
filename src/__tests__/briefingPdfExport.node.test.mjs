@@ -6,6 +6,7 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { createServer } from 'vite';
 import { REPO_ROOT } from './_helpers/readAppSources.mjs';
+import { EXPECTED_ACTOR_MAP_IDS } from './_helpers/expectedActorMaps.mjs';
 
 async function createTestViteServer(t) {
     const vite = await createServer({
@@ -187,10 +188,26 @@ test('CaseBriefingPrintContent omits sections a case lacks, aligns source number
     const { CaseBriefingPrintContent } = await vite.ssrLoadModule('/src/components/PrintBriefingDocument.jsx');
     const { GUIDED_TOURS } = await vite.ssrLoadModule('/src/nexusTours.js');
 
-    const mongolia = GUIDED_TOURS.find(item => item.id === 'mongolia-coal-critical-minerals-transition');
-    assert.ok(mongolia, 'Expected Mongolia v1 tour');
+    const baseTour = GUIDED_TOURS[0];
+    assert.ok(baseTour, 'Expected at least one active tour');
+    const v1Tour = {
+        ...baseTour,
+        briefingVersion: 1,
+        background: undefined,
+        backgroundSources: undefined,
+        timeline: undefined,
+        keyFigures: undefined,
+        influenceCheck: undefined,
+        debate: undefined,
+        watchFor: undefined,
+        examPrompts: undefined,
+        essayBuilder: undefined,
+        keyTerms: undefined,
+        conceptLens: undefined,
+        relatedCases: undefined,
+    };
     const v1Markup = renderToStaticMarkup(React.createElement(CaseBriefingPrintContent, {
-        tour: mongolia,
+        tour: v1Tour,
         exportedAt: '22 November 2026',
     }));
 
@@ -198,8 +215,8 @@ test('CaseBriefingPrintContent omits sections a case lacks, aligns source number
     assert.match(v1Markup, />Where<\/h2>/);
     assert.match(v1Markup, />The briefing<\/h2>/);
     assert.match(v1Markup, />Sources<\/h2>/);
-    mongolia.waypoints.forEach((_, idx) => {
-        assert.match(v1Markup, new RegExp(`Step ${idx + 1} of ${mongolia.waypoints.length}`));
+    v1Tour.waypoints.forEach((_, idx) => {
+        assert.match(v1Markup, new RegExp(`Step ${idx + 1} of ${v1Tour.waypoints.length}`));
     });
     for (const absent of [
         '>Background, timeline and key figures</h2>',
@@ -403,4 +420,66 @@ test('Print layout deduplicates matching caution text, binds tail source to foot
         /<div class="gcc-print-tail-keep"><ol class="gcc-print-sources gcc-print-sources--tail" start="\d+">/,
     );
     assert.match(sudanMarkup, /class="gcc-print-tail-keep"[\s\S]*class="gcc-print-footer"/);
+});
+
+test('Print Where section includes actor connections table only for cases with actorMap connections', async t => {
+    const vite = await createTestViteServer(t);
+    const { CaseBriefingPrintContent } = await vite.ssrLoadModule('/src/components/PrintBriefingDocument.jsx');
+    const { GUIDED_TOURS } = await vite.ssrLoadModule('/src/nexusTours.js');
+    const { collectActorMapConnections } = await vite.ssrLoadModule('/src/utils/briefingPrint.mjs');
+
+    const expectedActorMapCount = EXPECTED_ACTOR_MAP_IDS.length;
+    const expectedNonActorMapCount = GUIDED_TOURS.length - expectedActorMapCount;
+    const actorMapTours = GUIDED_TOURS.filter(item => Array.isArray(item.actorMap?.connections) && item.actorMap.connections.length > 0);
+    assert.equal(
+        actorMapTours.length,
+        expectedActorMapCount,
+        `Expected all ${expectedActorMapCount} actorMap briefings to render Actor connections in print`,
+    );
+    assert.deepEqual(
+        actorMapTours.map(item => item.id).sort(),
+        [...EXPECTED_ACTOR_MAP_IDS].sort(),
+        'actorMap print briefings must match EXPECTED_ACTOR_MAP_IDS',
+    );
+
+    for (const tour of actorMapTours) {
+        const id = tour.id;
+        const rows = collectActorMapConnections(tour);
+        assert.equal(rows.length, tour.actorMap.connections.length, `${id} should collect all actorMap connections`);
+        const markup = renderToStaticMarkup(React.createElement(CaseBriefingPrintContent, {
+            tour,
+            exportedAt: '24 November 2026',
+        }));
+        const whereIdx = markup.indexOf('>Where</h2>');
+        const briefingIdx = markup.indexOf('>The briefing</h2>');
+        const whereSlice = markup.slice(whereIdx, briefingIdx);
+        assert.match(whereSlice, /<h3>Actor connections<\/h3>/);
+        assert.match(whereSlice, /class="gcc-print-table gcc-print-table--connections"/);
+        for (const col of ['From', 'To', 'Type', 'Description']) {
+            assert.match(whereSlice, new RegExp(`>${col}</th>`));
+        }
+        for (const row of rows) {
+            assert.ok(decodeHtmlEntities(whereSlice).includes(row.from), `${id} missing from ${row.from}`);
+            assert.ok(decodeHtmlEntities(whereSlice).includes(row.to), `${id} missing to ${row.to}`);
+            assert.ok(decodeHtmlEntities(whereSlice).includes(row.type), `${id} missing type ${row.type}`);
+            assert.ok(decodeHtmlEntities(whereSlice).includes(row.description), `${id} missing description ${row.description}`);
+        }
+    }
+
+    const actorMapIds = new Set(actorMapTours.map(item => item.id));
+    const nonActorMapTours = GUIDED_TOURS.filter(item => !actorMapIds.has(item.id));
+    assert.equal(
+        nonActorMapTours.length,
+        expectedNonActorMapCount,
+        `Expected all ${expectedNonActorMapCount} remaining briefings without actorMap to omit Actor connections`,
+    );
+    for (const tour of nonActorMapTours) {
+        assert.deepEqual(collectActorMapConnections(tour), []);
+        const markup = renderToStaticMarkup(React.createElement(CaseBriefingPrintContent, {
+            tour,
+            exportedAt: '24 November 2026',
+        }));
+        assert.doesNotMatch(markup, /Actor connections/, `${tour.id} must remain unchanged without Actor connections`);
+        assert.doesNotMatch(markup, /gcc-print-table--connections/, `${tour.id} must not render connections table`);
+    }
 });

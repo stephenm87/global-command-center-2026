@@ -124,7 +124,7 @@ export function getCaseReviewNotice(item, referenceDate = getLocalIsoDate()) {
         return `Last reviewed ${item.updatedAt}, update in progress`;
     }
     if (isReviewOverdue(item.reviewBy, referenceDate)) {
-        return `Last reviewed ${item.updatedAt} · review overdue since ${item.reviewBy}`;
+        return `Dated snapshot (${item.updatedAt}) · scheduled review pending`;
     }
     return null;
 }
@@ -132,7 +132,7 @@ export function getCaseReviewNotice(item, referenceDate = getLocalIsoDate()) {
 export function formatGlobePointTooltip(d, referenceDate = getLocalIsoDate()) {
     if (d.isCluster) {
         const caseDetail = d.caseCount ? ` · ${d.caseCount} EDITORIAL ${d.caseCount === 1 ? 'CASE' : 'CASES'}` : '';
-        return `<div style="background:rgba(0,0,0,0.9);padding:10px 14px;border:1px solid #ffcc00;border-radius:20px;font-family:Roboto Mono;color:#ffcc00;font-size:0.875rem;font-weight:900;line-height:1.4;">${d.count} MAP ITEMS${caseDetail} — click to expand</div>`;
+        return `<div style="background:rgba(0,0,0,0.9);padding:10px 14px;border:1px solid #ffcc00;border-radius:20px;font-family:Roboto Mono;color:#ffcc00;font-size:0.875rem;font-weight:900;line-height:1.4;">${d.count} MAP ITEMS${caseDetail} (click to expand)</div>`;
     }
     const isLinked = d.data.url
         ? `<div style="color:#00ff88;font-size:0.8rem;margin-top:7px;font-weight:bold;">[ ${d.data.isCaseStudy ? 'OPEN CASE & BRIEFING' : 'CLICK FOR SOURCE'} ]</div>`

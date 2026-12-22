@@ -165,10 +165,13 @@
     }
 
     .gcc-print-meta-url,
-    .gcc-print-source-url {
+    .gcc-print-source-url,
+    .gcc-print-related-url {
         max-width: 100%;
         overflow-wrap: anywhere;
         word-break: break-word;
+        font-size: 8.5pt;
+        color: #374151;
     }
 
     /* Sections */
@@ -221,7 +224,7 @@
         margin-top: 4pt;
     }
 
-    /* 3. Where — flat locator map */
+    /* 3. Where: flat locator map */
     .gcc-print-figure {
         margin: 6pt 0 10pt;
         padding: 6pt;
@@ -470,6 +473,25 @@
 
     .gcc-print-table-col-src {
         width: 24%;
+    }
+
+    .gcc-print-table--connections {
+        font-size: 8.75pt;
+        line-height: 1.25;
+    }
+
+    .gcc-print-table--connections th,
+    .gcc-print-table--connections td {
+        padding: 2.5pt 4.5pt;
+    }
+
+    .gcc-print-table-col-actor {
+        width: 24%;
+    }
+
+    .gcc-print-table-col-type {
+        width: 12%;
+        white-space: nowrap;
     }
 
     /* Key figures */

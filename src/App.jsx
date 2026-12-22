@@ -156,6 +156,7 @@ function App() {
     const detailModalRef = useRef();
     const mineralsModalRef = useRef();
     const clusterDialogRef = useRef();
+    const arcDetailRef = useRef();
     const previousFocusRef = useRef();
 
     const navigateView = useCallback((mode, params = {}) => {
@@ -279,28 +280,41 @@ function App() {
         }
     }, [stressLevel, escalationPairs.length]);
 
-    // Keyboard shortcuts
+    // Keyboard shortcuts (scoped to Live Globe when no modal or interactive control has focus)
     useEffect(() => {
         const handleKeyPress = e => {
-            const tag = document.activeElement?.tagName?.toLowerCase();
-            const isTyping = tag === 'input' || tag === 'textarea' || tag === 'select' || document.activeElement?.isContentEditable;
-            if (e.code === 'Space' && !selectedForecast && !expandedCluster && !isTyping) {
-                e.preventDefault();
-                setSidebarCollapsed(prev => !prev);
-            }
-            if (e.code === 'Escape' && (selectedForecast || showMineralsModal || expandedCluster)) {
+            const activeEl = document.activeElement;
+            const tag = activeEl?.tagName?.toLowerCase();
+            const isTyping = tag === 'input' || tag === 'textarea' || tag === 'select' || Boolean(activeEl?.isContentEditable);
+            const isInteractive = isTyping
+                || tag === 'button'
+                || tag === 'a'
+                || tag === 'summary'
+                || Boolean(activeEl?.closest?.('button, a, summary, [role="button"], [role="tab"], [role="menuitem"], [contenteditable="true"]'));
+            const hasModifier = e.ctrlKey || e.metaKey || e.altKey;
+            const hasOpenModal = Boolean(selectedForecast || showMineralsModal || expandedCluster || arcClickedInfo || showModal);
+
+            if (e.code === 'Escape' && (selectedForecast || showMineralsModal || expandedCluster || arcClickedInfo)) {
                 closeDetailModal();
                 setShowMineralsModal(false);
                 setExpandedCluster(null);
+                setArcClickedInfo(null);
+                return;
             }
-            if (e.code === 'KeyL' && !selectedForecast && !expandedCluster && stressLevel > 70) {
+            if (viewMode !== 'globe' || hasOpenModal || hasModifier) return;
+
+            if (e.code === 'Space' && !isInteractive) {
+                e.preventDefault();
+                setSidebarCollapsed(prev => !prev);
+            }
+            if (e.code === 'KeyL' && !isTyping && stressLevel > 70) {
                 setShowConnections(prev => !prev);
             }
         };
 
         window.addEventListener('keydown', handleKeyPress);
         return () => window.removeEventListener('keydown', handleKeyPress);
-    }, [selectedForecast, showMineralsModal, expandedCluster, stressLevel, closeDetailModal]);
+    }, [viewMode, selectedForecast, showMineralsModal, expandedCluster, arcClickedInfo, showModal, stressLevel, closeDetailModal]);
 
     useEffect(() => {
         const activeModal = selectedForecast
@@ -309,12 +323,44 @@ function App() {
                 ? mineralsModalRef.current
                 : expandedCluster
                     ? clusterDialogRef.current
-                    : null;
+                    : arcClickedInfo
+                        ? arcDetailRef.current
+                        : null;
         if (!activeModal) return undefined;
         previousFocusRef.current = document.activeElement;
         activeModal.focus();
-        return () => previousFocusRef.current?.focus?.();
-    }, [selectedForecast, showMineralsModal, expandedCluster]);
+
+        const focusableSelector = 'button:not(:disabled), a[href], input:not(:disabled), select:not(:disabled), textarea:not(:disabled), summary, [tabindex]:not([tabindex="-1"])';
+        const handleModalTab = e => {
+            if (e.key !== 'Tab') return;
+            const focusable = Array.from(activeModal.querySelectorAll(focusableSelector))
+                .filter(el => el.offsetParent !== null || el === document.activeElement);
+            if (focusable.length === 0) {
+                e.preventDefault();
+                activeModal.focus();
+                return;
+            }
+            const first = focusable[0];
+            const last = focusable[focusable.length - 1];
+            const activeInside = activeModal.contains(document.activeElement);
+            if (!activeInside) {
+                e.preventDefault();
+                (e.shiftKey ? last : first).focus();
+            } else if (e.shiftKey && (document.activeElement === first || document.activeElement === activeModal)) {
+                e.preventDefault();
+                last.focus();
+            } else if (!e.shiftKey && document.activeElement === last) {
+                e.preventDefault();
+                first.focus();
+            }
+        };
+
+        document.addEventListener('keydown', handleModalTab);
+        return () => {
+            document.removeEventListener('keydown', handleModalTab);
+            previousFocusRef.current?.focus?.();
+        };
+    }, [selectedForecast, showMineralsModal, expandedCluster, arcClickedInfo]);
 
     const extractMetrics = data => {
         const metrics = {};
@@ -802,7 +848,7 @@ function App() {
                                                 return (
                                                     <div className="news-action-panel">
                                                         <div className="news-action-title" role="status">
-                                                            ✅ SCAN COMPLETE — +{newsNodes.length} NODES PLOTTED
+                                                            ✅ SCAN COMPLETE: +{newsNodes.length} NODES PLOTTED
                                                         </div>
                                                         <div className="news-action-stats">
                                                             <span style={{ color: '#ff5c99' }}>⚔️ {conflictCount} Conflict</span>
@@ -822,7 +868,7 @@ function App() {
                                                                 type="button"
                                                                 className={`news-action-btn news-action-btn--globe${globeNewsOnly ? ' active' : ''}`}
                                                                 onClick={() => setGlobeNewsOnly(prev => !prev)}
-                                                                title={globeNewsOnly ? 'Showing news nodes only — click to restore all' : 'Filter globe to show only scanned news nodes'}
+                                                                title={globeNewsOnly ? 'Showing news nodes only (click to restore all)' : 'Filter globe to show only scanned news nodes'}
                                                             >
                                                                 {globeNewsOnly ? '🎯 NEWS ONLY ✓' : '🎯 FILTER GLOBE'}
                                                             </button>
@@ -1216,8 +1262,16 @@ function App() {
 
             {arcClickedInfo && (
                 <div className="arc-detail-overlay" onClick={() => setArcClickedInfo(null)}>
-                    <div className="arc-detail-card" onClick={e => e.stopPropagation()}>
-                        <button type="button" className="arc-detail-close" onClick={() => setArcClickedInfo(null)}>✕</button>
+                    <div
+                        ref={arcDetailRef}
+                        className="arc-detail-card"
+                        role="dialog"
+                        aria-modal="true"
+                        aria-label="Mapped link detail"
+                        tabIndex="-1"
+                        onClick={e => e.stopPropagation()}
+                    >
+                        <button type="button" className="arc-detail-close" aria-label="Close mapped link detail" onClick={() => setArcClickedInfo(null)}>✕</button>
                         <div className="arc-detail-type" style={{ color: arcClickedInfo.relHex, borderBottomColor: `${arcClickedInfo.relHex}55` }}>
                             ◆ {arcClickedInfo.relType} CASE · MAPPED LINK
                         </div>
@@ -1226,13 +1280,13 @@ function App() {
                             <div className="arc-entity-box" style={{ borderColor: `${arcClickedInfo.relHex}88` }}>
                                 <span className="arc-entity-label">PRIMARY LOCATION</span>
                                 <strong className="arc-entity-name">{arcClickedInfo.fromName}</strong>
-                                <p className="arc-entity-impact">{arcClickedInfo.fromImpact || '—'}</p>
+                                <p className="arc-entity-impact">{arcClickedInfo.fromImpact || 'N/A'}</p>
                             </div>
                             <div className="arc-entity-connector" style={{ color: arcClickedInfo.relHex }}>→</div>
                             <div className="arc-entity-box" style={{ borderColor: `${arcClickedInfo.relHex}88` }}>
                                 <span className="arc-entity-label">LINKED LOCATION</span>
                                 <strong className="arc-entity-name">{arcClickedInfo.toName}</strong>
-                                <p className="arc-entity-impact">{arcClickedInfo.toImpact || '—'}</p>
+                                <p className="arc-entity-impact">{arcClickedInfo.toImpact || 'N/A'}</p>
                             </div>
                         </div>
                         {arcClickedInfo.fromFull && (

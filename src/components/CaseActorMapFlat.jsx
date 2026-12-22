@@ -4,8 +4,10 @@ import * as topojson from 'topojson-client';
 import { computeFlatTargetView, computeFloatingBadgeScreenSlots, cubicInOut } from './actorMapCamera.mjs';
 import {
     CLUSTER_DOT_RADIUS,
+    FLAT_PLACE_FRAME_MARGIN,
     buildFlatArcGeometry,
     buildStepClusterIndex,
+    isFlatPlaceInFrame,
     isRelatedActorMapItem,
     isStepConnectionVisible,
     resolveMarkerCollisions,
@@ -162,6 +164,24 @@ export default function CaseActorMapFlat({
         ];
     }, [step, actorById, stepClusters, actorToCluster]);
 
+    const linkedCoordPairs = useMemo(() => {
+        if (!step || step.key === 'all') return [];
+        const coordForActorId = id => {
+            const cl = actorToCluster.get(id);
+            if (cl) return [cl.lng, cl.lat];
+            return actorCoord(actorById.get(id));
+        };
+        const pairs = [];
+        for (const cid of step.connections || []) {
+            const conn = connById.get(cid);
+            if (!conn || !isStepConnectionVisible(conn, actorToCluster)) continue;
+            const cA = coordForActorId(conn.from);
+            const cB = coordForActorId(conn.to);
+            if (cA && cB) pairs.push([cA, cB]);
+        }
+        return pairs;
+    }, [step, actorById, connById, actorToCluster]);
+
     const floatingActors = useMemo(() => {
         if (!step) return [];
         return (step.actors || [])
@@ -175,6 +195,7 @@ export default function CaseActorMapFlat({
         box.width,
         box.height,
         floatingActors.length > 0,
+        linkedCoordPairs,
     ));
     const currentViewRef = useRef(view);
     currentViewRef.current = view;
@@ -206,7 +227,7 @@ export default function CaseActorMapFlat({
     }, []);
 
     useEffect(() => {
-        const target = computeFlatTargetView(step, surfaceCoords, box.width, box.height, floatingActors.length > 0);
+        const target = computeFlatTargetView(step, surfaceCoords, box.width, box.height, floatingActors.length > 0, linkedCoordPairs);
         const stepId = `${actorMap?.focusCountry || ''}:${String(step?.key || activeStepKey)}`;
         const isStepTransition = mountInitRef.current && lastStepKeyRef.current !== stepId;
         mountInitRef.current = true;
@@ -240,7 +261,7 @@ export default function CaseActorMapFlat({
         };
         raf = requestAnimationFrame(tick);
         return () => cancelAnimationFrame(raf);
-    }, [actorMap?.focusCountry, activeStepKey, step, surfaceCoords, box.width, box.height, floatingActors.length, reducedMotion]);
+    }, [actorMap?.focusCountry, activeStepKey, step, surfaceCoords, linkedCoordPairs, box.width, box.height, floatingActors.length, reducedMotion]);
 
     const scene = useMemo(() => {
         if (!step) return null;
@@ -365,7 +386,7 @@ export default function CaseActorMapFlat({
             });
             if (matchesStepActor || !isVisible(coord)) continue;
             const pt = projection(coord);
-            if (!pt) continue;
+            if (!pt || !isFlatPlaceInFrame(pt, width, height, FLAT_PLACE_FRAME_MARGIN)) continue;
             const isPlaceSel = selected?.kind === 'place' && selected.id === loc.label;
             extraPlaces.push({
                 loc,
@@ -449,11 +470,13 @@ export default function CaseActorMapFlat({
             const fromFloating = fromActor?.location?.kind === 'noSinglePlace';
             const padA = endpointPad(conn.from, false);
             const padB = endpointPad(conn.to, true);
-            const { d, len, quadAt, samplePts } = buildFlatArcGeometry(a, b, {
+            const { d, len, drawnLen, quadAt, samplePts } = buildFlatArcGeometry(a, b, {
                 padA,
                 padB,
-                side: conn.side || 0.16,
+                side: (conn.sideFlat ?? conn.side) || 0.16,
                 fromFloating,
+                minLength: step.key === 'all' ? 0 : undefined,
+                bounds: { width, height, padding: 6 },
             });
             arcPoints.push({ id: conn.id, points: samplePts });
             const isSel = selected?.kind === 'connection' && selected.id === conn.id;
@@ -463,11 +486,12 @@ export default function CaseActorMapFlat({
                 isRelated: isRelatedActorMapItem(selected, 'connection', conn.id, step, connById),
                 isSelected: isSel,
             });
+            const labelCheckLen = step.key === 'all' ? len : drawnLen;
             linkLabelRequests.push({
                 id: conn.id,
                 label: conn.label,
                 priority: isSel ? 180 : conn.type === 'pressure' ? 68 : 60,
-                hidden: Boolean((step.quietLabels && !isSel) || len < 22),
+                hidden: Boolean((step.quietLabels && !isSel) || labelCheckLen < 22),
                 candidates: [
                     ...[0.5, 0.4, 0.6, 0.34, 0.66, 0.26, 0.74].map(t => {
                         const p = quadAt(t);
@@ -499,10 +523,16 @@ export default function CaseActorMapFlat({
             { x0: 6, y0: height - (width < 480 ? 116 : 132), x1: width < 480 ? 114 : 148, y1: height - 6 }, // bottom-left levels overlay
         ];
 
+        const labelMarkers = [
+            ...markers.map(m => ({ id: m.actor.id, x: m.x, y: m.y, r: m.r })),
+            ...clusterMarkers.map(m => ({ id: m.cluster.id, x: m.x, y: m.y, r: m.r })),
+            ...extraPlaces.map(p => ({ id: `place:${p.loc.label}`, x: p.x, y: p.y, r: 5.5 })),
+        ];
+
         const solvedLabels = solveActorMapLabels({
             width,
             height,
-            markers: collisionTargets,
+            markers: labelMarkers,
             floatingBadges: floatingSlots,
             actorLabels,
             linkLabels: linkLabelRequests,
@@ -759,8 +789,19 @@ export default function CaseActorMapFlat({
                     ? scene.clusterMarkers.find(m => m.cluster.id === hoveredClusterId)
                     : null;
                 if (!activeClusterMarker) return null;
-                const popLeft = Math.max(8, Math.min(scene.width - 246, activeClusterMarker.x + 14));
-                const popTop = Math.max(8, Math.min(scene.height - 240, activeClusterMarker.y - 36));
+                const popW = 230;
+                let popLeft = activeClusterMarker.x + 16;
+                let popTop = Math.max(8, Math.min(scene.height - 220, activeClusterMarker.y - 36));
+                if (activeClusterMarker.x + 16 + popW <= scene.width - 8) {
+                    popLeft = activeClusterMarker.x + 16;
+                } else if (activeClusterMarker.x - 16 - popW >= 8) {
+                    popLeft = activeClusterMarker.x - 16 - popW;
+                } else {
+                    popLeft = Math.max(8, Math.min(scene.width - popW - 8, activeClusterMarker.x - popW / 2));
+                    popTop = activeClusterMarker.y > scene.height * 0.55
+                        ? Math.max(8, activeClusterMarker.y - 170)
+                        : Math.min(scene.height - 170, activeClusterMarker.y + 20);
+                }
                 return (
                     <div
                         className="flat-cluster-popover"

@@ -7,7 +7,7 @@
         "@supabase/supabase-js": "2.103.2",
         "d3-geo": "^3.1.1",
         "globe.gl": "^2.31.1",
-        "papaparse": "^5.4.1",
+        "papaparse": "^5.7.1",
         "react": "^18.2.0",
         "react-dom": "^18.2.0",
         "three": "^0.184.0",
@@ -15,16 +15,17 @@
     },
     "devDependencies": {
         "@vitejs/plugin-react": "^4.7.0",
-        "vite": "^5.4.21"
+        "vite": "^6.4.6"
     },
     "overrides": {
-        "ws": "^8.21.0"
+        "ws": "^8.22.3"
     },
     "scripts": {
         "dev": "vite",
         "sources:manifest": "node scripts/generate-source-health-manifest.mjs",
         "sources:manifest:check": "node scripts/generate-source-health-manifest.mjs --check",
         "content:staleness": "node scripts/check-case-staleness.mjs",
+        "content:voice-check": "node scripts/check-briefing-voice.mjs",
         "build": "npm run sources:manifest && vite build",
         "test": "npm run sources:manifest:check && node --test netlify/functions/__tests__/*.node.test.js src/__tests__/*.node.test.*",
         "preview": "vite preview"

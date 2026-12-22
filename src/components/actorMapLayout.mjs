@@ -69,21 +69,118 @@ export function boxIntersectsArcs(box, arcPoints = [], { excludeArcId = null, pa
     return false;
 }
 
-export function buildFlatArcGeometry(a, b, { padA = 0, padB = 0, side = 0.16, fromFloating = false } = {}) {
+export const FLAT_MIN_ARROW_LENGTH_PX = 32;
+export const FLAT_PLACE_FRAME_MARGIN = 16;
+
+export function isFlatPlaceInFrame(pt, width, height, margin = FLAT_PLACE_FRAME_MARGIN) {
+    return Boolean(
+        pt
+        && Number.isFinite(pt[0])
+        && Number.isFinite(pt[1])
+        && pt[0] >= margin
+        && pt[0] <= width - margin
+        && pt[1] >= margin
+        && pt[1] <= height - margin,
+    );
+}
+
+export function quadBezierLength(p0, p1, p2, segments = 24) {
+    let total = 0;
+    let prevX = p0[0];
+    let prevY = p0[1];
+    for (let i = 1; i <= segments; i += 1) {
+        const t = i / segments;
+        const u = 1 - t;
+        const x = u * u * p0[0] + 2 * u * t * p1[0] + t * t * p2[0];
+        const y = u * u * p0[1] + 2 * u * t * p1[1] + t * t * p2[1];
+        total += Math.hypot(x - prevX, y - prevY);
+        prevX = x;
+        prevY = y;
+    }
+    return total;
+}
+
+/**
+ * Builds a quadratic Bezier flat-map arc trimmed by endpoint marker radii.
+ * For close non-floating pairs whose trimmed length falls below `minLength`,
+ * bows the arc outward so it leaves and enters the sides of the two markers
+ * (assumes placed markers are already separated by `resolveMarkerCollisions`).
+ */
+export function buildFlatArcGeometry(
+    a,
+    b,
+    { padA = 0, padB = 0, side = 0.16, fromFloating = false, minLength = FLAT_MIN_ARROW_LENGTH_PX, bounds = null } = {},
+) {
     const dx = b[0] - a[0];
     const dy = b[1] - a[1];
-    const len = Math.hypot(dx, dy) || 1;
-    const ctrl = fromFloating
-        ? [a[0] + dx * 0.14, a[1] + dy * 0.72]
-        : [(a[0] + b[0]) / 2 - (dy / len) * side * len, (a[1] + b[1]) / 2 + (dx / len) * side * len];
+    const rawLen = Math.hypot(dx, dy);
+    const len = rawLen || 1;
+    const ux = rawLen > 1e-3 ? dx / rawLen : 1;
+    const uy = rawLen > 1e-3 ? dy / rawLen : 0;
     const trim = (p, toward, pad) => {
         const vx = toward[0] - p[0];
         const vy = toward[1] - p[1];
         const vl = Math.hypot(vx, vy) || 1;
         return [p[0] + (vx / vl) * pad, p[1] + (vy / vl) * pad];
     };
-    const a2 = trim(a, ctrl, padA);
-    const b2 = trim(b, ctrl, padB);
+    let ctrl = fromFloating
+        ? [a[0] + dx * 0.14, a[1] + dy * 0.72]
+        : [(a[0] + b[0]) / 2 - uy * side * len, (a[1] + b[1]) / 2 + ux * side * len];
+    let a2 = trim(a, ctrl, padA);
+    let b2 = trim(b, ctrl, padB);
+    let drawnLen = quadBezierLength(a2, ctrl, b2);
+
+    if (!fromFloating && minLength > 0 && drawnLen < minLength) {
+        const midX = (a[0] + b[0]) / 2;
+        const midY = (a[1] + b[1]) / 2;
+        const solveBowForSign = sgn => {
+            const nx = -uy * sgn;
+            const ny = ux * sgn;
+            const evalBow = h => {
+                const c = [midX + nx * h, midY + ny * h];
+                const start = trim(a, c, padA);
+                const end = trim(b, c, padB);
+                return { ctrl: c, a2: start, b2: end, drawnLen: quadBezierLength(start, c, end) };
+            };
+            let lo = Math.abs(side) * len;
+            let hi = Math.max(lo + 16, minLength + padA + padB);
+            while (evalBow(hi).drawnLen < minLength && hi < 240) {
+                hi *= 1.5;
+            }
+            let best = evalBow(hi);
+            for (let iter = 0; iter < 12; iter += 1) {
+                const mid = (lo + hi) / 2;
+                const res = evalBow(mid);
+                if (res.drawnLen >= minLength) {
+                    hi = mid;
+                    best = res;
+                } else {
+                    lo = mid;
+                }
+            }
+            return best;
+        };
+        const fitsBounds = res => {
+            if (!bounds || !Number.isFinite(bounds.width) || !Number.isFinite(bounds.height)) return true;
+            const pad = bounds.padding ?? 4;
+            for (let s = 0; s <= 12; s += 1) {
+                const t = s / 12;
+                const u = 1 - t;
+                const x = u * u * res.a2[0] + 2 * u * t * res.ctrl[0] + t * t * res.b2[0];
+                const y = u * u * res.a2[1] + 2 * u * t * res.ctrl[1] + t * t * res.b2[1];
+                if (x < pad || x > bounds.width - pad || y < pad || y > bounds.height - pad) return false;
+            }
+            return true;
+        };
+        const preferredSign = side < 0 ? -1 : 1;
+        let chosen = solveBowForSign(preferredSign);
+        if (bounds && !fitsBounds(chosen)) {
+            const flipped = solveBowForSign(-preferredSign);
+            if (fitsBounds(flipped)) chosen = flipped;
+        }
+        ({ ctrl, a2, b2, drawnLen } = chosen);
+    }
+
     const quadAt = t => [
         (1 - t) * (1 - t) * a2[0] + 2 * (1 - t) * t * ctrl[0] + t * t * b2[0],
         (1 - t) * (1 - t) * a2[1] + 2 * (1 - t) * t * ctrl[1] + t * t * b2[1],
@@ -98,6 +195,7 @@ export function buildFlatArcGeometry(a, b, { padA = 0, padB = 0, side = 0.16, fr
         b2,
         ctrl,
         len,
+        drawnLen,
         d: `M${a2[0]},${a2[1]} Q${ctrl[0]},${ctrl[1]} ${b2[0]},${b2[1]}`,
         quadAt,
         samplePts,

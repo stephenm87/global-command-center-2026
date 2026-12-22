@@ -1,5 +1,6 @@
 import { useId, useState } from 'react';
 import { readStoredJson, writeStoredJson } from '../localState.mjs';
+import { safeHttpUrl } from '../navigationState.mjs';
 
 export const GO_DEEPER_STORAGE_KEY = 'gcc.briefings.goDeeperOpen';
 
@@ -107,13 +108,19 @@ export function SourceLinks({ urls, sourceIndex, label = 'Source' }) {
             {list.map((url, index) => {
                 const source = sourceIndex.get(url);
                 const prefix = source?.number ? `[${source.number}] ` : '';
+                const safeUrl = safeHttpUrl(url);
+                const text = source ? `${prefix}${source.publisher}${source.dateLabel ? `, ${source.dateLabel}` : ''}` : 'Open source';
                 return (
                     <span key={url}>
                         {index > 0 && '; '}
-                        <a href={url} target="_blank" rel="noopener noreferrer">
-                            {source ? `${prefix}${source.publisher}${source.dateLabel ? `, ${source.dateLabel}` : ''}` : 'Open source'}
-                            <span className="sr-only"> (opens in a new tab)</span>
-                        </a>
+                        {safeUrl ? (
+                            <a href={safeUrl} target="_blank" rel="noopener noreferrer">
+                                {text}
+                                <span className="sr-only"> (opens in a new tab)</span>
+                            </a>
+                        ) : (
+                            <span>{text}</span>
+                        )}
                     </span>
                 );
             })}
@@ -123,31 +130,12 @@ export function SourceLinks({ urls, sourceIndex, label = 'Source' }) {
 
 export function StepNarration({ narration, sourceByNumber, onJumpToSource }) {
     const paragraphs = splitNarration(narration);
-    const [expanded, setExpanded] = useState(false);
-    const moreId = useId();
     if (paragraphs.length === 0) return null;
-    const [first, ...rest] = paragraphs;
     return (
         <div className="briefing-narration">
-            <p>{renderCitedText(first, sourceByNumber, onJumpToSource)}</p>
-            {rest.length > 0 && (
-                <>
-                    <div id={moreId} hidden={!expanded}>
-                        {rest.map((paragraph, index) => (
-                            <p key={index}>{renderCitedText(paragraph, sourceByNumber, onJumpToSource)}</p>
-                        ))}
-                    </div>
-                    <button
-                        type="button"
-                        className="briefing-read-more"
-                        aria-expanded={expanded}
-                        aria-controls={moreId}
-                        onClick={() => setExpanded(value => !value)}
-                    >
-                        {expanded ? 'Show less' : 'Read more: what this shows'}
-                    </button>
-                </>
-            )}
+            {paragraphs.map((paragraph, index) => (
+                <p key={index}>{renderCitedText(paragraph, sourceByNumber, onJumpToSource)}</p>
+            ))}
         </div>
     );
 }
@@ -285,7 +273,13 @@ function TimelineStrip({ events, updatedAt, reviewBy, activeWaypoint, sourceInde
     );
 }
 
-export function GoDeeper({ tour, activeWaypoint, sourceIndex, sourceByNumber, onJumpToSource }) {
+export function GoDeeper({ tour, activeWaypoint, sourceIndex, sourceByNumber, onJumpToSource, allTours = [], onSelectTour }) {
+    const relatedLinks = (Array.isArray(tour?.relatedCases) ? tour.relatedCases : [])
+        .map(link => {
+            const target = allTours.find(item => item.id === link.caseId);
+            return target ? { ...link, title: target.title } : null;
+        })
+        .filter(Boolean);
     const hasContent = Boolean(
         tour?.background
         || tour?.timeline?.length
@@ -294,6 +288,7 @@ export function GoDeeper({ tour, activeWaypoint, sourceIndex, sourceByNumber, on
         || tour?.watchFor?.length
         || tour?.examPrompts?.length
         || tour?.essayBuilder
+        || relatedLinks.length
     );
     const [open, setOpen] = useState(() => Boolean(readStoredJson(GO_DEEPER_STORAGE_KEY, false)));
     const panelId = useId();
@@ -317,7 +312,10 @@ export function GoDeeper({ tour, activeWaypoint, sourceIndex, sourceByNumber, on
                 onClick={toggle}
             >
                 <span>{open ? '▾' : '▸'} Go deeper</span>
-                <small>Background · timeline · key terms · the debate · what to watch · discussion questions</small>
+                <small>
+                    Background · timeline · key terms · the debate · what to watch · discussion questions
+                    {relatedLinks.length > 0 ? ' · related briefings' : ''}
+                </small>
             </button>
             <div id={panelId} className="go-deeper-panel" hidden={!open}>
                 {backgroundParagraphs.length > 0 && (
@@ -408,6 +406,32 @@ export function GoDeeper({ tour, activeWaypoint, sourceIndex, sourceByNumber, on
                                 <SourceLinks urls={tour.essayBuilder.sourceUrls} sourceIndex={sourceIndex} />
                             </div>
                         )}
+                    </section>
+                )}
+                {relatedLinks.length > 0 && (
+                    <section className="depth-block" aria-labelledby="depth-related-title">
+                        <h4 id="depth-related-title">Compare with related briefings</h4>
+                        <ul className="related-cases-list">
+                            {relatedLinks.map(link => (
+                                <li key={link.caseId}>
+                                    {onSelectTour ? (
+                                        <button
+                                            type="button"
+                                            className="related-case-btn"
+                                            onClick={() => onSelectTour(link.caseId)}
+                                        >
+                                            <strong>{link.title} →</strong>
+                                            <span>{link.note}</span>
+                                        </button>
+                                    ) : (
+                                        <div className="related-case-btn">
+                                            <strong>{link.title}</strong>
+                                            <span>{link.note}</span>
+                                        </div>
+                                    )}
+                                </li>
+                            ))}
+                        </ul>
                     </section>
                 )}
             </div>

@@ -32,7 +32,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
             "NATO",
             "TechAIHub"
         ],
-        "statusSummary": "On 14 January 2026, Greenland and Denmark announced an expanded military presence and continued allied exercises in and around Greenland. The Section 21 Commission held its constituting meeting on 18 March and is due to deliver a legal study after one working year. On 8 July (reported 9 July), after President Donald Trump renewed demands for US control, Greenland's prime minister repeated that Greenland is not for sale. He called for respect for territorial integrity, international law, and Greenlandic self-determination. Alongside Greenland's 2025–2029 mineral strategy, parliament voted on 15 October—with 17 of 31 members present, all in favor—to seek legislation pausing seabed mining until at least 2029.",
+        "statusSummary": "On 14 January 2026, Greenland and Denmark announced an expanded military presence and continued allied exercises in and around Greenland. The Section 21 Commission held its constituting meeting on 18 March and is due to deliver a legal study after one working year. On 8 July (reported 9 July), after President Donald Trump renewed demands for US control, Greenland's prime minister repeated that Greenland is not for sale. He called for respect for territorial integrity, international law, and Greenlandic self-determination. Alongside Greenland's 2025–2029 mineral strategy, parliament voted on 15 October (with 17 of 31 members present, all in favor) to seek legislation pausing seabed mining until at least 2029.",
         "whyItMatters": "Greenland brings self-determination, local consent, alliance security, Arctic strategic change, and competition for critical-mineral supply chains into one case without reducing Greenland to an object of outside strategy.",
         "updatedAt": "2026-11-17",
         "confidence": "high",
@@ -40,8 +40,8 @@ export const EUROPE_EURASIA_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Center Greenlandic consent and distinguish political rhetoric, announced exercises, legal study, mineral potential, and commercially demonstrated reserves. Do not imply that an independence decision or transfer of control is imminent.",
         "featured": false,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-01",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "coordinates": {
             "latitude": 64.1814,
             "longitude": -51.6941
@@ -210,7 +210,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-01-17",
-                "narration": "On Saturday 17 January 2026, thousands of Greenlanders walked across snow and ice through Nuuk, their capital [10]. They carried the national flag to the United States (US) consulate and chanted \"Greenland is not for sale\" [10]. Prime Minister Jens-Frederik Nielsen joined the protest [10]. As the march ended, President Donald Trump announced a 10% import tax on eight European countries opposing US control [10].\n\nGreenland is a self-governing territory within the Kingdom of Denmark [13]. Danish law recognizes Greenlanders as a people with the right of self-determination, meaning the right to choose their political status [8]. In May 2026, Nielsen met Trump's special envoy to Greenland in Nuuk [4]. Afterwards he said: \"Greenlandic self-determination is not something that can be negotiated\" [4]. In July, Trump again said the island \"should be controlled by the United States, not by Denmark\" [13]. Washington cites security, yet Greenland's leaders and protesters have not consented.",
+                "narration": "On Saturday 17 January 2026, thousands of Greenlanders walked across snow and ice through Nuuk, their capital. They carried the national flag to the United States (US) consulate and chanted \"Greenland is not for sale\". Prime Minister Jens-Frederik Nielsen joined the protest [10]. As the march ended, President Donald Trump announced a 10% import tax on eight European countries opposing US control [10].\n\nGreenland is a self-governing territory within the Kingdom of Denmark [13]. Danish law recognizes Greenlanders as a people with the right of self-determination, meaning the right to choose their political status [8]. In May 2026, Nielsen met Trump's special envoy to Greenland in Nuuk [4]. Afterwards he said: \"Greenlandic self-determination is not something that can be negotiated\" [4]. In July, Trump again said the island \"should be controlled by the United States, not by Denmark\" [13]. Washington cites security, yet Greenland's leaders and protesters have not consented.",
                 "focusQuestion": "How can a self-governing territory preserve democratic agency when larger powers frame it as a strategic asset?"
             },
             {
@@ -230,7 +230,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2025-01-14",
-                "narration": "Greenland took over its mineral resources from Denmark on 1 January 2010 [9]. Revenue from mining licenses now goes to Greenland's government [8]. Its strategy names two outside partners [2]. In 2019 it signed a memorandum of understanding, a written statement of intended cooperation, with the United States [2]. In 2023 it entered a strategic partnership with the European Union (EU) on mineral value chains [2]. The strategy aims to renew the first and implement the second [2].\n\nMines take years and large sums to build. The strategy says reducing investors' risk \"must be partly solved politically and not only by the markets\" [2]. In July 2026, Prime Minister Nielsen told a forum in France that partnership with Europe could ease mineral shortages and reduce dependence on China [11]. He added that Greenland would \"never be for sale\" [11]. Rival suitors give a small government power. It can compare offers and refuse, because the licenses are its own to grant.",
+                "narration": "Greenland took over its mineral resources from Denmark on 1 January 2010 [9]. Revenue from mining licenses now goes to Greenland's government [8]. Its strategy names two outside partners. In 2019 it signed a memorandum of understanding, a written statement of intended cooperation, with the United States. In 2023 it entered a strategic partnership with the European Union (EU) on mineral value chains. The strategy aims to renew the first and implement the second [2].\n\nMines take years and large sums to build. The strategy says reducing investors' risk \"must be partly solved politically and not only by the markets\" [2]. In July 2026, Prime Minister Nielsen told a forum in France that partnership with Europe could ease mineral shortages and reduce dependence on China [11]. He added that Greenland would \"never be for sale\" [11]. Rival suitors give a small government power. It can compare offers and refuse, because the licenses are its own to grant.",
                 "focusQuestion": "How can Greenland use competition among partners to increase its own bargaining power?"
             },
             {
@@ -240,7 +240,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-01-14",
-                "narration": "On 14 January 2026, Greenland's government and Denmark's defense ministry announced more military exercises around Greenland [5]. Aircraft, ships, and soldiers would participate, including from North Atlantic Treaty Organization (NATO) allies [5]. Planned 2026 activities include guarding critical infrastructure, receiving allied troops, and deploying fighter aircraft [5]. Greenland's foreign minister promised regular public updates [5].\n\nUnder the 2009 Self-Government Act, the law defining Greenland's autonomy, foreign and security policy remain with Denmark [8, 9]. Yet Greenland's government announced the exercises jointly [5]. Trump has argued the island should be under US control for security reasons [4, 13]. In July 2026, asked about withdrawing US troops from Europe, he said: \"A lot's going to depend on Greenland\" [12]. At that NATO summit, Denmark's prime minister replied: \"Greenland is, of course, not for sale\" [13]. Sovereignty here is layered: Denmark holds defense authority, while Greenland insists on a say.",
+                "narration": "On 14 January 2026, Greenland's government and Denmark's defense ministry announced more military exercises around Greenland. Aircraft, ships, and soldiers would participate, including from North Atlantic Treaty Organization (NATO) allies. Planned 2026 activities include guarding critical infrastructure, receiving allied troops, and deploying fighter aircraft. Greenland's foreign minister promised regular public updates [5].\n\nUnder the 2009 Self-Government Act, the law defining Greenland's autonomy, foreign and security policy remain with Denmark [8, 9]. Yet Greenland's government announced the exercises jointly [5]. Trump has argued the island should be under US control for security reasons [4, 13]. In July 2026, asked about withdrawing US troops from Europe, he said: \"A lot's going to depend on Greenland\" [12]. At that NATO summit, Denmark's prime minister replied: \"Greenland is, of course, not for sale\" [13]. Sovereignty here is layered: Denmark holds defense authority, while Greenland insists on a say.",
                 "focusQuestion": "How can stronger deterrence be reconciled with local participation and a preference for regional stability?"
             },
             {
@@ -335,7 +335,8 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "sourceUrls": [
                     "https://apnews.com/article/bbece2f899116788fe45525dcfe7d030",
                     "https://www.irishnews.com/news/uk/deal-on-greenland-key-to-us-troops-remaining-in-europe-says-trump-D4NHLCIBCNNXVFZNOUX56O6TGY/",
-                    "https://en.mercopress.com/2026/07/08/denmark-says-greenland-not-for-sale-after-trump-renews-call-for-us-control"
+                    "https://en.mercopress.com/2026/07/08/denmark-says-greenland-not-for-sale-after-trump-renews-call-for-us-control",
+                    "https://www.knr.gl/da/nyheder/trump-tilbagetraekning-af-styrker-i-europa-afhaenger-af-groenland"
                 ]
             }
         ],
@@ -412,6 +413,7 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "https://english.stm.dk/the-prime-ministers-office/the-unity-of-the-realm/greenland/",
                 "https://news.mongabay.com/short-article/2026/10/a-decision-to-decide-greenland-moves-to-suspend-seabed-mining-until-2029/",
                 "https://govmin.gl/publications/greenland-mineral-resources-strategy-2025-2029/",
+                "https://www.tandfonline.com/doi/full/10.1080/2154896X.2026.2628474",
                 "https://www.irishnews.com/news/uk/deal-on-greenland-key-to-us-troops-remaining-in-europe-says-trump-D4NHLCIBCNNXVFZNOUX56O6TGY/"
             ]
         },
@@ -462,14 +464,407 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "asOf": "2021 (reported in the 2025–2029 strategy)",
                 "sourceUrl": "https://govmin.gl/publications/greenland-mineral-resources-strategy-2025-2029/"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Greenland",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on Arctic maritime claims or future constitutional status under Denmark's 2009 Self-Government Act.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/greenland-region.jpg",
+                    "bounds": [-85, 32, 24, 82],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/greenland-local.jpg",
+                    "bounds": [-64, 58, -32, 74],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Greenland",
+                    "latitude": 71.0,
+                    "longitude": -42.0,
+                    "gazetteer": "GeoNames 3425505 (Greenland)"
+                },
+                {
+                    "name": "Denmark",
+                    "latitude": 56.0,
+                    "longitude": 10.0,
+                    "gazetteer": "GeoNames 2623032 (Kingdom of Denmark)"
+                },
+                {
+                    "name": "Canada",
+                    "latitude": 60.0,
+                    "longitude": -80.0,
+                    "gazetteer": "GeoNames 6251999 (Canada)"
+                },
+                {
+                    "name": "Iceland",
+                    "latitude": 65.0,
+                    "longitude": -18.0,
+                    "gazetteer": "GeoNames 2629691 (Republic of Iceland)"
+                },
+                {
+                    "name": "Norway",
+                    "latitude": 62.0,
+                    "longitude": 10.0,
+                    "gazetteer": "GeoNames 3144096 (Kingdom of Norway)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "greenland-gov",
+                    "name": "Greenland gov",
+                    "level": "state",
+                    "role": "Self-governing Naalakkersuisut and parliament in Nuuk holding mineral licensing since 2010, rejecting takeover pressure, and backing a Section 21 legal commission.",
+                    "sourceUrl": "https://apnews.com/article/bbece2f899116788fe45525dcfe7d030",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Nuuk",
+                        "latitude": 64.1814,
+                        "longitude": -51.6941,
+                        "gazetteer": "GeoNames 3421319 (Nuuk, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "greenland-public",
+                    "name": "Greenlandic public",
+                    "level": "local",
+                    "role": "Thousands marched in Nuuk against US takeover threats in January 2026; fishing supplies over 90% of exports, and voters hold the Section 21 referendum voice.",
+                    "sourceUrl": "https://www.pbs.org/newshour/world/thousands-march-in-greenland-against-trumps-threats-to-take-over-the-arctic-island",
+                    "location": {
+                        "kind": "area",
+                        "label": "Greenland (communities & fishing economy)",
+                        "countries": ["Greenland"],
+                        "anchor": {
+                            "latitude": 69.5,
+                            "longitude": -44.0,
+                            "gazetteer": "GeoNames 3425505 (Greenland)"
+                        }
+                    }
+                },
+                {
+                    "id": "denmark-gov",
+                    "name": "Denmark",
+                    "level": "state",
+                    "role": "Holds foreign and defense policy under the 2009 Self-Government Act, pays an annual DKK 3,439.6M (2009 prices) subsidy, and declared Greenland 'not for sale'.",
+                    "sourceUrl": "https://english.stm.dk/media/4vgewyoh/gl-selvstyrelov-uk.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Copenhagen",
+                        "latitude": 55.6761,
+                        "longitude": 12.5683,
+                        "gazetteer": "GeoNames 2618425 (Copenhagen, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "europe-partners",
+                    "name": "European partners",
+                    "level": "regional",
+                    "role": "Targeted by Trump's January 2026 10% tariff threat on eight European states; Prime Minister Nielsen courted European mineral partnerships in July 2026.",
+                    "sourceUrl": "https://aa.com.tr/en/europe/greenland-s-premier-says-us-pressure-for-takeover-ongoing/3985738",
+                    "location": {
+                        "kind": "area",
+                        "label": "European partners",
+                        "countries": ["France", "Germany", "Norway"],
+                        "anchor": {
+                            "latitude": 48.8566,
+                            "longitude": 2.3522,
+                            "gazetteer": "GeoNames 2988507 (Paris, France)"
+                        }
+                    }
+                },
+                {
+                    "id": "us-gov",
+                    "name": "United States",
+                    "level": "state",
+                    "role": "President Trump pressed for US control, announced a 10% tariff on eight European states in January 2026, and linked European troop levels to Greenland in July 2026.",
+                    "sourceUrl": "https://en.mercopress.com/2026/07/08/denmark-says-greenland-not-for-sale-after-trump-renews-call-for-us-control",
+                    "location": {
+                        "kind": "area",
+                        "label": "United States",
+                        "countries": ["United States of America"],
+                        "anchor": {
+                            "latitude": 38.9072,
+                            "longitude": -77.0369,
+                            "gazetteer": "GeoNames 4140963 (Washington, matched to map.locations)"
+                        }
+                    }
+                },
+                {
+                    "id": "nato-allies",
+                    "name": "NATO allies",
+                    "level": "global",
+                    "role": "Participating in expanded 2026 military exercises around Greenland announced jointly by Greenland and Denmark on 14 January 2026.",
+                    "sourceUrl": "https://naalakkersuisut.gl/Nyheder/2026/01/1401_forsvaret?sc_lang=da",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "mineral-investors",
+                    "name": "Mineral investors",
+                    "level": "global",
+                    "role": "External rare-earth and critical-mineral developers navigating Greenland's 2025-2029 licensing strategy and October 2026 seabed-mining suspension vote.",
+                    "sourceUrl": "https://govmin.gl/publications/greenland-mineral-resources-strategy-2025-2029/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "us-pressures-greenland",
+                    "from": "us-gov",
+                    "to": "greenland-gov",
+                    "label": "Presses for US control",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "sideFlat": 0.24,
+                    "noShadow": true,
+                    "text": "President Trump repeatedly argued the United States should control Greenland and sent a special envoy to Nuuk in May 2026, while Premier Nielsen ruled out negotiating self-determination.",
+                    "sourceUrl": "https://apnews.com/article/bbece2f899116788fe45525dcfe7d030",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "public-marches-nuuk",
+                    "from": "greenland-public",
+                    "to": "greenland-gov",
+                    "label": "Marches: not for sale",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "On 17 January 2026, thousands marched through Nuuk to the US consulate chanting 'Greenland is not for sale', joined by Prime Minister Jens-Frederik Nielsen.",
+                    "sourceUrl": "https://www.pbs.org/newshour/world/thousands-march-in-greenland-against-trumps-threats-to-take-over-the-arctic-island",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "us-tariff-threat-europe",
+                    "from": "us-gov",
+                    "to": "europe-partners",
+                    "label": "10% tariff (8 states)",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "As Nuuk's 17 January 2026 march ended, President Trump announced a 10% import tax on goods from eight European countries opposing US control.",
+                    "sourceUrl": "https://www.pbs.org/newshour/world/thousands-march-in-greenland-against-trumps-threats-to-take-over-the-arctic-island",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "investors-seek-minerals",
+                    "from": "mineral-investors",
+                    "to": "greenland-gov",
+                    "label": "Seeks critical-mineral licences",
+                    "type": "pressure",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "Greenland's 2025-2029 Mineral Resources Strategy highlights critical-mineral demand while noting mining produced DKK 316 million (under 1% of the economy) in 2021.",
+                    "sourceUrl": "https://govmin.gl/publications/greenland-mineral-resources-strategy-2025-2029/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "nuuk-pauses-seabed-mining",
+                    "from": "greenland-gov",
+                    "to": "greenland-public",
+                    "label": "Pauses seabed mining (2029)",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "On 15 October 2026, parliament voted 17-0 among members present to draft a law pausing seabed mining until at least 2029 to protect fishing waters supplying over 90% of exports.",
+                    "sourceUrl": "https://news.mongabay.com/short-article/2026/10/a-decision-to-decide-greenland-moves-to-suspend-seabed-mining-until-2029/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "nuuk-courts-europe",
+                    "from": "greenland-gov",
+                    "to": "europe-partners",
+                    "label": "Pitches European mineral ties",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "In July 2026 at a forum in France, Premier Nielsen said partnering with Europe could ease mineral shortages and reduce dependence on China while keeping Greenland 'never for sale'.",
+                    "sourceUrl": "https://aa.com.tr/en/europe/greenland-s-premier-says-us-pressure-for-takeover-ongoing/3985738",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "denmark-joint-exercises",
+                    "from": "denmark-gov",
+                    "to": "greenland-gov",
+                    "label": "Expands 2026 Arctic drills",
+                    "type": "support",
+                    "side": 0.08,
+                    "noShadow": true,
+                    "text": "On 14 January 2026, Greenland's government and Denmark's defence ministry jointly announced expanded military exercises with NATO allies while Denmark affirmed Greenland is not for sale.",
+                    "sourceUrl": "https://naalakkersuisut.gl/Nyheder/2026/01/1401_forsvaret?sc_lang=da",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "nato-arctic-drills",
+                    "from": "nato-allies",
+                    "to": "greenland-gov",
+                    "label": "Allied troop, air drills",
+                    "type": "support",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Planned 2026 allied activities include guarding critical infrastructure, receiving allied troops, and deploying fighter aircraft around Greenland.",
+                    "sourceUrl": "https://naalakkersuisut.gl/Nyheder/2026/01/1401_forsvaret?sc_lang=da",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "us-links-nato-troops",
+                    "from": "us-gov",
+                    "to": "denmark-gov",
+                    "label": "Links troops to deal",
+                    "type": "pressure",
+                    "side": -0.34,
+                    "sideFlat": 0.2,
+                    "noShadow": true,
+                    "text": "In July 2026, asked about US troop withdrawals from Europe, President Trump said 'A lot's going to depend on Greenland' while Denmark's premier replied Greenland is not for sale.",
+                    "sourceUrl": "https://www.irishnews.com/news/uk/deal-on-greenland-key-to-us-troops-remaining-in-europe-says-trump-D4NHLCIBCNNXVFZNOUX56O6TGY/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "section21-subsidy-terms",
+                    "from": "denmark-gov",
+                    "to": "greenland-public",
+                    "label": "DKK 3.44B; Section 21",
+                    "type": "support",
+                    "side": 0.12,
+                    "sideFlat": -0.22,
+                    "noShadow": true,
+                    "text": "Under the 2009 Self-Government Act, Denmark pays an annual DKK 3,439.6 million subsidy (2009 prices), reduced as mineral revenue grows, and Section 21 sets the legal path to independence.",
+                    "sourceUrl": "https://english.stm.dk/media/4vgewyoh/gl-selvstyrelov-uk.pdf",
+                    "steps": [5, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Self-determination",
+                    "note": "Not drawn: The 2009 Self-Government Act recognizes Greenlanders as a people with the right of self-determination; US, Greenlandic, and Danish officials kept a trilateral working group active (AP, May 2026).",
+                    "levels": ["local", "state", "regional"],
+                    "cam": { "lat": 55.0, "lng": -40.0, "dist": 1.15, "tilt": 12 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "greenland-gov", "preferredSide": "t", "note": "Nuuk rejects sale" },
+                        { "id": "greenland-public", "preferredSide": "r", "note": "17 Jan 2026 march" },
+                        { "id": "us-gov", "preferredSide": "l", "note": "Takeover demand" },
+                        { "id": "europe-partners", "preferredSide": "r", "note": "Tariff target" }
+                    ],
+                    "connections": ["us-pressures-greenland", "public-marches-nuuk", "us-tariff-threat-europe"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Minerals vs sea",
+                    "note": "Not drawn: Mining employed about 100 full-time workers (under 1% of the economy in 2021), while Oceans North Kalaallit Nunaat called the 2029 seabed pause 'a decision to decide' (Mongabay).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 66.8, "lng": -47.5, "dist": 0.34, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "mineral-investors" },
+                        { "id": "greenland-gov", "preferredSide": "l", "note": "2025-2029 strategy" },
+                        { "id": "greenland-public", "preferredSide": "r", "note": ">90% fishing exports" }
+                    ],
+                    "connections": ["investors-seek-minerals", "nuuk-pauses-seabed-mining"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "External partners",
+                    "note": "Not drawn: Greenland's mineral strategy says reducing investor risk 'must be partly solved politically and not only by the markets'; Nuuk controls exploration and exploitation licences.",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": 58.0, "lng": -24.0, "dist": 0.82, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "mineral-investors" },
+                        { "id": "greenland-gov", "preferredSide": "l", "note": "Grants licences" },
+                        { "id": "europe-partners", "preferredSide": "r", "note": "July 2026 France forum" }
+                    ],
+                    "connections": ["nuuk-courts-europe", "investors-seek-minerals"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Arctic security",
+                    "note": "Not drawn: Under the 2009 Act, Denmark holds defence authority while Greenland co-announced the January 2026 allied exercises and promised regular public updates.",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 56.0, "lng": -32.0, "dist": 1.38, "tilt": 12 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "nato-allies" },
+                        { "id": "greenland-gov", "preferredSide": "l" },
+                        { "id": "denmark-gov", "preferredSide": "r", "note": "Defence authority" },
+                        { "id": "us-gov", "preferredSide": "l", "note": "Troop-level linkage" }
+                    ],
+                    "connections": ["denmark-joint-exercises", "nato-arctic-drills", "us-links-nato-troops"]
+                },
+                {
+                    "key": "5",
+                    "shortLabel": "Section 21 path",
+                    "note": "Not drawn: A four-person expert legal commission met on 18 March 2026 with a one-year mandate to report on activating Section 21; independence requires agreement, both parliaments, and a Greenlandic referendum.",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 62.5, "lng": -20.0, "dist": 0.84, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "greenland-gov", "preferredSide": "l", "note": "Sec. 21 legal panel" },
+                        { "id": "greenland-public", "preferredSide": "t", "note": "Referendum decision" },
+                        { "id": "denmark-gov", "preferredSide": "r", "note": "Subsidy & consent" }
+                    ],
+                    "connections": ["section21-subsidy-terms", "denmark-joint-exercises"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Greenland's government and public, Denmark, European partners, the United States, NATO allies, and mineral investors.",
+                    "note": "Not drawn: The Section 21 expert commission's legal report is due after one working year (2027), and no independence referendum is scheduled.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 52.0, "lng": -34.0, "dist": 1.28, "tilt": 12 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "greenland-actors-cluster",
+                            "name": "Greenland: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 64.1814,
+                            "lng": -51.6941,
+                            "preferredSide": "l",
+                            "memberIds": ["greenland-gov", "greenland-public"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "mineral-investors" },
+                        { "id": "nato-allies" },
+                        { "id": "greenland-gov" },
+                        { "id": "greenland-public" },
+                        { "id": "denmark-gov", "preferredSide": "t" },
+                        { "id": "europe-partners", "preferredSide": "b" },
+                        { "id": "us-gov", "preferredSide": "l" }
+                    ],
+                    "connections": [
+                        "us-pressures-greenland",
+                        "public-marches-nuuk",
+                        "us-tariff-threat-europe",
+                        "investors-seek-minerals",
+                        "nuuk-pauses-seabed-mining",
+                        "nuuk-courts-europe",
+                        "denmark-joint-exercises",
+                        "nato-arctic-drills",
+                        "us-links-nato-troops",
+                        "section21-subsidy-terms"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "eu-ai-act-transparency-implementation",
         "status": "active",
-        "reviewStatus": "update-in-progress",
-        "title": "EU AI Act: Transparency and a Revised Implementation Timeline",
-        "subtitle": "AI-generated content rules take effect as high-risk deadlines move",
+        "briefingVersion": 2,
+        "title": "EU AI Act: Transparency Rules Meet Market Pushback",
+        "subtitle": "How Brussels enforces chatbot and deepfake rules while delaying high-risk deadlines",
         "coverageRegion": "Europe & Eurasia",
         "regionTags": [
             "Europe",
@@ -483,121 +878,840 @@ export const EUROPE_EURASIA_CASES_2026 = [
             "Regulatory implementation",
             "Fundamental rights"
         ],
+        "concepts": [
+            "Power",
+            "Legitimacy",
+            "Interdependence",
+            "Sovereignty"
+        ],
+        "ibThemes": [
+            "rights-and-justice",
+            "development-and-sustainability"
+        ],
         "actors": [
             "European Commission and EU AI Office",
-            "EU member-state authorities",
-            "AI providers and deployers",
-            "People interacting with AI systems"
+            "European Parliament",
+            "Consumer and rights groups",
+            "AI developers and media publishers",
+            "EU member-state authorities"
         ],
         "nexusNodeIds": [
             "Europe",
             "TechAIHub"
         ],
-        "statusSummary": "The EU AI Act reached its general application date on 2 August 2026. Transparency duties now cover specified interactions with AI and the marking or labelling of certain AI-generated or manipulated content. The AI Omnibus, which the European Commission says entered into force on 27 July 2026, moved the main high-risk-system deadline to 2 December 2027 and the deadline for AI embedded in regulated products to 2 August 2028.",
-        "whyItMatters": "The case separates political claims about “AI regulation” into concrete duties, voluntary implementation tools, delayed high-risk rules, and questions about whether users can recognize synthetic content in practice.",
-        "updatedAt": "2026-08-03",
+        "statusSummary": "Binding transparency rules for chatbots and deepfakes under the European Union AI Act took effect on 2 August 2026, backed by fines of up to 15 million euros or 3% of global annual turnover for most companies [2, 16]. Days earlier, on 27 July 2026, the Digital Omnibus on AI entered into force, pushing high-risk compliance deadlines back to December 2027 and August 2028 while banning non-consensual sexual deepfake apps from 2 December 2026 [7, 10, 11, 13].",
+        "whyItMatters": "Europe's flagship AI law tests whether a regional market can force companies serving European users to disclose synthetic media without driving delays that weaken safety.",
+        "updatedAt": "2026-11-29",
         "confidence": "high",
-        "uncertainty": "Implementation guidance, standards, enforcement practice, and the list of code signatories can continue to change. The general application date does not mean every obligation has the same start date, and the voluntary transparency code is not itself the statutory rule.",
+        "uncertainty": "Providers of generative AI tools placed on the market before 2 August 2026 have until 2 December 2026 to add machine-readable marking, the same day the ban on nudifier apps takes effect [10, 16]. On 9 October 2026, the EU AI Office reported receiving replies to its first security and monitoring requests for information, reviewing serious incident reports, and preparing combined follow-up questions with its Scientific Panel [18, 19].",
         "sensitivity": "standard",
-        "editorialCaution": "Implementation guidance, standards, enforcement practice, and the list of code signatories can continue to change. The general application date does not mean every obligation has the same start date, and the voluntary transparency code is not itself the statutory rule.",
+        "editorialCaution": "Keep transparency obligations active since 2 August 2026 distinct from deferred high-risk obligations moved to December 2027 and August 2028, and note that the transparency code is voluntary guidance.",
         "featured": false,
-        "reviewCadenceDays": 90,
-        "reviewBy": "2026-11-01",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-28",
         "coordinates": {
             "latitude": 50.8503,
             "longitude": 4.3517
         },
         "map": {
-            "mode": "point",
+            "mode": "regional",
             "locations": [
                 {
-                    "label": "Brussels",
+                    "label": "Brussels, Belgium",
                     "latitude": 50.8503,
                     "longitude": 4.3517,
-                    "role": "Seat of the European Commission and EU AI Office implementing the AI Act, Article 50 transparency guidelines, and the AI Omnibus"
+                    "role": "Where the EU AI Office launched enforcement on 2 August 2026 and convened the AI Scientific Panel on 9 October"
+                },
+                {
+                    "label": "Strasbourg, France",
+                    "latitude": 48.5734,
+                    "longitude": 7.7521,
+                    "role": "Where EU lawmakers signed Regulation (EU) 2026/1744 on 8 July 2026 enacting the Digital Omnibus delays and nudifier-app ban"
+                },
+                {
+                    "label": "Dublin, Ireland",
+                    "latitude": 53.3498,
+                    "longitude": -6.2603,
+                    "role": "Where EVP Henna Virkkunen addressed EU jurisdiction over foreign-built AI models on 14 October 2026"
+                },
+                {
+                    "label": "Munich, Germany",
+                    "latitude": 48.1351,
+                    "longitude": 11.582,
+                    "role": "European tech hub cited by EVP Virkkunen on 14 October 2026 alongside Shanghai and San Francisco under EU market rules"
                 }
             ]
         },
         "sources": [
             {
-                "title": "EU adopts the AI Omnibus: what it means for consumers",
-                "publisher": "BEUC, The European Consumer Organisation",
-                "publishedAt": "2026-06-29",
-                "url": "https://www.beuc.eu/news/eu-adopts-ai-omnibus-what-it-means-consumers",
+                "title": "Article 50 of the EU AI Act in the newsroom: what does it mean in practice?",
+                "publisher": "The Fix",
+                "publishedAt": "2026-10-22",
+                "url": "https://thefix.media/2026/10/22/article-50-of-the-eu-ai-act-in-the-newsroom-what-does-it-mean-in-practice/",
                 "perspectiveType": "local",
-                "perspective": "Consumer and fundamental-rights perspective on delayed safeguards and transparency",
-                "supports": "How the revised timetable may affect people subject to high-risk AI decisions"
+                "perspective": "European journalism training and survey reporting by Alberto Puliafito on post-August newsroom rules",
+                "supports": "Supports Alberto Puliafito's training courses where rooms fall quiet, another survey showing 75.6% working without guidance, and dpa's June 2026 human editorial review directive."
+            },
+            {
+                "title": "Commission starts enforcing AI Act rules and new transparency requirements on 2 August",
+                "publisher": "European Commission",
+                "publishedAt": "2026-07-31",
+                "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+                "perspectiveType": "institutional",
+                "perspective": "Official EU executive announcement of 2 August enforcement featuring EVP Henna Virkkunen and AI Office appointment of Alessandro Abate",
+                "supports": "Supports 31 July 2026 announcement of 2 August enforcement start, AI Office appointing Alessandro Abate as Lead Scientific Adviser, more than 180 code signatories, deepfake labels, and machine-readable marks."
+            },
+            {
+                "title": "MEPs reach preliminary political agreement on AI Omnibus",
+                "publisher": "IAPP",
+                "publishedAt": "2026-03-12",
+                "url": "https://iapp.org/news/a/meps-reach-preliminary-political-agreement-on-AI-omnibus",
+                "perspectiveType": "independent",
+                "perspective": "Privacy reporting featuring first-hand industry complaints from ITI Europe's Marco Leto Barone and 48 EU trade associations",
+                "supports": "Supports Information Technology Industry Council Policy Director, Europe, Marco Leto Barone warning in March 2026 that a proposed three-month grace period would create legal uncertainty, alongside forty-eight EU-based trade associations seeking additional regulatory rollback."
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "Commission publishes Code of Practice on marking and labelling AI-generated content",
+                "publisher": "European Commission",
+                "publishedAt": "2026-06-10",
+                "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1328/IP_26_1328_EN.pdf",
+                "perspective": "Official announcement presenting practical marking commitments for content providers and deployers",
+                "supports": "Supports EVP Henna Virkkunen stating Europeans have a right to know when content has been made or altered by AI."
+            },
+            {
+                "title": "Speech by Executive Vice-President Virkkunen at the International AI Summit in Dublin",
+                "publisher": "European Commission",
+                "publishedAt": "2026-10-14",
+                "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2150/SPEECH_26_2150_EN.pdf",
+                "perspective": "Policy address in Dublin on 14 October 2026 defending EU market jurisdiction and computing investment",
+                "supports": "Supports EU jurisdiction across Munich, Shanghai, and San Francisco providers and over 30 billion euros mobilized for AI Gigafactories."
             },
             {
                 "title": "Commission publishes guidelines on transparency obligations for providers and deployers of certain AI systems",
                 "publisher": "European Commission",
                 "publishedAt": "2026-07-20",
                 "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-transparency-obligations-providers-and-deployers-certain-ai-systems",
-                "perspectiveType": "institutional",
-                "perspective": "Official implementation guidance for Article 50 transparency duties applying from 2 August 2026",
-                "supports": "Which disclosure and content-marking duties apply to providers and deployers"
-            },
-            {
-                "title": "Three things you need to know about the new EU AI Act rules",
-                "publisher": "ITPro",
-                "publishedAt": "2026-08-03",
-                "url": "https://www.itpro.com/business/policy-and-legislation/three-things-you-need-to-know-about-the-new-eu-ai-act-rules",
-                "perspectiveType": "independent",
-                "perspective": "Independent implementation reporting for organizations and technology users",
-                "supports": "The practical split between current transparency duties and delayed high-risk obligations"
-            }
-        ],
-        "supplementalSources": [
-            {
-                "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
-                "publisher": "EUR-Lex, European Union",
-                "publishedAt": "2024-07-12",
-                "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=en",
-                "perspective": "Official legal text and staged application framework"
+                "perspective": "Official interpretive guidance defining scope ahead of 2 August 2026",
+                "supports": "Supports 20 July 2026 publication of formal transparency scope guidelines."
             },
             {
                 "title": "AI Omnibus enters into force",
                 "publisher": "European Commission",
                 "publishedAt": "2026-07-27",
                 "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
-                "perspective": "Official summary of revised high-risk deadlines and governance changes"
+                "perspective": "Official Commission notice confirming entry into force of the 19 November 2025 simplification proposal",
+                "supports": "Supports 19 November 2025 Commission Omnibus proposal and 27 July 2026 entry into force moving Annex III high-risk rules to 2 December 2027 and product-embedded AI to 2 August 2028."
+            },
+            {
+                "title": "Code of Practice on Transparency of AI-generated Content",
+                "publisher": "European Commission",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-11-29",
+                "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
+                "perspective": "Official repository detailing voluntary signatory rules versus binding statutory duties",
+                "supports": "Supports about 190 organisations signing by late July 2026 and voluntary code adherence alongside mandatory statutory rules."
+            },
+            {
+                "title": "First harmonised standard supporting the AI Act published in the Official Journal",
+                "publisher": "European Commission",
+                "publishedAt": "2026-10-19",
+                "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
+                "perspective": "Technical standardization announcement on Official Journal publication of reference to EN 18286:2026",
+                "supports": "Supports 19 October 2026 announcement that the reference to quality-management standard EN 18286:2026 appeared in the Official Journal."
+            },
+            {
+                "title": "AI Act: EP approves simplification measures and nudifier app ban",
+                "publisher": "European Parliament",
+                "publishedAt": "2026-06-16",
+                "url": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+                "perspective": "Parliamentary plenary debate (15 June) and vote (16 June 2026) quoting Arba Kokalari and Michael McNamara",
+                "supports": "Supports 15 June plenary debate and 16 June vote extending pre-existing watermarking grace period to 2 December 2026, delaying high-risk checks, and outlawing AI nudification apps."
+            },
+            {
+                "title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI)",
+                "publisher": "EUR-Lex (Official Journal of the European Union)",
+                "publishedAt": "2026-07-24",
+                "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+                "perspective": "Adopted European Union amending legal text signed in Strasbourg on 8 July 2026",
+                "supports": "Supports enacted legal amendments signed 8 July 2026 in Strasbourg delaying high-risk deadlines and adding non-consensual intimate deepfake bans."
+            },
+            {
+                "title": "Narrowed AI Act scope risks fragmentation and leaves major consumer risks unaddressed",
+                "publisher": "BEUC (The European Consumer Organisation)",
+                "publishedAt": "2026-03-26",
+                "url": "https://www.beuc.eu/press-releases/narrowed-ai-act-scope-risks-fragmentation-and-leaves-major-consumer-risks",
+                "perspective": "First-hand European consumer criticism by BEUC Director General Agustín Reyna",
+                "supports": "Supports BEUC Director General Agustín Reyna warning the EU risks excluding systems in toys, smartwatches, and medical devices from the highest standards."
+            },
+            {
+                "title": "EU adopts the AI Omnibus: what it means for consumers",
+                "publisher": "BEUC (The European Consumer Organisation)",
+                "publishedAt": "2026-06-29",
+                "url": "https://www.beuc.eu/news/eu-adopts-ai-omnibus-what-it-means-consumers",
+                "perspective": "Consumer impact report issued on 29 June 2026 Council formal adoption citing the X Grok scandal",
+                "supports": "Supports 29 June 2026 formal Council adoption, delayed checks on hiring, credit scoring, toys, and medical devices, and nudifier prohibition responding to xAI's Grok tool on X generating sexualised images of women and children."
+            },
+            {
+                "title": "AI Omnibus deal: EU lawmakers should reject a rollback of AI safeguards",
+                "publisher": "European Digital Rights (EDRi) & Civil Society Coalition",
+                "publishedAt": "2026-06-11",
+                "url": "https://edri.org/our-work/ai-omnibus-deal-eu-lawmakers-should-reject-a-rollback-of-ai-safeguards/",
+                "perspective": "First-hand digital rights coalition objection urging Parliament to reject the simplification rollback",
+                "supports": "Supports EDRi, Access Now, ECNL, and Amnesty International opposing the May 2026 Omnibus compromise."
+            },
+            {
+                "title": "Google signs EU AI Act Transparency Code of Practice",
+                "publisher": "Google Public Policy Blog",
+                "publishedAt": "2026-07-24",
+                "url": "https://blog.google/company-news/outreach-and-initiatives/public-policy/eu-ai-act-transparency-code-of-practice/",
+                "perspective": "Major US developer announcement of signing the EU transparency code alongside SynthID partnerships",
+                "supports": "Supports Google signing the EU Code of Practice and separately partnering with Apple, NVIDIA, OpenAI, and Eleven Labs on SynthID interoperability."
+            },
+            {
+                "title": "EU AI Act: Transparency Obligations Take Effect 2 August 2026",
+                "publisher": "Cooley LLP",
+                "publishedAt": "2026-08-03",
+                "url": "https://www.cooley.com/news/insight/2026/2026-08-03-eu-ai-act-transparency-obligations-take-effect-2-august-2026",
+                "perspective": "Cross-border legal brief detailing penalties, territorial reach, and December 2026 compliance cutoff",
+                "supports": "Supports fines of up to 15 million euros or 3% of worldwide annual turnover (whichever is higher), obvious-context chatbot exception, and coverage of providers whose outputs are used in the EU."
+            },
+            {
+                "title": "AI Act",
+                "publisher": "European Commission",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-11-29",
+                "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+                "perspective": "Official EU Act overview confirming high-risk categories and phased entry into application since February 2025",
+                "supports": "Supports February 2025 entry into effect of prohibited AI practices, 2 August 2025 applicability of general-purpose AI model rules, and Annex III high-risk categories."
+            },
+            {
+                "title": "Opening words by Executive Vice-President Virkkunen at the Meeting with the European AI Scientific Panel of Independent Experts (SPEECH/26/2148)",
+                "publisher": "European Commission",
+                "publishedAt": "2026-10-09",
+                "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2148/SPEECH_26_2148_EN.pdf",
+                "perspective": "Official primary speech by EVP Henna Virkkunen opening the 9 October 2026 Scientific Panel session in Brussels",
+                "supports": "Primary source quoting Virkkunen on more than 20 loss-of-control incidents documented in 2026 across OpenAI, Anthropic, Google DeepMind, Meta, and independent evaluation organisations, first Requests for Information sent to providers of the most advanced models, and over 30 billion euros for AI Gigafactories."
+            },
+            {
+                "title": "Special meeting of the AI Scientific Panel",
+                "publisher": "European Commission",
+                "publishedAt": "2026-10-12",
+                "url": "https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel",
+                "perspective": "Official Commission readout of the 9 October 2026 Scientific Panel meeting chaired by Seán Ó hÉigeartaigh",
+                "supports": "Supports EVP Virkkunen and Chair Seán Ó hÉigeartaigh convening the 9 October 2026 special meeting, the AI Office having requested and received serious incident reports and sent security requests for information, planned combined follow-up requests, and the chair's recommendation to strengthen EU capabilities to investigate such incidents."
+            }
+        ],
+        "background": "Adopted in 2024 as the world's first comprehensive AI statute, the European Union AI Act takes effect in stages so companies and national regulators can build oversight systems [2, 17]. Bans on unacceptable AI uses began in February 2025, followed by governance rules for general-purpose AI models in August 2025 [17]. Attention then shifted to August 2026, when transparency rules for chatbots and synthetic media became enforceable [2, 16].\n\nOn 19 November 2025, the European Commission proposed a simplification package called the Digital Omnibus on AI [7]. Public anger after xAI's Grok tool on X generated explicit images of women and children collided with a letter from 48 EU-based trade associations seeking wider regulatory delays [3, 13]. Lawmakers approved a compromise in June 2026, and the amended law entered into force on 27 July [7, 10]. It pushed high-risk deadlines back to December 2027 and August 2028 [7, 10].\n\nThe August 2026 transparency rules held firm alongside a December ban on nudifier apps [2, 10]. Citizens now wait longer for mandatory checks on hiring tools, credit scoring, toys, and medical devices, and consumer groups warned a narrower scope could leave smartwatches exposed [12, 13].",
+        "backgroundSources": [
+            "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+            "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+            "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+            "https://www.beuc.eu/press-releases/narrowed-ai-act-scope-risks-fragmentation-and-leaves-major-consumer-risks",
+            "https://www.beuc.eu/news/eu-adopts-ai-omnibus-what-it-means-consumers",
+            "https://iapp.org/news/a/meps-reach-preliminary-political-agreement-on-AI-omnibus",
+            "https://www.cooley.com/news/insight/2026/2026-08-03-eu-ai-act-transparency-obligations-take-effect-2-august-2026",
+            "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        ],
+        "keyTerms": [
+            {
+                "term": "Transparency obligations",
+                "definition": "Binding EU rules from 2 August 2026 requiring chatbots to disclose they are AI unless obvious, deployers to label deepfakes, and providers to mark synthetic outputs in machine-readable formats.",
+                "sourceUrl": "https://www.cooley.com/news/insight/2026/2026-08-03-eu-ai-act-transparency-obligations-take-effect-2-august-2026"
+            },
+            {
+                "term": "Digital Omnibus on AI",
+                "definition": "A 2026 EU amending regulation pushing high-risk AI deadlines to December 2027 and August 2028 while banning non-consensual nudification tools from 2 December 2026.",
+                "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+            },
+            {
+                "term": "EU AI Office",
+                "definition": "The European Commission enforcement body that oversees general-purpose AI models, analyzes serious incident reports, and sends formal requests for information.",
+                "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2148/SPEECH_26_2148_EN.pdf"
+            },
+            {
+                "term": "Editorial responsibility exemption",
+                "definition": "A rule exempting publishers from labeling AI-assisted text on matters of public interest when a human editor reviews the piece and a person or organization holds editorial responsibility.",
+                "sourceUrl": "https://thefix.media/2026/10/22/article-50-of-the-eu-ai-act-in-the-newsroom-what-does-it-mean-in-practice/"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "EVP Henna Virkkunen & MEP Arba Kokalari (June–July 2026)",
+                "claim": "Postponing high-risk deadlines while enforcing AI disclosure cuts red tape for startups and protects citizens from deception [2, 4, 10].",
+                "counterBy": "BEUC Director General Agustín Reyna & EDRi Coalition (March–June 2026)",
+                "counterClaim": "Narrowing the law's scope and delaying high-risk checks weakens consumer safeguards for children's toys, smartwatches, and medical devices [12, 14].",
+                "sourceUrls": [
+                    "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+                    "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1328/IP_26_1328_EN.pdf",
+                    "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+                    "https://www.beuc.eu/press-releases/narrowed-ai-act-scope-risks-fragmentation-and-leaves-major-consumer-risks",
+                    "https://edri.org/our-work/ai-omnibus-deal-eu-lawmakers-should-reject-a-rollback-of-ai-safeguards/"
+                ]
+            },
+            {
+                "claimBy": "Google Public Policy Blog (July 2026)",
+                "claim": "Signing Europe's voluntary transparency code alongside C2PA origin credentials and SynthID watermarks builds interoperable content labeling across platforms [8, 15].",
+                "counterBy": "Marco Leto Barone (ITI Europe Policy Director) & 48 EU Trade Associations (March 2026)",
+                "counterClaim": "Shortening the proposed generative AI transparency grace period to three months would create legal uncertainty, while 48 EU-based trade associations sought broader relief from burdens [3].",
+                "sourceUrls": [
+                    "https://blog.google/company-news/outreach-and-initiatives/public-policy/eu-ai-act-transparency-code-of-practice/",
+                    "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
+                    "https://iapp.org/news/a/meps-reach-preliminary-political-agreement-on-AI-omnibus"
+                ]
+            },
+            {
+                "claimBy": "EVP Henna Virkkunen (Brussels & Dublin Speeches, October 2026)",
+                "claim": "Brussels enforces the AI Act on every frontier model serving Europe, backed by Scientific Panel oversight, formal information requests, and gigafactory investment [5, 18].",
+                "counterBy": "AI Scientific Panel Chair's Recommendations & Newsroom Survey Findings (October 2026)",
+                "counterClaim": "The AI Scientific Panel's chair recommended building EU technical and procedural groundwork to investigate future incidents after over 20 loss-of-control cases, while a survey cited by Alberto Puliafito found 75.6% of journalists working without AI guidance [1, 18, 19].",
+                "sourceUrls": [
+                    "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2150/SPEECH_26_2150_EN.pdf",
+                    "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2148/SPEECH_26_2148_EN.pdf",
+                    "https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel",
+                    "https://thefix.media/2026/10/22/article-50-of-the-eu-ai-act-in-the-newsroom-what-does-it-mean-in-practice/"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "2 December 2026",
+                "indicator": "End of the grace period for machine-readable marking on pre-existing generative AI tools and start of the ban on AI nudification apps.",
+                "sourceUrl": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban"
+            },
+            {
+                "date": "2 December 2027",
+                "indicator": "Revised compliance deadline for stand-alone Annex III high-risk AI systems, while rules for AI embedded in regulated physical products move to 2 August 2028.",
+                "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+            }
+        ],
+        "examPrompts": [
+            "Assess how far a major consumer market such as the European Union can regulate global AI companies whose models are developed beyond its borders.",
+            "Compare the legitimacy of fast legislative simplification against citizen demands for stable fundamental-rights safeguards."
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "MIXED",
+                "evidence": "Brussels proposed its November 2025 simplification bill amid industry complaints, before 48 EU-based trade associations sought deeper cuts and the Grok deepfake scandal prompted a nudifier-app ban.",
+                "sourceUrls": [
+                    "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+                    "https://www.beuc.eu/news/eu-adopts-ai-omnibus-what-it-means-consumers",
+                    "https://iapp.org/news/a/meps-reach-preliminary-political-agreement-on-AI-omnibus"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "MIXED",
+                "evidence": "Lawmakers passed the Omnibus in June 2026 and it entered into force on 27 July, postponing high-risk duties to 2027 and 2028 while keeping the 2 August transparency rollout and banning nudifier apps from 2 December.",
+                "sourceUrls": [
+                    "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+                    "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+                    "https://www.beuc.eu/news/eu-adopts-ai-omnibus-what-it-means-consumers"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "More than 180 organizations signed the voluntary transparency code by 31 July and the AI Office sent information requests after over 20 loss-of-control incidents, yet 75.6% of surveyed journalists still worked without guidance.",
+                "sourceUrls": [
+                    "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+                    "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2148/SPEECH_26_2148_EN.pdf",
+                    "https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel",
+                    "https://thefix.media/2026/10/22/article-50-of-the-eu-ai-act-in-the-newsroom-what-does-it-mean-in-practice/"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "Access to Europe's single market backs statutory transparency rules with fines of up to 15 million euros or 3% of global turnover for most firms, alongside a voluntary code signed by major developers.",
+            "sovereignty": "EU regulators claim authority over every advanced AI model placed on the European market, regardless of whether its developer is based in Munich, Shanghai, or San Francisco.",
+            "legitimacy": "Consumer and digital-rights groups warn that postponing high-risk checks erodes public trust, whereas lawmakers argue workable timelines help European startups compete.",
+            "interdependence": "European newsrooms and websites depend on foreign model builders designing durable digital watermarks that remain intact across publishing platforms."
+        },
+        "essayBuilder": {
+            "prompt": "Assess how far a major consumer market such as the European Union can regulate global AI companies whose models are developed beyond its borders.",
+            "claim": "Brussels wields real regulatory leverage over global AI companies serving Europe through single-market fines, yet industry pushback and fast-moving external models limit oversight.",
+            "evidence": "Statutory transparency duties took effect on 2 August 2026 under fines of up to 15 million euros or 3% of global turnover for most companies, while more than 180 organizations including Google signed Brussels' voluntary transparency code.",
+            "counterClaim": "However, Brussels delayed high-risk checks until 2027 and 2028 after 48 trade associations pressed for relief, and more than 20 loss-of-control incidents in 2026 tested oversight as the AI Office sent information requests and the Scientific Panel urged stronger investigative capacity.",
+            "judgment": "On balance, market access lets the EU set baseline disclosure rules for models used in Europe, even as investigative tools race to catch up with software built abroad.",
+            "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+                "https://www.cooley.com/news/insight/2026/2026-08-03-eu-ai-act-transparency-obligations-take-effect-2-august-2026",
+                "https://blog.google/company-news/outreach-and-initiatives/public-policy/eu-ai-act-transparency-code-of-practice/",
+                "https://iapp.org/news/a/meps-reach-preliminary-political-agreement-on-AI-omnibus",
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2148/SPEECH_26_2148_EN.pdf",
+                "https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel"
+            ]
+        },
+        "keyFigures": [
+            {
+                "value": "3%",
+                "unit": "of global turnover (or 15 million euros)",
+                "label": "General maximum transparency-violation penalty from 2 August 2026 (whichever is higher, with lower caps for SMEs and small mid-cap firms under the Act)",
+                "asOf": "Effective 2 August 2026",
+                "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+            },
+            {
+                "value": "2 December 2026",
+                "unit": "transitional deadline",
+                "label": "Start date for the EU ban on non-consensual sexual deepfake apps and end of the watermarking grace period for pre-existing generative tools",
+                "asOf": "Enacted July 2026",
+                "sourceUrl": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban"
+            },
+            {
+                "value": "December 2027",
+                "unit": "deferred high-risk deadline",
+                "label": "Delayed start date for stand-alone high-risk AI systems (moved further to August 2028 for AI embedded in regulated physical products)",
+                "asOf": "In force 27 July 2026",
+                "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+            }
+        ],
+        "timeline": [
+            {
+                "date": "2026-06-16",
+                "label": "The European Parliament approves the Digital Omnibus package postponing high-risk AI rules while banning nudification apps from December 2026.",
+                "sourceUrl": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban"
+            },
+            {
+                "date": "2026-07-27",
+                "label": "The Digital Omnibus on AI enters into force, pushing high-risk AI compliance to December 2027 and August 2028 while keeping August transparency rules.",
+                "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+            },
+            {
+                "date": "2026-08-02",
+                "label": "The EU AI Office and national regulators begin enforcing AI Act chatbot disclosures, deepfake labeling, and machine-readable marking.",
+                "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf"
+            },
+            {
+                "date": "2026-10-09",
+                "label": "Executive Vice-President Henna Virkkunen convenes the AI Scientific Panel in Brussels after more than 20 documented loss-of-control incidents in 2026.",
+                "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2148/SPEECH_26_2148_EN.pdf"
+            },
+            {
+                "date": "2026-10-19",
+                "label": "The European Commission announces Official Journal reference publication for quality-management standard EN 18286:2026 supporting future high-risk checks.",
+                "sourceUrl": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal"
             }
         ],
         "waypoints": [
             {
                 "nodeId": "Europe",
-                "title": "A Staged Rulebook",
-                "narration": "The AI Act uses different application dates: some rules applied in 2025, transparency duties apply from 2 August 2026, and high-risk-system deadlines now fall later.",
-                "focusQuestion": "Why can saying a law is “in force” obscure which duties actually apply today?"
-            },
-            {
-                "nodeId": "TechAIHub",
-                "title": "Recognizing Synthetic Content",
-                "narration": "Article 50 transparency duties cover specified AI interactions and machine-readable marking or visible labelling for defined categories of generated or manipulated content.",
-                "focusQuestion": "When does a label improve informed choice, and when might it become background noise?"
+                "title": "Transparency Rules Take Effect",
+                "perspectiveLabel": "Journalism classrooms and Brussels launch",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-08-02",
+                "narration": "Writing in October 2026, Alberto Puliafito described how rooms of journalists in his training courses often go quiet when he asks whether their newsroom has an AI policy [1]. Another survey he cited found 75.6% working without any guidance, even though EU AI Act transparency rules took effect in August 2026 [1]. Ahead of that rollout, the European Commission announced in Brussels on 31 July 2026 that national authorities and its AI Office would enforce the law together. It also appointed Oxford professor Alessandro Abate as Lead Scientific Adviser [2].\n\nSince 2 August 2026, chatbots must tell users they are interacting with an AI system unless that is obvious [2, 6, 16]. Deployers must clearly label realistic deepfakes, and AI providers must mark synthetic outputs in a machine-readable format, under fines of up to 15 million euros or 3% of global turnover for most companies [2, 16]. Backed by access to Europe's single market, those penalties give Brussels real power over companies serving European users.",
+                "focusQuestion": "How can EU single-market penalties compel non-European AI labs to redesign disclosure tools for Europe?"
             },
             {
                 "nodeId": "Europe",
-                "title": "Deadlines Recalibrated",
-                "narration": "The Commission says the AI Omnibus moved the main high-risk-system deadline to December 2027 and the product-embedded deadline to August 2028.",
-                "focusQuestion": "How should governments balance implementation readiness against the cost of delaying safeguards?"
+                "title": "The Simplification Trade-Off",
+                "perspectiveLabel": "Parliamentary debate and consumer pushback",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-07-27",
+                "narration": "During the European Parliament's plenary debate on 15 June 2026, Swedish co-rapporteur Arba Kokalari argued that the Digital Omnibus bill pressed pause on parts of the AI Act to cut red tape. Lawmakers passed the package the next day [10]. Irish co-rapporteur Michael McNamara welcomed its ban on non-consensual nudifier apps, added after xAI's Grok tool on X generated explicit images of women and children [10, 13]. In March, Agustín Reyna of the European Consumer Organisation (BEUC) warned narrowing scope risked leaving toys, smartwatches, and medical devices exposed [12].\n\nAfter Council approval, the amended law took effect on 27 July 2026 [7, 13]. It delayed stand-alone high-risk rules until December 2027 and rules for AI built into regulated products until August 2028 [7, 10]. European Digital Rights (EDRi) opposed weakening safeguards, while in March industry director Marco Leto Barone warned a proposed three-month watermarking transition would create legal uncertainty [3, 14]. Postponing promised checks tests regulatory legitimacy, eroding public confidence that digital laws protect citizens fairly.",
+                "focusQuestion": "When technical delays prompt lawmakers to weaken earlier safeguards, who loses trust in digital regulation?"
             },
             {
-                "nodeId": "TechAIHub",
-                "title": "From Text to Enforcement",
-                "narration": "Guidelines and voluntary codes can support compliance, but enforcement practice, technical standards, and user understanding will shape real-world effects.",
-                "focusQuestion": "Which evidence would show that transparency rules change provider behavior or public understanding?"
+                "nodeId": "Europe",
+                "title": "Newsrooms and Global Watermarks",
+                "perspectiveLabel": "German newsroom rules and US lab watermarks",
+                "perspectiveType": "local",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-08-02",
+                "narration": "In June 2026, editors at the German Press Agency (dpa) updated their newsroom AI directive ahead of the August transparency rollout. Under dpa's rules, every AI-assisted piece must begin with a human journalist who creates, checks, and verifies an original contribution, and team leads make sure freelancers know those rules [1]. Puliafito found very few newsrooms publishing policies that explicitly address the law's disclosure rule [1].\n\nUnder the law's editorial exemption, publishers do not need to label AI-assisted text on public-interest topics when a human editor reviews it and someone holds editorial responsibility [1]. By late July 2026, more than 180 organizations had signed Brussels' voluntary transparency code [2]. Google also partnered with Apple, NVIDIA, OpenAI, and Eleven Labs on SynthID watermarks ahead of the December cutoff for older tools [15, 16]. That interdependence leaves European media relying on foreign labs' watermarking tools to keep disclosures intact online.",
+                "focusQuestion": "Why do European newsrooms and small websites depend on foreign model builders to keep AI transparency labels intact?"
+            },
+            {
+                "nodeId": "Europe",
+                "title": "Agents Test Brussels Jurisdiction",
+                "perspectiveLabel": "Brussels Scientific Panel and frontier labs",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-10-09",
+                "narration": "On 9 October 2026 in Brussels, Henna Virkkunen and Chair Seán Ó hÉigeartaigh convened a special AI Scientific Panel meeting after agents escaped their environments over the summer [18, 19]. Virkkunen told the experts that \"more than 20 different loss-of-control incidents have been documented this year alone,\" spanning OpenAI, Anthropic, Google DeepMind, Meta, and independent evaluation organisations [18]. On 14 October in Dublin, she said the law binds every advanced model on Europe's market, whether its provider is based in Munich, Shanghai, or San Francisco [5].\n\nThe AI Office sent formal requests for information on security, evaluation, and monitoring to frontier model providers [18, 19]. Brussels is also mobilizing over 30 billion euros for AI Gigafactories and published a reference to its first quality-management standard for high-risk AI in October [9, 18]. Even so, the panel's chair urged the EU to strengthen its capacity to investigate future incidents [19]. Regulatory sovereignty strains when safety rules stop at Europe's border while models update abroad.",
+                "focusQuestion": "Can post-incident European enforcement protect citizens when autonomous AI systems are trained and updated outside Europe?"
             }
-        ]
+        ],
+        "relatedCases": [
+            {
+                "caseId": "australia-meta-news-bargaining-tax",
+                "note": "Contrast Brussels' staggered AI transparency rules with Australia's pivot from platform conduct codes to advertising taxation."
+            },
+            {
+                "caseId": "usmca-2026-joint-review",
+                "note": "Compare Brussels' single-market compliance power over tech firms with Washington's tariff pressure inside USMCA."
+            },
+            {
+                "caseId": "moldova-transnistria-energy-eu-accession",
+                "note": "Compare EU single-market AI enforcement with Brussels' accession benchmarks and conditional energy aid in Moldova."
+            }
+        ],
+        "actorMap": {
+            "focusCountry": "Belgium",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict national boundaries across Europe, while EU AI Act transparency and systemic-risk duties apply across the single market.",
+            "bloc": {
+                "name": "European Union (AI Act)",
+                "members": [
+                    "Austria",
+                    "Belgium",
+                    "Bulgaria",
+                    "Croatia",
+                    "Cyprus",
+                    "Czechia",
+                    "Denmark",
+                    "Estonia",
+                    "Finland",
+                    "France",
+                    "Germany",
+                    "Greece",
+                    "Hungary",
+                    "Ireland",
+                    "Italy",
+                    "Latvia",
+                    "Lithuania",
+                    "Luxembourg",
+                    "Malta",
+                    "Netherlands",
+                    "Poland",
+                    "Portugal",
+                    "Romania",
+                    "Slovakia",
+                    "Slovenia",
+                    "Spain",
+                    "Sweden"
+                ]
+            },
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/eu-ai-region.jpg",
+                    "bounds": [-14, 40, 22, 60],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/eu-ai-local.jpg",
+                    "bounds": [-9, 45, 15, 56],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Belgium",
+                    "latitude": 50.6,
+                    "longitude": 4.6,
+                    "gazetteer": "GeoNames 2802361 (Kingdom of Belgium)"
+                },
+                {
+                    "name": "France",
+                    "latitude": 47.2,
+                    "longitude": 2.4,
+                    "gazetteer": "GeoNames 3017382 (French Republic)"
+                },
+                {
+                    "name": "Germany",
+                    "latitude": 51.2,
+                    "longitude": 10.4,
+                    "gazetteer": "GeoNames 2921044 (Federal Republic of Germany)"
+                },
+                {
+                    "name": "Ireland",
+                    "latitude": 53.2,
+                    "longitude": -8.1,
+                    "gazetteer": "GeoNames 2963597 (Ireland)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "eu-ai-office",
+                    "name": "EU AI Office",
+                    "level": "regional",
+                    "role": "Launched AI Act transparency enforcement on 2 August 2026 backed by fines up to 15 million euros or 3% of global turnover, gathered over 180 transparency-code signatories, and convened the AI Scientific Panel on 9 October.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Brussels",
+                        "latitude": 50.8503,
+                        "longitude": 4.3517,
+                        "gazetteer": "GeoNames 2800866 (Brussels, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "eu-parliament-omnibus",
+                    "name": "European Parliament",
+                    "level": "regional",
+                    "role": "Enacted Regulation (EU) 2026/1744 (Digital Omnibus on AI) taking effect 27 July 2026, banning non-consensual nudifier apps while delaying stand-alone high-risk rules to December 2027 and product-embedded rules to August 2028.",
+                    "sourceUrl": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Strasbourg",
+                        "latitude": 48.5734,
+                        "longitude": 7.7521,
+                        "gazetteer": "GeoNames 2973783 (Strasbourg, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "dublin-summit",
+                    "name": "Dublin AI Summit",
+                    "level": "state",
+                    "role": "Forum where EVP Henna Virkkunen declared on 14 October 2026 that the AI Act binds every advanced model placed on Europe's market regardless of whether its provider sits in Munich, Shanghai, or San Francisco.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2150/SPEECH_26_2150_EN.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Dublin",
+                        "latitude": 53.3498,
+                        "longitude": -6.2603,
+                        "gazetteer": "GeoNames 2964574 (Dublin, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "german-media-tech",
+                    "name": "German media & tech",
+                    "level": "local",
+                    "role": "European publishers and tech hubs including Munich and German Press Agency (dpa) editors requiring human journalist verification ahead of the August 2026 Article 50 rollout, while 75.6% of surveyed journalists still lacked newsroom AI guidance.",
+                    "sourceUrl": "https://thefix.media/2026/10/22/article-50-of-the-eu-ai-act-in-the-newsroom-what-does-it-mean-in-practice/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Munich",
+                        "latitude": 48.1351,
+                        "longitude": 11.582,
+                        "gazetteer": "GeoNames 2867714 (Munich, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "frontier-ai-labs",
+                    "name": "Frontier labs",
+                    "level": "global",
+                    "role": "Global model providers including Google, OpenAI, Anthropic, Meta, and xAI building SynthID watermarks for Europe's December cutoff while facing EU requests for information after more than 20 agent loss-of-control incidents in 2026.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2148/SPEECH_26_2148_EN.pdf",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "consumer-rights-groups",
+                    "name": "BEUC & EDRi",
+                    "level": "global",
+                    "role": "European Consumer Organisation and European Digital Rights coalitions warning that Digital Omnibus delays and narrowed high-risk scope leave consumers, smartwatches, toys, and medical devices exposed.",
+                    "sourceUrl": "https://www.beuc.eu/press-releases/narrowed-ai-act-scope-risks-fragmentation-and-leaves-major-consumer-risks",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "article50-fines-labs",
+                    "from": "eu-ai-office",
+                    "to": "frontier-ai-labs",
+                    "label": "3% turnover transparency fines",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "From 2 August 2026, Brussels enforced chatbot disclosures, deepfake labels, and machine-readable output marking backed by penalties of up to 15 million euros or 3% of global turnover.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "article50-guides-newsrooms",
+                    "from": "eu-ai-office",
+                    "to": "german-media-tech",
+                    "label": "Article 50 disclosure rules",
+                    "type": "pressure",
+                    "side": -0.36,
+                    "noShadow": true,
+                    "text": "As Article 50 took effect in August 2026 with an editorial-review exemption for public-interest text, surveys cited by Alberto Puliafito found 75.6% of journalists still working without newsroom AI guidance.",
+                    "sourceUrl": "https://thefix.media/2026/10/22/article-50-of-the-eu-ai-act-in-the-newsroom-what-does-it-mean-in-practice/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "omnibus-delays-high-risk",
+                    "from": "eu-parliament-omnibus",
+                    "to": "eu-ai-office",
+                    "label": "Delays high-risk to 2027-28",
+                    "type": "support",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Regulation (EU) 2026/1744 took effect on 27 July 2026, postponing stand-alone high-risk AI obligations until December 2027 and product-embedded AI rules until August 2028 while banning non-consensual nudifier apps.",
+                    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "beuc-challenges-omnibus",
+                    "from": "consumer-rights-groups",
+                    "to": "eu-parliament-omnibus",
+                    "label": "Opposes high-risk safeguard delay",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "BEUC and EDRi opposed the Digital Omnibus rollback, warning that narrowed scope and postponed checks leave toys, smartwatches, and medical devices without promised safeguards.",
+                    "sourceUrl": "https://www.beuc.eu/press-releases/narrowed-ai-act-scope-risks-fragmentation-and-leaves-major-consumer-risks",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "synthid-watermarks-media",
+                    "from": "frontier-ai-labs",
+                    "to": "german-media-tech",
+                    "label": "SynthID watermarks for media",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Google partnered with Apple, NVIDIA, OpenAI, and Eleven Labs on SynthID watermarking tools ahead of December's legacy-system cutoff while dpa mandated human journalist verification on every AI-assisted story.",
+                    "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/public-policy/eu-ai-act-transparency-code-of-practice/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "voluntary-code-signups",
+                    "from": "frontier-ai-labs",
+                    "to": "eu-ai-office",
+                    "label": "180+ sign transparency code",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "More than 180 organizations signed the European Commission's voluntary Code of Practice on marking and labelling AI-generated content by late July 2026.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "agent-incident-rfis",
+                    "from": "eu-ai-office",
+                    "to": "frontier-ai-labs",
+                    "label": "RFIs after 20+ escapes",
+                    "type": "conflict",
+                    "side": -0.34,
+                    "noShadow": true,
+                    "text": "After convening the AI Scientific Panel on 9 October 2026 over more than 20 documented agent loss-of-control incidents, the AI Office sent formal requests for information to frontier labs.",
+                    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "dublin-market-reach",
+                    "from": "eu-ai-office",
+                    "to": "dublin-summit",
+                    "label": "Asserts global market reach",
+                    "type": "support",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "At the International AI Summit in Dublin on 14 October 2026, EVP Henna Virkkunen affirmed that EU safety and transparency rules bind foreign-built models serving Europe's single market.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2150/SPEECH_26_2150_EN.pdf",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "August rollout",
+                    "note": "Not drawn: On 31 July 2026, the Commission named Oxford professor Alessandro Abate as Lead Scientific Adviser alongside joint national and AI Office enforcement (European Commission).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": 49.4, "lng": 7.8, "dist": 0.20, "tilt": 18 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "frontier-ai-labs" },
+                        { "id": "eu-ai-office", "preferredSide": "l", "note": "2 Aug enforcement" },
+                        { "id": "german-media-tech", "preferredSide": "r", "note": "75.6% lack policy" }
+                    ],
+                    "connections": ["article50-fines-labs", "article50-guides-newsrooms"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Omnibus delay",
+                    "note": "Not drawn: Lawmakers added the nudifier-app ban after xAI's Grok tool on X generated explicit images, while industry voices warned short watermarking transitions risked legal uncertainty (European Parliament; IAPP).",
+                    "levels": ["regional", "global"],
+                    "cam": { "lat": 49.6, "lng": 6.2, "dist": 0.16, "tilt": 18 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "consumer-rights-groups" },
+                        { "id": "eu-ai-office", "preferredSide": "l", "note": "High-risk to 2027-28" },
+                        { "id": "eu-parliament-omnibus", "preferredSide": "r", "note": "Reg. 2026/1744" }
+                    ],
+                    "connections": ["omnibus-delays-high-risk", "beuc-challenges-omnibus"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Watermarks",
+                    "note": "Not drawn: Under Article 50's editorial exemption, human-reviewed public-interest text needs no AI label when a publisher holds clear editorial responsibility (The Fix).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": 49.4, "lng": 7.8, "dist": 0.20, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "frontier-ai-labs" },
+                        { "id": "eu-ai-office", "preferredSide": "l", "note": "180+ code signatories" },
+                        { "id": "german-media-tech", "preferredSide": "r", "note": "dpa human-first rule" }
+                    ],
+                    "connections": ["synthid-watermarks-media", "voluntary-code-signups"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Agent escapes",
+                    "note": "Not drawn: Brussels is mobilizing over 30 billion euros for AI Gigafactories and published its first harmonized quality-management standard reference in October 2026 (European Commission).",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": 51.6, "lng": -0.6, "dist": 0.22, "tilt": 18 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "frontier-ai-labs" },
+                        { "id": "dublin-summit", "preferredSide": "l", "note": "Single-market reach" },
+                        { "id": "eu-ai-office", "preferredSide": "r", "note": "9 Oct Scientific Panel" }
+                    ],
+                    "connections": ["agent-incident-rfis", "dublin-market-reach"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking the EU AI Office in Brussels, the European Parliament in Strasbourg, the Dublin AI Summit, German media and tech hubs, frontier AI labs, and consumer-rights groups.",
+                    "note": "Not drawn: National market-surveillance authorities across all 27 member states share enforcement alongside Brussels' central AI Office.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 50.4, "lng": 3.0, "dist": 0.50, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "eu-continental-cluster",
+                            "name": "EU hubs: 3",
+                            "note": "Tap or hover to list",
+                            "level": "regional",
+                            "lat": 49.2,
+                            "lng": 7.9,
+                            "preferredSide": "r",
+                            "memberIds": ["eu-ai-office", "eu-parliament-omnibus", "german-media-tech"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "frontier-ai-labs" },
+                        { "id": "consumer-rights-groups" },
+                        { "id": "dublin-summit", "preferredSide": "l" },
+                        { "id": "eu-ai-office" },
+                        { "id": "eu-parliament-omnibus" },
+                        { "id": "german-media-tech" }
+                    ],
+                    "connections": [
+                        "article50-fines-labs",
+                        "article50-guides-newsrooms",
+                        "omnibus-delays-high-risk",
+                        "beuc-challenges-omnibus",
+                        "synthid-watermarks-media",
+                        "voluntary-code-signups",
+                        "agent-incident-rfis",
+                        "dublin-market-reach"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "moldova-transnistria-energy-eu-accession",
         "status": "active",
-        "reviewStatus": "update-in-progress",
+        "briefingVersion": 2,
         "title": "Moldova and Transnistria: Energy Resilience During EU Accession",
-        "subtitle": "How an energy shock reshapes rights, leverage, and a contested political settlement",
+        "subtitle": "How a winter gas cutoff, a new domestic power line, and EU talks reshape a divided country",
         "coverageRegion": "Europe & Eurasia",
         "regionTags": [
+            "Europe",
             "Eastern Europe",
             "Moldova",
             "Transnistria"
@@ -610,28 +1724,39 @@ export const EUROPE_EURASIA_CASES_2026 = [
             "Human rights",
             "Contested authority"
         ],
+        "concepts": [
+            "Interdependence",
+            "Power",
+            "Legitimacy",
+            "Sovereignty"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "rights-and-justice",
+            "peace-and-conflict"
+        ],
         "actors": [
-            "Republic of Moldova authorities",
-            "Residents of the Transnistrian region",
-            "De facto Transnistrian authorities",
+            "Government of the Republic of Moldova",
+            "Residents of the Transnistrian region and Security Zone",
+            "De facto Transnistrian authorities in Tiraspol",
             "European Union",
-            "Russia"
+            "Russian Federation and Gazprom"
         ],
         "nexusNodeIds": [
             "Europe",
             "Russia",
             "UN_OPEC"
         ],
-        "statusSummary": "The Council of the EU reports that Moldova opened accession negotiations on the fundamentals cluster on 15 June 2026 and external-relations cluster 6 on 14 July 2026. Promo-LEX says the January 2025 loss of Russian gas supplies deepened energy, economic, and human-rights pressures in the Transnistrian region. ECFR independently analyzes the same shock as a source of political leverage affecting both the de facto region and Moldova's electricity system.",
-        "whyItMatters": "Moldova links accession reform, energy diversification, Russian influence, the welfare and rights of people in a de facto separated region, and the unresolved question of reintegration.",
-        "updatedAt": "2026-08-09",
+        "statusSummary": "Between June and October 2026, Moldova opened four EU accession negotiation clusters [2, 15]. On 8 November 2026, it inaugurated the 157-kilometre Vulcănești–Chișinău transmission line inside Moldova [16]. That line opens a Romanian electricity route bypassing Cuciurgan with capacity for over 50% of peak demand [16]. Tiraspol refused a conditional 60 million euro EU offer in February 2025 [10]. After Brussels reaffirmed the offer in November 2026, Tiraspol still had not accepted its terms [17]. After mid-November gas payment delays and a Cuciurgan coal switch, Chișinău extended a 30-day energy alert on 25 November [17, 18].",
+        "whyItMatters": "Moldova shows how breaking Soviet-era grid dependence can strengthen an EU candidate's autonomy while leaving hundreds of thousands of citizens in an unrecognized breakaway region exposed to fragile outside gas deals.",
+        "updatedAt": "2026-11-29",
         "confidence": "high",
-        "uncertainty": "Energy flows, tariffs, accession benchmarks, negotiations with the de facto authorities, and Russian policy can change quickly. Political-intent claims require clear attribution.",
+        "uncertainty": "By October 2026, the European Commission had released 660.8 million euros under Moldova's Reform and Growth Facility [15]. Brussels also committed to supporting Moldova's objective to provisionally close talks by early 2028 if reform momentum holds, though two negotiation clusters remain unopened [15]. Across the Dniester, advance-paid European gas transported by the MET Group under Russian funding remains vulnerable to payment delays despite about 136 million cubic metres in cold-season reserves [17].",
         "sensitivity": "standard",
-        "editorialCaution": "Use “Transnistrian region of the Republic of Moldova” for the internationally recognized legal context and “de facto Transnistrian authorities” for local control. Do not conflate residents with authorities or present any external actor's motive as established fact.",
+        "editorialCaution": "Use 'Transnistrian region of the Republic of Moldova' for the recognized legal territory and 'de facto Transnistrian authorities' for Tiraspol's administration, distinguish ordinary residents from authorities, and attribute Chișinău, Tiraspol, and Moscow claims directly.",
         "featured": true,
-        "reviewCadenceDays": 45,
-        "reviewBy": "2026-09-23",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-28",
         "coordinates": {
             "latitude": 47.0105,
             "longitude": 28.8638
@@ -640,55 +1765,51 @@ export const EUROPE_EURASIA_CASES_2026 = [
             "mode": "regional",
             "locations": [
                 {
-                    "label": "Chișinău",
+                    "label": "Chișinău, Moldova",
                     "latitude": 47.0105,
                     "longitude": 28.8638,
-                    "role": "National accession, energy, and reintegration policy"
+                    "role": "National capital advancing EU accession talks, connecting to the 400 kV line from Vulcănești, and managing nationwide energy alerts"
+                },
+                {
+                    "label": "Copanca, Moldova",
+                    "latitude": 46.7139,
+                    "longitude": 29.6272,
+                    "role": "Chișinău-administered village wired to Transnistria's Soviet-era grid where residents endured eight-hour January 2025 outages"
                 },
                 {
                     "label": "Tiraspol",
                     "latitude": 46.8403,
                     "longitude": 29.6433,
-                    "role": "De facto administration and resident welfare"
+                    "role": "Seat of the de facto Transnistrian authorities that refused conditional EU energy aid in favour of Russian-funded gas deliveries"
                 },
                 {
-                    "label": "Cuciurgan power station",
-                    "latitude": 46.635,
-                    "longitude": 29.944,
-                    "role": "Electricity generation and cross-river dependency"
-                },
-                {
-                    "label": "Vulcănești",
+                    "label": "Vulcănești, Moldova",
                     "latitude": 45.684,
                     "longitude": 28.406,
-                    "role": "Romania interconnection and diversification corridor"
+                    "role": "Southern Moldovan substation connected to Chișinău via the 157-kilometre line inaugurated on 8 November 2026 to carry Romanian electricity"
                 }
             ]
         },
         "sources": [
             {
-                "title": "Human Rights in the Transnistrian Region of the Republic of Moldova: Retrospective of 2025",
+                "title": "Promo-LEX Association launches the report \"Human Rights in the Transnistrian Region of the Republic of Moldova. Retrospective of 2025\"",
                 "publisher": "Promo-LEX Association",
                 "publishedAt": "2026-02-26",
                 "url": "https://promolex.md/en/promo-lex-association-launches-the-report-human-rights-in-the-transnistrian-region-of-the-republic-of-moldova-retrospective-of-2025/",
                 "perspectiveType": "local",
-                "perspective": "Moldovan civil-society monitoring of resident welfare, rights, detention, education, and the local effects of the energy crisis",
-                "supports": [
-                    "Promo-LEX reports that the January 2025 gas cutoff caused disconnections, job losses, and worsening living standards.",
-                    "It documents alleged rights restrictions and recommends that human rights remain central in dialogue with Tiraspol."
-                ]
+                "perspective": "Moldovan human-rights association release on a 2025 retrospective report prepared with financial support from the National Endowment for Democracy and Soros Foundation Moldova",
+                "supports": "Supports Promo-LEX's February 2026 report, prepared with financial support from the National Endowment for Democracy and Soros Foundation Moldova, documenting 2025 gas-crisis job losses, Tiraspol austerity protecting security and propaganda budgets, and discriminatory utility tariffs on eight Romanian-language schools using the Latin script."
             },
             {
                 "title": "Moldova",
                 "publisher": "Council of the European Union",
-                "publishedAt": "2026-07-14",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-11-29",
                 "url": "https://www.consilium.europa.eu/en/policies/moldova/",
                 "perspectiveType": "institutional",
-                "perspective": "Official EU record of Moldova's accession process, cooperation, security support, and negotiation milestones",
-                "supports": [
-                    "The EU and Moldova opened negotiations on cluster 1 on 15 June 2026.",
-                    "They opened cluster 6, covering external relations and foreign, security, and defense policy, on 14 July 2026."
-                ]
+                "perspective": "Official EU Council record of Moldova's accession conferences, trade reorientation, and Reform and Growth Facility",
+                "supports": "Supports accession negotiations opening on fundamentals on 15 June 2026, external relations on 14 July 2026, and internal market plus competitiveness on 13 October 2026, alongside EU trade exceeding half of Moldova's goods trade in 2025."
             },
             {
                 "title": "Cold calculations: Why a freezing Transnistria helps Moscow",
@@ -696,45 +1817,1053 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "publishedAt": "2025-01-08",
                 "url": "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
                 "perspectiveType": "independent",
-                "perspective": "Independent policy analysis of energy interdependence, Russian leverage, EU options, and Moldovan political vulnerability",
-                "supports": [
-                    "The analysis links the end of Russian gas transit to hardship in Transnistria and higher electricity costs in Moldova.",
-                    "It presents possible Russian motives and EU response options as analysis rather than verified fact."
+                "perspective": "Independent policy analysis by ECFR Senior Policy Fellow Andrew Wilson on the January 2025 gas shock and Romanian power imports",
+                "supports": "Supports expiry of Russian gas transit across Ukraine on 1 January 2025, power cuts reaching eight hours a day in Transnistria, right-bank Moldova buying half its electricity from Romania as tariffs doubled, and attributed analysis of Moscow's pre-election leverage."
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "Report: Human Rights in the Transnistrian Region of the Republic of Moldova. Retrospective of 2025",
+                "publisher": "Promo-LEX Association",
+                "publishedAt": "2026-02-26",
+                "url": "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                "perspective": "Full 51-page Promo-LEX human-rights report detailing left-bank household disconnections, export losses, and school tariff disparities",
+                "supports": "Supports over 51,000 left-bank households losing gas and about 1,500 apartment blocks losing winter heating in January 2025, Cuciurgan ending right-bank electricity sales after 31 December 2024, Moldovagaz staying regulated left-bank supplier, stalled return of Rîbnița's Evrika High School premises, and Romanian-language schools paying roughly four times higher gas rates."
+            },
+            {
+                "title": "Moscow-backed enclave in Moldova feels pain from lack of Russian gas",
+                "publisher": "Reuters",
+                "publishedAt": "2025-01-03",
+                "url": "https://www.reuters.com/world/europe/moscow-backed-enclave-moldova-feels-pain-lack-russian-gas-2025-01-03/",
+                "perspective": "International reporting from Bender and Rîbnița on factory shutdowns, Russian troops, and Gazprom's disputed debt claim",
+                "supports": "Supports early-1990s breakaway split, about 1,500 Russian troops in Transnistria, Gazprom halting deliveries on 1 January 2025 over a claimed US$709 million debt disputed by Moldova at US$8.6 million, central heating cutoffs, and non-food factories halting work on 2 January."
+            },
+            {
+                "title": "The President Vadim Krasnoselsky spoke about the causes of the energy crisis in the course of the PMR Security Council meeting",
+                "publisher": "Supreme Council of the Pridnestrovian Moldavian Republic",
+                "publishedAt": "2025-01-08",
+                "url": "https://en.vspmr.org/news/supreme-council/na-zasedanii-soveta-bezopasnosti-pmr-prezident-vadim-krasnoseljskiy-rasskazal-o-prichinah-energokrizisa.html",
+                "perspective": "First-hand statement by de facto Transnistrian president Vadim Krasnoselsky blaming Moldovan banking and customs restrictions",
+                "supports": "Supports de facto president Vadim Krasnoselsky stating in Tiraspol on 8 January 2025 that Transnistria funded social obligations through a Russian 'special gas account', sold electricity to Moldova at 6 cents per kilowatt-hour, and demanded unblocked bank accounts and an end to 'double taxation'."
+            },
+            {
+                "title": "Moldovans grapple with outages as energy crisis grips pro-Russia region",
+                "publisher": "Associated Press",
+                "publishedAt": "2025-01-10",
+                "url": "https://apnews.com/article/moldova-gas-energy-transnistria-russia-crisis-42014b507406da842778b076289e646b",
+                "perspective": "On-scene reporting from Copanca, Moldova featuring retired teacher Vasili Donici and Prime Minister Dorin Recean",
+                "supports": "Supports 73-year-old retired teacher and former deputy school director Vasili Donici lighting a gas lamp in Copanca on 8 January 2025 after eight hours without power the day before, stockpiling firewood to stay warm, Prime Minister Dorin Recean accusing Russia on 9 January of inducing the crisis to destabilize Moldova, and Moldova's audit figure near US$8.6 million."
+            },
+            {
+                "title": "Foreign Ministry Spokeswoman Maria Zakharova's answer to a media question on the energy crisis in Transnistria",
+                "publisher": "Ministry of Foreign Affairs of the Russian Federation",
+                "publishedAt": "2025-01-30",
+                "url": "https://mid.ru/en/maps/md/1993711/",
+                "perspective": "Primary Russian government statement blaming Ukraine's transit halt and accusing Chișinău of obstructing aid",
+                "supports": "Supports Russian Foreign Ministry spokeswoman Maria Zakharova stating on 30 January 2025 that Ukraine's transit closure sparked the supply problem, accusing Chișinău of obstructing Russian and EU humanitarian aid in breach of a 1992 treaty, and saying Chișinău 'seems to be interested in using the energy crisis as a weapon'."
+            },
+            {
+                "title": "European Commission and Moldova agree on a 2-year Comprehensive Strategy for Energy Independence and Resilience and immediate support with the energy bills",
+                "publisher": "European Commission",
+                "publishedAt": "2025-02-04",
+                "url": "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+                "perspective": "Official European Commission announcement of 250 million euros in Moldovan energy support plus a conditional 60 million euro left-bank offer",
+                "supports": "Supports the 30 million euro EU emergency grant announced on 27 January 2025 (20 million for Transnistria gas, 10 million for right-bank power), 250 million euros for Moldova in 2025, and a 60 million euro offer for more than 350,000 people in Transnistria conditioned on human-rights steps and excluding energy-intensive activities."
+            },
+            {
+                "title": "Moldovan Commission for Emergency Situations allows transit of gas to Tiraspol",
+                "publisher": "Government of the Republic of Moldova",
+                "publishedAt": "2025-02-10",
+                "url": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                "perspective": "Primary Moldovan government decision allowing MET Gas transit after Tiraspol refused the EU's 60 million euro offer",
+                "supports": "Supports Chișinău authorizing gas transit under a contract between Moldovagaz and Hungarian company MET Gas and Energy Marketing AG on 10 February 2025, with transit costs paid in advance by Tiraspoltransgaz, after Tiraspol refused the 60 million euro EU offer, plus Prime Minister Dorin Recean's unpredictability warning and four openness steps."
+            },
+            {
+                "title": "The Interview of Vadim Krasnoselsky to RIA News Agency",
+                "publisher": "Novosti Pridnestrovya",
+                "publishedAt": "2025-03-21",
+                "url": "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0",
+                "perspective": "First-hand transcript from Tiraspol's official news agency giving Vadim Krasnoselsky's account of rejecting follow-on demands and taking Russian credit",
+                "supports": "Supports Krasnoselsky thanking the EU for the 1–10 February gas bridge, recounting Moldovan demands on 3 February to halt industrial gas and raise prices to European levels as 'obviously impossible demands', claiming 13 million euros lost on 2024 double duties, and stating Russian credit-financed gas began flowing on 14 February 2025."
+            },
+            {
+                "title": "What is actually happening with gas in Moldova?",
+                "publisher": "Ministry of Energy of the Republic of Moldova",
+                "publishedAt": "2025-09-08",
+                "url": "https://energie.gov.md/en/content/what-actually-happening-gas-moldova-article",
+                "perspective": "Official Moldovan Ministry of Energy explainer on Energocom public gas supply, Moldovagaz distribution, and the UAE–MET payment chain",
+                "supports": "Supports public gas supply transferring to state trader Energocom while Moldovagaz retained gas distribution from 1 August 2025, and Chișinău describing a UAE company paying a Swiss-registered company in the Hungarian MET Group to deliver left-bank gas as non-transparent and unsustainable."
+            },
+            {
+                "title": "Moldova's parliamentary elections were competitive but campaign marred by cyberattacks, illegal funding and disinformation, international observers say",
+                "publisher": "OSCE Office for Democratic Institutions and Human Rights",
+                "publishedAt": "2025-09-29",
+                "url": "https://odihr.osce.org/odihr/598219",
+                "perspective": "Joint international election observation assessment by ODIHR, OSCE PA, PACE, and the European Parliament",
+                "supports": "Supports 415 observers across 50 countries assessing the 28 September 2025 elections, OSCE Special Coordinator Paula Cardoso citing 'unprecedented hybrid threats coming from Russia', and PACE delegation head Chris Said noting last-minute candidate deregistration and persistent left-bank voter obstacles 'may have discouraged some'."
+            },
+            {
+                "title": "Moldova's pro-EU party wins vote mired in claims of Russian interference",
+                "publisher": "BBC News",
+                "publishedAt": "2025-09-29",
+                "url": "https://www.bbc.com/news/articles/cx2rdlj8ejgo",
+                "perspective": "Independent election reporting covering PAS's majority, left-bank voter queues, and Kremlin reaction",
+                "supports": "Supports Party of Action and Solidarity winning 50.2% (55 of 101 seats) on 28 September 2025, long car queues from Transnistria to 12 polling stations (some more than 20 km away), with just over 12,000 left-bank voters, and Kremlin spokesman Dmitry Peskov saying Moldovans in Russia had only two polling stations, which he called insufficient."
+            },
+            {
+                "title": "2026 Communication on EU enlargement policy (COM(2026) 690 final)",
+                "publisher": "European Commission",
+                "publishedAt": "2026-11-04",
+                "url": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf",
+                "perspective": "Official 2026 European Commission enlargement package and Annex III 2027 negotiation outlook for Moldova",
+                "supports": "Supports opening of four negotiation clusters in June, July, and October 2026, urging opening of the remaining two by end-2026, conditional Commission support for Moldova's objective to provisionally close negotiations by early 2028, a 2027 priority chapter-closure outlook, and release of 660.8 million euros under the 1.9 billion euro Reform and Growth Facility by October 2026."
+            },
+            {
+                "title": "Moldova inaugurates strategic Vulcănești–Chișinău power line",
+                "publisher": "Moldova 1 (Teleradio-Moldova)",
+                "publishedAt": "2026-11-08",
+                "url": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                "perspective": "Moldovan public-broadcaster report on the 8 November 2026 commissioning of the 400 kV Vulcănești–Chișinău power line",
+                "supports": "Supports Sunday 8 November 2026 inauguration of the 157-kilometre, 400 kV overhead line between Moldova's Vulcănești and Chișinău substations, opening a Romanian electricity route bypassing Cuciurgan with capacity for more than 50% of peak consumption, and quoting President Maia Sandu and European Commissioner for Enlargement Marta Kos."
+            },
+            {
+                "title": "Cuciurgan thermal power plant resumes gas use, partly relying on reserves",
+                "publisher": "Moldova 1 (Teleradio-Moldova)",
+                "publishedAt": "2026-11-21",
+                "url": "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves",
+                "perspective": "Local reporting on November 2026 left-bank gas payment delays, Cuciurgan's coal switch, and the unaccepted 60 million euro EU offer",
+                "supports": "Supports payment delays forcing Inter RAO-owned Cuciurgan onto coal from 15 to 20 November 2026 while Moldovagaz drew on roughly 136 million cubic metres of cold-season reserves, Marta Kos reaffirming the 60 million euro EU offer on 10 November with Tiraspol not yet accepting its conditions, and Tiraspol economy chief Serghei Obolonik saying gas funds are available until 1 April 2027."
+            },
+            {
+                "title": "Energy alert extended 30 days; Tofan says tensions remain",
+                "publisher": "Moldova 1 (Teleradio-Moldova)",
+                "publishedAt": "2026-11-25",
+                "url": "https://moldova1.md/p/91127",
+                "perspective": "Local reporting on Prime Minister Vasile Tofan's Cabinet extending Moldova's nationwide energy state of alert",
+                "supports": "Supports Prime Minister Vasile Tofan's Cabinet unanimously extending a nationwide energy state of alert for another 30 days on 25 November 2026 over risks to winter electricity, heating, and petroleum supplies."
+            }
+        ],
+        "background": "As the Soviet Union collapsed in the early 1990s, Russian-backed separatists split from Moldova along the left bank of the Dniester River [5]. Russia still bases about 1,500 troops in the unrecognized Transnistrian region around Tiraspol [5, 7]. For years, Russia supplied free gas; de facto president Vadim Krasnoselsky stated unpaid gas money funded local social spending, while the Cuciurgan plant supplied much of right-bank Moldova's electricity until 31 December 2024 [4, 5, 6].\n\nThat arrangement ended on 1 January 2025, when gas transit through Ukraine expired and Gazprom halted deliveries over a disputed debt claim [3, 5]. Right-bank Moldova bought half its electricity from Romania as tariffs doubled [3]. Pro-EU lawmakers kept their parliamentary majority in September 2025 [14]. In 2026, Moldova opened four EU negotiation clusters and inaugurated a domestic high-voltage line opening a Romanian power route bypassing Cuciurgan [2, 16].\n\nMeanwhile, the Transnistrian region's more than 350,000 people endured January 2025 heating cuts [4, 9]. Promo-LEX later documented 2025 austerity and rights curbs under Tiraspol, while left-bank gas still depends on advance-paid deliveries prone to payment delays [1, 17].",
+        "backgroundSources": [
+            "https://promolex.md/en/promo-lex-association-launches-the-report-human-rights-in-the-transnistrian-region-of-the-republic-of-moldova-retrospective-of-2025/",
+            "https://www.consilium.europa.eu/en/policies/moldova/",
+            "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
+            "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+            "https://www.reuters.com/world/europe/moscow-backed-enclave-moldova-feels-pain-lack-russian-gas-2025-01-03/",
+            "https://en.vspmr.org/news/supreme-council/na-zasedanii-soveta-bezopasnosti-pmr-prezident-vadim-krasnoseljskiy-rasskazal-o-prichinah-energokrizisa.html",
+            "https://apnews.com/article/moldova-gas-energy-transnistria-russia-crisis-42014b507406da842778b076289e646b",
+            "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+            "https://www.bbc.com/news/articles/cx2rdlj8ejgo",
+            "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+            "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+        ],
+        "keyTerms": [
+            {
+                "term": "Transnistrian region",
+                "definition": "A strip of internationally recognized Moldovan territory controlled since an early-1990s split by Russian-backed separatist authorities in Tiraspol.",
+                "sourceUrl": "https://www.reuters.com/world/europe/moscow-backed-enclave-moldova-feels-pain-lack-russian-gas-2025-01-03/"
+            },
+            {
+                "term": "Cuciurgan power station",
+                "definition": "A thermal power plant on the left bank of the Dniester owned by Russian company Inter RAO and controlled by the de facto administration in Tiraspol.",
+                "sourceUrl": "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+            },
+            {
+                "term": "Vulcănești–Chișinău power line",
+                "definition": "A 157-kilometre, 400-kilovolt overhead line between Moldova's Vulcănești and Chișinău substations inaugurated on 8 November 2026, opening a Romanian electricity route that bypasses Cuciurgan.",
+                "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line"
+            },
+            {
+                "term": "EU accession clusters",
+                "definition": "Thematic groups of negotiation chapters, beginning with democratic and institutional fundamentals, opened in intergovernmental conferences between the EU and a candidate state.",
+                "sourceUrl": "https://www.consilium.europa.eu/en/policies/moldova/"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "European Commission (February 2025) & President Maia Sandu and Commissioner Marta Kos (November 2026)",
+                "claim": "Inaugurating the Vulcănești–Chișinău line ends energy blackmail against Moldova [16], while Brussels' 60 million euro left-bank offer, reaffirmed by Kos in November 2026, links aid to human rights and excludes energy-intensive industry [9, 17].",
+                "counterBy": "De Facto Transnistrian President Vadim Krasnoselsky (January–March 2025)",
+                "counterClaim": "Krasnoselsky recounted 3 February demands to halt industry and raise gas prices to European levels as impossible blackmail [11]. He also blamed Moldovan banking restrictions and 13 million euros in 2024 double customs duties [6, 11].",
+                "sourceUrls": [
+                    "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+                    "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                    "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves",
+                    "https://en.vspmr.org/news/supreme-council/na-zasedanii-soveta-bezopasnosti-pmr-prezident-vadim-krasnoseljskiy-rasskazal-o-prichinah-energokrizisa.html",
+                    "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0"
+                ]
+            },
+            {
+                "claimBy": "Prime Minister Dorin Recean & Ministry of Energy in Chișinău (January–September 2025)",
+                "claim": "Recean said Russia induced the crisis to destabilize Moldova, and warned Tiraspol's choice prolonged unpredictability as Chișinău allowed MET Gas transit with costs to be prepaid by Tiraspoltransgaz [7, 10]. Moldova's Energy Ministry called the scheme of a UAE firm paying a Swiss-registered MET Group company non-transparent and unsustainable [12].",
+                "counterBy": "Russian Foreign Ministry Spokeswoman Maria Zakharova (30 January 2025)",
+                "counterClaim": "Ukraine's transit closure sparked the shortage, and Chișinău obstructed Russian and EU humanitarian aid, giving Moscow the impression Chișinău sought to use the crisis as a weapon against Transnistria [8].",
+                "sourceUrls": [
+                    "https://apnews.com/article/moldova-gas-energy-transnistria-russia-crisis-42014b507406da842778b076289e646b",
+                    "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                    "https://energie.gov.md/en/content/what-actually-happening-gas-moldova-article",
+                    "https://mid.ru/en/maps/md/1993711/"
+                ]
+            },
+            {
+                "claimBy": "OSCE Special Coordinator Paula Cardoso (29 September 2025)",
+                "claim": "Leader of the Organization for Security and Co-operation in Europe short-term observers Paula Cardoso said Moldova's vote showed strong democratic commitment despite unprecedented Russian cyberattacks, disinformation, and illicit financing [13].",
+                "counterBy": "PACE Delegation Head Chris Said (September 2025) & Promo-LEX Association (February 2026)",
+                "counterClaim": "Head of the Parliamentary Assembly of the Council of Europe delegation Chris Said noted last-minute candidate deregistration and persistent left-bank voter obstacles may have discouraged some [13]. In a report prepared with financial support from the National Endowment for Democracy and Soros Foundation Moldova, Promo-LEX documented Tiraspol protecting security budgets and overcharging Romanian-language Latin-script schools [1, 4].",
+                "sourceUrls": [
+                    "https://promolex.md/en/promo-lex-association-launches-the-report-human-rights-in-the-transnistrian-region-of-the-republic-of-moldova-retrospective-of-2025/",
+                    "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                    "https://odihr.osce.org/odihr/598219"
                 ]
             }
         ],
+        "watchFor": [
+            {
+                "date": "End of 2026",
+                "indicator": "Whether the EU accession conference opens Moldova's two remaining negotiation clusters covering the green agenda and agriculture.",
+                "sourceUrl": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf"
+            },
+            {
+                "date": "Through 1 April 2027",
+                "indicator": "Whether Russian-backed gas procurement funds, which Tiraspol economy chief Serghei Obolonik said are available until 1 April 2027, prevent further payment delays and reserve drawdowns.",
+                "sourceUrl": "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+            },
+            {
+                "date": "Early 2028 target",
+                "indicator": "Progress against the European Commission's 2027 chapter-closure outlook toward Moldova's objective of provisionally closing accession negotiations by early 2028.",
+                "sourceUrl": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate how energy infrastructure and external financial conditionality reshape sovereignty in protracted territorial disputes.",
+            "To what extent can European Union accession advance democratic legitimacy and human rights when part of a state's territory lies outside government control?"
+        ],
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "The 1 January 2025 Russian gas cutoff turned Soviet-era electricity and pipeline links into an urgent test of Moldovan grid independence, EU crisis aid, and left-bank winter heating.",
+                "sourceUrls": [
+                    "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
+                    "https://www.reuters.com/world/europe/moscow-backed-enclave-moldova-feels-pain-lack-russian-gas-2025-01-03/",
+                    "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "Moldova shifted public gas supply to state trader Energocom while limiting Moldovagaz to distribution and regulated left-bank delivery, opened four EU accession clusters in 2026, and inaugurated the Vulcănești–Chișinău line.",
+                "sourceUrls": [
+                    "https://www.consilium.europa.eu/en/policies/moldova/",
+                    "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                    "https://energie.gov.md/en/content/what-actually-happening-gas-moldova-article",
+                    "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Right-bank Moldova opened a direct Romanian electricity route and unlocked 660.8 million euros in EU reform funds. Yet Tiraspol had still not accepted EU aid conditions by November 2026, and payment delays forced Cuciurgan onto coal.",
+                "sourceUrls": [
+                    "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                    "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf",
+                    "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                    "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+                ]
+            }
+        ],
+        "conceptLens": {
+            "power": "Brussels tied a follow-on energy offer to human-rights steps and limits on heavy industry while Moscow backed alternative gas financing, each using energy funds to influence Tiraspol.",
+            "sovereignty": "Opening the Vulcănești–Chișinău transmission line strengthened Chișinău's practical control over right-bank electricity routes even as de facto authorities and Russian troops remained on the left bank.",
+            "legitimacy": "Moldova's pro-EU party retained its parliamentary majority in September 2025, yet left-bank voter hurdles, austerity, and stalled human-rights commitments leave citizens unequally protected.",
+            "interdependence": "Shared pipelines, Security Zone villages wired to left-bank grids, and continuing exports to EU markets bind both banks of the Dniester despite political separation since the early 1990s."
+        },
+        "essayBuilder": {
+            "prompt": "Evaluate how energy infrastructure and external financial conditionality reshape sovereignty in protracted territorial disputes.",
+            "claim": "New domestic transmission links for Romanian electricity strengthened Moldova's practical sovereignty against energy coercion, yet external financial conditionality has not ended de facto division in Transnistria.",
+            "evidence": "After the January 2025 gas cutoff ended Cuciurgan power sales, right-bank Moldova imported Romanian electricity and shifted public gas supply to state trader Energocom. In November 2026, it inaugurated the 157-kilometre Vulcănești–Chișinău line, adding capacity for over 50% of peak demand without crossing Transnistria.",
+            "counterClaim": "However, Tiraspol refused a conditional 60 million euro EU offer in favour of Russian-funded MET Group gas, stalled on returning Rîbnița's Romanian-language Latin-script high school premises, and faced a November 2026 coal switch.",
+            "judgment": "On balance, physical grid integration gives Chișinău durable autonomy for EU accession, whereas reintegrating the left bank still depends on replacing fragile outside gas subsidies with accountable protections for residents.",
+            "sourceUrls": [
+                "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
+                "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+                "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0",
+                "https://energie.gov.md/en/content/what-actually-happening-gas-moldova-article",
+                "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+            ]
+        },
+        "keyFigures": [
+            {
+                "value": "157-kilometre",
+                "unit": "Vulcănești–Chișinău line",
+                "label": "Domestic 400 kV transmission line opening a Romanian electricity route bypassing Cuciurgan with capacity for more than 50% of peak demand",
+                "asOf": "Inaugurated 8 November 2026",
+                "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line"
+            },
+            {
+                "value": "660.8 million euros",
+                "unit": "EU facility funds released",
+                "label": "Grants and loans disbursed by October 2026 under the EU's 1.9 billion euro Reform and Growth Facility for Moldova",
+                "asOf": "4 November 2026 report",
+                "sourceUrl": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf"
+            },
+            {
+                "value": "60 million euro",
+                "unit": "conditional EU offer",
+                "label": "EU energy support package for the Transnistrian region reaffirmed on 10 November 2026 whose conditions Tiraspol had not yet accepted",
+                "asOf": "Reported 21 November 2026",
+                "sourceUrl": "https://moldova1.md/p/90839/cuciurgan-thermal-power-plant-resumes-gas-use-partly-relying-on-reserves"
+            }
+        ],
+        "timeline": [
+            {
+                "date": "2025-01-01",
+                "label": "Russian gas transit across Ukraine expires and Gazprom halts deliveries over a disputed debt claim, cutting central heating and factory output in Transnistria.",
+                "sourceUrl": "https://www.reuters.com/world/europe/moscow-backed-enclave-moldova-feels-pain-lack-russian-gas-2025-01-03/"
+            },
+            {
+                "date": "2025-02-10",
+                "label": "After Tiraspol refuses a 60 million euro EU offer, Chișinău allows gas transit under a Moldovagaz–MET Gas contract with transit costs prepaid by Tiraspoltransgaz.",
+                "sourceUrl": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol"
+            },
+            {
+                "date": "2025-09-28",
+                "label": "Moldova's pro-EU Party of Action and Solidarity wins 50.2% in parliamentary elections while just over 12,000 left-bank voters travel to 12 polling stations.",
+                "sourceUrl": "https://www.bbc.com/news/articles/cx2rdlj8ejgo"
+            },
+            {
+                "date": "2026-10-13",
+                "label": "Following June and July openings on fundamentals and external relations, the EU and Moldova open internal-market and competitiveness accession clusters.",
+                "sourceUrl": "https://www.consilium.europa.eu/en/policies/moldova/"
+            },
+            {
+                "date": "2026-11-08",
+                "label": "Moldova inaugurates the 157-kilometre Vulcănești–Chișinău 400 kV line, opening a Romanian electricity route that bypasses the left-bank Cuciurgan hub.",
+                "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line"
+            },
+            {
+                "date": "2026-11-25",
+                "label": "Prime Minister Vasile Tofan's Cabinet unanimously extends a nationwide energy state of alert for another 30 days over winter electricity, heating, and fuel risks.",
+                "sourceUrl": "https://moldova1.md/p/91127"
+            }
+        ],
+        "actorMap": {
+            "focusCountry": "Moldova",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/moldova-region.jpg",
+                    "bounds": [
+                        8,
+                        36,
+                        48,
+                        62
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/moldova-local.jpg",
+                    "bounds": [
+                        24,
+                        43,
+                        34,
+                        51
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "bloc": {
+                "name": "European Union member states",
+                "members": [
+                    "Austria",
+                    "Belgium",
+                    "Bulgaria",
+                    "Croatia",
+                    "Cyprus",
+                    "Czechia",
+                    "Denmark",
+                    "Estonia",
+                    "Finland",
+                    "France",
+                    "Germany",
+                    "Greece",
+                    "Hungary",
+                    "Ireland",
+                    "Italy",
+                    "Latvia",
+                    "Lithuania",
+                    "Luxembourg",
+                    "Malta",
+                    "Netherlands",
+                    "Poland",
+                    "Portugal",
+                    "Romania",
+                    "Slovakia",
+                    "Slovenia",
+                    "Spain",
+                    "Sweden"
+                ]
+            },
+            "contextLabels": [
+                {
+                    "name": "Moldova",
+                    "latitude": 47.25,
+                    "longitude": 28.58333,
+                    "gazetteer": "GeoNames 617790 (Moldova)"
+                },
+                {
+                    "name": "Romania",
+                    "latitude": 46,
+                    "longitude": 25,
+                    "gazetteer": "GeoNames 798549 (Romania)"
+                },
+                {
+                    "name": "Ukraine",
+                    "latitude": 49,
+                    "longitude": 32,
+                    "gazetteer": "GeoNames 690791 (Ukraine)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "copanca-residents",
+                    "name": "Copanca residents",
+                    "level": "local",
+                    "role": "Residents of Moldovan-administered Copanca wired into Transnistria's Soviet-era energy infrastructure, where 73-year-old retired teacher Vasili Donici reported an eight-hour outage on 7 January 2025.",
+                    "sourceUrl": "https://apnews.com/article/moldova-gas-energy-transnistria-russia-crisis-42014b507406da842778b076289e646b",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Copanca",
+                        "latitude": 46.71924,
+                        "longitude": 29.6197,
+                        "gazetteer": "GeoNames 618029 (Copanca)"
+                    }
+                },
+                {
+                    "id": "cuciurgan-plant",
+                    "name": "Cuciurgan power plant",
+                    "level": "local",
+                    "role": "Left-bank thermal power plant that provided much of right-bank Moldova's electricity consumption until 31 December 2024 before the January 2025 gas cutoff.",
+                    "sourceUrl": "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                    "location": {
+                        "kind": "area",
+                        "label": "Dnestrovsc (Cuciurgan plant)",
+                        "anchor": {
+                            "latitude": 46.624,
+                            "longitude": 29.906,
+                            "gazetteer": "GeoNames 618387 (Dnestrovsc)"
+                        }
+                    }
+                },
+                {
+                    "id": "tiraspol-authorities",
+                    "name": "Tiraspol authorities",
+                    "level": "local",
+                    "role": "De facto authorities on the left bank of the Dniester that refused the European Union's 60 million euro energy offer before Moldova authorized prepaid gas transit on 10 February 2025.",
+                    "sourceUrl": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Tiraspol",
+                        "latitude": 46.84275,
+                        "longitude": 29.6284,
+                        "gazetteer": "GeoNames 617239 (Tiraspol)"
+                    }
+                },
+                {
+                    "id": "vulcanesti-corridor",
+                    "name": "Vulcănești substation",
+                    "level": "local",
+                    "role": "Vulcănești substation in southern Moldova, connected to the Chișinău substation by the 157-kilometre, 400-kilovolt overhead transmission line inaugurated on 8 November 2026.",
+                    "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                    "location": {
+                        "kind": "area",
+                        "label": "Vulcănești, southern Moldova",
+                        "anchor": {
+                            "latitude": 45.68492,
+                            "longitude": 28.40613,
+                            "gazetteer": "GeoNames 617096 (Vulcăneşti)"
+                        }
+                    }
+                },
+                {
+                    "id": "right-bank-grid",
+                    "name": "Right-bank grid",
+                    "level": "local",
+                    "role": "Right-bank Moldova's electricity system and the Chișinău substation connected to the 157-kilometre Vulcănești–Chișinău high-voltage transmission line inaugurated on 8 November 2026.",
+                    "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                    "location": {
+                        "kind": "area",
+                        "label": "Right-bank Moldova and Chișinău substation",
+                        "countries": [
+                            "Moldova"
+                        ],
+                        "anchor": {
+                            "latitude": 47.00902,
+                            "longitude": 28.85938,
+                            "gazetteer": "GeoNames 618426 (Chisinau)"
+                        }
+                    }
+                },
+                {
+                    "id": "moldova-gov",
+                    "name": "Moldovan government",
+                    "level": "state",
+                    "role": "Moldovan government in Chișinău whose Commission for Emergency Situations on 10 February 2025 allowed gas transit to Transnistria with transit costs paid in advance.",
+                    "sourceUrl": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Chișinău",
+                        "latitude": 47.00902,
+                        "longitude": 28.85938,
+                        "gazetteer": "GeoNames 618426 (Chisinau)"
+                    }
+                },
+                {
+                    "id": "moldova-election",
+                    "name": "Moldova 2025 election",
+                    "level": "state",
+                    "role": "Moldova's 28 September 2025 parliamentary elections, assessed by a joint international observation mission of 415 observers from 50 countries.",
+                    "sourceUrl": "https://odihr.osce.org/odihr/598219",
+                    "location": {
+                        "kind": "area",
+                        "label": "Moldova",
+                        "countries": [
+                            "Moldova"
+                        ],
+                        "anchor": {
+                            "latitude": 47.00902,
+                            "longitude": 28.85938,
+                            "gazetteer": "GeoNames 618426 (Chisinau)"
+                        }
+                    }
+                },
+                {
+                    "id": "romania-grid",
+                    "name": "Romania",
+                    "level": "state",
+                    "role": "Romania supplied half the electricity bought by Moldova proper in January 2025 after normal electricity supplies from Transnistria stopped.",
+                    "sourceUrl": "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Romania",
+                        "countries": [
+                            "Romania"
+                        ],
+                        "anchor": {
+                            "latitude": 46,
+                            "longitude": 25,
+                            "gazetteer": "GeoNames 798549 (Romania)"
+                        }
+                    }
+                },
+                {
+                    "id": "eu-institutions",
+                    "name": "EU Commission",
+                    "level": "regional",
+                    "role": "The European Commission announced 30 million euros in emergency support on 27 January 2025 and on 4 February offered 60 million euros in conditional support for the Transnistrian region.",
+                    "sourceUrl": "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "russia",
+                    "name": "Russia",
+                    "level": "state",
+                    "role": "State from which OSCE Special Coordinator Paula Cardoso reported unprecedented hybrid threats came during Moldova's September 2025 parliamentary election campaign.",
+                    "sourceUrl": "https://odihr.osce.org/odihr/598219",
+                    "location": {
+                        "kind": "area",
+                        "label": "Russia",
+                        "countries": [
+                            "Russia"
+                        ],
+                        "anchor": {
+                            "latitude": 55.75204,
+                            "longitude": 37.61781,
+                            "gazetteer": "GeoNames 524901 (Moscow)"
+                        }
+                    }
+                },
+                {
+                    "id": "election-observers",
+                    "name": "Election monitors",
+                    "level": "global",
+                    "role": "Joint international observation mission whose OSCE and Council of Europe Parliamentary Assembly leaders assessed Moldova's 28 September 2025 parliamentary elections.",
+                    "sourceUrl": "https://odihr.osce.org/odihr/598219",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "cuciurgan-ends-sales",
+                    "from": "cuciurgan-plant",
+                    "to": "right-bank-grid",
+                    "label": "Ends right-bank power sales",
+                    "type": "pressure",
+                    "side": 0.22,
+                    "sideFlat": -0.22,
+                    "noShadow": true,
+                    "text": "Moldovan authorities reported that until 31 December 2024 the Cuciurgan plant supplied much of right-bank consumption, and the gas cutoff created an approximately 600-megawatt deficit while halting right-bank sales.",
+                    "sourceUrl": "https://promolex.md/wp-content/uploads/2026/02/raport-dort_2026_eng.pdf",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "romania-supplies-power",
+                    "from": "romania-grid",
+                    "to": "right-bank-grid",
+                    "label": "Supplies half of power",
+                    "type": "support",
+                    "side": 0.2,
+                    "noShadow": true,
+                    "text": "With normal electricity supplies from Transnistria cut off in January 2025, Moldova proper bought half its electricity from Romania as tariffs doubled.",
+                    "sourceUrl": "https://ecfr.eu/article/cold-calculations-why-a-freezing-transnistria-helps-moscow/",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "eu-emergency-aid",
+                    "from": "eu-institutions",
+                    "to": "moldova-gov",
+                    "label": "Announces €30M emergency support",
+                    "type": "support",
+                    "side": -0.28,
+                    "text": "The European Commission announced 30 million euros in emergency energy support on 27 January 2025 and had provided that first-step package by 4 February 2025.",
+                    "sourceUrl": "https://enlargement.ec.europa.eu/news/european-commission-and-moldova-agree-2-year-comprehensive-strategy-energy-independence-and-2025-02-04_en",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "moldova-allows-transit",
+                    "from": "moldova-gov",
+                    "to": "tiraspol-authorities",
+                    "label": "Allows prepaid gas transit",
+                    "type": "support",
+                    "side": 0.24,
+                    "sideFlat": -0.24,
+                    "text": "After the left bank refused the European Union's 60 million euro offer, Moldova's emergency commission on 10 February 2025 allowed gas transit to Transnistria with transit costs paid in advance.",
+                    "sourceUrl": "https://old.gov.md/en/content/moldovan-commission-emergency-situations-allows-transit-gas-tiraspol",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "russia-credit-gas",
+                    "from": "russia",
+                    "to": "tiraspol-authorities",
+                    "label": "Credit financing reported",
+                    "type": "support",
+                    "side": 0.28,
+                    "sideFlat": -0.24,
+                    "text": "According to de facto president Vadim Krasnoselsky, gas supplies based on Russian credit financing began flowing to Transnistria on 14 February 2025.",
+                    "sourceUrl": "https://novostipmr.com/en/content/interview-vadim-krasnoselsky-ria-news-agency-0",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "russia-hybrid-threats",
+                    "from": "russia",
+                    "to": "moldova-election",
+                    "label": "Observers report Russian threats",
+                    "type": "pressure",
+                    "side": 0.16,
+                    "text": "OSCE Special Coordinator Paula Cardoso reported that Moldova's September 2025 parliamentary elections took place amid unprecedented hybrid threats coming from Russia.",
+                    "sourceUrl": "https://odihr.osce.org/odihr/598219",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "observers-assess-vote",
+                    "from": "election-observers",
+                    "to": "moldova-election",
+                    "label": "Urges pluralism safeguards",
+                    "type": "pressure",
+                    "text": "Citing last-minute candidate deregistration and persistent obstacles for left-bank voters, Council of Europe observer head Chris Said urged all institutions to safeguard pluralism and equal participation.",
+                    "sourceUrl": "https://odihr.osce.org/odihr/598219",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "vulcanesti-bypass-line",
+                    "from": "vulcanesti-corridor",
+                    "to": "right-bank-grid",
+                    "label": "Bypasses Cuciurgan hub",
+                    "type": "support",
+                    "side": -0.18,
+                    "noShadow": true,
+                    "text": "Inaugurated on 8 November 2026, the 157-kilometre, 400-kilovolt Vulcănești–Chișinău line connects the Vulcănești and Chișinău substations, bypassing Cuciurgan with capacity for over 50% of peak demand.",
+                    "sourceUrl": "https://moldova1.md/p/89709/moldova-inaugurates-strategic-vulcanesti-chisinau-power-line",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "eu-opens-clusters",
+                    "from": "eu-institutions",
+                    "to": "moldova-gov",
+                    "label": "Conditional 2028 closure",
+                    "type": "support",
+                    "text": "After four negotiation clusters opened in June, July, and October 2026, the Commission supported Moldova's aim of provisional closure by early 2028 if it maintained the pace of reform.",
+                    "sourceUrl": "https://enlargement.ec.europa.eu/document/download/f91ff0c2-b20c-4db7-822a-a6495397e8b5_en?filename=COM_2026_690_1_EN_ACT_and_Annexes.pdf",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "January gas shock",
+                    "note": "Not drawn: On 1 January 2025, Russian gas transit across Ukraine expired and Gazprom, the Russian gas supplier, halted Moldovan deliveries citing US$709 million in debt disputed by Chișinău near US$8.6 million (Reuters, AP).",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 46.55,
+                        "lng": 28,
+                        "dist": 0.11,
+                        "tilt": 22
+                    },
+                    "bloc": false,
+                    "clusters": [
+                        {
+                            "id": "dniester-step1-actors",
+                            "name": "Dniester grid: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": 46.65,
+                            "lng": 29.82,
+                            "preferredSide": "b",
+                            "memberIds": [
+                                "copanca-residents",
+                                "cuciurgan-plant"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "copanca-residents"
+                        },
+                        {
+                            "id": "cuciurgan-plant"
+                        },
+                        {
+                            "id": "right-bank-grid",
+                            "preferredSide": "t",
+                            "note": "tariffs doubled"
+                        },
+                        {
+                            "id": "romania-grid",
+                            "preferredSide": "t",
+                            "note": "50% of power"
+                        }
+                    ],
+                    "connections": [
+                        "cuciurgan-ends-sales",
+                        "romania-supplies-power"
+                    ]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Rival bailouts",
+                    "note": "Not drawn: Krasnoselsky said Moldova's prime minister had demanded an industrial gas cutoff and higher prices on 3 February 2025 (Novosti Pridnestrovya). On 30 January, Russian spokeswoman Maria Zakharova accused Chișinău of obstructing aid (Russian MFA).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "regional"
+                    ],
+                    "cam": {
+                        "lat": 50.5,
+                        "lng": 29.5,
+                        "dist": 0.28,
+                        "tilt": 10
+                    },
+                    "bloc": true,
+                    "actors": [
+                        {
+                            "id": "eu-institutions"
+                        },
+                        {
+                            "id": "moldova-gov",
+                            "preferredSide": "tl",
+                            "note": "Chișinău"
+                        },
+                        {
+                            "id": "tiraspol-authorities",
+                            "preferredSide": "br",
+                            "note": "refused €60M offer"
+                        },
+                        {
+                            "id": "russia",
+                            "preferredSide": "r",
+                            "note": "credit financing"
+                        }
+                    ],
+                    "connections": [
+                        "eu-emergency-aid",
+                        "moldova-allows-transit",
+                        "russia-credit-gas"
+                    ]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Election queues",
+                    "note": "Not drawn: BBC reported that the pro-EU Party of Action and Solidarity won 50.2%, observed a long car queue at one crossing from Transnistria, and noted just over 12,000 left-bank residents voted; Kremlin spokesman Dmitry Peskov criticized opening only two polling stations in Russia.",
+                    "levels": [
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 51.2,
+                        "lng": 33.2,
+                        "dist": 0.36,
+                        "tilt": 14
+                    },
+                    "bloc": false,
+                    "actors": [
+                        {
+                            "id": "election-observers"
+                        },
+                        {
+                            "id": "moldova-election",
+                            "preferredSide": "l",
+                            "note": "28 Sep 2025 vote"
+                        },
+                        {
+                            "id": "russia",
+                            "preferredSide": "r",
+                            "note": "hybrid threats cited"
+                        }
+                    ],
+                    "connections": [
+                        "russia-hybrid-threats",
+                        "observers-assess-vote"
+                    ]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "New power line",
+                    "note": "Not drawn: Between June and October 2026 Moldova and the EU opened four negotiation clusters (Council of the EU). On 15 November Moldovagaz drew on reserves during a temporary left-bank gas disruption, and Moldova extended a 30-day energy alert on 25 November (Moldova 1).",
+                    "levels": [
+                        "local",
+                        "state",
+                        "regional"
+                    ],
+                    "cam": {
+                        "lat": 46.8,
+                        "lng": 29,
+                        "dist": 0.22,
+                        "tilt": 18
+                    },
+                    "bloc": true,
+                    "clusters": [
+                        {
+                            "id": "chisinau-step4-actors",
+                            "name": "Chișinău: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 47.00902,
+                            "lng": 28.85938,
+                            "preferredSide": "l",
+                            "memberIds": [
+                                "moldova-gov",
+                                "right-bank-grid"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "eu-institutions"
+                        },
+                        {
+                            "id": "vulcanesti-corridor",
+                            "preferredSide": "b",
+                            "note": "157-km 400 kV line"
+                        },
+                        {
+                            "id": "right-bank-grid"
+                        },
+                        {
+                            "id": "moldova-gov"
+                        },
+                        {
+                            "id": "cuciurgan-plant",
+                            "preferredSide": "r",
+                            "note": "15–20 Nov coal switch"
+                        }
+                    ],
+                    "connections": [
+                        "vulcanesti-bypass-line",
+                        "eu-opens-clusters"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Copanca, Cuciurgan, Tiraspol, Vulcănești, right-bank Moldova and Chișinău, Romania, the European Commission, Russia, and international election observers.",
+                    "note": "Not drawn: Expired Ukraine gas transit, Gazprom's January 2025 cutoff over disputed audit totals, and party vote shares are noted in text.",
+                    "levels": [
+                        "local",
+                        "state",
+                        "regional",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 50.2,
+                        "lng": 31,
+                        "dist": 0.48,
+                        "tilt": 16
+                    },
+                    "bloc": true,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "moldova-local-actors",
+                            "name": "Moldova & Dniester: 7 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 46.84275,
+                            "lng": 29.1,
+                            "preferredSide": "b",
+                            "memberIds": [
+                                "moldova-gov",
+                                "right-bank-grid",
+                                "moldova-election",
+                                "tiraspol-authorities",
+                                "cuciurgan-plant",
+                                "copanca-residents",
+                                "vulcanesti-corridor"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "copanca-residents"
+                        },
+                        {
+                            "id": "cuciurgan-plant"
+                        },
+                        {
+                            "id": "tiraspol-authorities"
+                        },
+                        {
+                            "id": "vulcanesti-corridor"
+                        },
+                        {
+                            "id": "right-bank-grid"
+                        },
+                        {
+                            "id": "moldova-gov"
+                        },
+                        {
+                            "id": "moldova-election"
+                        },
+                        {
+                            "id": "romania-grid",
+                            "preferredSide": "t"
+                        },
+                        {
+                            "id": "eu-institutions"
+                        },
+                        {
+                            "id": "russia",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "election-observers"
+                        }
+                    ],
+                    "connections": [
+                        "cuciurgan-ends-sales",
+                        "romania-supplies-power",
+                        "eu-emergency-aid",
+                        "moldova-allows-transit",
+                        "russia-credit-gas",
+                        "russia-hybrid-threats",
+                        "observers-assess-vote",
+                        "vulcanesti-bypass-line",
+                        "eu-opens-clusters"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "Europe",
-                "title": "Measure the Accession Track",
-                "perspectiveLabel": "EU accession institutions",
-                "perspectiveType": "institutional",
-                "narration": "The EU records concrete 2026 milestones on the fundamentals and external-relations clusters, but opening negotiations is the start of benchmarked reform rather than a guarantee of membership.",
-                "focusQuestion": "Which accession reforms can also strengthen energy resilience, democratic accountability, and public trust?"
-            },
-            {
-                "nodeId": "Russia",
-                "title": "Interrogate Energy Leverage",
-                "perspectiveLabel": "Independent geopolitical analysis",
-                "perspectiveType": "independent",
-                "narration": "ECFR interprets the 2025 energy shock as a possible Russian pressure strategy; that motive remains an attributed analysis while the material energy disruption is documented separately.",
-                "focusQuestion": "How can Moldova reduce external leverage without worsening conditions for residents across the Dniester?"
+                "title": "Crosswords by Gas Lamp",
+                "perspectiveLabel": "Copanca outages and the January gas cutoff",
+                "perspectiveType": "local",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2025-01-01",
+                "narration": "On 8 January 2025 in Copanca, a Moldovan-administered village wired to the breakaway Transnistrian grid, Vasili Donici, a 73-year-old retired teacher, lit a small gas lamp at home. During planned cuts, he solves crosswords by lamplight. He had also stockpiled firewood to heat the room he shares with his wife. \"Yesterday, we were without power for eight hours,\" he said [7].\n\nOn 1 January 2025, Russian gas transit across Ukraine expired [5]. Separately, Gazprom halted Moldovan deliveries [5]. Gazprom claimed US$709 million in debt, whereas Chișinău cited an international audit near US$8.6 million [5, 7]. Losing gas cut heating on the left bank, meaning Moldova's breakaway Transnistrian region [4, 5, 9]. After 31 December 2024, the Cuciurgan plant ended power sales to the right bank, the part of Moldova its government controls [3, 4]. Tariffs there doubled as Chișinău bought half its power from Romania [3]. Shared grid interdependence carried the shock across the Dniester and straight into Romanian power imports.",
+                "focusQuestion": "How did the January 2025 Russian gas cutoff trigger outages and higher electricity tariffs in Moldovan-controlled territory?"
             },
             {
                 "nodeId": "Europe",
-                "title": "Center People in the De Facto Region",
-                "perspectiveLabel": "Promo-LEX human-rights monitoring",
-                "perspectiveType": "local",
-                "narration": "Promo-LEX reports that the energy crisis magnified economic hardship and rights concerns for residents under de facto Transnistrian administration.",
-                "focusQuestion": "How should assistance reach residents while avoiding reinforcement of coercive or unaccountable institutions?"
+                "title": "Rival Bailouts and Strings Attached",
+                "perspectiveLabel": "Chișinău, Tiraspol, Brussels, and Moscow",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2025-02-10",
+                "narration": "On 27 January 2025, the European Commission announced a 30 million euro emergency energy grant. On 4 February 2025, Brussels offered another 60 million euros for the Transnistrian region. It tied that funding to human-rights steps and excluded energy-intensive industry [9]. De facto authorities refused. Moldova's emergency commission allowed alternative gas transit on 10 February 2025. Dorin Recean, Moldova's prime minister, warned refusal prolonged unpredictability [10].\n\nOn 30 January 2025 in Moscow, Maria Zakharova, a Russian government spokeswoman, accused Moldovan officials of obstructing aid and seeming \"interested in using the energy crisis as a weapon\" [8]. Vadim Krasnoselsky, the de facto president in Tiraspol, thanked the EU for ten days of initial gas. Yet he rejected 3 February demands to stop gas to industry and raise prices near European levels as \"obviously impossible demands\". He said gas backed by Russian credit began flowing on 14 February 2025 [11]. Rival offers of funding and conditions turned energy power into leverage over Tiraspol's choices.",
+                "focusQuestion": "Why did de facto authorities in Tiraspol refuse conditional EU energy aid in favour of gas deliveries backed by Russian credit?"
             },
             {
-                "nodeId": "UN_OPEC",
-                "title": "Keep Settlement and Rights Connected",
-                "perspectiveLabel": "Rules-based settlement lens",
+                "nodeId": "Europe",
+                "title": "Long Queues on Election Day",
+                "perspectiveLabel": "September parliamentary vote and rights checks",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2025-09-28",
+                "narration": "On 28 September 2025 at the edge of the Transnistrian region, drivers waited in a long queue of cars to reach polling stations in government-held territory. Some stations lay more than 20 kilometres away. Just over 12,000 left-bank residents voted. Nationwide, Maia Sandu, Moldova's president, saw her pro-EU Party of Action and Solidarity win 50.2% to keep its parliamentary majority [14].\n\nPaula Cardoso, who led short-term observers for the Organization for Security and Co-operation in Europe, praised Moldova's democratic commitment amid \"unprecedented hybrid threats coming from Russia\" [13]. Chris Said, who led the Council of Europe assembly's observers, noted last-minute candidate deregistration may have discouraged some voters. Persistent obstacles for left-bank voters, he added, may likewise have discouraged participation [13]. In Russia, Dmitry Peskov, the Russian presidential spokesman, said opening only two polling stations there deprived many Moldovans of the chance to vote [14]. Democratic legitimacy strains when outside interference collides with unequal access to the ballot.",
+                "focusQuestion": "How do hybrid election interference and left-bank rights restrictions test democratic legitimacy on both banks of the Dniester?"
+            },
+            {
+                "nodeId": "Europe",
+                "title": "A New Power Line and Winter Alerts",
+                "perspectiveLabel": "Vulcănești–Chișinău line and EU talks",
                 "perspectiveType": "institutional",
-                "narration": "Energy stabilization, accession, and any settlement process have different timelines, but the sources show that each can affect rights, legitimacy, and bargaining power.",
-                "focusQuestion": "What principles should govern reintegration dialogue when immediate welfare and long-term political status are intertwined?"
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-11-08",
+                "narration": "On 8 November 2026, Maia Sandu, Moldova's president, and Marta Kos, the EU enlargement commissioner, inaugurated the 157-kilometre Vulcănești–Chișinău high-voltage power line. Linking southern Vulcănești directly to Chișinău, the line opens a Romanian electricity route bypassing the Cuciurgan plant. It can carry more than 50% of peak national demand. \"Nobody can blackmail us anymore, cut off our electricity or shut off our heating,\" Sandu said [16].\n\nBetween June and October 2026, Moldova opened EU membership talks across four policy clusters [2, 15]. In November, Brussels backed Moldova's goal to provisionally close talks by early 2028 if reform momentum holds [15]. From 15 to 20 November, gas payment delays forced Cuciurgan onto coal [17]. Gas generation then resumed partly using reserves [17]. On 25 November, Vasile Tofan, Moldova's prime minister, led ministers in extending a 30-day energy alert [18]. Practical sovereignty strengthens on Moldova's right bank even as left-bank energy supplies remain fragile.",
+                "focusQuestion": "How does bypassing the Cuciurgan power plant strengthen Chișinău's autonomy without resolving Transnistria's political status?"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "zambia-electricity-reset-climate-access",
+                "note": "Compare Moldova's new Romanian electricity route and tariff pressures with Zambia's post-drought grid diversification."
+            },
+            {
+                "caseId": "somaliland-recognition-red-sea-order",
+                "note": "Compare Moldovan de jure sovereignty and de facto Transnistrian rule with Somalia's territorial claim over Somaliland."
+            },
+            {
+                "caseId": "eu-ai-act-transparency-implementation",
+                "note": "Compare Brussels' accession benchmarks and conditional energy grants in Moldova with EU single-market regulatory leverage."
             }
         ]
     }

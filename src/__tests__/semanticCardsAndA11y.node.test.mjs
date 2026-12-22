@@ -77,4 +77,85 @@ test('GuidedBriefings C4 depth panels preserve [hidden] display:none and constra
         !/\.(?:influence-steps|key-figures-grid|debate-pair|go-deeper-panel)[^{]*\{[^}]*grid-template-columns:\s*1fr\b/.test(briefingsCss),
         'C4 grid containers must use minmax(0, 1fr) rather than bare 1fr across desktop and mobile rules',
     );
+    const desktopKeyFiguresIdx = briefingsCss.indexOf('.key-figures-grid {\n    display: grid;');
+    const mobileKeyFiguresIdx = briefingsCss.lastIndexOf('.key-figures-grid { grid-template-columns: minmax(0, 1fr); }');
+    assert.ok(desktopKeyFiguresIdx > -1 && mobileKeyFiguresIdx > desktopKeyFiguresIdx,
+        '.key-figures-grid mobile single-column @media rule must appear after the 3-column desktop rule so cards stack on phones');
+});
+
+test('user-facing UI, active briefings, HTML pages, public datasets, and Netlify functions contain zero U+2014 em dashes', () => {
+    const collectFiles = (relDir, { ignoreDirs = [] } = {}) => {
+        const absDir = path.join(REPO_ROOT, relDir);
+        const results = [];
+        for (const entry of fs.readdirSync(absDir, { withFileTypes: true })) {
+            const relPath = path.join(relDir, entry.name);
+            if (entry.isDirectory()) {
+                if (ignoreDirs.includes(entry.name)) continue;
+                results.push(...collectFiles(relPath, { ignoreDirs }));
+            } else if (/\.(?:js|jsx|mjs|css|html|json|csv)$/.test(entry.name)) {
+                results.push(relPath);
+            }
+        }
+        return results;
+    };
+
+    const filesToCheck = [
+        'index.html',
+        'teacher-guide.html',
+        'public/context-cards/index.html',
+        'public/live_intel.json',
+        'public/historical_2023.json',
+        'public/historical_2024.json',
+        'public/historical_2025.json',
+        'public/Global_Forecasts_2026_Enriched.csv',
+        ...collectFiles('src', { ignoreDirs: ['__tests__'] }),
+        ...collectFiles('netlify/functions', { ignoreDirs: ['__tests__'] }),
+    ];
+
+    const offenders = [];
+    for (const relPath of filesToCheck) {
+        const content = fs.readFileSync(path.join(REPO_ROOT, relPath), 'utf8');
+        if (content.includes('\u2014')) {
+            const count = (content.match(/\u2014/g) || []).length;
+            offenders.push(`${relPath} (${count})`);
+        }
+    }
+
+    assert.deepEqual(offenders, [], `Found forbidden U+2014 em dashes in user-facing files: ${offenders.join(', ')}`);
+});
+
+test('MineralsModal contrast passes WCAG AA, modals use dark scrollbars, mobile header keeps brand visible, and App traps modal Tab focus & guards Space/KeyL', () => {
+    const appCss = fs.readFileSync(path.join(REPO_ROOT, 'src/App.css'), 'utf8');
+    const appJsx = fs.readFileSync(path.join(REPO_ROOT, 'src/App.jsx'), 'utf8');
+    const mineralsJsx = fs.readFileSync(path.join(REPO_ROOT, 'src/components/MineralsModal.jsx'), 'utf8');
+
+    // MineralsModal colors on #0a0e1a must pass WCAG AA (>= 4.5:1)
+    assert.match(appCss, /\.minerals-table thead th\s*\{[^}]*color:\s*#b8c7dc;/);
+    assert.match(appCss, /\.price-unit\s*\{[^}]*color:\s*#a3b4cb;/);
+    assert.match(appCss, /\.origins-cell\s*\{[^}]*color:\s*#ccd7e6;/);
+    assert.match(appCss, /\.players-cell\s*\{[^}]*color:\s*#b8c7dc;/);
+    assert.match(appCss, /\.minerals-footer\s*\{[^}]*color:\s*#9fb1c8;/);
+    for (const hex of ['#b8c7dc', '#a3b4cb', '#ccd7e6', '#9fb1c8']) {
+        assert.ok(contrastRatio(hex, '#0a0e1a') >= 4.5, `MineralsModal color ${hex} must achieve >=4.5:1 on #0a0e1a`);
+    }
+    assert.match(mineralsJsx, /className="minerals-table-scroll"/, 'MineralsModal must wrap table in horizontal scroll region');
+
+    // Dark-theme modal scrollbars
+    assert.match(appCss, /\.modal-content\s*\{[^}]*color-scheme:\s*dark;/);
+    assert.match(appCss, /\.modal-content\s*\{[^}]*scrollbar-color:/);
+    assert.match(appCss, /\.modal-content::-webkit-scrollbar-thumb/);
+
+    // Narrow mobile (<480px / 30rem) keeps brand label visible
+    const narrowMediaIdx = appCss.indexOf('@media (max-width: 30rem)');
+    assert.ok(narrowMediaIdx > -1, 'Expected @media (max-width: 30rem) block');
+    const narrowBlock = appCss.slice(narrowMediaIdx, narrowMediaIdx + 350);
+    assert.ok(!narrowBlock.includes('display: none'), 'Mobile <480px header must keep .logo-text visible');
+    assert.match(narrowBlock, /\.logo-text\s*\{[^}]*display:\s*inline;/);
+
+    // Keyboard shortcut guards & modal Tab focus trap
+    assert.match(appJsx, /if\s*\(viewMode !== 'globe' \|\| hasOpenModal \|\| hasModifier\)\s*return;/);
+    assert.match(appJsx, /if\s*\(e\.code === 'Space' && !isInteractive\)/);
+    assert.match(appJsx, /if\s*\(e\.code === 'KeyL' && !isTyping && stressLevel > 70\)/);
+    assert.match(appJsx, /const handleModalTab = e => \{\s*if \(e\.key !== 'Tab'\) return;/);
+    assert.match(appJsx, /document\.addEventListener\('keydown', handleModalTab\)/);
 });

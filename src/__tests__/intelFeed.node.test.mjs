@@ -102,6 +102,17 @@ test('public cached updates expose accurate fresh and unavailable labels', () =>
     assert.equal(summary.feedStatus, 'fresh');
     assert.equal(getCurrentFeedLabel(summary), 'CACHED CURRENT UPDATES (1)');
     assert.equal(isUnInstitutionalOnly('UN News RSS'), true);
+    const sanitized = mergeIntelSources({
+        providerItems: [{
+            'Entity/Subject': 'Regional summit \u2014 climate finance talks',
+            'Expected Impact/Value': 'Delegates debated debt relief \u2014 and adaptation funds.',
+            Timeline: 'CURRENT \u2014 2026-12-21',
+            url: 'https://example.org/rss-em-dash',
+        }],
+    });
+    assert.equal(sanitized[0]['Entity/Subject'].includes('\u2014'), false);
+    assert.equal(sanitized[0]['Expected Impact/Value'].includes('\u2014'), false);
+    assert.equal(sanitized[0].Timeline, 'CURRENT: 2026-12-21');
     assert.equal(isUnInstitutionalOnly('UN News RSS + BBC News RSS'), false);
     assert.equal(
         getCurrentFeedLabel({ liveItemCount: 16, sourceMode: 'public-cache', provider: 'UN News RSS + BBC News RSS' }),
@@ -111,12 +122,12 @@ test('public cached updates expose accurate fresh and unavailable labels', () =>
         getCurrentFeedLabel({ liveItemCount: 12, sourceMode: 'public-cache', provider: 'UN News RSS' }),
         'UN INSTITUTIONAL REPORTING (12)'
     );
-    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'not-configured' }), 'CURRENT UPDATES — NOT CONFIGURED');
-    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'provider-error' }), 'CURRENT UPDATES — PROVIDER ERROR');
-    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'unavailable' }), 'CURRENT UPDATES — PROVIDER ERROR');
-    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'empty' }), 'CURRENT UPDATES — NONE QUALIFIED');
-    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'network-error' }), 'CURRENT UPDATES — CONNECTION FAILED');
-    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'store-error' }), 'CURRENT UPDATES — CONNECTION FAILED');
+    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'not-configured' }), 'CURRENT UPDATES: NOT CONFIGURED');
+    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'provider-error' }), 'CURRENT UPDATES: PROVIDER ERROR');
+    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'unavailable' }), 'CURRENT UPDATES: PROVIDER ERROR');
+    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'empty' }), 'CURRENT UPDATES: NONE QUALIFIED');
+    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'network-error' }), 'CURRENT UPDATES: CONNECTION FAILED');
+    assert.equal(getCurrentFeedLabel({ liveItemCount: 0, feedStatus: 'store-error' }), 'CURRENT UPDATES: CONNECTION FAILED');
     assert.match(getFeedEmptyState({
         feedItems: [],
         selectedCategory: LIVE_INTEL_CATEGORY,

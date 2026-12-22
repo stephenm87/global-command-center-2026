@@ -36,7 +36,7 @@
     "Topic/Sector": "Sudan Civil War",
     "Entity/Subject": "War erupts between Sudanese Armed Forces and Rapid Support Forces (RSF) in April 2023, triggering mass displacement",
     "Key Player/Organization": "General al-Burhan (SAF), General Dagalo 'Hemedti' (RSF), African Union",
-    "Expected Impact/Value": "Over 9 million displaced — largest displacement crisis globally; 15,000+ killed; Khartoum largely destroyed",
+    "Expected Impact/Value": "Over 9 million displaced, the largest displacement crisis globally; 15,000+ killed; Khartoum largely destroyed",
     "Broad_Category": "Geopolitics & Conflict",
     "Timeline": "2023",
     "Latitude": "15.5007",
@@ -154,7 +154,7 @@
     "url": "https://www.bbc.com/news/world-asia-67484709"
   },
   {
-    "Topic/Sector": "UN SDG Midpoint Report — Climate Targets Failing",
+    "Topic/Sector": "UN SDG Midpoint Report: Climate Targets Failing",
     "Entity/Subject": "UN SDG Summit finds only 15% of goals on track; 2030 Agenda at risk; climate, poverty, and inequality targets severely lagging",
     "Key Player/Organization": "António Guterres, UNDP, World Bank",
     "Expected Impact/Value": "World off-track for 1.5°C; 700 million still in extreme poverty; calls for $500bn annual developing country support",
@@ -165,7 +165,7 @@
     "url": "https://www.bbc.com/news/world-66741524"
   },
   {
-    "Topic/Sector": "COP28 Dubai — Global Stocktake",
+    "Topic/Sector": "COP28 Dubai: Global Stocktake",
     "Entity/Subject": "COP28 in Dubai calls for 'transition away' from fossil fuels; first global stocktake; loss and damage fund operationalized",
     "Key Player/Organization": "Sultan Al Jaber (COP28 President), Guterres, OPEC nations",
     "Expected Impact/Value": "Historic language on fossil fuel phase-down; $700m pledged to loss & damage fund; 130 countries sign tripling renewables pledge",
@@ -177,7 +177,7 @@
   },
   {
     "Topic/Sector": "BRICS Expansion",
-    "Entity/Subject": "BRICS expands to include Saudi Arabia, UAE, Iran, Ethiopia, Egypt, Argentina — largest expansion since founding",
+    "Entity/Subject": "BRICS expands to include Saudi Arabia, UAE, Iran, Ethiopia, Egypt, Argentina, the largest expansion since founding",
     "Key Player/Organization": "Xi Jinping, Putin, Modi, Ramaphosa, Lula",
     "Expected Impact/Value": "BRICS now represents ~46% of world population and ~36% of global GDP; challenges G7-dominated global order",
     "Broad_Category": "Economy & Trade",
@@ -187,7 +187,7 @@
     "url": "https://www.bbc.com/news/world-66621684"
   },
   {
-    "Topic/Sector": "US–China Tech War — Chip Export Controls",
+    "Topic/Sector": "US–China Tech War: Chip Export Controls",
     "Entity/Subject": "US expands sweeping chip export controls targeting China's AI and military semiconductor access; allies pressured to follow",
     "Key Player/Organization": "Biden Administration, ASML, Nvidia, China's MIIT",
     "Expected Impact/Value": "Nvidia loses $40bn+ in Chinese market; ASML restricted from China; China accelerates domestic chip R&D; global supply chain fragmentation",

@@ -905,14 +905,14 @@ function normalizeProviderArticle(item, scraperSource = 'serper') {
     const publisherName = item.source?.name || item.source || 'Global News';
     const authorName = typeof item.author === 'string' ? item.author.trim() : '';
     const headlineFallback = scraperSource === 'public-rss' && item.source
-        ? `Headline via ${publisherName} — open link to read full report at source.`
+        ? `Headline via ${publisherName}: open link to read full report at source.`
         : title;
 
     return {
         'Topic/Sector': SECTOR_LABELS[category],
         'Entity/Subject': title,
         'Key Player/Organization': publisherName,
-        'Timeline': publishedAt ? `CURRENT — ${publishedAt}` : 'CURRENT — date unavailable',
+        'Timeline': publishedAt ? `CURRENT: ${publishedAt}` : 'CURRENT: date unavailable',
         'Expected Impact/Value': snippet || headlineFallback,
         'Source': publisherName,
         ...(authorName ? { author: authorName } : {}),

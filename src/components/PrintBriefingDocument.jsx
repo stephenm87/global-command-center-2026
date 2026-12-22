@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { BRIEFING_ACTORS } from '../briefingActors';
+import { ALL_CASE_STUDIES_2026 } from '../cases/index.mjs';
 import { IB_THEME_LABELS } from '../cases/schema.mjs';
 import { getCaseReviewNotice } from '../navigationState.mjs';
 import {
@@ -14,6 +15,7 @@ import {
     buildCasePrintUrl,
     buildListPrintTitle,
     buildPageUrl,
+    collectActorMapConnections,
     collectSanitizedSources,
     FORECAST_EXPORT_LIMIT,
     formatExportDate,
@@ -117,7 +119,7 @@ function ListPrintItem({ item }) {
 function CasePrintFooter({ hasLocations, usesNasaImagery }) {
     return (
         <footer className="gcc-print-footer">
-            <p><strong>2026 Global Command Center — IB Global Politics</strong></p>
+            <p><strong>2026 Global Command Center | IB Global Politics</strong></p>
             <p>
                 This briefing is an educational summary compiled from the cited sources for classroom study and exam preparation.
             </p>
@@ -172,6 +174,7 @@ export function CaseBriefingPrintContent({
     );
 
     const locations = Array.isArray(tour.map?.locations) ? tour.map.locations : [];
+    const actorConnections = collectActorMapConnections(tour);
     const waypoints = Array.isArray(tour.waypoints) ? tour.waypoints : [];
     const influenceStages = Array.isArray(tour.influenceCheck) ? tour.influenceCheck : [];
     const backgroundParagraphs = splitParagraphs(tour.background);
@@ -183,12 +186,18 @@ export function CaseBriefingPrintContent({
     const keyTerms = Array.isArray(tour.keyTerms) ? tour.keyTerms : [];
     const debatePairs = Array.isArray(tour.debate) ? tour.debate : [];
     const watchForItems = Array.isArray(tour.watchFor) ? tour.watchFor : [];
+    const relatedLinks = (Array.isArray(tour.relatedCases) ? tour.relatedCases : [])
+        .map(link => {
+            const target = ALL_CASE_STUDIES_2026.find(item => item.id === link.caseId);
+            return target ? { ...link, title: target.title } : null;
+        })
+        .filter(Boolean);
     const examPrompts = Array.isArray(tour.examPrompts) ? tour.examPrompts : [];
     const hasEssayBuilder = Boolean(tour.essayBuilder);
 
     const hasSection5 = Boolean(backgroundParagraphs.length || timelineEvents.length || keyFigures.length);
     const hasSection6 = Boolean(concepts.length || ibThemes.length || conceptLensEntries.length || keyTerms.length);
-    const hasSection7 = Boolean(debatePairs.length || watchForItems.length);
+    const hasSection7 = Boolean(debatePairs.length || watchForItems.length || relatedLinks.length);
     const hasSection8 = Boolean(examPrompts.length || hasEssayBuilder);
     const leadSources = sources.length > 1 ? sources.slice(0, -1) : [];
     const tailSource = sources.length > 0 ? sources[sources.length - 1] : null;
@@ -276,10 +285,10 @@ export function CaseBriefingPrintContent({
             )}
 
             {/* 3. Where */}
-            {locations.length > 0 && (
+            {(locations.length > 0 || actorConnections.length > 0) && (
                 <section className="gcc-print-section" aria-labelledby="gcc-print-where">
                     <h2 id="gcc-print-where">Where</h2>
-                    {MapComponent && tour.map && (
+                    {locations.length > 0 && MapComponent && tour.map && (
                         <div className="gcc-print-figure">
                             <MapComponent
                                 map={tour.map}
@@ -289,14 +298,41 @@ export function CaseBriefingPrintContent({
                             />
                         </div>
                     )}
-                    <ol className="gcc-print-locations">
-                        {locations.map((loc, idx) => (
-                            <li key={`${loc.label}-${idx}`}>
-                                <strong>{loc.label}</strong>
-                                {loc.role ? ` — ${loc.role}` : ''}
-                            </li>
-                        ))}
-                    </ol>
+                    {locations.length > 0 && (
+                        <ol className="gcc-print-locations">
+                            {locations.map((loc, idx) => (
+                                <li key={`${loc.label}-${idx}`}>
+                                    <strong>{loc.label}</strong>
+                                    {loc.role ? `: ${loc.role}` : ''}
+                                </li>
+                            ))}
+                        </ol>
+                    )}
+                    {actorConnections.length > 0 && (
+                        <div className="gcc-print-subsection">
+                            <h3>Actor connections</h3>
+                            <table className="gcc-print-table gcc-print-table--connections">
+                                <thead>
+                                    <tr>
+                                        <th scope="col" className="gcc-print-table-col-actor">From</th>
+                                        <th scope="col" className="gcc-print-table-col-actor">To</th>
+                                        <th scope="col" className="gcc-print-table-col-type">Type</th>
+                                        <th scope="col">Description</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {actorConnections.map(conn => (
+                                        <tr key={conn.id}>
+                                            <td>{conn.from}</td>
+                                            <td>{conn.to}</td>
+                                            <td>{conn.type}</td>
+                                            <td>{conn.description}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    )}
                 </section>
             )}
 
@@ -411,7 +447,7 @@ export function CaseBriefingPrintContent({
                                             <td>
                                                 {event.sourceUrl
                                                     ? <PrintSourceRefs urls={event.sourceUrl} sourceByRawUrl={sourceByRawUrl} label="Ref" />
-                                                    : '—'}
+                                                    : 'N/A'}
                                             </td>
                                         </tr>
                                     ))}
@@ -546,6 +582,22 @@ export function CaseBriefingPrintContent({
                                         )}
                                     </li>
                                 ))}
+                            </ul>
+                        </div>
+                    )}
+                    {relatedLinks.length > 0 && (
+                        <div className="gcc-print-subsection">
+                            <h3>Compare with related briefings</h3>
+                            <ul className="gcc-print-watch-list">
+                                {relatedLinks.map(link => {
+                                    const relatedUrl = buildCasePrintUrl(link.caseId, canonicalUrl);
+                                    return (
+                                        <li key={link.caseId}>
+                                            <strong>{link.title}:</strong> {link.note}{' '}
+                                            <span className="gcc-print-related-url">({relatedUrl})</span>
+                                        </li>
+                                    );
+                                })}
                             </ul>
                         </div>
                     )}
@@ -705,7 +757,7 @@ export function ListBriefingPrintContent({
                             <ListPrintItem item={tailItem} />
                         </ol>
                         <footer className="gcc-print-footer">
-                            <p><strong>2026 Global Command Center — IB Global Politics</strong></p>
+                            <p><strong>2026 Global Command Center | IB Global Politics</strong></p>
                             <p>Educational intelligence summary generated {exportedAt}.</p>
                         </footer>
                     </div>
@@ -714,7 +766,7 @@ export function ListBriefingPrintContent({
                 <>
                     <p>No items match the current view.</p>
                     <footer className="gcc-print-footer">
-                        <p><strong>2026 Global Command Center — IB Global Politics</strong></p>
+                        <p><strong>2026 Global Command Center | IB Global Politics</strong></p>
                         <p>Educational intelligence summary generated {exportedAt}.</p>
                     </footer>
                 </>

@@ -424,8 +424,28 @@
     white-space: nowrap;
 }
 
+.a3 {
+    position: relative;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+    z-index: 1;
+    transition: opacity 0.25s;
+}
+
+.a3-svg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: block;
+    overflow: visible;
+    pointer-events: none;
+    filter: drop-shadow(0 0 2px rgba(4, 8, 13, 0.9));
+}
+
 .n3.dim,
-.l3wrap.dim {
+.l3wrap.dim,
+.a3.dim {
     opacity: 0.22;
 }
 

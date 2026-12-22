@@ -2,7 +2,7 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } fro
 import { GUIDED_TOURS, ARCHIVED_GUIDED_TOURS, ALL_GUIDED_TOURS } from './nexusTours';
 import { BRIEFING_ACTORS } from './briefingActors';
 import { computeBriefingReadingTimes, IB_THEME_LABELS } from './caseStudies2026';
-import { categoryColors, getAccessibleTextAccent, getCaseReviewNotice, isReviewOverdue } from './navigationState.mjs';
+import { categoryColors, getAccessibleTextAccent, getCaseReviewNotice, isReviewOverdue, safeHttpUrl } from './navigationState.mjs';
 import { indexSourceHealth, shouldPreferAlternate, sourceHealthLabel } from './sourceHealth.mjs';
 import CaseLocatorMap from './components/CaseLocatorMap';
 import PrintErrorBoundary from './components/PrintErrorBoundary';
@@ -57,6 +57,7 @@ function SourceCitation({ source, number, healthByUrl, supplemental = false }) {
     const healthLabel = sourceHealthLabel(health);
     const preferAlternate = shouldPreferAlternate(health);
     const alternates = Array.isArray(source.alternateUrls) ? source.alternateUrls : [];
+    const safeSourceUrl = safeHttpUrl(source.url);
 
     return (
         <li
@@ -72,23 +73,31 @@ function SourceCitation({ source, number, healthByUrl, supplemental = false }) {
                 </div>
             )}
             <div className="source-citation-main">
-                <a className="source-title" href={source.url} target="_blank" rel="noopener noreferrer">{source.title}<span aria-hidden="true"> ↗</span></a>
+                {safeSourceUrl ? (
+                    <a className="source-title" href={safeSourceUrl} target="_blank" rel="noopener noreferrer">{source.title}<span aria-hidden="true"> ↗</span></a>
+                ) : (
+                    <span className="source-title">{source.title}</span>
+                )}
                 <span className="source-meta">{source.publisher}{source.dateLabel ? ` · ${source.dateLabel}` : ''}</span>
                 {source.perspective && <p className="source-perspective-copy">{source.perspective}</p>}
                 {source.supports && <p className="source-supports"><strong>Why this source is included:</strong> {source.supports}</p>}
                 {alternates.length > 0 && (
                     <div className="source-actions">
-                        {alternates.map(alternate => (
-                            <a
-                                className={`source-alternate ${preferAlternate ? 'recommended' : ''}`}
-                                href={alternate.url}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                key={alternate.url}
-                            >
-                                {preferAlternate ? 'Recommended fallback: ' : 'Alternate: '}{alternate.label || 'Open alternate source'} ↗
-                            </a>
-                        ))}
+                        {alternates.map(alternate => {
+                            const safeAltUrl = safeHttpUrl(alternate.url);
+                            if (!safeAltUrl) return null;
+                            return (
+                                <a
+                                    className={`source-alternate ${preferAlternate ? 'recommended' : ''}`}
+                                    href={safeAltUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    key={alternate.url}
+                                >
+                                    {preferAlternate ? 'Recommended fallback: ' : 'Alternate: '}{alternate.label || 'Open alternate source'} ↗
+                                </a>
+                            );
+                        })}
                     </div>
                 )}
             </div>
@@ -413,11 +422,11 @@ export default function GuidedBriefings({
                                     </span>
                                 )}
                                 <small>
-                                    {item.waypoints.length} steps · {item.coverageRegion || item.regionTags?.[0]} · {item.sources?.length || 0} views
+                                    {item.waypoints.length} steps · {item.coverageRegion || item.regionTags?.[0]} · {item.sources?.length || 0} perspectives
                                     {item.reviewStatus === 'update-in-progress'
                                         ? ' · Update in progress'
                                         : getCaseReviewNotice(item)
-                                            ? ' · Review overdue'
+                                            ? ' · Review pending'
                                             : ''}
                                 </small>
                             </button>
@@ -489,9 +498,7 @@ export default function GuidedBriefings({
                         <span className="briefing-kicker">
                             {isArchivedTour
                                 ? `ARCHIVED HISTORICAL SNAPSHOT${tour.updatedAt ? ` · REVIEWED ${tour.updatedAt}` : ''}`
-                                : reviewNotice
-                                    ? `EDITORIAL BRIEFING · ${reviewNotice.toUpperCase()}`
-                                    : `EDITORIAL BRIEFING${tour.updatedAt ? ` · LAST REVIEWED ${tour.updatedAt}` : ''}`}
+                                : `EDITORIAL BRIEFING${tour.updatedAt ? ` · LAST REVIEWED ${tour.updatedAt}` : ''}`}
                             {tour.broadCategory && (
                                 <>
                                     {' · '}
@@ -526,8 +533,15 @@ export default function GuidedBriefings({
                 </header>
 
                 {reviewNotice && (
-                    <div className="briefing-update-banner" role="status">
-                        <strong>Editorial review notice:</strong> {reviewNotice} (scheduled review {tour.reviewBy}). Verify recent developments against primary sources before treating earlier figures or mandates as current.
+                    <div
+                        className={`briefing-update-banner${tour.reviewStatus === 'update-in-progress' ? '' : ' briefing-update-banner--snapshot'}`}
+                        role="status"
+                    >
+                        <strong>{tour.reviewStatus === 'update-in-progress' ? 'Editorial review notice:' : 'Snapshot note:'}</strong>{' '}
+                        {reviewNotice} (scheduled review {tour.reviewBy}).{' '}
+                        {tour.reviewStatus === 'update-in-progress'
+                            ? 'Verify recent developments against primary sources before treating earlier figures or mandates as current.'
+                            : 'This briefing remains a sourced snapshot as of its review date; check primary sources for newer developments.'}
                     </div>
                 )}
 
@@ -624,7 +638,7 @@ export default function GuidedBriefings({
                                 </div>
                             ) : (
                                 <div className="briefing-narrative">
-                                    <span className="briefing-step-label">{perspectiveLabel} · {waypoint.title}</span>
+                                    <span className="briefing-step-label">{perspectiveLabel}</span>
                                     <h2>{waypoint.title}</h2>
                                     {waypoint.conceptInFocus && (
                                         <span className="briefing-chip briefing-concept-focus">
@@ -663,7 +677,7 @@ export default function GuidedBriefings({
                             </div>
                         </div>
                         <div className="briefing-narrative">
-                            <span className="briefing-step-label">{perspectiveLabel} · {waypoint.title}</span>
+                            <span className="briefing-step-label">{perspectiveLabel}</span>
                             <h2>{waypoint.title}</h2>
                             {waypoint.conceptInFocus && (
                                 <span className="briefing-chip briefing-concept-focus">
@@ -690,6 +704,8 @@ export default function GuidedBriefings({
                     sourceIndex={sourceIndex}
                     sourceByNumber={sourceByNumber}
                     onJumpToSource={handleJumpToSource}
+                    allTours={allTours}
+                    onSelectTour={chooseTour}
                 />
 
                 <div className="briefing-evidence">
@@ -698,8 +714,8 @@ export default function GuidedBriefings({
                         <p>{tour.sources?.length ? `${tour.sources.length} core readings · ${tour.confidence || 'unrated'} evidence confidence.` : 'Source review is required before this briefing is presented as current intelligence.'}</p>
                         {tour.issueDimensions?.length > 0 && <p className="briefing-issues">{tour.issueDimensions.join(' · ')}</p>}
                         {!isArchivedTour && tour.reviewBy && (
-                            <p className={`briefing-review-date ${reviewOverdue ? 'overdue' : ''}`}>
-                                {reviewNotice ? `${reviewNotice} (scheduled review ${tour.reviewBy})` : `Review by ${tour.reviewBy}`}
+                            <p className={`briefing-review-date ${tour.reviewStatus === 'update-in-progress' && reviewOverdue ? 'overdue' : ''}`}>
+                                Scheduled review: {tour.reviewBy}
                             </p>
                         )}
                         {tour.uncertainty && <p className="briefing-uncertainty"><strong>Uncertainty:</strong> {tour.uncertainty}</p>}

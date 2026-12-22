@@ -7,6 +7,7 @@ import { geoDistance, geoInterpolate, geoOrthographic } from 'd3-geo';
 export const GLOBE_RADIUS = 100;
 export const DEFAULT_FOV_DEG = 50;
 export const FLIGHT_DURATION_MS = 1500;
+export const MIN_3D_VISIBLE_ARROW_PX = 32;
 
 export const DASH_SPEC = Object.freeze({
     conflict: [0, 0, 0],
@@ -177,6 +178,136 @@ export function unprojectScreenToGlobeSpace(
 }
 
 /**
+ * Casts a camera ray through screen pixel (sx, sy) and returns the front
+ * intersection with the sphere of radius `radius * (1 + alt)` as `[lng, lat]`.
+ */
+export function unprojectScreenToSurface(
+    sx,
+    sy,
+    pose,
+    width,
+    height,
+    fovDeg = DEFAULT_FOV_DEG,
+    alt = 0,
+    radius = GLOBE_RADIUS,
+) {
+    const safeW = Math.max(1, width);
+    const safeH = Math.max(1, height);
+    const { forward, right, up } = cameraBasis(pose);
+    const ndcX = (sx / safeW) * 2 - 1;
+    const ndcY = -(sy / safeH) * 2 + 1;
+    const tanHalf = Math.tan((fovDeg * DEG_TO_RAD) / 2);
+    const aspect = safeW / safeH;
+    const dir = norm3(add3(add3(forward, scale3(right, ndcX * tanHalf * aspect)), scale3(up, ndcY * tanHalf)));
+    const sphereR = radius * (1 + alt);
+    const oc = pose.position;
+    const b = dot3(oc, dir);
+    const c = dot3(oc, oc) - sphereR * sphereR;
+    const disc = b * b - c;
+    if (disc < 0) return null;
+    const t = -b - Math.sqrt(disc);
+    if (t <= 0) return null;
+    const hit = add3(oc, scale3(dir, t));
+    const ll = vec3ToLatLngAlt(hit[0], hit[1], hit[2], radius);
+    return [ll.lng, ll.lat];
+}
+
+/**
+ * Projects a 3D arc path and measures exact visible screen length strictly
+ * outside `fromCircle` and `toCircle`, plus the arrival arrowhead tip & angle.
+ */
+export function computeArcScreenMetrics(
+    pts,
+    pose,
+    width,
+    height,
+    fovDeg = DEFAULT_FOV_DEG,
+    fromCircle = null,
+    toCircle = null,
+    radius = GLOBE_RADIUS,
+) {
+    const projected = [];
+    for (const p of pts || []) {
+        const pr = projectPointWithPose(latLngAltToVec3(p[1], p[0], p[2], radius), pose, width, height, fovDeg);
+        if (pr.visibleOnHorizon) {
+            projected.push({ x: pr.x, y: pr.y, coord: p });
+        }
+    }
+    let visiblePx = 0;
+    let totalPx = 0;
+    const subSamples = 8;
+    for (let i = 0; i < projected.length - 1; i += 1) {
+        const a = projected[i];
+        const b = projected[i + 1];
+        const seg = Math.hypot(b.x - a.x, b.y - a.y);
+        totalPx += seg;
+        for (let s = 0; s < subSamples; s += 1) {
+            const frac = (s + 0.5) / subSamples;
+            const mx = a.x + (b.x - a.x) * frac;
+            const my = a.y + (b.y - a.y) * frac;
+            const outF = !fromCircle || Math.hypot(mx - fromCircle.x, my - fromCircle.y) >= fromCircle.r;
+            const outT = !toCircle || Math.hypot(mx - toCircle.x, my - toCircle.y) >= toCircle.r;
+            if (outF && outT) visiblePx += seg / subSamples;
+        }
+    }
+
+    let arrowTip = null;
+    if (toCircle && projected.length >= 2) {
+        const tipRadius = toCircle.r + 1.5;
+        let tipIdx = -1;
+        let tipFrac = 0;
+        let tipX = 0;
+        let tipY = 0;
+        let tipCoord = null;
+        for (let i = projected.length - 2; i >= 0; i -= 1) {
+            const a = projected[i];
+            const b = projected[i + 1];
+            const da = Math.hypot(a.x - toCircle.x, a.y - toCircle.y);
+            const db = Math.hypot(b.x - toCircle.x, b.y - toCircle.y);
+            if (da >= tipRadius) {
+                const span = da - db;
+                tipFrac = span > 1e-4 ? Math.max(0, Math.min(1, (da - tipRadius) / span)) : 0;
+                tipIdx = i;
+                tipX = a.x + (b.x - a.x) * tipFrac;
+                tipY = a.y + (b.y - a.y) * tipFrac;
+                const ca = a.coord;
+                const cb = b.coord;
+                const dLng = (((cb[0] - ca[0]) + 540) % 360) - 180;
+                tipCoord = [
+                    ca[0] + dLng * tipFrac,
+                    ca[1] + (cb[1] - ca[1]) * tipFrac,
+                    ca[2] + (cb[2] - ca[2]) * tipFrac,
+                ];
+                break;
+            }
+        }
+        if (tipIdx >= 0 && tipCoord) {
+            let tailX = projected[tipIdx].x;
+            let tailY = projected[tipIdx].y;
+            let acc = Math.hypot(tipX - tailX, tipY - tailY);
+            for (let j = tipIdx; j > 0 && acc < 7; j -= 1) {
+                const prev = projected[j - 1];
+                acc += Math.hypot(tailX - prev.x, tailY - prev.y);
+                tailX = prev.x;
+                tailY = prev.y;
+            }
+            const dirX = tipX - tailX;
+            const dirY = tipY - tailY;
+            if (Math.hypot(dirX, dirY) > 0.5) {
+                arrowTip = {
+                    coord: tipCoord,
+                    x: tipX,
+                    y: tipY,
+                    angleDeg: Math.atan2(dirY, dirX) * RAD_TO_DEG,
+                };
+            }
+        }
+    }
+
+    return { visiblePx, totalPx, projected, arrowTip };
+}
+
+/**
  * Expands camera distance cleanly so every surface actor in the step fits
  * inside the viewport with clear margins across 390px-1900px widths.
  */
@@ -247,6 +378,7 @@ export function computeArcProfile(
         toAlt = visBase,
         type = 'pressure',
         steps = 48,
+        bow3D = null,
     } = {},
 ) {
     const it = geoInterpolate(fromLngLat, toLngLat);
@@ -275,11 +407,138 @@ export function computeArcProfile(
         pts.push([q[0] + side * px * s, q[1] + side * py * s, alt]);
     }
 
-    const castShadow = !noShadow && !isDrop && lenDeg < 12 && peak > 0.0003;
-    const shadowPts = castShadow ? pts.map(p => [p[0], p[1], visBase * 0.65]) : null;
     const [dv, gv, anim] = DASH_SPEC[type] || DASH_SPEC.pressure;
     const safeLenDeg = Math.max(0.3, lenDeg);
     const viewDeg = 53 * Math.max(0.04, camDist);
+
+    if (bow3D && !isDrop && bow3D.pose && bow3D.fromCircle && bow3D.toCircle) {
+        const {
+            pose,
+            width,
+            height,
+            fovDeg = DEFAULT_FOV_DEG,
+            fromCircle,
+            toCircle,
+            minVisiblePx = MIN_3D_VISIBLE_ARROW_PX,
+            boundsPad = 14,
+            radius = GLOBE_RADIUS,
+        } = bow3D;
+        const baseMetrics = computeArcScreenMetrics(pts, pose, width, height, fovDeg, fromCircle, toCircle, radius);
+        if (baseMetrics.visiblePx < minVisiblePx) {
+            const startLL = unprojectScreenToSurface(fromCircle.x, fromCircle.y, pose, width, height, fovDeg, visBase, radius) || fromLngLat;
+            const endLL = unprojectScreenToSurface(toCircle.x, toCircle.y, pose, width, height, fovDeg, visBase, radius) || toLngLat;
+            const bowIt = geoInterpolate(startLL, endLL);
+            const bowRawDx = endLL[0] - startLL[0];
+            const bowDx = ((bowRawDx + 540) % 360) - 180;
+            const bowDy = endLL[1] - startLL[1];
+            const midLat = (startLL[1] + endLL[1]) / 2;
+            const cosLat = Math.max(0.2, Math.cos(midLat * DEG_TO_RAD));
+            const dEast = bowDx * cosLat;
+            const dNorth = bowDy;
+            const chordMetric = Math.hypot(dEast, dNorth);
+            const uEast = chordMetric > 1e-4 ? -dNorth / chordMetric : 0;
+            const uNorth = chordMetric > 1e-4 ? dEast / chordMetric : 1;
+            const perpLng = uEast / cosLat;
+            const perpLat = uNorth;
+            const keyX1 = (width < 480 ? 114 : 148) + 8;
+            const keyY0 = height - (width < 480 ? 116 : 132) - 8;
+
+            const evalBow = (sgn, ampDeg) => {
+                const bowPts = [];
+                const bowPeak = Math.min(relCap, Math.max(peak, 0.028 * (ampDeg * 2 + chordMetric) * DEG_TO_RAD), 0.14);
+                for (let i = 0; i <= steps; i += 1) {
+                    const t = i / steps;
+                    const s = Math.sin(Math.PI * t);
+                    const q = bowIt(t);
+                    bowPts.push([q[0] + sgn * ampDeg * perpLng * s, q[1] + sgn * ampDeg * perpLat * s, visBase + bowPeak * s]);
+                }
+                const metrics = computeArcScreenMetrics(bowPts, pose, width, height, fovDeg, fromCircle, toCircle, radius);
+                let inBounds = metrics.projected.length >= 2;
+                for (const p of metrics.projected) {
+                    if (p.x < boundsPad || p.x > width - boundsPad || p.y < boundsPad || p.y > height - boundsPad) {
+                        inBounds = false;
+                        break;
+                    }
+                    if (p.x <= keyX1 && p.y >= keyY0) {
+                        inBounds = false;
+                        break;
+                    }
+                }
+                return { pts: bowPts, peak: bowPeak, metrics, inBounds };
+            };
+
+            const solveSign = sgn => {
+                let lo = 0;
+                let hi = Math.max(0.5, viewDeg * 0.08);
+                let best = evalBow(sgn, hi);
+                while (best.metrics.visiblePx < minVisiblePx && hi < viewDeg * 0.65) {
+                    hi *= 1.5;
+                    best = evalBow(sgn, hi);
+                }
+                for (let iter = 0; iter < 14; iter += 1) {
+                    const mid = (lo + hi) / 2;
+                    const cand = evalBow(sgn, mid);
+                    if (cand.metrics.visiblePx >= minVisiblePx) {
+                        hi = mid;
+                        best = cand;
+                    } else {
+                        lo = mid;
+                    }
+                }
+                return best;
+            };
+
+            const prefSign = side < 0 ? -1 : 1;
+            let chosen = solveSign(prefSign);
+            if (!chosen.inBounds) {
+                const alt = solveSign(-prefSign);
+                if (alt.inBounds) chosen = alt;
+            }
+
+            let pathLenDeg = 0;
+            for (let i = 1; i < chosen.pts.length; i += 1) {
+                pathLenDeg += geoDistance([chosen.pts[i - 1][0], chosen.pts[i - 1][1]], [chosen.pts[i][0], chosen.pts[i][1]]) * RAD_TO_DEG;
+            }
+            const safePathDeg = Math.max(0.3, pathLenDeg);
+            const castShadow = !noShadow && pathLenDeg < 12 && chosen.peak > 0.0003;
+            const shadowPts = castShadow ? chosen.pts.map(p => [p[0], p[1], visBase * 0.65]) : null;
+            return {
+                pts: chosen.pts,
+                shadowPts,
+                castShadow,
+                peak: chosen.peak,
+                lenDeg,
+                pathLenDeg,
+                dash: dv ? (dv * viewDeg) / safePathDeg : 1,
+                gap: (gv * viewDeg) / safePathDeg,
+                anim,
+                bowed: true,
+                visiblePx: chosen.metrics.visiblePx,
+                totalPx: chosen.metrics.totalPx,
+                arrowTip: chosen.metrics.arrowTip,
+            };
+        }
+
+        const castShadow = !noShadow && !isDrop && lenDeg < 12 && peak > 0.0003;
+        const shadowPts = castShadow ? pts.map(p => [p[0], p[1], visBase * 0.65]) : null;
+        return {
+            pts,
+            shadowPts,
+            castShadow,
+            peak,
+            lenDeg,
+            dash: dv ? (dv * viewDeg) / safeLenDeg : 1,
+            gap: (gv * viewDeg) / safeLenDeg,
+            anim,
+            bowed: false,
+            visiblePx: baseMetrics.visiblePx,
+            totalPx: baseMetrics.totalPx,
+            arrowTip: baseMetrics.arrowTip,
+        };
+    }
+
+    const castShadow = !noShadow && !isDrop && lenDeg < 12 && peak > 0.0003;
+    const shadowPts = castShadow ? pts.map(p => [p[0], p[1], visBase * 0.65]) : null;
 
     return {
         pts,
@@ -344,10 +603,14 @@ export function computeFloatingBadgeScreenSlots(floatingActors, width, height) {
     return slots;
 }
 
+const FLAT_ZOOM_FLOOR_HALF_DEG = 1.2;
+const FLAT_COMFORTABLE_PAIR_PX = 58;
+const FLAT_MIN_ZOOM_BENEFIT_PAIR_PX = 44;
+
 /**
  * Computes auto-fitted orthographic view framing for the 2D flat fallback map.
  */
-export function computeFlatTargetView(step, surfaceCoords, width, height, hasFloating) {
+export function computeFlatTargetView(step, surfaceCoords, width, height, hasFloating, linkedCoordPairs = null) {
     if (!step) return { lng: 96, lat: 20, half: 10 };
     if (step.key === 'all' || !surfaceCoords.length) {
         return { lng: step.cam.lng, lat: step.cam.lat, half: Math.min(62, Math.max(18, step.cam.dist * 34)) };
@@ -367,20 +630,85 @@ export function computeFlatTargetView(step, surfaceCoords, width, height, hasFlo
     const rightPad = width < 640 ? 34 : 64;
     const topPad = hasFloating ? (width < 640 ? 112 : 84) : 34;
     const bottomPad = 104;
+    const ty = height / 2 + (hasFloating ? 16 : 0);
 
-    for (let i = 0; i < 18; i += 1) {
-        const scale = Math.min(width, height) / (2 * Math.sin((half * Math.PI) / 180));
-        testProj
-            .translate([width / 2, height / 2 + (hasFloating ? 16 : 0)])
+    const configureProj = h => {
+        const scale = Math.min(width, height) / (2 * Math.sin((h * Math.PI) / 180));
+        return testProj
+            .translate([width / 2, ty])
             .rotate([-step.cam.lng, -step.cam.lat])
             .scale(scale);
-        const fits = surfaceCoords.every(c => {
+    };
+
+    const fitsFrame = (h, guardKeyBox = false) => {
+        const proj = configureProj(h);
+        const keyPad = 16;
+        const keyX1 = (width < 480 ? 114 : 148) + keyPad;
+        const keyY0 = height - (width < 480 ? 116 : 132) - keyPad;
+        return surfaceCoords.every(c => {
             if (geoDistance(c, [step.cam.lng, step.cam.lat]) > 1.38) return false;
-            const p = testProj(c);
-            return p && p[0] >= leftPad && p[0] <= width - rightPad && p[1] >= topPad && p[1] <= height - bottomPad;
+            const p = proj(c);
+            if (!p) return false;
+            if (p[0] < leftPad || p[0] > width - rightPad || p[1] < topPad || p[1] > height - bottomPad) return false;
+            if (guardKeyBox && p[0] <= keyX1 && p[1] >= keyY0) return false;
+            return true;
         });
-        if (fits || half >= 62) break;
+    };
+
+    for (let i = 0; i < 18; i += 1) {
+        if (fitsFrame(half, false) || half >= 62) break;
         half = Math.min(62, half * 1.15);
     }
+
+    if (Array.isArray(linkedCoordPairs) && linkedCoordPairs.length > 0 && half > FLAT_ZOOM_FLOOR_HALF_DEG) {
+        const shortestPairPx = h => {
+            const proj = configureProj(h);
+            let minPx = Infinity;
+            for (const [cA, cB] of linkedCoordPairs) {
+                if (!cA || !cB) continue;
+                const pA = proj(cA);
+                const pB = proj(cB);
+                if (!pA || !pB) continue;
+                const d = Math.hypot(pB[0] - pA[0], pB[1] - pA[1]);
+                if (d < minPx) minPx = d;
+            }
+            return minPx;
+        };
+
+        if (shortestPairPx(half) < FLAT_COMFORTABLE_PAIR_PX) {
+            let cur = half;
+            const maxZoomSteps = Math.max(
+                24,
+                Math.ceil(Math.log(half / FLAT_ZOOM_FLOOR_HALF_DEG) / Math.log(1.12)) + 2,
+            );
+            for (let i = 0; i < maxZoomSteps; i += 1) {
+                if (cur <= FLAT_ZOOM_FLOOR_HALF_DEG || shortestPairPx(cur) >= FLAT_COMFORTABLE_PAIR_PX) break;
+                const cand = Math.max(FLAT_ZOOM_FLOOR_HALF_DEG, cur / 1.12);
+                if (fitsFrame(cand, true)) {
+                    cur = cand;
+                } else {
+                    let lo = cand;
+                    let hi = cur;
+                    for (let b = 0; b < 6; b += 1) {
+                        const mid = (lo + hi) / 2;
+                        if (fitsFrame(mid, true)) {
+                            hi = mid;
+                            if (shortestPairPx(hi) >= FLAT_COMFORTABLE_PAIR_PX) break;
+                        } else {
+                            lo = mid;
+                        }
+                    }
+                    cur = hi;
+                    break;
+                }
+            }
+            // Only commit tighter zoom when it actually opens the shortest pair enough
+            // to draw an unbowed arrow; otherwise keep regional framing and let close-pair bowing handle it.
+            if (shortestPairPx(cur) >= FLAT_MIN_ZOOM_BENEFIT_PAIR_PX) {
+                half = cur;
+            }
+        }
+    }
+
     return { lng: step.cam.lng, lat: step.cam.lat, half };
 }

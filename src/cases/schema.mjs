@@ -190,7 +190,7 @@ export function computeBriefingReadingTimes(caseStudy) {
     const quickText = [
         caseStudy.statusSummary,
         caseStudy.whyItMatters,
-        ...waypoints.map(item => String(item.narration || '').split(/\n\s*\n/)[0] || ''),
+        ...waypoints.map(item => String(item.narration || '')),
     ].join(' ');
     const quickWords = countWords(quickText);
 
@@ -240,10 +240,10 @@ export function normalizeCaseStudy(caseStudy) {
     const sourcePerspectiveTypes = ['local', 'institutional', 'independent'];
     const validSensitivity = ['standard', 'high'].includes(caseStudy.sensitivity);
     const reviewCadenceDays = caseStudy.reviewCadenceDays
-        || (/conflict|displacement|security|sovereignty/i.test(caseStudy.issueDimensions.join(' ')) ? 30 : 90);
+        || (/conflict|displacement|security|sovereignty/i.test(caseStudy.issueDimensions.join(' ')) ? 90 : 180);
     const sensitivity = validSensitivity
         ? caseStudy.sensitivity
-        : reviewCadenceDays <= 30 ? 'high' : 'standard';
+        : reviewCadenceDays <= 90 ? 'high' : 'standard';
     const fallbackLocation = caseStudy.coordinates ? [{
         label: caseStudy.regionTags[0],
         latitude: caseStudy.coordinates.latitude,
@@ -321,6 +321,7 @@ export function normalizeCaseStudy(caseStudy) {
         ...(Array.isArray(caseStudy.influenceCheck) ? { influenceCheck: caseStudy.influenceCheck.map(item => ({ ...item, sourceUrls: [...(item.sourceUrls || [])] })) } : {}),
         ...(caseStudy.conceptLens ? { conceptLens: { ...caseStudy.conceptLens } } : {}),
         ...(caseStudy.essayBuilder ? { essayBuilder: { ...caseStudy.essayBuilder, sourceUrls: [...(caseStudy.essayBuilder.sourceUrls || [])] } } : {}),
+        ...(Array.isArray(caseStudy.relatedCases) ? { relatedCases: caseStudy.relatedCases.map(item => ({ ...item })) } : {}),
         ...(caseStudy.actorMap ? { actorMap: cloneActorMap(caseStudy.actorMap) } : {}),
     };
 }
