@@ -2,6 +2,16 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-12-22 - Antigravity - Classroom A4 Print, Accessibility, Contrast & SEO Polish (`fix/print-a11y-and-seo-polish`; DO NOT MERGE - awaiting owner sign-off)
+- **Prior Live Merge & Issue Cleanup (`main` at `98146ac`):** Squash-merged PR #49 (`fix/security-hardening-paid-limits`) live with durable Blobs rate limits, daily spend caps, and closed sign-ups. Closed 6 resolved August 2026 GitHub issues (#17 to #21, #23), leaving only #22 (`Magic-link delivery verification`) open for live owner email check.
+- **Changes (`fix/print-a11y-and-seo-polish`):**
+  - **A4 Print Packet (`src/components/PrintBriefingDocument.jsx`, `src/briefingPrint.css`):** Added `actorMap.boundaryNote` under Section 3 (`Where`), rendered superscript `[n]` citations consistently in `Status summary`, `Uncertainty`, and `The debate`, added a balanced 3-column `.gcc-print-figures-grid--3` layout for 3-figure v2 briefings, and prevented `.gcc-print-note` from splitting across page breaks.
+  - **Accessibility & Contrast (`src/components/CaseActorMapFlat.jsx`, `src/App.css`, `src/App.jsx`):** Fixed WCAG 2.5.3 `label-content-name-mismatch` on flat Actor Map interactive nodes/badges, and upgraded all 7 remaining `#666`/`#888` dark-surface text rules in `App.css` plus fallback error text in `App.jsx` to WCAG AA (`#9aa8b6`/`#a0b2c2`/`#a8b6c4`).
+  - **Performance & SEO (`src/App.jsx`, `public/robots.txt`):** Deferred Live Globe CSV/JSON/`public-intel` fetching until `viewMode === 'globe'` so direct Guided Briefings links avoid unnecessary main-thread parsing and function calls; added `public/robots.txt` (`SEO: 100`).
+  - **Tests (`src/__tests__/briefingPdfExport.node.test.mjs`, `src/__tests__/semanticCardsAndA11y.node.test.mjs`):** Added regression guards for A4 print citations/boundaryNote/3-column figures, WCAG AA dark-surface contrast, `public/robots.txt`, and `CaseActorMapFlat` accessible names.
+- **Verified:** `npm audit` (`0` vulnerabilities), `npm run content:voice-check` (`40/40` clean), `npm test` (`121/121`), `npm run build`, headless Chrome A4 PDF visual audit, and Lighthouse audit on Home + Briefings.
+- **Unfinished / Next:** Complete CI + Deploy Preview browser QA; hold PR for explicit owner sign-off.
+
 ## 2026-12-22 - Antigravity - PR #49 Refresh Onto `main` (`fix/security-hardening-paid-limits`; DO NOT MERGE - awaiting owner sign-off)
 - **Prior Live Merge (`main` at `ab4f418`):** Squash-merged PR #88 (`chore/upgrade-vite-6`, Vite `5.4.21 -> 6.4.6`, `0` npm audit vulnerabilities), deleted remote/local branch, passed `CI` and `Secret Scan` on `ab4f418`, and verified live production (`https://globalcommandcenter2026.netlify.app`) across Live Globe, Teacher Guide, and ILO Seafarers Actor Map with `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
 - **PR #49 Refresh (`fix/security-hardening-paid-limits`, merged `origin/main` non-destructively):**

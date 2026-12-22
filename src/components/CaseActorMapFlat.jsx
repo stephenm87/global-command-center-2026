@@ -697,13 +697,19 @@ export default function CaseActorMapFlat({
                     {scene.markers.map(m => {
                         const placed = scene.solvedLabels.actors.get(m.actor.id);
                         const color = LEVEL_COLORS[m.actor.level] || '#67d5f5';
+                        const visibleNote = placed?.visible && placed.showNote
+                            ? (m.entry.note || (m.actor.location.kind === 'pin' ? m.actor.location.place : m.actor.location.label))
+                            : '';
+                        const ariaLabel = visibleNote
+                            ? `${m.actor.name} ${visibleNote}, ${m.actor.level} level`
+                            : `${m.actor.name}, ${m.actor.level} level`;
                         return (
                             <g
                                 key={m.actor.id}
                                 role="button"
                                 tabIndex={0}
                                 transform={`translate(${m.x},${m.y})`}
-                                aria-label={`${m.actor.name}, ${m.actor.level} level`}
+                                aria-label={ariaLabel}
                                 aria-pressed={m.isSelected}
                                 className={`flat-node level-${m.actor.level}${m.isSelected ? ' is-sel' : ''}${!m.isRelated ? ' is-dim' : ''}`}
                                 style={{ '--c': color }}
@@ -724,13 +730,17 @@ export default function CaseActorMapFlat({
                     {scene.clusterMarkers.map(m => {
                         const placed = scene.solvedLabels.actors.get(m.cluster.id);
                         const namesSummary = m.members.map(member => member.name).join(', ');
+                        const visibleNote = placed?.visible && placed.showNote ? (m.cluster.note || '') : '';
+                        const clusterPrefix = placed?.visible
+                            ? `${m.members.length} ${m.cluster.name}${visibleNote ? ` ${visibleNote}` : ''}`
+                            : `${m.members.length} ${m.cluster.name}`;
                         return (
                             <g
                                 key={m.cluster.id}
                                 role="button"
                                 tabIndex={0}
                                 transform={`translate(${m.x},${m.y})`}
-                                aria-label={`${m.cluster.name}. Activate or hover to list ${m.members.length} actors`}
+                                aria-label={`${clusterPrefix}. Activate or hover to list ${m.members.length} actors`}
                                 aria-pressed={m.isSelected}
                                 className={`flat-node flat-node--cluster${m.isSelected ? ' is-sel' : ''}${!m.isRelated ? ' is-dim' : ''}`}
                                 style={{ '--c': '#67d5f5' }}
@@ -769,7 +779,7 @@ export default function CaseActorMapFlat({
                                 role="button"
                                 tabIndex={0}
                                 transform={`translate(${slot.cx},${slot.cy})`}
-                                aria-label={`${slot.actor.name}, global level, no single place`}
+                                aria-label={`${slot.actor.name} No single place, global level`}
                                 aria-pressed={isSel}
                                 className={`flat-node level-global flat-badge${isSel ? ' is-sel' : ''}${!isRel ? ' is-dim' : ''}`}
                                 style={{ '--c': LEVEL_COLORS.global }}
@@ -778,6 +788,7 @@ export default function CaseActorMapFlat({
                             >
                                 <rect x={-slot.w / 2} y={-slot.h / 2} width={slot.w} height={slot.h} rx={slot.h / 2} className="flat-badge-rect" />
                                 <text y="4" className="flat-badge-text">{slot.actor.name}</text>
+                                {' '}
                                 <text y={slot.h / 2 + 12} className="flat-badge-cap">No single place</text>
                             </g>
                         );

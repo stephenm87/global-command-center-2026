@@ -257,7 +257,7 @@ export function CaseBriefingPrintContent({
                     {tour.statusSummary && (
                         <div className="gcc-print-subsection">
                             <h3>Status summary</h3>
-                            <p>{tour.statusSummary}</p>
+                            <p>{renderCitedText(tour.statusSummary, sourceByNumber)}</p>
                         </div>
                     )}
                     {tour.whyItMatters && (
@@ -270,7 +270,9 @@ export function CaseBriefingPrintContent({
                         <div className="gcc-print-subsection">
                             <h3>Confidence and uncertainty</h3>
                             {tour.confidence && <p><strong>Evidence confidence:</strong> {tour.confidence}</p>}
-                            {showUncertaintyLine && <p><strong>Uncertainty:</strong> {tour.uncertainty}</p>}
+                            {showUncertaintyLine && (
+                                <p><strong>Uncertainty:</strong> {renderCitedText(tour.uncertainty, sourceByNumber)}</p>
+                            )}
                         </div>
                     )}
                     {tour.editorialCaution && (
@@ -297,6 +299,9 @@ export function CaseBriefingPrintContent({
                                 onReady={onMapReady}
                             />
                         </div>
+                    )}
+                    {tour.actorMap?.boundaryNote && (
+                        <p className="gcc-print-note">{tour.actorMap.boundaryNote}</p>
                     )}
                     {locations.length > 0 && (
                         <ol className="gcc-print-locations">
@@ -472,7 +477,7 @@ export function CaseBriefingPrintContent({
                     {keyFigures.length > 0 && (
                         <div className="gcc-print-subsection">
                             <h3>Key figures</h3>
-                            <ul className="gcc-print-figures-grid">
+                            <ul className={`gcc-print-figures-grid${keyFigures.length === 3 ? ' gcc-print-figures-grid--3' : ''}`}>
                                 {keyFigures.map((fig, idx) => (
                                     <li key={`${fig.label}-${idx}`} className="gcc-print-key-figure">
                                         <span className="gcc-print-key-value">
@@ -553,11 +558,11 @@ export function CaseBriefingPrintContent({
                                     <li key={idx} className="gcc-print-debate-pair">
                                         <div>
                                             <h4>{pair.claimBy}</h4>
-                                            <p>{pair.claim}</p>
+                                            <p>{renderCitedText(pair.claim, sourceByNumber)}</p>
                                         </div>
                                         <div>
                                             <h4>{pair.counterBy}</h4>
-                                            <p>{pair.counterClaim}</p>
+                                            <p>{renderCitedText(pair.counterClaim, sourceByNumber)}</p>
                                         </div>
                                         {pair.sourceUrls?.length > 0 && (
                                             <div className="gcc-print-debate-sources">

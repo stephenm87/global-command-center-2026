@@ -950,7 +950,7 @@
 
 .stress-subtitle {
     font-size: 0.6rem;
-    color: #888;
+    color: #9fb3c4;
     font-style: italic;
     margin-top: 2px;
     letter-spacing: 0.5px;
@@ -1907,7 +1907,7 @@
     font-family: 'Orbitron', sans-serif;
     font-size: 0.6rem;
     font-weight: 900;
-    color: #888;
+    color: #a0b2c2;
     letter-spacing: 1px;
     text-transform: uppercase;
 }
@@ -2056,7 +2056,7 @@
     font-family: 'Orbitron', sans-serif;
     font-size: 0.7rem;
     font-weight: 900;
-    color: #888;
+    color: #a0b2c2;
     letter-spacing: 3px;
     text-transform: uppercase;
     margin-bottom: 0.8rem;
@@ -2261,7 +2261,7 @@
     padding-top: 8px;
     border-top: 1px solid rgba(255, 153, 0, 0.15);
     font-size: 0.6rem;
-    color: #666;
+    color: #9aa8b6;
     letter-spacing: 1px;
     text-transform: uppercase;
 }
@@ -2817,7 +2817,7 @@
 .risk-reason {
     font-family: 'Roboto Mono', monospace;
     font-size: 0.72rem;
-    color: #888;
+    color: #a8b6c4;
     line-height: 1.4;
     flex: 1;
 }
@@ -2833,7 +2833,7 @@
     font-family: 'Orbitron', sans-serif;
     font-size: 0.6rem;
     font-weight: 900;
-    color: #888;
+    color: #a0b2c2;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
@@ -2935,7 +2935,7 @@
     font-family: 'Orbitron', sans-serif;
     font-size: 0.65rem;
     font-weight: 700;
-    color: #666;
+    color: #9aa8b6;
     letter-spacing: 2px;
     padding: 0.6rem 0.9rem;
     cursor: pointer;
