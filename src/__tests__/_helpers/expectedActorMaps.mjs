@@ -33,6 +33,9 @@ export const EXPECTED_ACTOR_MAP_IDS = Object.freeze([
     'indonesia-nickel-development-bargain',
     'australia-meta-news-bargaining-tax',
     'eu-ai-act-transparency-implementation',
+    'bangladesh-ldc-graduation-decision',
+    'pacific-seabed-governance',
+    'who-pathogen-access-benefit-sharing',
 ]);
 
 export const EXPECTED_ACTOR_MAP_ID_SET = new Set(EXPECTED_ACTOR_MAP_IDS);

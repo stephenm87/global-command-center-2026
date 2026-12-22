@@ -955,7 +955,327 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "asOf": "Agreement adopted 20 May 2025",
                 "sourceUrl": "https://www.who.int/news/item/20-05-2025-world-health-assembly-adopts-historic-pandemic-agreement-to-make-the-world-more-equitable-and-safer-from-future-pandemics"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "South Africa",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict national boundaries across Africa and Asia, while WHO Pandemic Agreement talks span 194 member states.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/who-pabs-region.jpg",
+                    "bounds": [-12, -40, 116, 22],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/who-pabs-local.jpg",
+                    "bounds": [-6, -38, 48, 16],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Ethiopia",
+                    "latitude": 9.5,
+                    "longitude": 40.5,
+                    "gazetteer": "GeoNames 337996 (Federal Democratic Republic of Ethiopia)"
+                },
+                {
+                    "name": "South Africa",
+                    "latitude": -29.0,
+                    "longitude": 24.5,
+                    "gazetteer": "GeoNames 953987 (Republic of South Africa)"
+                },
+                {
+                    "name": "Indonesia",
+                    "latitude": -2.5,
+                    "longitude": 114.0,
+                    "gazetteer": "GeoNames 1643084 (Republic of Indonesia)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "africa-cdc-group",
+                    "name": "Africa CDC & Group",
+                    "level": "regional",
+                    "role": "African Union and African Group negotiators demanding enforceable PABS commercial contracts rather than voluntary charity after rejecting an inadequate March 2026 draft text.",
+                    "sourceUrl": "https://au.int/sites/default/files/pressreleases/46323-pr-Press_release_Ambassadors_workshop_23_April_2026_E_FINAL.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Addis Ababa",
+                        "latitude": 9.019,
+                        "longitude": 38.752,
+                        "gazetteer": "GeoNames 344979 (Addis Ababa, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "south-africa-labs",
+                    "name": "South Africa",
+                    "level": "local",
+                    "role": "Alerted WHO rapidly to Omicron in November 2021 only to face immediate travel bans, and later saw a licensed South African COVID-19 vaccine production line sit idle for lack of orders.",
+                    "sourceUrl": "https://www.afro.who.int/news/who-stands-african-nations-and-calls-borders-remain-open",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Cape Town",
+                        "latitude": -33.9249,
+                        "longitude": 18.4241,
+                        "gazetteer": "GeoNames 3369157 (Cape Town, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "ghana-covax",
+                    "name": "Ghana (Accra)",
+                    "level": "local",
+                    "role": "First country outside India to receive COVAX doses (600,000 on 24 February 2021), illustrating early pooling hopes before low-income coverage lagged below one-third by November 2023.",
+                    "sourceUrl": "https://www.who.int/news/item/24-02-2021-covid-19-vaccine-doses-shipped-by-the-covax-facility-head-to-ghana-marking-beginning-of-global-rollout",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Accra",
+                        "latitude": 5.556,
+                        "longitude": -0.1969,
+                        "gazetteer": "GeoNames 2306104 (Accra, Ghana)"
+                    }
+                },
+                {
+                    "id": "indonesia-samples",
+                    "name": "Indonesia",
+                    "level": "state",
+                    "role": "Withheld influenza samples in 2007 over unaffordable resulting vaccines, establishing the sovereign sample-sharing precedent behind today's WHO PABS annex negotiations.",
+                    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2600156",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Jakarta",
+                        "latitude": -6.2088,
+                        "longitude": 106.8456,
+                        "gazetteer": "GeoNames 1642911 (Jakarta, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "who-igwg",
+                    "name": "WHO & IGWG",
+                    "level": "global",
+                    "role": "Adopted the May 2025 Pandemic Agreement targeting rapid WHO access to 20% of pandemic product output and convenes the IGWG toward a May 2027 PABS annex deadline before 60-state ratification.",
+                    "sourceUrl": "https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "eu-pharma",
+                    "name": "EU & pharma",
+                    "level": "global",
+                    "role": "Wealthy buyer governments and pharmaceutical federations insisting technology transfer stay 'mutually agreed' and arguing PABS rules can encourage rather than compel company participation.",
+                    "sourceUrl": "https://healthpolicy-watch.news/countries-deem-pathogen-sharing-draft-agreement-inadequate-at-start-of-text-based-talks/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "covax-first-accra",
+                    "from": "who-igwg",
+                    "to": "ghana-covax",
+                    "label": "600k COVAX doses arrive",
+                    "type": "support",
+                    "side": -0.32,
+                    "sideFlat": 0.30,
+                    "noShadow": true,
+                    "text": "On 24 February 2021, 600,000 COVID-19 doses reached Accra via COVAX, yet fewer than one in three people in low-income states had received a dose by November 2023.",
+                    "sourceUrl": "https://www.who.int/news/item/24-02-2021-covid-19-vaccine-doses-shipped-by-the-covax-facility-head-to-ghana-marking-beginning-of-global-rollout",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "pabs-20pct-target",
+                    "from": "who-igwg",
+                    "to": "africa-cdc-group",
+                    "label": "Targets 20% output sharing",
+                    "type": "support",
+                    "side": -0.20,
+                    "sideFlat": 0.20,
+                    "noShadow": true,
+                    "text": "Adopted on 20 May 2025, the WHO Pandemic Agreement proposes trading rapid pathogen data sharing for WHO access targeting 20% of real-time pandemic production.",
+                    "sourceUrl": "https://www.who.int/news/item/20-05-2025-world-health-assembly-adopts-historic-pandemic-agreement-to-make-the-world-more-equitable-and-safer-from-future-pandemics",
+                    "steps": [1, 4, "all"]
+                },
+                {
+                    "id": "omicron-travel-bans",
+                    "from": "eu-pharma",
+                    "to": "south-africa-labs",
+                    "label": "Travel bans after Omicron",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "sideFlat": 0.24,
+                    "noShadow": true,
+                    "text": "Days after South Africa transparently alerted WHO to Omicron in November 2021, wealthy states imposed southern Africa flight bans condemned by WHO's regional director.",
+                    "sourceUrl": "https://www.afro.who.int/news/who-stands-african-nations-and-calls-borders-remain-open",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "africa-rejects-draft",
+                    "from": "africa-cdc-group",
+                    "to": "who-igwg",
+                    "label": "Demands binding PABS contracts",
+                    "type": "conflict",
+                    "side": 0.26,
+                    "sideFlat": -0.24,
+                    "noShadow": true,
+                    "text": "Rejecting a March 2026 draft text, the African Group insisted 'charity is not equity' and pressed for enforceable benefit-sharing contracts.",
+                    "sourceUrl": "https://healthpolicy-watch.news/tense-start-to-final-pandemic-agreement-talks-as-africa-rejects-new-draft-text/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "indonesia-sample-precedent",
+                    "from": "indonesia-samples",
+                    "to": "africa-cdc-group",
+                    "label": "2007 sample sovereignty lesson",
+                    "type": "support",
+                    "side": -0.32,
+                    "sideFlat": 0.28,
+                    "noShadow": true,
+                    "text": "Indonesia's 2007 decision to withhold influenza samples over unaffordable vaccines anchored Global South demands to fix access duties before sharing pathogen data.",
+                    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2600156",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "voluntary-tech-transfer",
+                    "from": "eu-pharma",
+                    "to": "africa-cdc-group",
+                    "label": "Resists mandatory tech transfer",
+                    "type": "conflict",
+                    "side": -0.16,
+                    "sideFlat": 0.16,
+                    "noShadow": true,
+                    "text": "The EU and pharmaceutical industry opposed compulsory payments or tech transfer, keeping Pandemic Agreement technology transfer 'as mutually agreed.'",
+                    "sourceUrl": "https://healthpolicy-watch.news/countries-deem-pathogen-sharing-draft-agreement-inadequate-at-start-of-text-based-talks/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "idle-vaccine-lines",
+                    "from": "south-africa-labs",
+                    "to": "africa-cdc-group",
+                    "label": "Licensed lines sit idle",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Even with licensed COVID-19 vaccine capacity in South Africa, production lines sat idle for lack of guaranteed procurement orders.",
+                    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12481221/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "igwg-may2027-target",
+                    "from": "who-igwg",
+                    "to": "indonesia-samples",
+                    "label": "May 2027 annex target",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "Meeting in November 2026, the IGWG set January 2027 talks toward May 2027 PABS annex adoption before the Agreement can open for 60-state ratification.",
+                    "sourceUrl": "https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "PABS bargain",
+                    "note": "Not drawn: By November 2023, nearly four in five residents of high-income countries had received a COVID-19 dose compared with fewer than one in three in low-income states (PMC).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": 2.0, "lng": 21.0, "dist": 0.50, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "who-igwg" },
+                        { "id": "ghana-covax", "preferredSide": "t", "note": "First COVAX shipment" },
+                        { "id": "africa-cdc-group", "preferredSide": "r", "note": "20% output target" }
+                    ],
+                    "connections": ["covax-first-accra", "pabs-20pct-target"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Equity design",
+                    "note": "Not drawn: Speaking for the African Group in Geneva, Zimbabwe warned that benefit sharing without legal enforceability becomes charity rather than equity (Health Policy Watch).",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": -12.0, "lng": 60.0, "dist": 0.92, "tilt": 14 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "who-igwg" },
+                        { "id": "eu-pharma" },
+                        { "id": "africa-cdc-group", "preferredSide": "t", "note": "Apr 2026 common stance" },
+                        { "id": "south-africa-labs", "preferredSide": "r", "note": "Nov 2021 Omicron alert" },
+                        { "id": "indonesia-samples", "preferredSide": "b", "note": "2007 flu sample hold" }
+                    ],
+                    "connections": ["omicron-travel-bans", "africa-rejects-draft", "indonesia-sample-precedent"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Tech & orders",
+                    "note": "Not drawn: Independent legal scholars characterize the Pandemic Agreement's 'mutually agreed' technology-transfer clause as effectively voluntary (EJIL:Talk!).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": -13.0, "lng": 28.5, "dist": 0.56, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "eu-pharma" },
+                        { "id": "africa-cdc-group", "preferredSide": "r", "note": "Seeks binding contracts" },
+                        { "id": "south-africa-labs", "preferredSide": "r", "note": "Idle vaccine lines" }
+                    ],
+                    "connections": ["voluntary-tech-transfer", "idle-vaccine-lines"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "2027 annex",
+                    "note": "Not drawn: The Agreement confirms WHO cannot impose national lockdowns or mandates, lacks formal compliance sanctions, and had no US participation as of September 2025 (WHO; PMC; EJIL:Talk!).",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": 1.0, "lng": 72.0, "dist": 0.78, "tilt": 15 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "who-igwg" },
+                        { "id": "africa-cdc-group", "preferredSide": "l", "note": "60-state ratification gate" },
+                        { "id": "indonesia-samples", "preferredSide": "b", "note": "Jan 2027 IGWG round" }
+                    ],
+                    "connections": ["pabs-20pct-target", "igwg-may2027-target"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking WHO and IGWG negotiators, EU and industry blocs, Africa CDC and the African Group, South African labs, Ghana's COVAX rollout, and Indonesia.",
+                    "note": "Not drawn: Geneva's IGWG talks and 194 WHO member capitals determine whether 60 ratifications follow the May 2027 annex deadline.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 1.0, "lng": 72.8, "dist": 1.85, "tilt": 14 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "africa-pabs-cluster",
+                            "name": "Africa: 3",
+                            "note": "Tap to list",
+                            "level": "regional",
+                            "lat": 9.019,
+                            "lng": 38.752,
+                            "preferredSide": "r",
+                            "memberIds": ["ghana-covax", "africa-cdc-group", "south-africa-labs"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "who-igwg" },
+                        { "id": "eu-pharma" },
+                        { "id": "ghana-covax" },
+                        { "id": "africa-cdc-group" },
+                        { "id": "south-africa-labs" },
+                        { "id": "indonesia-samples", "preferredSide": "b" }
+                    ],
+                    "connections": [
+                        "covax-first-accra",
+                        "pabs-20pct-target",
+                        "omicron-travel-bans",
+                        "africa-rejects-draft",
+                        "indonesia-sample-precedent",
+                        "voluntary-tech-transfer",
+                        "idle-vaccine-lines",
+                        "igwg-may2027-target"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "ottawa-mine-ban-treaty-exits",
