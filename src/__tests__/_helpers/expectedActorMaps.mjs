@@ -25,6 +25,10 @@ export const EXPECTED_ACTOR_MAP_IDS = Object.freeze([
     'western-sahara-autonomy-self-determination',
     'haiti-security-legitimacy-haitian-ownership',
     'kyrgyzstan-tajikistan-border-peace',
+    'usmca-2026-joint-review',
+    'mekong-energy-food-bargain',
+    'amazon-indigenous-co-governance',
+    'rio-bravo-rio-grande-water-treaty',
 ]);
 
 export const EXPECTED_ACTOR_MAP_ID_SET = new Set(EXPECTED_ACTOR_MAP_IDS);

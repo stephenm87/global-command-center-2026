@@ -2,6 +2,18 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-12-22 - Antigravity - PR #84 Batch 7 Actor Maps (`feat/actor-map-rollout-7`; DO NOT MERGE - awaiting owner sign-off)
+- **Prior Live Merge (`main` at `cdf2af4`):** Squash-merged PR #83 (`feat/actor-map-rollout-6`, Batch 6: Libya, Western Sahara, Haiti, Kyrgyzstan-Tajikistan -> `26` of 40 actor maps), deleted remote/local branch, passed `CI` and `Secret Scan` on `cdf2af4`, and verified live production (`https://globalcommandcenter2026.netlify.app`) at `1440x900` with `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
+- **Batch 7 (`feat/actor-map-rollout-7`, PR #84; strictly data, terrain assets, and `expectedActorMaps.mjs` registry only - `0` component/test edits, `KNOWN_MAIN_PLACE_GRAZES`, `countries-50m.json`, and `source-health-targets.json` untouched):**
+  - Added 4 interactive 3D/2D `actorMap` rollouts (`26 -> 30` of 40 active briefings), each grounded solely in existing briefing sources with GeoNames-verified coordinates, neutral disputed-border `boundaryNote`, `0` U+2014 em dashes, and `0` clusters in numbered steps:
+    - `usmca-2026-joint-review` (`src/cases/active/americas-caribbean-2026.mjs`): `6` actors, `9` connections, USMCA/CUSMA/T-MEC `bloc`, 4 steps + `all`, `east-corridor-cluster` in `step all`, `usmca-{region,local}.{jpg,webp}` (`<= 281 KB` JPG / `139 KB` WebP).
+    - `mekong-energy-food-bargain` (`src/cases/active/asia-pacific-2026.mjs`): `7` actors, `9` connections, Mekong River Commission `bloc`, 5 steps + `all`, `mekong-corridor-cluster` in `step all`, `mekong-{region,local}.{jpg,webp}` (`<= 420 KB` JPG / `203 KB` WebP).
+    - `amazon-indigenous-co-governance` (`src/cases/active/americas-caribbean-2026.mjs`): `6` actors, `8` connections, ACTO `bloc`, 4 steps + `all`, `west-amazon-cluster` + `east-amazon-cluster` in `step all`, `amazon-{region,local}.{jpg,webp}` (`<= 238 KB` JPG / `106 KB` WebP).
+    - `rio-bravo-rio-grande-water-treaty` (`src/cases/active/americas-caribbean-2026.mjs`): `5` actors, `8` connections, 4 steps + `all`, `upper-border-cluster` in `step all`, `rio-bravo-{region,local}.{jpg,webp}` (`<= 445 KB` JPG / `236 KB` WebP).
+  - Updated `scripts/fetch-actor-map-assets.mjs` (8 new NASA Blue Marble terrain specs) and `src/__tests__/_helpers/expectedActorMaps.mjs` (`26 -> 30`).
+- **Verified:** `npm run sources:manifest` (`557` targets / `40` cases), `npm run content:voice-check` (`40/40` clean, `0` issues), `npm test` (`108/108` passing across 1440px/390px 3D & flat geometry, zero overlaps, zero U+2014 em dashes), `npm run build` (`✓ built in 11.88s`).
+- **Unfinished / Next:** Complete CI + Deploy Preview #84 browser QA across `1440x900` and `390x844`; hold PR #84 for explicit owner sign-off.
+
 ## 2026-12-22 - Antigravity - PR #83 Batch 6 Actor Maps (`feat/actor-map-rollout-6`; DO NOT MERGE - awaiting owner sign-off)
 - **Prior Live Merge (`main` at `faeb541`):** Squash-merged PR #82 (`feat/actor-map-rollout-5`, Batch 5: Eastern DRC, Syria, Guyana-Venezuela, Greenland -> `22` of 40 actor maps), deleted remote/local branch, passed `CI` and `Secret Scan` on `faeb541`, and verified live production (`https://globalcommandcenter2026.netlify.app`) at `1440x900` with `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
 - **Batch 6 (`feat/actor-map-rollout-6`, PR #83; data, terrain assets, `expectedActorMaps.mjs`, and non-pilot test fixture selection only - `0` component edits, `0` loosened assertions, `KNOWN_MAIN_PLACE_GRAZES`, `countries-50m.json`, and `source-health-targets.json` untouched):**

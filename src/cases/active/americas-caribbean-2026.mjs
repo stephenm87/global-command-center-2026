@@ -1277,7 +1277,342 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "caseId": "eu-ai-act-transparency-implementation",
                 "note": "Contrast Washington's bilateral tariff leverage in North America with Brussels' single-market product rules."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "United States of America",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict national boundaries across North America, not customs corridors or sector-specific tariff lines.",
+            "bloc": {
+                "name": "USMCA / CUSMA / T-MEC",
+                "members": ["Canada", "Mexico", "United States of America"]
+            },
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/usmca-region.jpg",
+                    "bounds": [-126, 12, -58, 58],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/usmca-local.jpg",
+                    "bounds": [-106, 16, -70, 48],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "United States",
+                    "latitude": 38.0,
+                    "longitude": -102.0,
+                    "gazetteer": "GeoNames 6252001 (United States of America)"
+                },
+                {
+                    "name": "Canada",
+                    "latitude": 52.0,
+                    "longitude": -96.0,
+                    "gazetteer": "GeoNames 6251999 (Canada)"
+                },
+                {
+                    "name": "Mexico",
+                    "latitude": 24.0,
+                    "longitude": -102.5,
+                    "gazetteer": "GeoNames 3996063 (United Mexican States)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "us-ustr",
+                    "name": "US (USTR)",
+                    "level": "state",
+                    "role": "USTR Ambassador Jamieson Greer declined a 16-year extension on 1 July 2026, triggering annual reviews until 2036, kept 25 percent auto duties, and opened comments for the 2027 review.",
+                    "sourceUrl": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Washington, D.C.",
+                        "latitude": 38.8951,
+                        "longitude": -77.0364,
+                        "gazetteer": "GeoNames 4140963 (Washington, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "canada-brampton",
+                    "name": "Canada & Brampton",
+                    "level": "state",
+                    "role": "Ottawa backed renewal amid C$3.5 billion in daily US-Canada trade, later retaliated against August 50 percent US tariffs, and faced backlash over Stellantis's November 2026 Brampton plant sale.",
+                    "sourceUrl": "https://www.canada.ca/en/global-affairs/news/2026/07/statement-by-minister-leblanc-following-trilateral-cusma-joint-review-meeting.html",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Brampton, Ontario",
+                        "latitude": 43.7315,
+                        "longitude": -79.7624,
+                        "gazetteer": "GeoNames 5907364 (Brampton, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "mexico-city-gov",
+                    "name": "Mexico",
+                    "level": "state",
+                    "role": "President Claudia Sheinbaum and Economy Secretary Marcelo Ebrard backed USMCA extension as over 80 percent of Mexican exports enter the US duty-free, while negotiating auto and free-riding rules.",
+                    "sourceUrl": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/joint-statement-ambassador-jamieson-greer-and-mexican-secretary-economy-marcelo-ebrard",
+                    "location": {
+                        "kind": "area",
+                        "label": "Mexico",
+                        "countries": ["Mexico"],
+                        "anchor": {
+                            "latitude": 19.4326,
+                            "longitude": -99.1332,
+                            "gazetteer": "GeoNames 3530597 (Mexico City, matched to map.locations)"
+                        }
+                    }
+                },
+                {
+                    "id": "midwest-farm-groups",
+                    "name": "Farm & food groups",
+                    "level": "local",
+                    "role": "Nearly 160 North American farm and food groups, including corn growers and dairy producers selling over 40 percent of US dairy exports to neighbors, urged renewal to preserve roughly US$700/year in household savings.",
+                    "sourceUrl": "https://ipmnewsroom.org/trump-says-the-u-s-doesnt-need-a-trade-deal-with-its-neighbors-farm-groups-push-hard-for-renewal/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Des Moines, Iowa",
+                        "latitude": 41.5868,
+                        "longitude": -93.625,
+                        "gazetteer": "GeoNames 4853828 (Des Moines, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "auto-labor-coalition",
+                    "name": "Unifor & UAW",
+                    "level": "global",
+                    "role": "North American auto, steel, machinist, and carpenter unions urging a rewritten worker-centered pact while citing 88 percent lower Mexican manufacturing wages and the Brampton assembly plant sale.",
+                    "sourceUrl": "https://uaw.org/hundreds-of-uaw-members-speak-out-for-new-trade-deal-as-uaw-outlines-priorities-for-worker-centered-trade/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "non-party-exporters",
+                    "name": "Sec. 301 states",
+                    "level": "global",
+                    "role": "Fourteen economies targeted by November 2026 USTR Section 301 excess-capacity findings (with no finding on Mexico for now) as Washington and Mexico City addressed non-party free-riding.",
+                    "sourceUrl": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "us-declines-extension",
+                    "from": "us-ustr",
+                    "to": "canada-brampton",
+                    "label": "Declines 16-year renewal",
+                    "type": "pressure",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "On 1 July 2026, USTR told Canada and Mexico that Washington would not extend USMCA as written, keeping the pact in force until 2036 under mandatory annual reviews.",
+                    "sourceUrl": "https://www.whitecase.com/insight-alert/usmca-2026-joint-review-united-states-declines-extend-agreement-triggering-annual",
+                    "steps": [1, 2, "all"]
+                },
+                {
+                    "id": "stellantis-plant-sale",
+                    "from": "auto-labor-coalition",
+                    "to": "canada-brampton",
+                    "label": "Protests Brampton sale",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "On 9 November 2026, Unifor condemned Stellantis's sale of the Brampton Assembly Plant to defence contractor Roshel as a betrayal amid the US-Canada tariff conflict.",
+                    "sourceUrl": "https://autotalks.uniforautohub.ca/sale_of_brampton_assembly_plant_a_betrayal_by_stellantis",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "us-auto-tariffs-mexico",
+                    "from": "us-ustr",
+                    "to": "mexico-city-gov",
+                    "label": "25% auto duties kept",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Washington kept 25 percent duties on imported cars and parts despite USMCA's 75 percent regional value threshold as the US auto deficit with Mexico reached US$138.2 billion in 2024.",
+                    "sourceUrl": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/2026%20USMCA%20Autos%20Report%20to%20Congress_070126.pdf",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "unions-urge-rewrite",
+                    "from": "auto-labor-coalition",
+                    "to": "us-ustr",
+                    "label": "88% wage gap warning",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "On 30 June 2026 in Washington, Rep. Rosa DeLauro and major unions urged ministers not to rubber-stamp USMCA, citing 88 percent lower manufacturing wages in Mexico.",
+                    "sourceUrl": "https://delauro.house.gov/media-center/press-releases/officials-must-use-july-1-usmca-six-year-review-ministerial-meeting",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "greer-sheinbaum-talks",
+                    "from": "mexico-city-gov",
+                    "to": "us-ustr",
+                    "label": "Backs renewal; >80% duty-free",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "On 23 July 2026 in Mexico City, Ambassador Greer and President Sheinbaum continued bilateral talks after Economy Secretary Ebrard highlighted that over 80 percent of Mexican exports enter duty-free.",
+                    "sourceUrl": "https://www.gob.mx/se/prensa/quinta-reunion-de-la-comision-de-libre-comercio-del-t-mec-proceso-de-revision-conjunta-previsto-en-el-articulo-34-7?idiom=es-MX",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "section301-excess-capacity",
+                    "from": "non-party-exporters",
+                    "to": "us-ustr",
+                    "label": "14 Sec. 301 findings",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "In November 2026, USTR announced Section 301 excess-capacity determinations against 14 economies while making no finding on Mexico as bilateral free-riding talks continued.",
+                    "sourceUrl": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "farm-chains-north",
+                    "from": "midwest-farm-groups",
+                    "to": "canada-brampton",
+                    "label": "40%+ dairy; cross-border hogs",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Canadian farmers ship live hogs to US processors before pork returns north, and North American neighbors buy over 40 percent of US dairy exports by value.",
+                    "sourceUrl": "https://www.fb.org/intel/policy/usmca-reviewing-the-backbone-of-north-american-agriculture-trade",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "farmers-urge-renewal",
+                    "from": "midwest-farm-groups",
+                    "to": "us-ustr",
+                    "label": "160 groups; $700/yr savings",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Nearly 160 farm and food groups urged renewal at the World Pork Expo in Des Moines, citing Purdue research that NAFTA and USMCA tariff cuts save US households about US$700 a year.",
+                    "sourceUrl": "https://www.ncga.com/stay-informed/media/in-the-news/article/2026/07/ncga-emphasizes-usmca-importance-to-corn-growers-calls-for-renewal",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "us-canada-tariff-clash",
+                    "from": "canada-brampton",
+                    "to": "us-ustr",
+                    "label": "50% tariff; Ottawa retaliation",
+                    "type": "conflict",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "After Washington placed a 50 percent tariff on US$20 billion of Canadian goods in August 2026, Prime Minister Mark Carney recalled negotiators and imposed retaliatory duties in September.",
+                    "sourceUrl": "https://www.supplychaindive.com/news/ustr-initiates-next-stage-of-usmca-review/832285/",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Annual reviews",
+                    "note": "Not drawn: Ohio corn grower Jed Bower urged long-term certainty as US-Canada trade reached C$3.5 billion a day in 2025; without renewal, USMCA faces annual reviews until 2036 (NCGA; White & Case).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 41.2, "lng": -78.5, "dist": 0.26, "tilt": 20 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "auto-labor-coalition" },
+                        { "id": "canada-brampton", "preferredSide": "l", "note": "C$3.5B/day trade" },
+                        { "id": "us-ustr", "preferredSide": "r", "note": "1 Jul 2026 review" }
+                    ],
+                    "connections": ["us-declines-extension", "stellantis-plant-sale"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Labor & tariffs",
+                    "note": "Not drawn: Canadian Minister Dominic LeBlanc sought talks on steel, auto, and lumber duties alongside USMCA's 75 percent regional auto-content threshold (Global Affairs Canada; USTR).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 31.5, "lng": -85.5, "dist": 0.80, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "auto-labor-coalition" },
+                        { "id": "canada-brampton", "preferredSide": "l", "note": "Steel & lumber talks" },
+                        { "id": "us-ustr", "preferredSide": "r", "note": "$138B auto deficit" },
+                        { "id": "mexico-city-gov", "preferredSide": "r", "note": "75% auto content rule" }
+                    ],
+                    "connections": ["us-declines-extension", "us-auto-tariffs-mexico", "unions-urge-rewrite"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Supply chains",
+                    "note": "Not drawn: Bilateral talks in Mexico City covered cars, steel, aluminum, farming, labor, and digital payments while addressing non-party transshipment (USTR; Secretaria de Economia).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 32.5, "lng": -88.5, "dist": 0.78, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "non-party-exporters" },
+                        { "id": "midwest-farm-groups", "preferredSide": "l", "note": "Integrated hog & dairy" },
+                        { "id": "canada-brampton", "preferredSide": "t", "note": "Live hog exports" },
+                        { "id": "us-ustr", "preferredSide": "r", "note": "Bilateral rounds" },
+                        { "id": "mexico-city-gov", "preferredSide": "b", "note": "23 Jul 2026 talks" }
+                    ],
+                    "connections": ["greer-sheinbaum-talks", "section301-excess-capacity", "farm-chains-north"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Tariff clash",
+                    "note": "Not drawn: In October 2026, USTR opened public comments running into January 2027 ahead of the next scheduled joint review in July 2027 (USTR; Supply Chain Dive).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 41.2, "lng": -85.5, "dist": 0.44, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "midwest-farm-groups", "preferredSide": "l", "note": "World Pork Expo appeal" },
+                        { "id": "canada-brampton", "preferredSide": "t", "note": "Sep 2026 retaliation" },
+                        { "id": "us-ustr", "preferredSide": "r", "note": "2027 review comments" }
+                    ],
+                    "connections": ["farmers-urge-renewal", "us-canada-tariff-clash"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking USTR in Washington, Canada and Brampton, Mexico, North American farm and food groups, auto unions, and Section 301 economies.",
+                    "note": "Not drawn: Annual USMCA reviews continue through 2036 unless all three governments agree to a 16-year renewal.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 32.5, "lng": -88.5, "dist": 0.84, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "east-corridor-cluster",
+                            "name": "US-Canada east: 2",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 41.3,
+                            "lng": -78.4,
+                            "preferredSide": "r",
+                            "memberIds": ["us-ustr", "canada-brampton"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "auto-labor-coalition" },
+                        { "id": "non-party-exporters" },
+                        { "id": "us-ustr" },
+                        { "id": "canada-brampton" },
+                        { "id": "midwest-farm-groups", "preferredSide": "l" },
+                        { "id": "mexico-city-gov", "preferredSide": "b" }
+                    ],
+                    "connections": [
+                        "us-declines-extension",
+                        "stellantis-plant-sale",
+                        "us-auto-tariffs-mexico",
+                        "unions-urge-rewrite",
+                        "greer-sheinbaum-talks",
+                        "section301-excess-capacity",
+                        "farm-chains-north",
+                        "farmers-urge-renewal",
+                        "us-canada-tariff-clash"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "haiti-security-legitimacy-haitian-ownership",
@@ -2418,7 +2753,346 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "caseId": "vanuatu-pacific-icj-climate-opinion",
                 "note": "Compare Indigenous legal advocacy at the Inter-American Court with Pacific small-island states using international law for climate accountability."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Brazil",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict national boundaries, not Indigenous territorial jurisdictions or overlapping oil concession blocks.",
+            "bloc": {
+                "name": "ACTO (Amazon states)",
+                "members": ["Bolivia", "Brazil", "Colombia", "Ecuador", "Guyana", "Peru", "Suriname", "Venezuela"]
+            },
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/amazon-region.jpg",
+                    "bounds": [-84, -14, -40, 12],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/amazon-local.jpg",
+                    "bounds": [-81, -8, -45, 8],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Brazil",
+                    "latitude": -5.5,
+                    "longitude": -56.0,
+                    "gazetteer": "GeoNames 3469034 (Federative Republic of Brazil)"
+                },
+                {
+                    "name": "Colombia",
+                    "latitude": 2.5,
+                    "longitude": -72.0,
+                    "gazetteer": "GeoNames 3686110 (Republic of Colombia)"
+                },
+                {
+                    "name": "Peru",
+                    "latitude": -7.5,
+                    "longitude": -75.0,
+                    "gazetteer": "GeoNames 3932488 (Republic of Peru)"
+                },
+                {
+                    "name": "Ecuador",
+                    "latitude": -1.0,
+                    "longitude": -78.5,
+                    "gazetteer": "GeoNames 3658394 (Republic of Ecuador)"
+                },
+                {
+                    "name": "Venezuela",
+                    "latitude": 7.0,
+                    "longitude": -66.0,
+                    "gazetteer": "GeoNames 3625428 (Bolivarian Republic of Venezuela)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "acto-bogota",
+                    "name": "ACTO & MAPI",
+                    "level": "regional",
+                    "role": "Eight-country Amazon Cooperation Treaty Organization that approved the Amazonian Indigenous Peoples Mechanism (MAPI) co-presidency and Bogota Declaration in August 2025.",
+                    "sourceUrl": "https://otca.org/en/otca-gives-historic-green-light-to-indigenous-rights-in-the-amazon/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Bogota",
+                        "latitude": 4.711,
+                        "longitude": -74.0721,
+                        "gazetteer": "GeoNames 3688689 (Bogota, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "brazil-belem",
+                    "name": "Brazil & COP30",
+                    "level": "state",
+                    "role": "Hosted COP30 in Belem, launched the Tropical Forest Forever Facility, advanced tenure across over 17 million acres, and backed Petrobras offshore exploration near northern Indigenous coasts.",
+                    "sourceUrl": "https://cop30.br/en/news-about-cop30/2025/nov25/over-usd-5-5-billion-announced-for-tropical-forest-forever-facility-as-53-countries-endorse-the-historic-tfff-launch-declaration",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Belem",
+                        "latitude": -1.4558,
+                        "longitude": -48.4902,
+                        "gazetteer": "GeoNames 3405870 (Belem, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "sarayaku-pastaza",
+                    "name": "Sarayaku & Pastaza",
+                    "level": "local",
+                    "role": "Kichwa nation in southeastern Ecuador confronting 2.12 million hectares of overlapping Southeast Oil Round blocks while sharing its Kawsak Sacha legal framework and 2012 FPIC victory.",
+                    "sourceUrl": "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Sarayaku / Pastaza",
+                        "latitude": -1.733,
+                        "longitude": -77.483,
+                        "gazetteer": "GeoNames 3651404 (Pastaza Province, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "oiapoque-leaders",
+                    "name": "Oiapoque",
+                    "level": "local",
+                    "role": "Galibi Marworno and Karipuna leaders in northern Brazil who sued over Petrobras offshore drilling in 2025 and visited Sarayaku in August 2026 to coordinate legal strategies.",
+                    "sourceUrl": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Oiapoque",
+                        "latitude": 3.8408,
+                        "longitude": -51.835,
+                        "gazetteer": "GeoNames 3393571 (Oiapoque, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "tfff-donors",
+                    "name": "TFFF & World Bank",
+                    "level": "global",
+                    "role": "66 countries pledged over US$6.7 billion for the Tropical Forest Forever Facility with the World Bank as trustee and a 20 percent Indigenous allocation, alongside a US$1.8 billion tenure pledge.",
+                    "sourceUrl": "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "iachr-courts",
+                    "name": "Rights courts",
+                    "level": "global",
+                    "role": "Inter-American Court of Human Rights (2012 Sarayaku consultation ruling and August 2026 follow-up) and Ecuador's Ombudsman ruling that unconsulted Block 22 planning violated Waorani rights.",
+                    "sourceUrl": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "acto-approves-mapi",
+                    "from": "acto-bogota",
+                    "to": "sarayaku-pastaza",
+                    "label": "Creates MAPI co-presidency",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "On 21 August 2025 in Bogota, all eight ACTO states approved MAPI by consensus after 18 sessions, pairing one state and one Indigenous delegate per country to issue policy recommendations.",
+                    "sourceUrl": "https://coicamazonia.org/13933-2/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "bogota-forest-pledge",
+                    "from": "acto-bogota",
+                    "to": "brazil-belem",
+                    "label": "17% deforested warning",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Presidents adopted the Bogota Declaration as ACTO Secretary-General Martin von Hildebran warned 17 percent of the Amazon is already deforested, approaching a 25 percent tipping threshold.",
+                    "sourceUrl": "https://otca.org/en/amazonian-presidents-approve-the-bogota-declaration-with-initiatives-to-strengthen-forest-preservation/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "tfff-funds-belem",
+                    "from": "tfff-donors",
+                    "to": "brazil-belem",
+                    "label": "$6.7B pledged; 20% share",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "At COP30 in Belem, 66 countries pledged over US$6.7 billion for TFFF (short of Brazil's US$25B target) with rules directing at least 20 percent to Indigenous peoples and local communities.",
+                    "sourceUrl": "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "tfff-tenure-pledge",
+                    "from": "tfff-donors",
+                    "to": "sarayaku-pastaza",
+                    "label": "$1.8B global tenure pledge",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "More than 900 Indigenous delegates joined COP30 debates as donors announced a renewed US$1.8 billion global tenure pledge alongside Brazil's 17-million-acre tenure push.",
+                    "sourceUrl": "https://rainforestfoundation.org/the-amazon-spoke-did-world-leaders-at-cop30-listen/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "petrobras-offshore",
+                    "from": "brazil-belem",
+                    "to": "oiapoque-leaders",
+                    "label": "Petrobras offshore exploration",
+                    "type": "pressure",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "State-backed Petrobras began offshore oil exploration near Galibi Marworno and Karipuna territories around Oiapoque as basin-wide oil blocks overlap over 76.5 million acres of Indigenous land.",
+                    "sourceUrl": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "ombudsman-flags-oil",
+                    "from": "iachr-courts",
+                    "to": "sarayaku-pastaza",
+                    "label": "Flags 2.12M-ha oil blocks",
+                    "type": "pressure",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "Ecuador's planned Southeast Oil Round overlaps 2.12 million hectares across 521+ communities weeks after Ecuador's Ombudsman ruled unconsulted Block 22 planning violated Waorani rights.",
+                    "sourceUrl": "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "chiefs-visit-sarayaku",
+                    "from": "oiapoque-leaders",
+                    "to": "sarayaku-pastaza",
+                    "label": "August 2026 Kawsak Sacha",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "In August 2026, Brazilian chiefs Guisel Marworno and Wagner Karipuna traveled up Ecuador's Bobonaza River to study Sarayaku's Living Forest strategy and join its court follow-up.",
+                    "sourceUrl": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "sarayaku-fpic-ruling",
+                    "from": "iachr-courts",
+                    "to": "oiapoque-leaders",
+                    "label": "FPIC legal precedent",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Having sued over Brazilian offshore drilling in 2025, Indigenous leaders link national ombudsmen and the Inter-American Court's 2012 consultation ruling into cross-border legal leverage.",
+                    "sourceUrl": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "MAPI co-governance",
+                    "note": "Not drawn: Indigenous coalitions declared 'We are climate and environmental authorities', though MAPI issues recommendations rather than binding orders over national permits (COICA; Mongabay).",
+                    "levels": ["local", "state", "regional"],
+                    "cam": { "lat": 0.8, "lng": -63.0, "dist": 0.72, "tilt": 16 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "acto-bogota", "preferredSide": "t", "note": "Aug 2025 summit" },
+                        { "id": "sarayaku-pastaza", "preferredSide": "b", "note": "Indigenous voice" },
+                        { "id": "brazil-belem", "preferredSide": "r", "note": "8-state pact" }
+                    ],
+                    "connections": ["acto-approves-mapi", "bogota-forest-pledge"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Forest finance",
+                    "note": "Not drawn: Donor pledges lagged Brazil's initial US$25B sovereign goal meant to leverage US$100B in private capital, shifting organizers toward a US$10B end-2026 target (COP30; Rainforest Foundation).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -1.5, "lng": -63.0, "dist": 0.72, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "tfff-donors" },
+                        { "id": "sarayaku-pastaza", "preferredSide": "l", "note": "Local stewardship" },
+                        { "id": "brazil-belem", "preferredSide": "r", "note": "COP30 TFFF launch" }
+                    ],
+                    "connections": ["tfff-funds-belem", "tfff-tenure-pledge"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Subsoil vs land",
+                    "note": "Not drawn: Across the Amazon, state subsoil claims overlap over 76.5 million acres of Indigenous land with oil and gas blocks, including 100 percent of Andwa and Shiwiar lands (Amazon Frontlines).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 0.5, "lng": -63.5, "dist": 0.74, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "iachr-courts" },
+                        { "id": "sarayaku-pastaza", "preferredSide": "l", "note": "97% of 13 blocks overlap" },
+                        { "id": "oiapoque-leaders", "preferredSide": "t", "note": "2025 offshore lawsuit" },
+                        { "id": "brazil-belem", "preferredSide": "r", "note": "State subsoil claim" }
+                    ],
+                    "connections": ["petrobras-offshore", "ombudsman-flags-oil"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Legal networks",
+                    "note": "Not drawn: Defenders face rising intimidation, with Brazil ranked second-deadliest globally for environmental defenders the prior year (Inside Climate News).",
+                    "levels": ["local", "global"],
+                    "cam": { "lat": 1.0, "lng": -64.5, "dist": 0.80, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "iachr-courts" },
+                        { "id": "sarayaku-pastaza", "preferredSide": "l", "note": "2012 FPIC victory" },
+                        { "id": "oiapoque-leaders", "preferredSide": "b", "note": "Legal alliance" }
+                    ],
+                    "connections": ["chiefs-visit-sarayaku", "sarayaku-fpic-ruling"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking ACTO/MAPI in Bogota, Brazil and COP30 in Belem, Sarayaku and Oiapoque Indigenous nations, TFFF donors, and regional rights courts.",
+                    "note": "Not drawn: Hundreds of basin Indigenous organizations coordinate through COICA across all eight Amazon treaty states.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 1.2, "lng": -63.5, "dist": 0.94, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "west-amazon-cluster",
+                            "name": "West Amazon: 2",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": 1.5,
+                            "lng": -75.8,
+                            "preferredSide": "b",
+                            "memberIds": ["acto-bogota", "sarayaku-pastaza"]
+                        },
+                        {
+                            "id": "east-amazon-cluster",
+                            "name": "East Amazon: 2",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 1.2,
+                            "lng": -50.2,
+                            "preferredSide": "b",
+                            "memberIds": ["brazil-belem", "oiapoque-leaders"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "tfff-donors" },
+                        { "id": "iachr-courts" },
+                        { "id": "acto-bogota" },
+                        { "id": "sarayaku-pastaza" },
+                        { "id": "brazil-belem" },
+                        { "id": "oiapoque-leaders" }
+                    ],
+                    "connections": [
+                        "acto-approves-mapi",
+                        "bogota-forest-pledge",
+                        "tfff-funds-belem",
+                        "tfff-tenure-pledge",
+                        "petrobras-offshore",
+                        "ombudsman-flags-oil",
+                        "chiefs-visit-sarayaku",
+                        "sarayaku-fpic-ruling"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "rio-bravo-rio-grande-water-treaty",
@@ -2828,7 +3502,311 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "narration": "Emergency deals expose why neither country can isolate its half of the watershed [7][9]. Under the same 1944 treaty, the United States sends 1.5 million acre-feet yearly from the overstretched Colorado River to northwest Mexico, tying both governments into mutual vulnerability [7]. Even along the lower Rio Grande, municipal water physically rides inside agricultural irrigation canals to reach city treatment plants [6][9]. When farms lose river allocations, urban delivery systems lose pressure too.\n\nIBWC Commissioner Maria-Elena Giner captured the limits of unilateral force in El Paso: \"Mexico is a sovereign country. And our tool is influence\" [9]. The February 2026 bilateral plan pairs monthly coordination with long-term conservation, while Texas cities explore brackish groundwater and reuse projects [4][6]. Hidalgo County Judge Richard Cortez urged balancing municipal and farm needs rather than pitting neighbors against each other [6]. Hydrological interdependence turns border water from a zero-sum dispute into shared survival.",
                 "focusQuestion": "What data and decision process would let communities on both sides evaluate scarcity and burden-sharing together?"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Mexico",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict the international US-Mexico boundary, not watershed sub-basins or irrigation districts.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/rio-bravo-region.jpg",
+                    "bounds": [-118, 14, -88, 38],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/rio-bravo-local.jpg",
+                    "bounds": [-109, 23, -95, 34],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Mexico",
+                    "latitude": 23.0,
+                    "longitude": -102.0,
+                    "gazetteer": "GeoNames 3996063 (United Mexican States)"
+                },
+                {
+                    "name": "United States",
+                    "latitude": 33.5,
+                    "longitude": -100.0,
+                    "gazetteer": "GeoNames 6252001 (United States of America)"
+                },
+                {
+                    "name": "Gulf of Mexico",
+                    "latitude": 24.5,
+                    "longitude": -93.0,
+                    "gazetteer": "GeoNames 3523271 (Gulf of Mexico)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "mexico-federal",
+                    "name": "Mexico (CONAGUA)",
+                    "level": "state",
+                    "role": "Foreign Ministry and CONAGUA negotiated the 3 February 2026 technical schedule committing at least 431.7 million cubic meters annually and completed Cycle 37 Year 1 on 24 October 2026.",
+                    "sourceUrl": "https://www.gob.mx/sre/prensa/mexico-completes-first-year-of-37th-rio-grande-water-delivery-cycle-in-compliance-with-1944-water-treaty",
+                    "location": {
+                        "kind": "area",
+                        "label": "Mexico",
+                        "countries": ["Mexico"],
+                        "anchor": {
+                            "latitude": 19.4326,
+                            "longitude": -99.1332,
+                            "gazetteer": "GeoNames 3530597 (Mexico City, Mexico)"
+                        }
+                    }
+                },
+                {
+                    "id": "chihuahua-producers",
+                    "name": "Chihuahua farmers",
+                    "level": "local",
+                    "role": "Northern Mexican cattle and walnut producers facing severe drought along the Conchos-Rio Bravo inflow after the deadly 2020 La Boquilla Dam standoff.",
+                    "sourceUrl": "https://www.circleofblue.org/2024/supply/the-other-border-dispute-is-over-an-80-year-old-water-treaty/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Ojinaga / Presidio",
+                        "latitude": 29.56,
+                        "longitude": -104.41,
+                        "gazetteer": "GeoNames 3994469 (Ojinaga, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "ibwc-cila",
+                    "name": "IBWC / CILA",
+                    "level": "regional",
+                    "role": "Binational water commission administering the 1944 treaty and Minute 331 from El Paso / Ciudad Juarez, tracking Mexico's 865,139 acre-feet 2020-2025 deficit weekly.",
+                    "sourceUrl": "https://www.ibwc.gov/water-data/mexico-deliveries/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "El Paso / Juarez",
+                        "latitude": 31.69,
+                        "longitude": -106.42,
+                        "gazetteer": "GeoNames 5520993 (El Paso, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "rgv-growers-cities",
+                    "name": "Lower Basin & RGV",
+                    "level": "local",
+                    "role": "South Texas and border farmers and growing cities whose US$1 billion agricultural economy lost Texas's last sugar mill (about 8,400 jobs) as Falcon and Amistad reservoirs dropped near 20 percent.",
+                    "sourceUrl": "https://www.rgvbusinessjournal.com/news/31/10/2026/mexico-water-treaty-deliveries-rgv-farmers-losses-article/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Brownsville / Matamoros",
+                        "latitude": 25.9,
+                        "longitude": -97.5,
+                        "gazetteer": "GeoNames 4676740 (Brownsville, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "us-federal-trade",
+                    "name": "US gov & USDA",
+                    "level": "global",
+                    "role": "Reached the 12 December 2025 emergency 202,000 acre-feet release while warning of 5 percent tariffs, and delivers 1.5 million acre-feet yearly from the Colorado River to northwest Mexico under the same 1944 treaty.",
+                    "sourceUrl": "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "conagua-releases-water",
+                    "from": "mexico-federal",
+                    "to": "rgv-growers-cities",
+                    "label": "431.7M m3 annual plan",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "On 3 February 2026, CONAGUA agreed to a technical schedule delivering at least 431.7 million cubic meters annually, completing Cycle 37 Year 1 (at least 350,000 acre-feet) by 24 October.",
+                    "sourceUrl": "https://www.gob.mx/conagua/prensa/mexico-y-estados-unidos-acuerdan-un-plan-tecnico-para-la-gestion-del-agua-en-la-cuenca-del-rio-bravo-conforme-al-tratado-de-1944-418614?idiom=es",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "chihuahua-resists-releases",
+                    "from": "chihuahua-producers",
+                    "to": "mexico-federal",
+                    "label": "Drought; La Boquilla strain",
+                    "type": "conflict",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Severe drought shrank Chihuahua's herds and walnut orchards while Monterrey manufacturing strained reservoirs; residents remember the deadly 2020 La Boquilla standoff over treaty releases.",
+                    "sourceUrl": "https://www.circleofblue.org/2024/supply/the-other-border-dispute-is-over-an-80-year-old-water-treaty/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "ibwc-tracks-minute331",
+                    "from": "ibwc-cila",
+                    "to": "mexico-federal",
+                    "label": "Minute 331; 865k-af arrears",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Signed on 9 November 2024, Minute 331 lets Mexico use extra tributaries and joint conservation projects while IBWC tracks an 865,139 acre-feet 2020-2025 deficit due by October 2030.",
+                    "sourceUrl": "https://www.ibwc.gov/wp-content/uploads/2024/11/IBWC-Signs-Minute-331-Focused-on-Improving-Reliability-Predictability-of-Rio-Grande-Water-Deliveries.pdf",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "ibwc-audits-deliveries",
+                    "from": "ibwc-cila",
+                    "to": "rgv-growers-cities",
+                    "label": "Weekly treaty water ledgers",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "IBWC's weekly ledgers verify deliveries down to the acre-foot, showing 3,159 acre-feet of prior-cycle arrears repaid by 24 October 2026 as hotter weather accelerates evaporation.",
+                    "sourceUrl": "https://www.ibwc.gov/water-data/mexico-deliveries/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "us-tariff-leverage",
+                    "from": "us-federal-trade",
+                    "to": "mexico-federal",
+                    "label": "5% tariff threat",
+                    "type": "pressure",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "In December 2025, Washington and Mexico City agreed to release 202,000 acre-feet while USDA Secretary Brooke Rollins warned noncompliance could trigger 5 percent tariffs on Mexican exports.",
+                    "sourceUrl": "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "us-backs-valley",
+                    "from": "us-federal-trade",
+                    "to": "rgv-growers-cities",
+                    "label": "Backs $1B Valley farms",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Even after Year 1 deliveries, Valley growers warned cumulative shortfalls threaten a US$1 billion agricultural economy after Texas's last sugar mill closed in 2024 at a cost of 8,400 jobs.",
+                    "sourceUrl": "https://www.rgvbusinessjournal.com/news/31/10/2026/mexico-water-treaty-deliveries-rgv-farmers-losses-article/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "colorado-mutual-delivery",
+                    "from": "us-federal-trade",
+                    "to": "ibwc-cila",
+                    "label": "1.5M af Colorado delivery",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Under the same 1944 treaty, the United States sends 1.5 million acre-feet yearly from the overstretched Colorado River to northwest Mexico, tying both governments into mutual vulnerability.",
+                    "sourceUrl": "https://www.tpr.org/news/2026-02-22/both-sides-are-running-out-of-water-us-and-mexicos-deal-amid-historic-drought",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "basin-conservation-plan",
+                    "from": "rgv-growers-cities",
+                    "to": "ibwc-cila",
+                    "label": "Shared canals & reuse",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Because municipal water rides inside agricultural canals, Texas cities are pairing monthly bilateral coordination with brackish groundwater, reuse projects, and developer water-rights fees.",
+                    "sourceUrl": "https://www.texastribune.org/2025/05/15/texas-water-rio-grande-valley-drought/",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Mexico priorities",
+                    "note": "Not drawn: Mexico's Foreign Ministry affirmed water is a human right and federal releases cannot strip border communities or northern food producers during extreme drought (SRE; TPR).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 25.0, "lng": -100.8, "dist": 0.44, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "mexico-federal", "preferredSide": "b", "note": "Cycle 37 Year 1 met" },
+                        { "id": "chihuahua-producers", "preferredSide": "l", "note": "Conchos drought strain" },
+                        { "id": "rgv-growers-cities", "preferredSide": "r", "note": "350k+ af received" }
+                    ],
+                    "connections": ["conagua-releases-water", "chihuahua-resists-releases"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Minute 331",
+                    "note": "Not drawn: Texas State Climatologist John Nielsen-Gammon notes rising heat speeds reservoir evaporation before diversions even begin (Texas Tribune).",
+                    "levels": ["local", "state", "regional"],
+                    "cam": { "lat": 25.8, "lng": -101.5, "dist": 0.48, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "ibwc-cila", "preferredSide": "t", "note": "Binational water ledger" },
+                        { "id": "mexico-federal", "preferredSide": "b", "note": "865,139 af arrears" },
+                        { "id": "rgv-growers-cities", "preferredSide": "r", "note": "Falcon & Amistad ~20%" }
+                    ],
+                    "connections": ["ibwc-tracks-minute331", "ibwc-audits-deliveries"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Lower tradeoffs",
+                    "note": "Not drawn: After adding over 100,000 residents in a decade, cities such as Mission began charging developers water-rights fees to fund new supply (Texas Tribune).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 23.0, "lng": -98.5, "dist": 0.40, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "us-federal-trade" },
+                        { "id": "mexico-federal", "preferredSide": "l", "note": "202k af emergency deal" },
+                        { "id": "rgv-growers-cities", "preferredSide": "r", "note": "8,400 sugar-mill jobs lost" }
+                    ],
+                    "connections": ["us-tariff-leverage", "us-backs-valley"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "One basin",
+                    "note": "Not drawn: IBWC Commissioner Maria-Elena Giner noted in El Paso that Mexico is sovereign and the commission's tool is influence, while Hidalgo County urged balancing farm and urban needs.",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": 28.8, "lng": -102.0, "dist": 0.36, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "us-federal-trade" },
+                        { "id": "ibwc-cila", "preferredSide": "l", "note": "Monthly coordination" },
+                        { "id": "rgv-growers-cities", "preferredSide": "r", "note": "Brackish & reuse projects" }
+                    ],
+                    "connections": ["colorado-mutual-delivery", "basin-conservation-plan"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Mexico's CONAGUA, Chihuahua farmers, IBWC/CILA, Lower Rio Grande growers and cities, and US federal trade and Colorado River obligations.",
+                    "note": "Not drawn: The 1944 treaty pairs Rio Grande inflows from Mexico with 1.5 million acre-feet of annual Colorado River deliveries from the United States.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 25.8, "lng": -101.8, "dist": 0.54, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "upper-border-cluster",
+                            "name": "Upper border: 2",
+                            "note": "Tap or hover to list",
+                            "level": "regional",
+                            "lat": 30.6,
+                            "lng": -105.4,
+                            "preferredSide": "l",
+                            "memberIds": ["ibwc-cila", "chihuahua-producers"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "us-federal-trade" },
+                        { "id": "ibwc-cila" },
+                        { "id": "chihuahua-producers" },
+                        { "id": "mexico-federal", "preferredSide": "b" },
+                        { "id": "rgv-growers-cities", "preferredSide": "r" }
+                    ],
+                    "connections": [
+                        "conagua-releases-water",
+                        "chihuahua-resists-releases",
+                        "ibwc-tracks-minute331",
+                        "ibwc-audits-deliveries",
+                        "us-tariff-leverage",
+                        "us-backs-valley",
+                        "colorado-mutual-delivery",
+                        "basin-conservation-plan"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "el-salvador-security-legitimacy-checks",

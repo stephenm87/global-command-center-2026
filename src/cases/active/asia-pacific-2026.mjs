@@ -4986,7 +4986,382 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "caseId": "zambia-electricity-reset-climate-access",
                 "note": "Compare Mekong hydropower vulnerability and floating-solar options with Zambia's drought-driven electricity reset."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Vietnam",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and show national boundaries along the Lancang-Mekong basin, not hydropower concessions or sub-basin river zones.",
+            "bloc": {
+                "name": "Mekong River Commission",
+                "members": ["Cambodia", "Laos", "Thailand", "Vietnam"]
+            },
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/mekong-region.jpg",
+                    "bounds": [92, 4, 116, 30],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/mekong-local.jpg",
+                    "bounds": [98, 8, 110, 22],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "China",
+                    "latitude": 26.5,
+                    "longitude": 103.5,
+                    "gazetteer": "GeoNames 1814991 (People's Republic of China)"
+                },
+                {
+                    "name": "Laos",
+                    "latitude": 19.5,
+                    "longitude": 103.2,
+                    "gazetteer": "GeoNames 1655842 (Lao People's Democratic Republic)"
+                },
+                {
+                    "name": "Thailand",
+                    "latitude": 15.5,
+                    "longitude": 101.0,
+                    "gazetteer": "GeoNames 1605651 (Kingdom of Thailand)"
+                },
+                {
+                    "name": "Cambodia",
+                    "latitude": 12.6,
+                    "longitude": 104.9,
+                    "gazetteer": "GeoNames 1831722 (Kingdom of Cambodia)"
+                },
+                {
+                    "name": "Vietnam",
+                    "latitude": 15.8,
+                    "longitude": 107.8,
+                    "gazetteer": "GeoNames 1562822 (Socialist Republic of Vietnam)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "china-upstream",
+                    "name": "China (upstream)",
+                    "level": "state",
+                    "role": "Holds over half of the 42 cubic km of active storage above Pakse in Xiaowan and Nuozhadu reservoirs; Chinese firms also hold majority stakes in planned Lao dams, while routine operational release data stay unavailable.",
+                    "sourceUrl": "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/",
+                    "location": {
+                        "kind": "area",
+                        "label": "China (Yunnan / Lancang)",
+                        "countries": ["China"],
+                        "anchor": {
+                            "latitude": 24.8801,
+                            "longitude": 102.8329,
+                            "gazetteer": "GeoNames 1804651 (Kunming, Yunnan, China)"
+                        }
+                    }
+                },
+                {
+                    "id": "laos-hydropower",
+                    "name": "Laos",
+                    "level": "state",
+                    "role": "Exports roughly 80 percent of its electricity for about US$2.6 billion a year, hosts the Xayaburi dam, and signed the 1,275 MW Vilatsaphone wind agreement in November 2026.",
+                    "sourceUrl": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Vientiane",
+                        "latitude": 17.9757,
+                        "longitude": 102.6331,
+                        "gazetteer": "GeoNames 1651944 (Vientiane, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "thailand-grid",
+                    "name": "Thailand",
+                    "level": "state",
+                    "role": "Power purchase agreements anchored Laos's Xayaburi dam; Thailand's 2026 draft power plan targets nearly 51 GW of new solar by 2037 alongside the 200 MW LTMS cross-border grid.",
+                    "sourceUrl": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Thailand",
+                        "countries": ["Thailand"],
+                        "anchor": {
+                            "latitude": 13.7563,
+                            "longitude": 100.5018,
+                            "gazetteer": "GeoNames 1609350 (Bangkok, Thailand)"
+                        }
+                    }
+                },
+                {
+                    "id": "cambodia-tonle-sap",
+                    "name": "Cambodia & Tonle Sap",
+                    "level": "local",
+                    "role": "Lost at least 18 percent of Stung Treng flooded forests since 2018 from dry-season dam releases while sand mining cut Tonle Sap reverse flows 40 to 50 percent; imposed a ten-year mainstream dam moratorium in 2020.",
+                    "sourceUrl": "https://news.mongabay.com/2025/12/mekong-sand-mining-risks-collapse-of-se-asias-largest-freshwater-lake-study-finds/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Stung Treng",
+                        "latitude": 13.525,
+                        "longitude": 105.968,
+                        "gazetteer": "GeoNames 1821993 (Stung Treng, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "vietnam-delta-farmers",
+                    "name": "Mekong Delta",
+                    "level": "local",
+                    "role": "Vietnamese farming delta where sediment fell from 143 million to 32 million tons a year and salinity cost US$2.8 billion over ten years; Viet Nam chairs the MRC Council in 2026.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/10/1168545",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Ben Tre",
+                        "latitude": 10.2433,
+                        "longitude": 106.3756,
+                        "gazetteer": "GeoNames 1587976 (Ben Tre, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "mrc-unep",
+                    "name": "MRC & UNEP-DHI",
+                    "level": "global",
+                    "role": "Mekong River Commission piloted Xayaburi and Don Sahong monitoring in September 2025 without veto powers or Chinese membership; UNEP-DHI joined Viet Nam on salinity forecasting in January 2026.",
+                    "sourceUrl": "https://www.mrcmekong.org/publications/an-inception-report-on-piloting-a-joint-environmental-monitoring-programme-on-two-mekong-mainstream-dams-don-sahong-hydropower-project-and-xayaburi-hydropower-project-6/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "clean-grid-planners",
+                    "name": "LTMS & grid planners",
+                    "level": "global",
+                    "role": "Regional grid integration doubled Laos-Thailand-Malaysia-Singapore capacity to 200 MW in January 2026 while independent modelers show floating solar plus storage can replace Sekong A dam.",
+                    "sourceUrl": "https://www.stimson.org/2025/balancing-energy-and-ecology-floating-solar-in-the-3s-river-basin/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "sand-mining-cuts-flow",
+                    "from": "vietnam-delta-farmers",
+                    "to": "cambodia-tonle-sap",
+                    "label": "Dredging cuts reverse flow",
+                    "type": "pressure",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "A December 2025 study found riverbed sand mining in Cambodia and Viet Nam lowered channels 2 to 3 metres, cutting wet-season reverse flows into Tonle Sap Lake by 40 to 50 percent.",
+                    "sourceUrl": "https://news.mongabay.com/2025/12/mekong-sand-mining-risks-collapse-of-se-asias-largest-freshwater-lake-study-finds/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "dams-starve-delta",
+                    "from": "laos-hydropower",
+                    "to": "vietnam-delta-farmers",
+                    "label": "Sediment falls to 32Mt",
+                    "type": "pressure",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Across the Mekong Delta, annual sediment dropped from 143 million to 32 million metric tons as salinity cost farmers US$2.8 billion over ten years and pushed over 100,000 hectares toward rice-shrimp shifts.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/10/1168545",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "thailand-buys-xayaburi",
+                    "from": "thailand-grid",
+                    "to": "laos-hydropower",
+                    "label": "PPAs anchor Xayaburi dam",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Thailand's power purchase agreements anchored Laos's first mainstream dam at Xayaburi as Laos sells about 80 percent of its electricity to neighbors for roughly US$2.6 billion a year.",
+                    "sourceUrl": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "china-finances-dams",
+                    "from": "china-upstream",
+                    "to": "laos-hydropower",
+                    "label": "Majority stakes in dams",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Chinese firms hold majority stakes in planned multibillion-dollar Lao mainstream dams such as Pak Beng and Sanakham while dry-season power imports by Viet Nam surged nearly 120 percent in early 2026.",
+                    "sourceUrl": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "china-storage-surges",
+                    "from": "china-upstream",
+                    "to": "cambodia-tonle-sap",
+                    "label": "Dry releases cut forests",
+                    "type": "pressure",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Stimson found 38 upstream dams hold 42 cubic km of active storage, pushing dry-season Pakse flows above 150 percent of pre-dam averages and shrinking Stung Treng flooded forests by at least 18 percent.",
+                    "sourceUrl": "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "mrc-pilots-monitoring",
+                    "from": "mrc-unep",
+                    "to": "laos-hydropower",
+                    "label": "Pilots Xayaburi joint checks",
+                    "type": "support",
+                    "side": 0.20,
+                    "noShadow": true,
+                    "text": "In September 2025, the MRC issued an inception report piloting joint environmental monitoring on the Xayaburi and Don Sahong dams across hydrology, sediment, water quality, and fisheries.",
+                    "sourceUrl": "https://www.mrcmekong.org/publications/an-inception-report-on-piloting-a-joint-environmental-monitoring-programme-on-two-mekong-mainstream-dams-don-sahong-hydropower-project-and-xayaburi-hydropower-project-6/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "mrc-salinity-forecast",
+                    "from": "mrc-unep",
+                    "to": "vietnam-delta-farmers",
+                    "label": "2026 delta salinity platform",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Chairing the MRC Council in 2026, Viet Nam partnered with UNEP-DHI from January 2026 on a unified salinity-forecasting platform while pressing for tighter basin data sharing.",
+                    "sourceUrl": "https://unepdhi.org/strengthening-salinity-intrusion-data-sharing-and-forecasting-for-adaptation-to-climate-change-impacts-in-the-mekong-delta-of-viet-nam/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "wind-replaces-dams",
+                    "from": "clean-grid-planners",
+                    "to": "laos-hydropower",
+                    "label": "1,275MW wind; floating solar",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Laos signed the 1,275 MW Vilatsaphone wind deal in November 2026 after the 600 MW Monsoon wind farm began exporting to Viet Nam, while Stimson models floating solar as an alternative to Sekong A.",
+                    "sourceUrl": "https://kpl.gov.la/En/detail.aspx?id=111836",
+                    "steps": [5, "all"]
+                },
+                {
+                    "id": "thailand-solar-grid",
+                    "from": "clean-grid-planners",
+                    "to": "thailand-grid",
+                    "label": "51GW solar; 200MW LTMS",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "Thailand's 2026 draft power plan targets nearly 51 GW of new solar by 2037 while the four-country LTMS grid doubled tradable capacity to 200 MW in January 2026.",
+                    "sourceUrl": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/",
+                    "steps": [5, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Delta & salt",
+                    "note": "Not drawn: In Ben Tre, 75-year-old grower Vo Van Keu pumped brackish water onto his orchard after newly built sluice gates leaked during the 2024 dry season (Mekong Eye).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 14.2, "lng": 104.5, "dist": 0.34, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "laos-hydropower", "preferredSide": "t", "note": "Upstream reservoirs" },
+                        { "id": "cambodia-tonle-sap", "preferredSide": "l", "note": "40-50% reverse-flow drop" },
+                        { "id": "vietnam-delta-farmers", "preferredSide": "r", "note": "US$2.8B salinity loss" }
+                    ],
+                    "connections": ["sand-mining-cuts-flow", "dams-starve-delta"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Regional battery",
+                    "note": "Not drawn: Viet Nam's dry-season power imports from Laos jumped nearly 120 percent year-on-year in early 2026, while Cambodia kept its 2020 mainstream dam moratorium (Dialogue Earth).",
+                    "levels": ["state"],
+                    "cam": { "lat": 19.2, "lng": 102.0, "dist": 0.42, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "china-upstream", "preferredSide": "t", "note": "Dam majority stakes" },
+                        { "id": "laos-hydropower", "preferredSide": "r", "note": "80% electricity exported" },
+                        { "id": "thailand-grid", "preferredSide": "l", "note": "Xayaburi PPAs" }
+                    ],
+                    "connections": ["thailand-buys-xayaburi", "china-finances-dams"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Upstream data",
+                    "note": "Not drawn: China launched a Lancang-Mekong data portal in November 2020, yet routine operational release curves from its largest dams remain unavailable downstream (Stimson; PRC State Council).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 19.2, "lng": 104.2, "dist": 0.44, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "china-upstream", "preferredSide": "t", "note": "42 km3 active storage" },
+                        { "id": "cambodia-tonle-sap", "preferredSide": "b", "note": "18%+ flooded forest lost" }
+                    ],
+                    "connections": ["china-storage-surges"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Shared monitoring",
+                    "note": "Not drawn: The Mekong River Commission includes Cambodia, Laos, Thailand, and Viet Nam but excludes upstream China and Myanmar, and its consultation procedure carries no veto (MRC; Stimson).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 14.5, "lng": 104.5, "dist": 0.38, "tilt": 18 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "mrc-unep" },
+                        { "id": "laos-hydropower", "preferredSide": "l", "note": "Xayaburi & Don Sahong" },
+                        { "id": "vietnam-delta-farmers", "preferredSide": "r", "note": "2026 MRC Council chair" }
+                    ],
+                    "connections": ["mrc-pilots-monitoring", "mrc-salinity-forecast"]
+                },
+                {
+                    "key": "5",
+                    "shortLabel": "Wind & solar",
+                    "note": "Not drawn: Laos's 600 MW Monsoon wind farm began exporting to Viet Nam in late 2025, and floating solar with storage could displace high-damage tributary dams such as Sekong A (Stimson).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 16.0, "lng": 101.6, "dist": 0.28, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "clean-grid-planners" },
+                        { "id": "laos-hydropower", "preferredSide": "r", "note": "1,275MW Vilatsaphone" },
+                        { "id": "thailand-grid", "preferredSide": "l", "note": "51GW 2037 solar plan" }
+                    ],
+                    "connections": ["wind-replaces-dams", "thailand-solar-grid"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking upstream China, Laos, Thailand, Cambodia's flooded forests, Viet Nam's Mekong Delta, the MRC/UNEP-DHI, and clean-grid planners.",
+                    "note": "Not drawn: Tributary storage and local sand-mining sites span dozens of provincial river segments beyond the four headline pins.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 17.5, "lng": 103.5, "dist": 0.58, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "mekong-corridor-cluster",
+                            "name": "Mekong river: 3",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": 14.0,
+                            "lng": 105.5,
+                            "preferredSide": "r",
+                            "memberIds": ["laos-hydropower", "cambodia-tonle-sap", "vietnam-delta-farmers"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "mrc-unep" },
+                        { "id": "clean-grid-planners" },
+                        { "id": "china-upstream", "preferredSide": "r" },
+                        { "id": "laos-hydropower" },
+                        { "id": "thailand-grid", "preferredSide": "l" },
+                        { "id": "cambodia-tonle-sap" },
+                        { "id": "vietnam-delta-farmers" }
+                    ],
+                    "connections": [
+                        "sand-mining-cuts-flow",
+                        "dams-starve-delta",
+                        "thailand-buys-xayaburi",
+                        "china-finances-dams",
+                        "china-storage-surges",
+                        "mrc-pilots-monitoring",
+                        "mrc-salinity-forecast",
+                        "wind-replaces-dams",
+                        "thailand-solar-grid"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "sri-lanka-imf-debt-sovereignty",
