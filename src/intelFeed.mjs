@@ -9,6 +9,15 @@ const recordKey = item => [
     cleanKeyPart(item['Topic/Sector']),
 ].join('|');
 
+const sanitizeEmDashes = value => {
+    if (typeof value !== 'string' || !value.includes('\u2014')) return value;
+    return value
+        .replace(/^CURRENT\s*\u2014\s*/i, 'CURRENT: ')
+        .replace(/\s*\u2014\s*(?=open link to read full report)/i, ': ')
+        .replace(/\s*\u2014\s*/g, ', ')
+        .replace(/([,:;])\s*,\s*/g, '$1 ');
+};
+
 const normalizeIntelItem = (item, sourceKind) => {
     const source = item && typeof item === 'object' ? item : {};
     const defaultContentStatus = {
@@ -20,12 +29,16 @@ const normalizeIntelItem = (item, sourceKind) => {
     const isLive = sourceKind === 'public-reference'
         ? false
         : source.isLive ?? contentStatus === 'provider-current';
-    const timeline = !isLive && /^LIVE\s*-\s*/i.test(source.Timeline || '')
+    const rawTimeline = !isLive && /^LIVE\s*-\s*/i.test(source.Timeline || '')
         ? String(source.Timeline).replace(/^LIVE\s*-\s*/i, 'Dated reference · ')
         : source.Timeline;
+    const timeline = sanitizeEmDashes(rawTimeline);
 
     return {
         ...source,
+        ...(typeof source['Entity/Subject'] === 'string' ? { 'Entity/Subject': sanitizeEmDashes(source['Entity/Subject']) } : {}),
+        ...(typeof source['Topic/Sector'] === 'string' ? { 'Topic/Sector': sanitizeEmDashes(source['Topic/Sector']) } : {}),
+        ...(typeof source['Expected Impact/Value'] === 'string' ? { 'Expected Impact/Value': sanitizeEmDashes(source['Expected Impact/Value']) } : {}),
         ...(timeline ? { Timeline: timeline } : {}),
         isLive: Boolean(isLive),
         isEditorial: source.isEditorial ?? contentStatus === 'editorial-archive',
