@@ -5129,7 +5129,7 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 },
                 {
                     "id": "clean-grid-planners",
-                    "name": "LTMS & grid planners",
+                    "name": "LTMS & grid",
                     "level": "global",
                     "role": "Regional grid integration doubled Laos-Thailand-Malaysia-Singapore capacity to 200 MW in January 2026 while independent modelers show floating solar plus storage can replace Sekong A dam.",
                     "sourceUrl": "https://www.stimson.org/2025/balancing-energy-and-ecology-floating-solar-in-the-3s-river-basin/",
