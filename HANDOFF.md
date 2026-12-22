@@ -2,6 +2,14 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-12-22 - Antigravity - PR #88 Upgrade Vite 5 to 6.4.6 (`chore/upgrade-vite-6`; DO NOT MERGE - awaiting owner sign-off)
+- **Prior Live Merge (`main` at `6fde844`):** Squash-merged PR #87 (`feat/actor-map-rollout-10`, Batch 10: High Seas Treaty, Vanuatu ICJ Climate Opinion, ILO Seafarers -> `40` of 40 active briefings, 100% Actor Map coverage), deleted remote/local branch, passed `CI` and `Secret Scan` on `6fde844`, and verified live production (`https://globalcommandcenter2026.netlify.app`) across `1440x900` and `390x844` with `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
+- **Vite 6.4.6 Upgrade (`chore/upgrade-vite-6`, PR #88):**
+  - Upgraded devDependency `vite` from `^5.4.21` to `^6.4.6` in `package.json` / `package-lock.json` (pulling `esbuild@0.25.12`), clearing all 10 GitHub/npm advisories (`1` critical, `1` high, `7` moderate, `1` low -> `0` total vulnerabilities) while staying compatible with React 18, `@vitejs/plugin-react` `4.7.0`, and Node.js 22.
+  - Updated toolchain notes in `AGENTS.md`, `README.md`, `docs/ARCHITECTURE.md`, `docs/KNOWN_ISSUES.md`, and `docs/TESTING.md`.
+- **Verified:** `npm audit` (`0` vulnerabilities across prod + dev), `npm run content:voice-check` (`40/40` clean), `npm test` (`108/108` passing), `npm run build` (`vite v6.4.6`, `✓ built in 10.88s`), `0` U+2014 em dashes in diff.
+- **Unfinished / Next:** Complete CI + Deploy Preview #88 browser smoke check; hold PR #88 for explicit owner sign-off.
+
 ## 2026-12-22 - Antigravity - PR #87 Batch 10 Actor Maps (`feat/actor-map-rollout-10`; 40/40 complete; DO NOT MERGE - awaiting owner sign-off)
 - **Prior Live Merge (`main` at `5800f3a`):** Squash-merged PR #86 (`feat/actor-map-rollout-9`, Batch 9: Bangladesh LDC Graduation, Pacific Seabed Governance, WHO Pathogen Sharing -> `37` of 40 actor maps), deleted remote/local branch, passed `CI` and `Secret Scan` on `5800f3a`, and verified live production (`https://globalcommandcenter2026.netlify.app`) across `1440x900` and `390x844` with `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
 - **Batch 10 (`feat/actor-map-rollout-10`, PR #87; data, terrain assets, `expectedActorMaps.mjs`, and non-pilot synthetic fallback fixture in `decomposedComponents.node.test.mjs` only - `0` component edits, `0` loosened assertions, `KNOWN_MAIN_PLACE_GRAZES`, `countries-50m.json`, and `source-health-targets.json` untouched):**

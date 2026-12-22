@@ -14,7 +14,7 @@ Global Command Center 2026 is an educational web application tailored for IB Glo
 - **Supabase Authentication**: Passwordless access using OTP magic links.
 
 ## Tech Stack
-- Vite 5, React 18, Node.js 22.x
+- Vite 6, React 18, Node.js 22.x
 - Three.js, Globe.gl
 - Supabase (Auth + DB)
 - Netlify Functions (Serverless backend)
