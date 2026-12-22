@@ -18,7 +18,7 @@ Run `npm run build` to verify the production bundle and route-level lazy chunks.
 10. On Guided Briefings, hide and restore the case library, expand the six-case result page, select a case on a narrow viewport, and move from step 3 to 4; confirm the selected heading receives focus and the active progress step remains visible.
 11. On the pilot briefings (`myanmar-fragmented-sovereignty` and `somaliland-recognition-red-sea-order`), step through `1..4` and `All` across `390px–1900px` in both 3D and flat SVG fallback modes; confirm zero label overlaps, floating badges stay inside the frame, mobile initial load fetches zero 3D textures before tapping `Open 3D terrain view`, `prefers-reduced-motion: reduce` uses the static flat fallback cleanly, and every actor/connection/mapped place can be selected by keyboard with a visible source link and text type label.
 
-Run `npm audit` during dependency reviews. The current Vite 5 development-only advisories are tracked in `docs/KNOWN_ISSUES.md`; do not expose the local development server beyond loopback.
+Run `npm audit` during dependency reviews (`0` vulnerabilities as of the Vite 6.4.6 upgrade); do not expose the local development server beyond loopback.
 
 ## CI Workflow
 The CI pipeline (`.github/workflows/ci.yml`) runs the automated tests and verifies that the application builds successfully.
