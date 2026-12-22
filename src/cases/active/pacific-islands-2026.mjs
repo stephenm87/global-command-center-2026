@@ -2270,6 +2270,329 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "caseId": "south-africa-hiv-constitutional-court-pepfar",
                 "note": "Contrast domestic constitutional court orders in Johannesburg with non-binding ICJ advisory authority."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Vanuatu",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict Pacific island landmasses, while island states also defend permanent maritime baselines under international law.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/vanuatu-region.jpg",
+                    "bounds": [152, -28, 180, 14],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/vanuatu-local.jpg",
+                    "bounds": [162, -22, 180, 10],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Vanuatu",
+                    "latitude": -15.5,
+                    "longitude": 166.8,
+                    "gazetteer": "GeoNames 2134431 (Republic of Vanuatu)"
+                },
+                {
+                    "name": "Fiji",
+                    "latitude": -16.8,
+                    "longitude": 177.5,
+                    "gazetteer": "GeoNames 2205218 (Republic of Fiji)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "vanuatu-youth-gov",
+                    "name": "Vanuatu & USP youth",
+                    "level": "local",
+                    "role": "27 University of the South Pacific law students in Port Vila who launched the 2019 ICJ campaign alongside Vanuatu's foreign ministry and Ambassador Odo Tevi leading the 2023 referral and May 2026 UNGA vote.",
+                    "sourceUrl": "https://www.amnesty.org/en/latest/campaigns/2026/05/how-students-from-the-pacific-took-the-fight-against-climate-change-to-the-worlds-top-court/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Port Vila",
+                        "latitude": -17.7333,
+                        "longitude": 168.3273,
+                        "gazetteer": "GeoNames 2135171 (Port Vila, Vanuatu, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "pacific-sids",
+                    "name": "14 Pacific SIDS",
+                    "level": "regional",
+                    "role": "Fourteen Pacific small island developing states generating just 0.03% of global emissions while defending permanent ocean baselines, recognized statehood, and due-diligence climate duties.",
+                    "sourceUrl": "https://unfccc.int/news/new-report-reveals-pacific-leadership-on-climate-ahead-of-ndc-30-deadline",
+                    "location": {
+                        "kind": "area",
+                        "label": "Pacific SIDS (Suva hub)",
+                        "countries": ["Fiji"],
+                        "anchor": {
+                            "latitude": -18.1416,
+                            "longitude": 178.4419,
+                            "gazetteer": "GeoNames 2198148 (Suva, Fiji Pacific regional hub)"
+                        }
+                    }
+                },
+                {
+                    "id": "marshall-islands",
+                    "name": "Marshall Islands",
+                    "level": "state",
+                    "role": "Low-lying Pacific atoll nation that joined the European Union and Panama in rejecting a weakened COP31 Antalya draft text on 22 November 2026 rather than retreat from fossil-fuel transition pledges.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/11/1168855",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Majuro",
+                        "latitude": 7.0897,
+                        "longitude": 171.3803,
+                        "gazetteer": "GeoNames 2113779 (Majuro, Marshall Islands)"
+                    }
+                },
+                {
+                    "id": "icj-unga",
+                    "name": "ICJ & UNGA",
+                    "level": "global",
+                    "role": "UN General Assembly adopted the 2023 referral with 132 co-sponsors and May 2026 Res. 80/263 by 141-8, while all 14 ICJ judges unanimously ruled in July 2025 that climate breaches trigger reparation duties.",
+                    "sourceUrl": "https://www.icj-cij.org/sites/default/files/case-related/187/187-20250723-pre-01-00-en.pdf",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "dissenting-emitters",
+                    "name": "US & petrostates",
+                    "level": "global",
+                    "role": "Eight dissenting states including the United States, Russia, and Saudi Arabia that voted against UNGA Res. 80/263 in May 2026 and resisted fossil-fuel transition language at COP31 in Antalya.",
+                    "sourceUrl": "https://usun.usmission.gov/explanation-of-vote-on-a-un-general-assembly-resolution-entitled-advisory-opinion-of-the-international-court-of-justice-on-the-obligations-of-states-in-respect-of-climate-change/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "youth-mobilize-pacific",
+                    "from": "vanuatu-youth-gov",
+                    "to": "pacific-sids",
+                    "label": "27 students rally islands",
+                    "type": "support",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Starting in 2019 in Port Vila, 27 USP law students urged Pacific leaders representing 0.03% of global emissions to carry climate harm before the world's top court.",
+                    "sourceUrl": "https://www.amnesty.org/en/latest/campaigns/2026/05/how-students-from-the-pacific-took-the-fight-against-climate-change-to-the-worlds-top-court/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "vanuatu-builds-referral",
+                    "from": "vanuatu-youth-gov",
+                    "to": "icj-unga",
+                    "label": "132 co-sponsors back referral",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "After 18 months of cross-regional diplomacy, 132 states co-sponsored Vanuatu's ICJ referral adopted by UN General Assembly consensus on 29 March 2023.",
+                    "sourceUrl": "https://news.un.org/en/story/2024/12/1157671",
+                    "steps": [1, 2, "all"]
+                },
+                {
+                    "id": "pacific-defends-baselines",
+                    "from": "pacific-sids",
+                    "to": "icj-unga",
+                    "label": "96 states testify; borders",
+                    "type": "support",
+                    "side": 0.24,
+                    "sideFlat": -0.34,
+                    "noShadow": true,
+                    "text": "At record winter 2024 ICJ hearings where 96 states testified, Pacific delegations pressed that rising seas must never erase maritime rights or recognized statehood.",
+                    "sourceUrl": "https://www.icj-cij.org/sites/default/files/case-related/187/187-20250723-pre-01-00-en.pdf",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "icj-unanimous-opinion",
+                    "from": "icj-unga",
+                    "to": "vanuatu-youth-gov",
+                    "label": "14-0 due-diligence & reparations",
+                    "type": "support",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "On 23 July 2025, all 14 participating ICJ judges unanimously held that states owe due diligence over private polluters and that breaches can trigger reparation duties.",
+                    "sourceUrl": "https://www.icj-cij.org/sites/default/files/case-related/187/187-20250723-adv-01-00-en.pdf",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "icj-rejects-treaty-shield",
+                    "from": "icj-unga",
+                    "to": "pacific-sids",
+                    "label": "Rejects climate treaty shield",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "The Court ruled that climate treaties do not shield polluters from wider customary international law, ocean law, and human-rights obligations.",
+                    "sourceUrl": "https://www.icj-cij.org/sites/default/files/case-related/187/187-20250723-adv-01-00-en.pdf",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "unga-141-8-resolution",
+                    "from": "icj-unga",
+                    "to": "vanuatu-youth-gov",
+                    "label": "141-8 adopts Res. 80/263",
+                    "type": "support",
+                    "side": -0.38,
+                    "noShadow": true,
+                    "text": "On 20 May 2026, the UN General Assembly adopted Vanuatu's follow-up Resolution 80/263 by 141 votes to eight, defeating hostile oil-exporter amendments.",
+                    "sourceUrl": "https://pmo.gov.vu/en/public-information/press-release/1162-un-general-assembly-adopts-resolution-on-icj-advisory-opinion-on-climate-change.html",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "eight-states-dissent",
+                    "from": "dissenting-emitters",
+                    "to": "vanuatu-youth-gov",
+                    "label": "US, Russia, Saudi dissent",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Eight dissenting states including the United States, Russia, and Saudi Arabia voted no, with Washington rejecting fossil-fuel terms built on non-binding advice.",
+                    "sourceUrl": "https://press.un.org/en/2026/ga12760.doc.htm",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "cop31-antalya-deadlock",
+                    "from": "dissenting-emitters",
+                    "to": "marshall-islands",
+                    "label": "COP31 ends without pact",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "On 22 November 2026, COP31 in Antalya closed without a climate pact as fossil-fuel disputes stalemated negotiations ahead of talks in Addis Ababa.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/11/1168855",
+                    "steps": [5, "all"]
+                },
+                {
+                    "id": "marshalls-reject-weak-draft",
+                    "from": "marshall-islands",
+                    "to": "icj-unga",
+                    "label": "Rejects weak COP31 draft",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "sideFlat": 0.24,
+                    "noShadow": true,
+                    "text": "The Marshall Islands joined the EU and Panama in rejecting a weakened Antalya draft text, shifting climate accountability toward national courts and parliaments.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/11/1168855",
+                    "steps": [5, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Campus to court",
+                    "note": "Not drawn: Student organizer Vishal Prasad joined Port Vila classmates facing king tides and cyclones to shift climate advocacy from summit lobbying to international law (Amnesty).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": -17.5, "lng": 173.5, "dist": 0.24, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "icj-unga" },
+                        { "id": "vanuatu-youth-gov", "preferredSide": "l", "note": "27 USP law students" },
+                        { "id": "pacific-sids", "preferredSide": "r", "note": "0.03% of global emissions" }
+                    ],
+                    "connections": ["youth-mobilize-pacific", "vanuatu-builds-referral"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Global coalition",
+                    "note": "Not drawn: In New York on 29 March 2023, no state forced a recorded vote against Resolution 77/276, opening record December 2024 hearings in The Hague with 11 international organizations (UN News; ICJ).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": -17.5, "lng": 173.5, "dist": 0.24, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "icj-unga" },
+                        { "id": "vanuatu-youth-gov", "preferredSide": "l", "note": "Consensus UNGA referral" },
+                        { "id": "pacific-sids", "preferredSide": "r", "note": "Permanent sea borders" }
+                    ],
+                    "connections": ["vanuatu-builds-referral", "pacific-defends-baselines"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Unanimous ICJ",
+                    "note": "Not drawn: Delivered at the Peace Palace in The Hague on 23 July 2025, the unanimous opinion clarified existing customary and treaty obligations across all emitters (ICJ).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": -17.5, "lng": 173.5, "dist": 0.24, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "icj-unga" },
+                        { "id": "vanuatu-youth-gov", "preferredSide": "l", "note": "Reparation duties ruled" },
+                        { "id": "pacific-sids", "preferredSide": "r", "note": "Ocean & rights duties" }
+                    ],
+                    "connections": ["icj-unanimous-opinion", "icj-rejects-treaty-shield"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "UNGA 141-8 vote",
+                    "note": "Not drawn: Ambassador Odo Tevi warned UN credibility hung in the balance in New York as 141 states backed Resolution 80/263 over 8 dissenting oil producers (Vanuatu PMO; Health Policy Watch).",
+                    "levels": ["local", "global"],
+                    "cam": { "lat": -17.5, "lng": 169.0, "dist": 0.26, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "icj-unga" },
+                        { "id": "dissenting-emitters" },
+                        { "id": "vanuatu-youth-gov", "preferredSide": "r", "note": "May 2026 UNGA win" }
+                    ],
+                    "connections": ["unga-141-8-resolution", "eight-states-dissent"]
+                },
+                {
+                    "key": "5",
+                    "shortLabel": "COP31 deadlock",
+                    "note": "Not drawn: After COP31 in Antalya closed without a pact on 22 November 2026, attention turned to domestic climate litigation and the next talks in Addis Ababa (UN News; UNEP).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 6.5, "lng": 171.5, "dist": 0.28, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "icj-unga" },
+                        { "id": "dissenting-emitters" },
+                        { "id": "marshall-islands", "preferredSide": "r", "note": "Rejects Antalya draft" }
+                    ],
+                    "connections": ["cop31-antalya-deadlock", "marshalls-reject-weak-draft"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Vanuatu's student-launched campaign, 14 Pacific SIDS, the Marshall Islands, the ICJ and UN General Assembly, and dissenting fossil-fuel emitters.",
+                    "note": "Not drawn: The Hague's Peace Palace, UN Headquarters in New York, and COP31 host Antalya operate globally alongside Pacific island capitals.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": -6.0, "lng": 172.0, "dist": 0.62, "tilt": 15 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "south-pacific-climate-cluster",
+                            "name": "Vanuatu & Fiji: 2",
+                            "note": "Tap to list",
+                            "level": "local",
+                            "lat": -17.7333,
+                            "lng": 168.3273,
+                            "preferredSide": "r",
+                            "memberIds": ["vanuatu-youth-gov", "pacific-sids"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "icj-unga" },
+                        { "id": "dissenting-emitters" },
+                        { "id": "marshall-islands", "preferredSide": "r" },
+                        { "id": "vanuatu-youth-gov" },
+                        { "id": "pacific-sids" }
+                    ],
+                    "connections": [
+                        "youth-mobilize-pacific",
+                        "vanuatu-builds-referral",
+                        "pacific-defends-baselines",
+                        "icj-unanimous-opinion",
+                        "icj-rejects-treaty-shield",
+                        "unga-141-8-resolution",
+                        "eight-states-dissent",
+                        "cop31-antalya-deadlock",
+                        "marshalls-reject-weak-draft"
+                    ]
+                }
+            ]
+        }
     }
 ];

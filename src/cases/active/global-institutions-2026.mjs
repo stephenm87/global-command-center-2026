@@ -503,7 +503,324 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "caseId": "pacific-seabed-governance",
                 "note": "Compare UN High Seas Treaty marine protections with unfinished International Seabed Authority rules on deep-sea mining."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Palau",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict Pacific and East Asian coastlines; international waters cover two-thirds of the ocean beyond national exclusive economic zones.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/high-seas-region.jpg",
+                    "bounds": [108, -42, 180, 32],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/high-seas-local.jpg",
+                    "bounds": [114, -38, 180, 28],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "China",
+                    "latitude": 27.5,
+                    "longitude": 115.0,
+                    "gazetteer": "GeoNames 1814991 (People's Republic of China)"
+                },
+                {
+                    "name": "Australia",
+                    "latitude": -25.5,
+                    "longitude": 135.5,
+                    "gazetteer": "GeoNames 2077456 (Commonwealth of Australia)"
+                },
+                {
+                    "name": "Palau",
+                    "latitude": 9.5,
+                    "longitude": 134.5,
+                    "gazetteer": "GeoNames 1559582 (Republic of Palau)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "palau-aosis",
+                    "name": "Palau (AOSIS)",
+                    "level": "state",
+                    "role": "Home of AOSIS Chair Ilana Seid and President Surangel Whipps Jr., pressing that 'Finance cannot be an afterthought,' warning 'the Ocean is not collateral,' and proposing Indigenous knowledge seats on BBNJ panels.",
+                    "sourceUrl": "https://thenewatoll.com/2026/01/17/pacific-leaders-welcome-un-high-seas-treaty/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Koror",
+                        "latitude": 7.3419,
+                        "longitude": 134.4793,
+                        "gazetteer": "GeoNames 1559446 (Koror, Palau, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "china-xiamen",
+                    "name": "China (Xiamen)",
+                    "level": "state",
+                    "role": "Major fishing nation that joined ahead of entry into force to shape rules before COP1 and promoted Xiamen as host city while objecting on 12 November 2026 to Belgium and Chile's merged secretariat bid.",
+                    "sourceUrl": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261112_12058413.html",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Xiamen",
+                        "latitude": 24.4798,
+                        "longitude": 118.0894,
+                        "gazetteer": "GeoNames 1790645 (Xiamen, China, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "australia-tasman",
+                    "name": "Australia",
+                    "level": "local",
+                    "role": "Co-chaired PrepCom III, deposited ratification during the late September 2026 wave lifting parties to 100, and faced Greenpeace Australia Pacific calls to champion a Tasman Sea high-seas sanctuary.",
+                    "sourceUrl": "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Tasman Sea",
+                        "countries": ["Australia"],
+                        "anchor": {
+                            "latitude": -33.8688,
+                            "longitude": 151.2093,
+                            "gazetteer": "GeoNames 2147714 (Sydney / Tasman Sea corridor, Australia)"
+                        }
+                    }
+                },
+                {
+                    "id": "fiji-pacific",
+                    "name": "Fiji & Pacific",
+                    "level": "regional",
+                    "role": "Pacific island negotiators urging governments at PrepCom III to stop running down the clock while proposing formal scientific-panel seats for Indigenous traditional-knowledge holders.",
+                    "sourceUrl": "https://enb.iisd.org/sites/default/files/2026-04/enb25262e.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Suva",
+                        "latitude": -18.1416,
+                        "longitude": 178.4419,
+                        "gazetteer": "GeoNames 2198148 (Suva, Fiji)"
+                    }
+                },
+                {
+                    "id": "un-bbnj-cop1",
+                    "name": "UN BBNJ & COP1",
+                    "level": "global",
+                    "role": "High Seas Treaty took effect 17 January 2026 after crossing 60 ratifications, reached 100 parties in September 2026, and convenes COP1 in New York on 11 January 2027 to set voting rules and host city.",
+                    "sourceUrl": "https://www.un.org/bbnjagreement/en",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "chile-eu-bid",
+                    "name": "Chile & EU bid",
+                    "level": "global",
+                    "role": "Merged Belgium-Chile bid proposing Valparaiso as main secretariat and Brussels as clearing-house hub alongside EUR 40M in EU implementation funding and Rapa Nui calls to protect Salas y Gomez ridges.",
+                    "sourceUrl": "https://diplomatie.belgium.be/en/news/belgium-and-chile-decide-join-their-candidatures-seat-bbnj-secretariat",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "bbnj-enters-force",
+                    "from": "un-bbnj-cop1",
+                    "to": "palau-aosis",
+                    "label": "Treaty live Jan 2026",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Crossing 60 ratifications in September 2025, the High Seas Treaty entered into force on 17 January 2026 as AOSIS Chair Ilana Seid of Palau urged fair implementation.",
+                    "sourceUrl": "https://thenewatoll.com/2026/01/17/pacific-leaders-welcome-un-high-seas-treaty/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "rapa-nui-sanctuary-call",
+                    "from": "chile-eu-bid",
+                    "to": "palau-aosis",
+                    "label": "Rapa Nui ridge protection",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Rapa Nui advocate Sebastian Yankovic Pakarati urged High Seas protection for Salas y Gomez and Nazca ridges as foreign fleets crowded coastal waters.",
+                    "sourceUrl": "https://insideclimatenews.org/news/16112024/nations-must-ratify-treaty-of-high-seas-to-protect-oceans/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "fishing-powers-shape-rules",
+                    "from": "china-xiamen",
+                    "to": "un-bbnj-cop1",
+                    "label": "Joins early; shapes rules",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Major fishing nations China, Japan, and Brazil ratified ahead of entry into force to win seats shaping voting rules and funding before COP1.",
+                    "sourceUrl": "https://www.climatechangenews.com/2026/01/20/china-japan-secure-seat-bbnj-deep-sea-conservation-high-seas/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "pacific-pushes-prepcom",
+                    "from": "fiji-pacific",
+                    "to": "palau-aosis",
+                    "label": "Urges faster PrepCom rules",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "At PrepCom III closing 2 April 2026, Palau warned the ocean is not collateral and Fiji urged delegates to stop running down the clock amid voting-rule disputes.",
+                    "sourceUrl": "https://enb.iisd.org/sites/default/files/2026-04/enb25262e.pdf",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "tasman-sanctuary-100-parties",
+                    "from": "australia-tasman",
+                    "to": "un-bbnj-cop1",
+                    "label": "100 parties; Tasman push",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "Late September 2026 deposits including Australia and Papua New Guinea lifted treaty parties to 100 as campaigners pressed for a Tasman Sea sanctuary.",
+                    "sourceUrl": "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "eu-40m-pacific-finance",
+                    "from": "chile-eu-bid",
+                    "to": "fiji-pacific",
+                    "label": "EUR 40M; knowledge seats",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "The EU backed a 40 million euro implementation programme while Pacific states sought predictable finance and Indigenous traditional-knowledge seats on scientific panels.",
+                    "sourceUrl": "https://oceans-and-fisheries.ec.europa.eu/news/high-seas-treaty-enters-force-milestone-ocean-conservation-2026-01-16_en",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "china-objects-split-bid",
+                    "from": "china-xiamen",
+                    "to": "chile-eu-bid",
+                    "label": "Objects to split secretariat",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "On 12 November 2026, Beijing promoted Xiamen and criticized Belgium and Chile's merged Valparaiso-Brussels secretariat bid as an unconsulted backroom deal.",
+                    "sourceUrl": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261112_12058413.html",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "cop1-settles-host-city",
+                    "from": "un-bbnj-cop1",
+                    "to": "china-xiamen",
+                    "label": "Jan 2027 host vote",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Treaty parties open COP1 on 11 January 2027 in New York to decide voting rules, sanctuary review procedures, and the permanent secretariat host city.",
+                    "sourceUrl": "https://highseasalliance.org/2026/10/30/the-countdown-to-the-first-high-seas-cop-begins-what-happens-why-it-matters-and-whats-on-the-table/",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Treaty launch",
+                    "note": "Not drawn: In September 2025, Morocco and Sierra Leone pushed ratifications past 60, enabling the pact to govern two-thirds of the ocean beyond national borders (UN News; WRI).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 7.5, "lng": 135.0, "dist": 0.34, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-bbnj-cop1" },
+                        { "id": "chile-eu-bid" },
+                        { "id": "palau-aosis", "preferredSide": "b", "note": "AOSIS implementation push" }
+                    ],
+                    "connections": ["bbnj-enters-force", "rapa-nui-sanctuary-call"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Voting clashes",
+                    "note": "Not drawn: At New York PrepCom III, Japan and Turkiye pressed for secret ballots on general matters while Russia stated it would not join consensus decisions (ENB/IISD).",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": 4.0, "lng": 146.0, "dist": 0.72, "tilt": 15 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-bbnj-cop1" },
+                        { "id": "china-xiamen", "preferredSide": "l", "note": "Fishing-power seat" },
+                        { "id": "palau-aosis", "preferredSide": "b", "note": "Ocean not collateral" },
+                        { "id": "fiji-pacific", "preferredSide": "r", "note": "Urges faster talks" }
+                    ],
+                    "connections": ["fishing-powers-shape-rules", "pacific-pushes-prepcom"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Fair seats",
+                    "note": "Not drawn: Pharmaceutical and biotech firms increasingly eye marine genetic material as Pacific states press for equitable benefit sharing and Indigenous seats (WRI; PSIDS).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": -28.0, "lng": 158.0, "dist": 0.56, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-bbnj-cop1" },
+                        { "id": "chile-eu-bid" },
+                        { "id": "australia-tasman", "preferredSide": "r", "note": "100-party wave" },
+                        { "id": "fiji-pacific", "preferredSide": "b", "note": "Knowledge seats" }
+                    ],
+                    "connections": ["tasman-sanctuary-100-parties", "eu-40m-pacific-finance"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Host-city clash",
+                    "note": "Not drawn: Under the 6 November 2026 merged bid, Valparaiso would host the secretariat and Brussels the clearing-house hub; non-parties hold no vote at COP1 (Belgium MFA; UN).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 24.0, "lng": 119.0, "dist": 0.34, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-bbnj-cop1" },
+                        { "id": "chile-eu-bid" },
+                        { "id": "china-xiamen", "preferredSide": "b", "note": "Xiamen candidate city" }
+                    ],
+                    "connections": ["china-objects-split-bid", "cop1-settles-host-city"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Palau, Fiji, Australia's Tasman sanctuary push, China's Xiamen bid, UN BBNJ COP1 negotiations, and the merged Chile-Belgium bid.",
+                    "note": "Not drawn: Rapa Nui fishers, Valparaiso, Brussels, and UN Headquarters in New York connect across global ocean currents beyond the Western Pacific frame.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": -4.0, "lng": 148.0, "dist": 1.18, "tilt": 14 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "south-pacific-bbnj-cluster",
+                            "name": "South Pacific: 2",
+                            "note": "Tap to list",
+                            "level": "regional",
+                            "lat": -25.0,
+                            "lng": 164.0,
+                            "preferredSide": "b",
+                            "memberIds": ["australia-tasman", "fiji-pacific"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "un-bbnj-cop1" },
+                        { "id": "chile-eu-bid" },
+                        { "id": "china-xiamen", "preferredSide": "l" },
+                        { "id": "palau-aosis", "preferredSide": "b" },
+                        { "id": "australia-tasman" },
+                        { "id": "fiji-pacific" }
+                    ],
+                    "connections": [
+                        "bbnj-enters-force",
+                        "rapa-nui-sanctuary-call",
+                        "fishing-powers-shape-rules",
+                        "pacific-pushes-prepcom",
+                        "tasman-sanctuary-100-parties",
+                        "eu-40m-pacific-finance",
+                        "china-objects-split-bid",
+                        "cop1-settles-host-city"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "who-pathogen-access-benefit-sharing",
@@ -2972,6 +3289,306 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "caseId": "usmca-2026-joint-review",
                 "note": "Contrast USMCA trade-tariff labor enforcement with bipartite global ILO wage guidelines."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Spain",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict coastal states across Europe, the Mediterranean, and the Atlantic; ocean vessels answer first to flag states and port-state inspectors.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/ilo-seafarers-region.jpg",
+                    "bounds": [-22, 22, 42, 54],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/ilo-seafarers-local.jpg",
+                    "bounds": [-20, 25, 38, 50],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Ukraine",
+                    "latitude": 48.5,
+                    "longitude": 31.2,
+                    "gazetteer": "GeoNames 690791 (Ukraine)"
+                },
+                {
+                    "name": "Spain",
+                    "latitude": 40.2,
+                    "longitude": -3.7,
+                    "gazetteer": "GeoNames 2510769 (Kingdom of Spain)"
+                },
+                {
+                    "name": "Turkey",
+                    "latitude": 39.0,
+                    "longitude": 35.2,
+                    "gazetteer": "GeoNames 298795 (Republic of Turkey)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "izmail-crew",
+                    "name": "Izmail (MT Nathan)",
+                    "level": "local",
+                    "role": "Southern Ukrainian port where Gaurav Joshi and 14 crewmates from India, Egypt, and Turkey spent three months stranded without wages under drone attacks in July 2025 amid 6,223 global abandonments.",
+                    "sourceUrl": "https://www.theguardian.com/global-development/2026/feb/03/crew-ship-ukraine-cargo-seafarers-abandoned-war-zones",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Izmail",
+                        "latitude": 45.3492,
+                        "longitude": 28.8408,
+                        "gazetteer": "GeoNames 707308 (Izmail, Ukraine, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "las-palmas-port",
+                    "name": "Las Palmas",
+                    "level": "local",
+                    "role": "Spanish Atlantic port where maritime authorities detained the Turkish-owned Lady Mina after ITF inspector Gonzalo Galan flagged US$68,000 in unpaid crew wages and suspected forged certificates in mid-2026.",
+                    "sourceUrl": "https://www.itfseafarers.org/en/news/abandoned-and-unpaid-seafarers-left-stranded-owed-68000-las-palmas",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Las Palmas",
+                        "latitude": 28.1235,
+                        "longitude": -15.4363,
+                        "gazetteer": "GeoNames 2515270 (Las Palmas, Canary Islands, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "flag-owners-turkey",
+                    "name": "Flag & owners",
+                    "level": "state",
+                    "role": "Sovereign open registries and shipowners (including Lady Mina's Turkish owner) that hold primary legal jurisdiction over ocean crews while non-binding ILO wage floors rely on voluntary compliance or port detentions.",
+                    "sourceUrl": "https://www.ilo.org/sites/default/files/2026-06/FAQ%20MLC%202006%20Sixth%20edition%202026-EN.pdf",
+                    "location": {
+                        "kind": "area",
+                        "label": "Turkey (owner & shipping hub)",
+                        "countries": ["Turkey"],
+                        "anchor": {
+                            "latitude": 38.9637,
+                            "longitude": 35.2433,
+                            "gazetteer": "GeoNames 298795 (Turkey)"
+                        }
+                    }
+                },
+                {
+                    "id": "ilo-jmc",
+                    "name": "ILO & shipowners",
+                    "level": "global",
+                    "role": "Joint Maritime Commission bipartite talks in Geneva lifting the Able Seafarer basic monthly floor to US$690 in 2026 and US$715 by 2028 (US$1,212 with overtime) alongside June 2025 MLC shore-leave updates.",
+                    "sourceUrl": "https://www.ilo.org/resource/news/subcommittee-wages-seafarers-reaches-agreement-increase-seafarer-minimum",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "itf-unions",
+                    "name": "ITF unions",
+                    "level": "global",
+                    "role": "147-country seafarer federation enforcing US$1,950 monthly TCC union contracts, exposing US$400 underpayment on MSV ATN Glory in Australia, and inspecting abandoned crews in Las Palmas.",
+                    "sourceUrl": "https://www.mua.org.au/MUA/Content/News_Articles/2026/flags-convenience-ship-found-paying-seafarers-less-than-half-ILO-standard.aspx",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "owners-abandon-nathan",
+                    "from": "flag-owners-turkey",
+                    "to": "izmail-crew",
+                    "label": "Strands crew unpaid",
+                    "type": "conflict",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "After an ownership dispute, Gaurav Joshi and 14 MT Nathan crewmates spent three months abandoned without wages in Izmail as Russian drones struck nearby in July 2025.",
+                    "sourceUrl": "https://www.theguardian.com/global-development/2026/feb/03/crew-ship-ukraine-cargo-seafarers-abandoned-war-zones",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "abandonment-hits-6223",
+                    "from": "itf-unions",
+                    "to": "izmail-crew",
+                    "label": "Logs 6,223 abandoned sailors",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Across global fleets carrying over 80% of world trade volume, 6,223 seafarers were abandoned across ports in 2025 amid fragmented flag-state oversight.",
+                    "sourceUrl": "https://www.itfseafarers.org/en/news/seafarer-abandonment-crisis-thousands-left-behind-shippings-worst-year-record",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "ilo-sets-690-floor",
+                    "from": "ilo-jmc",
+                    "to": "flag-owners-turkey",
+                    "label": "Lifts floor to US$690-715",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "In April 2025, shipowners and unions in the ILO Joint Maritime Commission agreed to lift the Able Seafarer basic monthly floor to US$690 in 2026 and US$715 by 2028.",
+                    "sourceUrl": "https://www.ilo.org/resource/news/subcommittee-wages-seafarers-reaches-agreement-increase-seafarer-minimum",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "itf-co-signs-formula",
+                    "from": "itf-unions",
+                    "to": "flag-owners-turkey",
+                    "label": "Bipartite formula since 1958",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Shipping remains the sole global industry maintaining a joint international minimum-wage formula negotiated continuously since 1958 across crewing currencies and living costs.",
+                    "sourceUrl": "https://www.itfseafarers.org/en/news/agreement-reached-new-global-minimum-wage-seafarers",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "itf-enforces-1950-tcc",
+                    "from": "itf-unions",
+                    "to": "las-palmas-port",
+                    "label": "US$1,950 TCC vs US$400",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Unionized ITF TCC contracts lift total Able Seaman pay to US$1,950 monthly compared with US$400 exposed on MSV ATN Glory in Australia and US$1,212 under overtime-included ILO guidance.",
+                    "sourceUrl": "https://www.mua.org.au/MUA/Content/News_Articles/2026/flags-convenience-ship-found-paying-seafarers-less-than-half-ILO-standard.aspx",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "ilo-nonbinding-guidance",
+                    "from": "ilo-jmc",
+                    "to": "las-palmas-port",
+                    "label": "US$1,212 benchmark non-binding",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Under the Maritime Labour Convention, ILO wage scales stay non-binding benchmarks unless backed by union collective agreements or port-state inspections.",
+                    "sourceUrl": "https://www.itfseafarers.org/sites/default/files/node/resources/files/25En204REILORecommendedMinimumWages20262028Ax1.pdf",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "spain-detains-lady-mina",
+                    "from": "las-palmas-port",
+                    "to": "flag-owners-turkey",
+                    "label": "Detains Lady Mina (US$68k)",
+                    "type": "conflict",
+                    "side": 0.08,
+                    "noShadow": true,
+                    "text": "After union officer Gonzalo Galan inspected the stranded Turkish-owned Lady Mina in Las Palmas, Spanish port authorities detained it with six crew owed US$68,000.",
+                    "sourceUrl": "https://www.itfseafarers.org/en/news/abandoned-and-unpaid-seafarers-left-stranded-owed-68000-las-palmas",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "mlc-2027-shore-leave",
+                    "from": "ilo-jmc",
+                    "to": "flag-owners-turkey",
+                    "label": "Dec 2027 shore-leave rules",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Updated MLC shore-leave and key-worker amendments adopted in June 2025, requiring written refusal reasons on request, are expected to take effect in December 2027.",
+                    "sourceUrl": "https://www.ilo.org/sites/default/files/2025-04/STCMLC-2025-Adopted%20amendments-EN_0.pdf",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Stranded at sea",
+                    "note": "Not drawn: Merchant ships carry over 80% of world trade volume through chains of distant owners, open registries, and crewing hubs such as Manila (IMO; Guardian).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 42.2, "lng": 32.0, "dist": 0.26, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "itf-unions" },
+                        { "id": "izmail-crew", "preferredSide": "l", "note": "MT Nathan in war zone" },
+                        { "id": "flag-owners-turkey", "preferredSide": "r", "note": "Ownership dispute" }
+                    ],
+                    "connections": ["owners-abandon-nathan", "abandonment-hits-6223"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "ILO floor",
+                    "note": "Not drawn: Shipowner spokesperson Pal Tangen and union negotiator Mark Dickinson set the 2026-2028 basic pay scale covering regular 48-hour weeks at Geneva's Joint Maritime Commission (ILO).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 39.0, "lng": 35.0, "dist": 0.26, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "ilo-jmc" },
+                        { "id": "itf-unions" },
+                        { "id": "flag-owners-turkey", "preferredSide": "b", "note": "US$690 -> US$715 floor" }
+                    ],
+                    "connections": ["ilo-sets-690-floor", "itf-co-signs-formula"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Union contracts",
+                    "note": "Not drawn: In May 2026 in Australian waters, ITF inspector Matt Purcell exposed US$400 monthly pay aboard MSV ATN Glory, prompting a union contract commitment; Manila crews also benchmark against ITF TCC pay (MUA/ITF).",
+                    "levels": ["local", "global"],
+                    "cam": { "lat": 28.5, "lng": -14.5, "dist": 0.28, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "ilo-jmc" },
+                        { "id": "itf-unions" },
+                        { "id": "las-palmas-port", "preferredSide": "r", "note": "Port inspections enforce pay" }
+                    ],
+                    "connections": ["itf-enforces-1950-tcc", "ilo-nonbinding-guidance"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Port detentions",
+                    "note": "Not drawn: Investigators in Las Palmas also flagged suspected forged security certificates on Lady Mina while ships remain legally governed first by flag states (ITF; ILO MLC).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 34.0, "lng": 10.0, "dist": 0.72, "tilt": 15 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "ilo-jmc" },
+                        { "id": "las-palmas-port", "preferredSide": "r", "note": "Detains Lady Mina" },
+                        { "id": "flag-owners-turkey", "preferredSide": "b", "note": "Flag limits" }
+                    ],
+                    "connections": ["spain-detains-lady-mina", "mlc-2027-shore-leave"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Izmail's stranded MT Nathan crew, Las Palmas port authorities, flag states and shipowners, the ILO Joint Maritime Commission, and ITF unions.",
+                    "note": "Not drawn: Geneva's ILO headquarters, Manila crewing offices, and Australian port inspections operate globally alongside Atlantic and Black Sea ports.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 30.0, "lng": 6.0, "dist": 1.08, "tilt": 15 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "black-sea-east-cluster",
+                            "name": "Black Sea: 2",
+                            "note": "Tap to list",
+                            "level": "local",
+                            "lat": 42.0,
+                            "lng": 32.0,
+                            "preferredSide": "b",
+                            "memberIds": ["izmail-crew", "flag-owners-turkey"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "ilo-jmc" },
+                        { "id": "itf-unions" },
+                        { "id": "las-palmas-port", "preferredSide": "b" },
+                        { "id": "izmail-crew" },
+                        { "id": "flag-owners-turkey" }
+                    ],
+                    "connections": [
+                        "owners-abandon-nathan",
+                        "abandonment-hits-6223",
+                        "ilo-sets-690-floor",
+                        "itf-co-signs-formula",
+                        "itf-enforces-1950-tcc",
+                        "ilo-nonbinding-guidance",
+                        "spain-detains-lady-mina",
+                        "mlc-2027-shore-leave"
+                    ]
+                }
+            ]
+        }
     }
 ];

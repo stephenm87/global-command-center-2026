@@ -894,13 +894,20 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
         }));
         assert.match(allHtml, /ALL STEPS/, `${actorPilotId} step=all must open All view`);
     }
-    const nonPilotTour = GUIDED_TOURS.find(tour => !tour.actorMap && Array.isArray(tour.waypoints) && tour.waypoints.length === 4);
-    assert.ok(nonPilotTour, 'Expected at least one 4-step active briefing without actorMap');
+    const existingNonPilot = GUIDED_TOURS.find(tour => !tour.actorMap && Array.isArray(tour.waypoints) && tour.waypoints.length === 4);
+    const fourStepTemplate = existingNonPilot || GUIDED_TOURS.find(tour => Array.isArray(tour.waypoints) && tour.waypoints.length === 4);
+    assert.ok(fourStepTemplate, 'Expected at least one 4-step active briefing template for non-pilot fallback test');
+    const nonPilotTour = existingNonPilot || (() => {
+        const copy = { ...fourStepTemplate, id: `${fourStepTemplate.id}-no-actor-map-fixture` };
+        delete copy.actorMap;
+        return copy;
+    })();
+    const nonPilotTours = existingNonPilot ? GUIDED_TOURS : [...GUIDED_TOURS, nonPilotTour];
     const nonPilotHtml = renderToStaticMarkup(React.createElement(GuidedBriefings, {
         initialTourId: nonPilotTour.id,
         initialStep: 1,
         onRouteChange: () => {},
-        activeTours: GUIDED_TOURS,
+        activeTours: nonPilotTours,
         archivedTours: [],
     }));
     assert.match(nonPilotHtml, /class="briefing-focus-card"/, 'Non-pilot cases must keep existing locator map layout');
@@ -910,7 +917,7 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
         initialTourId: nonPilotTour.id,
         initialStep: 'all',
         onRouteChange: () => {},
-        activeTours: GUIDED_TOURS,
+        activeTours: nonPilotTours,
         archivedTours: [],
     }));
     assert.match(nonPilotStepAllHtml, /STEP 1 \/ 4/, 'Non-pilot case with initialStep="all" must render Step 1');
