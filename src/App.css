@@ -1454,9 +1454,35 @@
     width: 90%;
     max-height: 80vh;
     overflow-y: auto;
+    color-scheme: dark;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 255, 255, 0.35) rgba(10, 14, 26, 0.9);
     box-shadow: 0 0 50px rgba(0, 255, 255, 0.5);
     position: relative;
     animation: slideUp 0.4s ease;
+}
+
+.modal-content::-webkit-scrollbar,
+.minerals-table-scroll::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.modal-content::-webkit-scrollbar-track,
+.minerals-table-scroll::-webkit-scrollbar-track {
+    background: rgba(10, 14, 26, 0.9);
+    border-radius: 4px;
+}
+
+.modal-content::-webkit-scrollbar-thumb,
+.minerals-table-scroll::-webkit-scrollbar-thumb {
+    background: rgba(0, 255, 255, 0.35);
+    border-radius: 4px;
+}
+
+.modal-content::-webkit-scrollbar-thumb:hover,
+.minerals-table-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 255, 255, 0.55);
 }
 
 @keyframes slideUp {
@@ -1917,6 +1943,15 @@
     max-width: 900px !important;
 }
 
+.minerals-table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    color-scheme: dark;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 255, 255, 0.35) rgba(10, 14, 26, 0.9);
+}
+
 .minerals-table {
     width: 100%;
     border-collapse: separate;
@@ -1930,7 +1965,7 @@
     font-family: 'Orbitron', sans-serif;
     font-size: 0.65rem;
     font-weight: 900;
-    color: #888;
+    color: #b8c7dc;
     letter-spacing: 2px;
     text-align: left;
     padding: 10px 12px;
@@ -1974,19 +2009,19 @@
 }
 
 .price-unit {
-    font-size: 0.6rem;
-    color: #666;
+    font-size: 0.65rem;
+    color: #a3b4cb;
     margin-left: 2px;
 }
 
 .origins-cell {
-    color: #aaa;
+    color: #ccd7e6;
     font-size: 0.72rem;
     line-height: 1.5;
 }
 
 .players-cell {
-    color: #888;
+    color: #b8c7dc;
     font-size: 0.7rem;
     line-height: 1.5;
 }
@@ -1994,12 +2029,14 @@
 .minerals-footer {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
     margin-top: 1.5rem;
     padding-top: 1rem;
     border-top: 1px solid #333;
-    font-size: 0.6rem;
-    color: #555;
-    letter-spacing: 1px;
+    font-size: 0.68rem;
+    color: #9fb1c8;
+    letter-spacing: 0.8px;
     text-transform: uppercase;
 }
 
@@ -4628,8 +4665,16 @@ button.metric-item:focus-visible {
 }
 
 @media (max-width: 30rem) {
+    .logo {
+        min-width: 0;
+        gap: 0.45rem;
+    }
+
     .logo-text {
-        display: none;
+        display: inline;
+        font-size: 0.74rem;
+        letter-spacing: 0.06em;
+        line-height: 1.15;
     }
 
     .header-actions,
