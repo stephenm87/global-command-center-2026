@@ -1203,6 +1203,12 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "publisher": "Deep Sea Conservation Coalition",
                 "publishedAt": "2026-07-31",
                 "url": "https://deep-sea-conservation.org/news/governments-fail-to-protect-the-global-commons-as-isa-meeting-ends-without-action-while-calls-for-a-deep-sea-mining-moratorium-grow/",
+                "alternateUrls": [
+                    {
+                        "label": "Official International Seabed Authority 31st Session record",
+                        "url": "https://www.isa.org.jm/sessions/31st-session-2026/"
+                    }
+                ],
                 "perspective": "International civil-society alliance tracking moratorium support and criticising contract extensions without finished rules",
                 "supports": "Supports Mauritius, Mozambique, and the Republic of the Congo lifting the coalition supporting a moratorium or precautionary pause on deep-sea mining to 46 countries by 31 July 2026."
             }

@@ -183,6 +183,12 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "publisher": "High Seas Alliance",
                 "publishedAt": "2026-09-23",
                 "url": "https://highseasalliance.org/2026/09/23/the-high-seas-treaty-reaches-100-parties-cementing-momentum-ahead-of-its-first-conference/",
+                "alternateUrls": [
+                    {
+                        "label": "Official UN Treaty Collection BBNJ ratification status",
+                        "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXI-10&chapter=21&clang=_en"
+                    }
+                ],
                 "perspective": "Global NGO coalition update quoting Rebecca Hubbard, Elle Lawless, and Susanna Fuller",
                 "supports": "Supports six states depositing ratifications in the week of 23 September 2026 to reach the 100-party milestone and Elle Lawless's Tasman Sea sanctuary call."
             },
@@ -191,6 +197,12 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "publisher": "High Seas Alliance",
                 "publishedAt": "2026-10-30",
                 "url": "https://highseasalliance.org/2026/10/30/the-countdown-to-the-first-high-seas-cop-begins-what-happens-why-it-matters-and-whats-on-the-table/",
+                "alternateUrls": [
+                    {
+                        "label": "Official UN BBNJ Agreement implementation portal",
+                        "url": "https://www.un.org/bbnjagreement/en"
+                    }
+                ],
                 "perspective": "Pre-COP1 analysis explaining party-only voting rules and the Clearing-House Mechanism",
                 "supports": "Supports non-ratifiers holding zero vote at COP1 and the Clearing-House Mechanism role in transparent data sharing."
             },
