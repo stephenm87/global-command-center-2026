@@ -476,7 +476,410 @@ export const AFRICA_CASES_2026 = [
                 "caseId": "iraq-post-isil-sovereignty-reconstruction",
                 "note": "Contrast Sudan's ongoing war displacement with Iraq's longer post-ISIL stabilization and return barriers."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Sudan",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on disputed areas, including Abyei, the Hala'ib Triangle, and Kafia Kingi.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/sudan-region.jpg",
+                    "bounds": [12, 2, 58, 34],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/sudan-local.jpg",
+                    "bounds": [20, 8, 40, 23],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Sudan",
+                    "latitude": 16.0,
+                    "longitude": 30.0,
+                    "gazetteer": "GeoNames 366755 (Republic of the Sudan)"
+                },
+                {
+                    "name": "Chad",
+                    "latitude": 15.0,
+                    "longitude": 19.0,
+                    "gazetteer": "GeoNames 2434508 (Republic of Chad)"
+                },
+                {
+                    "name": "Egypt",
+                    "latitude": 27.0,
+                    "longitude": 30.0,
+                    "gazetteer": "GeoNames 357994 (Arab Republic of Egypt)"
+                },
+                {
+                    "name": "South Sudan",
+                    "latitude": 7.5,
+                    "longitude": 30.0,
+                    "gazetteer": "GeoNames 7909807 (South Sudan)"
+                },
+                {
+                    "name": "Saudi Arabia",
+                    "latitude": 24.0,
+                    "longitude": 45.0,
+                    "gazetteer": "GeoNames 102358 (Kingdom of Saudi Arabia)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "saf-military",
+                    "name": "Sudanese Armed Forces",
+                    "level": "state",
+                    "role": "National army holding north, east, and central Sudan including Red Sea ports, backing the recognized government in Khartoum.",
+                    "sourceUrl": "https://apnews.com/article/32a416bfbd680ea42edf6c0298d2617b",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Khartoum",
+                        "latitude": 15.5007,
+                        "longitude": 32.5599,
+                        "gazetteer": "GeoNames 379252 (Khartoum, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "rsf-paramilitary",
+                    "name": "RSF (Darfur)",
+                    "level": "local",
+                    "role": "Rapid Support Forces paramilitary holding Darfur and parts of Kordofan, running a rival administration after capturing El Fasher in October 2025.",
+                    "sourceUrl": "https://apnews.com/article/32a416bfbd680ea42edf6c0298d2617b",
+                    "location": {
+                        "kind": "pin",
+                        "place": "El Fasher",
+                        "latitude": 13.6279,
+                        "longitude": 25.3494,
+                        "gazetteer": "GeoNames 379555 (El Fasher, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "sudan-civilians-errs",
+                    "name": "Civilians & ERRs",
+                    "level": "local",
+                    "role": "Over 6.4 million internally displaced Sudanese and an estimated 700 volunteer Emergency Response Rooms running kitchens, clinics, and evacuations.",
+                    "sourceUrl": "https://www.cordaid.org/en/countries/sudan/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Sudan (displaced communities & mutual-aid network)",
+                        "countries": ["Sudan"],
+                        "anchor": {
+                            "latitude": 19.0,
+                            "longitude": 33.5,
+                            "gazetteer": "GeoNames 366755 (Republic of the Sudan)"
+                        }
+                    }
+                },
+                {
+                    "id": "egypt-state",
+                    "name": "Egypt",
+                    "level": "state",
+                    "role": "Northern neighbour backing Sudan's army while hosting large numbers of Sudanese refugees fleeing the war.",
+                    "sourceUrl": "https://apnews.com/article/32a416bfbd680ea42edf6c0298d2617b",
+                    "location": {
+                        "kind": "area",
+                        "label": "Egypt",
+                        "countries": ["Egypt"],
+                        "anchor": {
+                            "latitude": 27.0,
+                            "longitude": 30.0,
+                            "gazetteer": "GeoNames 357994 (Arab Republic of Egypt)"
+                        }
+                    }
+                },
+                {
+                    "id": "uae-state",
+                    "name": "UAE",
+                    "level": "state",
+                    "role": "United Arab Emirates; Gulf state accused by UN experts and rights groups of arming the Rapid Support Forces, an accusation it denies.",
+                    "sourceUrl": "https://apnews.com/article/32a416bfbd680ea42edf6c0298d2617b",
+                    "location": {
+                        "kind": "area",
+                        "label": "United Arab Emirates",
+                        "countries": ["United Arab Emirates"],
+                        "anchor": {
+                            "latitude": 24.0,
+                            "longitude": 54.0,
+                            "gazetteer": "GeoNames 290557 (United Arab Emirates)"
+                        }
+                    }
+                },
+                {
+                    "id": "chad-host",
+                    "name": "Chad",
+                    "level": "state",
+                    "role": "Western neighbour receiving refugees fleeing Darfur across the Adre corridor, described by UNHCR as at breaking point.",
+                    "sourceUrl": "https://www.unhcr.org/news/briefing-notes/three-years-war-weary-sudanese-remain-move",
+                    "location": {
+                        "kind": "area",
+                        "label": "Chad",
+                        "countries": ["Chad"],
+                        "anchor": {
+                            "latitude": 15.0,
+                            "longitude": 19.0,
+                            "gazetteer": "GeoNames 2434508 (Republic of Chad)"
+                        }
+                    }
+                },
+                {
+                    "id": "south-sudan-host",
+                    "name": "South Sudan",
+                    "level": "state",
+                    "role": "Southern neighbour hosting large numbers of refugees and returning nationals under an appeal only 8 percent funded in April 2026.",
+                    "sourceUrl": "https://www.unhcr.org/news/briefing-notes/three-years-war-weary-sudanese-remain-move",
+                    "location": {
+                        "kind": "area",
+                        "label": "South Sudan",
+                        "countries": ["S. Sudan"],
+                        "anchor": {
+                            "latitude": 7.5,
+                            "longitude": 30.0,
+                            "gazetteer": "GeoNames 7909807 (South Sudan)"
+                        }
+                    }
+                },
+                {
+                    "id": "un-humanitarian",
+                    "name": "UN aid agencies",
+                    "level": "global",
+                    "role": "UNHCR, OCHA, and UNICEF tracking 11.35 million displaced people while the 2026 Sudan appeal reached less than one-third of $2.9 billion by July.",
+                    "sourceUrl": "https://www.ungeneva.org/en/news-media/press-briefing/2026/07/un-geneva-press-briefing-1",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "un-security-council",
+                    "name": "UN Security Council",
+                    "level": "global",
+                    "role": "Extended the 2005 Darfur arms embargo to December 2026 under Resolution 2830 while rejecting a wider Sudan-wide embargo.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/10/9/un-extends-darfur-arms-embargo-blocks-broader-sudan-sanctions-proposal",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "saf-rsf-war",
+                    "from": "saf-military",
+                    "to": "rsf-paramilitary",
+                    "label": "Contests Darfur and Kordofan",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "The Sudanese Armed Forces hold the north, east, and centre while the Rapid Support Forces hold Darfur and parts of Kordofan, with no ceasefire established.",
+                    "sourceUrl": "https://apnews.com/article/32a416bfbd680ea42edf6c0298d2617b",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "war-pressures-errs",
+                    "from": "rsf-paramilitary",
+                    "to": "sudan-civilians-errs",
+                    "label": "Sieges endanger ERR volunteers",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Fighting and sieges endangered community kitchens and health centres, with a Sudanese researcher counting 140 Emergency Response Room volunteers killed.",
+                    "sourceUrl": "https://allafrica.com/stories/202609010010.html",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "egypt-backs-saf",
+                    "from": "egypt-state",
+                    "to": "saf-military",
+                    "label": "Backs national army",
+                    "type": "support",
+                    "side": -0.28,
+                    "noShadow": true,
+                    "text": "Associated Press reporting notes that Egypt backs the Sudanese Armed Forces while rival administrations govern from Khartoum and Darfur.",
+                    "sourceUrl": "https://apnews.com/article/32a416bfbd680ea42edf6c0298d2617b",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "uae-accused-rsf",
+                    "from": "uae-state",
+                    "to": "rsf-paramilitary",
+                    "label": "Accused of arming (denied)",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "UN experts and rights groups accuse the United Arab Emirates of supplying arms to the Rapid Support Forces, an accusation the UAE denies.",
+                    "sourceUrl": "https://apnews.com/article/32a416bfbd680ea42edf6c0298d2617b",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "flight-to-chad",
+                    "from": "rsf-paramilitary",
+                    "to": "chad-host",
+                    "label": "Darfur refugees enter Chad",
+                    "type": "movement",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "UNHCR reports Chad is among the three neighbours hosting most of the 4.67 million people who crossed Sudan's borders.",
+                    "sourceUrl": "https://www.unhcr.org/news/briefing-notes/three-years-war-weary-sudanese-remain-move",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "flight-to-egypt",
+                    "from": "sudan-civilians-errs",
+                    "to": "egypt-state",
+                    "label": "Cross-border flight north",
+                    "type": "movement",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Alongside Chad and South Sudan, Egypt hosts a major share of Sudanese refugees as host-state services strain.",
+                    "sourceUrl": "https://www.unhcr.org/news/briefing-notes/three-years-war-weary-sudanese-remain-move",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "flight-to-south-sudan",
+                    "from": "sudan-civilians-errs",
+                    "to": "south-sudan-host",
+                    "label": "Refugees & returnees south",
+                    "type": "movement",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "People fleeing Sudan crossed into South Sudan alongside more than 58,000 unaccompanied children counted across neighbouring states by April 2026.",
+                    "sourceUrl": "https://www.unhcr.org/news/briefing-notes/three-years-war-weary-sudanese-remain-move",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "un-aid-gap",
+                    "from": "un-humanitarian",
+                    "to": "sudan-civilians-errs",
+                    "label": "$930M of $2.9B funded",
+                    "type": "support",
+                    "side": 0.26,
+                    "sideFlat": -0.4,
+                    "noShadow": true,
+                    "text": "By 9 July 2026, donors had provided $930 million of the nearly $2.9 billion requested for Sudan's UN humanitarian response plan.",
+                    "sourceUrl": "https://www.ungeneva.org/en/news-media/press-briefing/2026/07/un-geneva-press-briefing-1",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "unsc-darfur-embargo",
+                    "from": "un-security-council",
+                    "to": "rsf-paramilitary",
+                    "label": "Extends Darfur arms embargo",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "sideFlat": 0.4,
+                    "noShadow": true,
+                    "text": "Under Resolution 2830 in October 2026, the UN Security Council extended the Darfur arms embargo to December without widening it nationwide.",
+                    "sourceUrl": "https://www.aljazeera.com/news/2026/10/9/un-extends-darfur-arms-embargo-blocks-broader-sudan-sanctions-proposal",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Ongoing war",
+                    "note": "Not drawn: Fighting also continues in Kordofan and Blue Nile, and UNICEF counted over 300 child casualties in six months, mostly from drone strikes (AP, July 2026).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 15.6, "lng": 29.4, "dist": 0.4, "tilt": 22 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "saf-military", "preferredSide": "r", "note": "Holds north & east" },
+                        { "id": "rsf-paramilitary", "preferredSide": "l", "note": "Holds Darfur" },
+                        { "id": "sudan-civilians-errs", "preferredSide": "t", "note": "~700 volunteer ERRs" }
+                    ],
+                    "connections": ["saf-rsf-war", "war-pressures-errs"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Rival powers",
+                    "note": "Not drawn: UN-backed experts said the RSF's October 2025 El Fasher assault bore defining characteristics of genocide; both sides face war-crimes accusations (AP).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 17.5, "lng": 38.0, "dist": 0.78, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "saf-military", "preferredSide": "r", "note": "Khartoum seat" },
+                        { "id": "rsf-paramilitary", "preferredSide": "t", "note": "Darfur authority" },
+                        { "id": "egypt-state", "preferredSide": "t", "note": "Backs SAF" },
+                        { "id": "uae-state", "preferredSide": "r", "note": "Denies arming RSF" }
+                    ],
+                    "connections": ["egypt-backs-saf", "uae-accused-rsf"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Border flight",
+                    "note": "Not drawn: UNHCR counted 6,412,058 conflict IDPs inside Sudan, 4,665,518 cross-border arrivals, and nearly 4 million returns mainly to Khartoum and Al Jazirah.",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 16.5, "lng": 26.2, "dist": 0.62, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "sudan-civilians-errs", "preferredSide": "tl", "note": "6.4M IDPs" },
+                        { "id": "rsf-paramilitary", "preferredSide": "b" },
+                        { "id": "chad-host", "preferredSide": "l" },
+                        { "id": "egypt-state", "preferredSide": "t", "note": "Major refugee host" },
+                        { "id": "south-sudan-host", "preferredSide": "b", "note": "Refugees & returnees" }
+                    ],
+                    "connections": ["flight-to-chad", "flight-to-egypt", "flight-to-south-sudan"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Aid & embargo",
+                    "note": "Not drawn: About 34 million Sudanese needed aid in April 2026 (AP), ERRs won the Chatham House Prize in March 2026, and a Sudanese researcher questioned council seat allocation.",
+                    "levels": ["local", "global"],
+                    "cam": { "lat": 15.8, "lng": 28.2, "dist": 0.36, "tilt": 22 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-security-council" },
+                        { "id": "un-humanitarian" },
+                        { "id": "sudan-civilians-errs", "preferredSide": "t", "note": "32% funded" },
+                        { "id": "rsf-paramilitary", "preferredSide": "b", "note": "Darfur embargo" }
+                    ],
+                    "connections": ["un-aid-gap", "unsc-darfur-embargo"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Sudan's warring forces, volunteer Emergency Response Rooms, external backers, neighbouring host states, and UN agencies.",
+                    "note": "Not drawn: Separate country-level IDP totals use different scopes and cutoffs from UNHCR's 6.41 million conflict-related portal figure.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 18.2, "lng": 34.5, "dist": 0.86, "tilt": 14 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "sudan-conflict-cluster",
+                            "name": "Sudan forces & ERRs: 3 actors",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": 16.0,
+                            "lng": 30.2,
+                            "preferredSide": "r",
+                            "memberIds": ["saf-military", "rsf-paramilitary", "sudan-civilians-errs"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "un-security-council" },
+                        { "id": "un-humanitarian" },
+                        { "id": "saf-military" },
+                        { "id": "rsf-paramilitary" },
+                        { "id": "sudan-civilians-errs" },
+                        { "id": "egypt-state", "preferredSide": "t" },
+                        { "id": "uae-state", "preferredSide": "t" },
+                        { "id": "chad-host", "preferredSide": "l" },
+                        { "id": "south-sudan-host", "preferredSide": "b" }
+                    ],
+                    "connections": [
+                        "saf-rsf-war",
+                        "war-pressures-errs",
+                        "egypt-backs-saf",
+                        "uae-accused-rsf",
+                        "flight-to-chad",
+                        "flight-to-egypt",
+                        "flight-to-south-sudan",
+                        "un-aid-gap",
+                        "unsc-darfur-embargo"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "eastern-drc-peace-civilian-protection",
@@ -1263,7 +1666,385 @@ export const AFRICA_CASES_2026 = [
                 "asOf": "29 January 2025",
                 "sourceUrl": "https://www.ecowas.int/press-statement-2/"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Niger",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on territorial or maritime claims.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/sahel-region.jpg",
+                    "bounds": [-22, 0, 18, 28],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/sahel-local.jpg",
+                    "bounds": [-12, 6, 10, 20],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "bloc": {
+                "name": "Alliance of Sahel States (AES)",
+                "members": [
+                    "Burkina Faso",
+                    "Mali",
+                    "Niger"
+                ]
+            },
+            "contextLabels": [
+                {
+                    "name": "Mali",
+                    "latitude": 17.0,
+                    "longitude": -4.0,
+                    "gazetteer": "GeoNames 2453866 (Republic of Mali)"
+                },
+                {
+                    "name": "Burkina Faso",
+                    "latitude": 12.25,
+                    "longitude": -1.5,
+                    "gazetteer": "GeoNames 2361809 (Burkina Faso)"
+                },
+                {
+                    "name": "Niger",
+                    "latitude": 17.0,
+                    "longitude": 9.0,
+                    "gazetteer": "GeoNames 2440485 (Niger, Niamey reference)"
+                },
+                {
+                    "name": "Senegal",
+                    "latitude": 14.5,
+                    "longitude": -14.25,
+                    "gazetteer": "GeoNames 2245662 (Republic of Senegal)"
+                },
+                {
+                    "name": "Nigeria",
+                    "latitude": 10.0,
+                    "longitude": 8.0,
+                    "gazetteer": "GeoNames 2328926 (Federal Republic of Nigeria)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "ecowas-commission",
+                    "name": "ECOWAS Commission",
+                    "level": "regional",
+                    "role": "West African regional bloc headquartered in Abuja that kept temporary passport, trade, and movement rules after the AES exit and endorsed a 1,650-soldier brigade.",
+                    "sourceUrl": "https://www.ecowas.int/press-statement-2/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Abuja",
+                        "latitude": 9.0765,
+                        "longitude": 7.3986,
+                        "gazetteer": "GeoNames 2352778 (Abuja, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "senegal-ecowas-chair",
+                    "name": "Senegal",
+                    "level": "state",
+                    "role": "Hosted and co-chaired the inaugural ECOWAS-AES ministerial dialogue in Dakar on 17 October 2026 to launch joint thematic working groups.",
+                    "sourceUrl": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Dakar",
+                        "latitude": 14.7167,
+                        "longitude": -17.4677,
+                        "gazetteer": "GeoNames 2253354 (Dakar, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "burkina-faso-aes",
+                    "name": "Burkina Faso (AES)",
+                    "level": "state",
+                    "role": "Alliance of Sahel States member that left ECOWAS in January 2025 and co-chaired the October 2026 Dakar ministerial dialogue.",
+                    "sourceUrl": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Ouagadougou",
+                        "latitude": 12.3714,
+                        "longitude": -1.5197,
+                        "gazetteer": "GeoNames 2357048 (Ouagadougou, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "mali-aes",
+                    "name": "Mali (AES)",
+                    "level": "state",
+                    "role": "Alliance of Sahel States member that hosted May 2025 Bamako consultations with ECOWAS while retaining temporary visa-free movement and trade rules.",
+                    "sourceUrl": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Bamako",
+                        "latitude": 12.6392,
+                        "longitude": -8.0029,
+                        "gazetteer": "GeoNames 2460596 (Bamako, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "niger-aes",
+                    "name": "Niger (AES)",
+                    "level": "state",
+                    "role": "Alliance of Sahel States member that withdrew from ECOWAS in January 2025 alongside Mali and Burkina Faso and commissioned a 5,000-strong joint force.",
+                    "sourceUrl": "https://www.ecowas.int/press-statement-2/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Niamey",
+                        "latitude": 13.5116,
+                        "longitude": 2.1254,
+                        "gazetteer": "GeoNames 2440485 (Niamey, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "sahel-armed-groups",
+                    "name": "Sahel armed groups",
+                    "level": "local",
+                    "role": "Cross-border insurgent groups such as JNIM pressing central Sahel urban heartlands and spreading toward coastal West African states.",
+                    "sourceUrl": "https://www.crisisgroup.org/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands",
+                    "location": {
+                        "kind": "area",
+                        "label": "Central Sahel borderlands",
+                        "countries": ["Mali", "Burkina Faso", "Niger"],
+                        "anchor": {
+                            "latitude": 16.2,
+                            "longitude": -3.5,
+                            "gazetteer": "GeoNames 2453866 (Republic of Mali)"
+                        }
+                    }
+                },
+                {
+                    "id": "unowas-unsc",
+                    "name": "UNOWAS & UNSC",
+                    "level": "global",
+                    "role": "UN regional office whose envoy briefed the Security Council in July 2026 on acute Sahel insecurity and a new impetus for ECOWAS-AES dialogue.",
+                    "sourceUrl": "https://unowas.unmissions.org/en/news/before-the-security-council-special-representative-leonardo-santos-simao-calls-for",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "hrw-monitors",
+                    "name": "HRW monitors",
+                    "level": "global",
+                    "role": "Documented that withdrawing from ECOWAS cuts AES citizens off from the ECOWAS Court of Justice alongside announced ICC exits.",
+                    "sourceUrl": "https://www.hrw.org/news/2025/02/04/sahel-states-withdrawal-ecowas-undermines-accountability",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "dakar-cochair-talks",
+                    "from": "senegal-ecowas-chair",
+                    "to": "burkina-faso-aes",
+                    "label": "Co-chairs Dakar dialogue",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "On 17 October 2026 in Dakar, Senegal (for ECOWAS) and Burkina Faso (for the AES) co-chaired inaugural ministerial talks resting on respect for sovereignty.",
+                    "sourceUrl": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "hrw-warns-courts",
+                    "from": "hrw-monitors",
+                    "to": "burkina-faso-aes",
+                    "label": "Warns on court exits",
+                    "type": "pressure",
+                    "side": 0.3,
+                    "noShadow": true,
+                    "text": "Human Rights Watch warned that leaving ECOWAS cuts citizens of Mali, Burkina Faso, and Niger off from the ECOWAS Court of Justice alongside announced ICC withdrawal.",
+                    "sourceUrl": "https://www.hrw.org/news/2025/09/24/sahel-countries-icc-withdrawal-endangers-civilians",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "ecowas-keeps-niger-links",
+                    "from": "ecowas-commission",
+                    "to": "niger-aes",
+                    "label": "Keeps passport, trade rules",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "From 29 January 2025, ECOWAS kept recognizing passports and applying freer-trade rules for Burkina Faso, Mali, and Niger until future terms are settled.",
+                    "sourceUrl": "https://www.ecowas.int/press-statement-2/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "ecowas-keeps-mali-links",
+                    "from": "ecowas-commission",
+                    "to": "mali-aes",
+                    "label": "Temporary visa-free mobility",
+                    "type": "movement",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "ECOWAS retained visa-free movement and residence rights until further notice to avoid disruption for border communities and traders.",
+                    "sourceUrl": "https://www.ecowas.int/press-statement-2/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "armed-groups-pressure-sahel",
+                    "from": "sahel-armed-groups",
+                    "to": "burkina-faso-aes",
+                    "label": "Presses Sahel urban centres",
+                    "type": "conflict",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "International Crisis Group warned in November 2026 of escalating insurgent pressure on the Sahel's urban heartlands amid stalled AES-ECOWAS coordination.",
+                    "sourceUrl": "https://www.crisisgroup.org/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "armed-groups-spread-coastal",
+                    "from": "sahel-armed-groups",
+                    "to": "ecowas-commission",
+                    "label": "Spreads toward coastal states",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "In July 2026, UNOWAS warned the Security Council that the armed-group threat remains acute in the central Sahel and is spreading toward coastal states.",
+                    "sourceUrl": "https://unowas.unmissions.org/en/news/before-the-security-council-special-representative-leonardo-santos-simao-calls-for",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "ecowas-brigade-gap",
+                    "from": "ecowas-commission",
+                    "to": "burkina-faso-aes",
+                    "label": "Parallel counterterrorism forces",
+                    "type": "pressure",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "ECOWAS endorsed a 1,650-soldier counter-terrorism brigade alongside the AES's 5,000-strong joint force, with ISS urging direct general-staff links.",
+                    "sourceUrl": "https://issafrica.org/iss-today/how-ecowas-can-make-its-new-counter-terrorism-force-effective",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "unowas-backs-dialogue",
+                    "from": "unowas-unsc",
+                    "to": "mali-aes",
+                    "label": "Welcomes ECOWAS-AES talks",
+                    "type": "support",
+                    "side": -0.2,
+                    "noShadow": true,
+                    "text": "UN Special Representative Leonardo Santos Simao told the Security Council in July 2026 that consultations created a new impetus for regional dialogue.",
+                    "sourceUrl": "https://unowas.unmissions.org/en/news/before-the-security-council-special-representative-leonardo-santos-simao-calls-for",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "dakar-working-groups",
+                    "from": "senegal-ecowas-chair",
+                    "to": "mali-aes",
+                    "label": "Launches joint working groups",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Following May 2025 Bamako consultations, Dakar ministers established joint thematic working groups to draft a Cooperation Framework Agreement.",
+                    "sourceUrl": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "AES exit & Dakar",
+                    "note": "Not drawn: Burkina Faso, Mali, and Niger formed the AES after coup sanctions and formally exited ECOWAS on 29 January 2025 (ISS, ECOWAS).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 13.8, "lng": -9.2, "dist": 0.48, "tilt": 20 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "hrw-monitors" },
+                        { "id": "senegal-ecowas-chair", "preferredSide": "l", "note": "17 Oct 2026 host" },
+                        { "id": "burkina-faso-aes", "preferredSide": "r", "note": "AES delegation" }
+                    ],
+                    "connections": ["dakar-cochair-talks", "hrw-warns-courts"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Borders & trade",
+                    "note": "Not drawn: Temporary recognition of ECOWAS passports, ETLS freer-trade rules, and visa-free movement lasts only until ECOWAS leaders decide final terms (ECOWAS).",
+                    "levels": ["state", "regional"],
+                    "cam": { "lat": 12.0, "lng": -0.3, "dist": 0.48, "tilt": 20 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "ecowas-commission", "preferredSide": "r", "note": "29 Jan 2025 rules" },
+                        { "id": "niger-aes", "preferredSide": "t", "note": "Trade links kept" },
+                        { "id": "mali-aes", "preferredSide": "l", "note": "Visa-free kept" }
+                    ],
+                    "connections": ["ecowas-keeps-niger-links", "ecowas-keeps-mali-links"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Competing forces",
+                    "note": "Not drawn: ECOWAS's 1,650-soldier brigade keeps contingents stationed in home states until deployed, with no public coordination mechanism with the AES Unified Force (ISS).",
+                    "levels": ["local", "state", "regional"],
+                    "cam": { "lat": 12.9, "lng": 2.6, "dist": 0.5, "tilt": 20 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "sahel-armed-groups", "preferredSide": "t", "note": "Cross-border threat" },
+                        { "id": "burkina-faso-aes", "preferredSide": "b", "note": "5,000-strong AES force" },
+                        { "id": "ecowas-commission", "preferredSide": "r", "note": "1,650-soldier brigade" }
+                    ],
+                    "connections": ["armed-groups-pressure-sahel", "armed-groups-spread-coastal", "ecowas-brigade-gap"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Coexistence talks",
+                    "note": "Not drawn: The October 2026 Dakar communiqué launches joint thematic working groups rather than a finished treaty, with draft proposals due before the next ministerial session.",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 13.8, "lng": -12.6, "dist": 0.42, "tilt": 20 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "unowas-unsc" },
+                        { "id": "senegal-ecowas-chair", "preferredSide": "l", "note": "Dakar communiqué" },
+                        { "id": "mali-aes", "preferredSide": "r", "note": "May 2025 Bamako talks" }
+                    ],
+                    "connections": ["unowas-backs-dialogue", "dakar-working-groups"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking ECOWAS in Abuja and Dakar, the three Alliance of Sahel States capitals, central Sahel armed groups, UNOWAS, and human-rights monitors.",
+                    "note": "Not drawn: Final cooperation terms and counterterrorism coordination rules remain under negotiation by joint working groups.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 12.5, "lng": -5.0, "dist": 0.84, "tilt": 14 },
+                    "bloc": true,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "aes-sahel-cluster",
+                            "name": "AES states: 4 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 13.4,
+                            "lng": -2.0,
+                            "preferredSide": "b",
+                            "memberIds": ["mali-aes", "burkina-faso-aes", "niger-aes", "sahel-armed-groups"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "unowas-unsc" },
+                        { "id": "hrw-monitors" },
+                        { "id": "senegal-ecowas-chair", "preferredSide": "b" },
+                        { "id": "mali-aes" },
+                        { "id": "burkina-faso-aes" },
+                        { "id": "niger-aes" },
+                        { "id": "ecowas-commission", "preferredSide": "r" },
+                        { "id": "sahel-armed-groups" }
+                    ],
+                    "connections": [
+                        "dakar-cochair-talks",
+                        "hrw-warns-courts",
+                        "ecowas-keeps-niger-links",
+                        "ecowas-keeps-mali-links",
+                        "armed-groups-pressure-sahel",
+                        "armed-groups-spread-coastal",
+                        "ecowas-brigade-gap",
+                        "unowas-backs-dialogue",
+                        "dakar-working-groups"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "somaliland-recognition-red-sea-order",
