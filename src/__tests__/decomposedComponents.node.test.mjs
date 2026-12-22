@@ -894,8 +894,10 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
         }));
         assert.match(allHtml, /ALL STEPS/, `${actorPilotId} step=all must open All view`);
     }
+    const nonPilotTour = GUIDED_TOURS.find(tour => !tour.actorMap && Array.isArray(tour.waypoints) && tour.waypoints.length === 4);
+    assert.ok(nonPilotTour, 'Expected at least one 4-step active briefing without actorMap');
     const nonPilotHtml = renderToStaticMarkup(React.createElement(GuidedBriefings, {
-        initialTourId: 'western-sahara-autonomy-self-determination',
+        initialTourId: nonPilotTour.id,
         initialStep: 1,
         onRouteChange: () => {},
         activeTours: GUIDED_TOURS,
@@ -905,7 +907,7 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
     assert.ok(!nonPilotHtml.includes('briefing-actor-stage'), 'Non-pilot cases must not render pilot actor stage');
 
     const nonPilotStepAllHtml = renderToStaticMarkup(React.createElement(GuidedBriefings, {
-        initialTourId: 'western-sahara-autonomy-self-determination',
+        initialTourId: nonPilotTour.id,
         initialStep: 'all',
         onRouteChange: () => {},
         activeTours: GUIDED_TOURS,
