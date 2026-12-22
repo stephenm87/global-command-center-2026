@@ -1472,7 +1472,331 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "caseId": "zambia-electricity-reset-climate-access",
                 "note": "Compare offshore Pacific battery-metal disputes with Zambia's effort to power onshore copper mining during drought."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Nauru",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict Pacific island coastlines, while the Clarion-Clipperton Zone lies in international seabed waters beyond national jurisdiction.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/pacific-seabed-region.jpg",
+                    "bounds": [-178, -28, -108, 24],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/pacific-seabed-local.jpg",
+                    "bounds": [130, -14, 180, 14],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Naoero (Nauru)",
+                    "latitude": 1.2,
+                    "longitude": 167.0,
+                    "gazetteer": "GeoNames 2110425 (Republic of Nauru / Naoero)"
+                },
+                {
+                    "name": "Cook Islands",
+                    "latitude": -19.2,
+                    "longitude": -159.5,
+                    "gazetteer": "GeoNames 1899402 (Cook Islands)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "cook-islands-activists",
+                    "name": "Cook Islands",
+                    "level": "local",
+                    "role": "Ocean Ancestors and Te Ipukarea Society advocates who confronted the US-funded survey vessel Nautilus in kayaks at Rarotonga on 22 October 2025 and opposed TMC USA's ~65,000-km2 US bid in October 2026.",
+                    "sourceUrl": "https://pmn.co.nz/read/environment/don-t-mine-the-moana-cook-islanders-confront-us-vessel-over-seabed-mining-threat",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Rarotonga",
+                        "latitude": -21.2075,
+                        "longitude": -159.771,
+                        "gazetteer": "GeoNames 4035715 (Avarua / Rarotonga, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "naoero-gov",
+                    "name": "Naoero (Nauru)",
+                    "level": "state",
+                    "role": "Signed an updated June 2025 trust-fund agreement with The Metals Company, formally adopted the name Republic of Naoero in January 2026, and won a five-year ISA exploration extension for NORI in July 2026.",
+                    "sourceUrl": "https://www.nauru.gov.nr/government-information-office/media-release/media-release-nauru%2C-tmc-sign-new-agreement_6jun2025.aspx",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Naoero",
+                        "latitude": -0.5228,
+                        "longitude": 166.9315,
+                        "gazetteer": "GeoNames 2110418 (Yaren / Naoero, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "clarion-clipperton",
+                    "name": "CCZ seabed",
+                    "level": "local",
+                    "role": "Abyssal Clarion-Clipperton Zone ~4,700 metres deep where 2025 studies documented visible 44-year-old 1979 collector furrows and a 37% macrofaunal density drop inside 2022 trial tracks.",
+                    "sourceUrl": "https://www.nature.com/articles/s41586-025-08921-3",
+                    "location": {
+                        "kind": "pin",
+                        "place": "CCZ",
+                        "latitude": 12,
+                        "longitude": -135,
+                        "gazetteer": "GeoNames 4030945 (Clarion-Clipperton Zone, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "us-ocean-regulators",
+                    "name": "US (NOAA)",
+                    "level": "state",
+                    "role": "Directed by an April 2025 executive order to accelerate domestic seabed permits outside UNCLOS, advanced TMC USA's CCZ recovery application in August 2026, and auctioned 31.5M offshore acres off American Samoa in November.",
+                    "sourceUrl": "https://www.noaa.gov/news-release/noaa-advances-review-of-first-ever-deep-seabed-mining-commercial-recovery-application",
+                    "location": {
+                        "kind": "area",
+                        "label": "US Pacific",
+                        "countries": ["United States of America"],
+                        "anchor": {
+                            "latitude": -14.2756,
+                            "longitude": -170.702,
+                            "gazetteer": "GeoNames 5881576 (Pago Pago, American Samoa offshore lease region)"
+                        }
+                    }
+                },
+                {
+                    "id": "isa-itlos",
+                    "name": "ISA & ITLOS",
+                    "level": "global",
+                    "role": "International Seabed Authority in Kingston ended its July 2026 session without a commercial Mining Code as 46 states backed a pause, while ITLOS ordered procedural clarity and Secretary-General Carvalho warned against unilateral permits.",
+                    "sourceUrl": "https://isa.org.jm/news/from-the-31st-to-the-32nd-session-advancing-the-mining-code-and-strengthening-the-common-heritage-of-humankind/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "tmc-contractors",
+                    "name": "The Metals Co.",
+                    "level": "global",
+                    "role": "Deep-sea contractor partnering with Naoero's NORI subsidiary while seeking a unilateral US commercial recovery permit across roughly 65,000 square kilometres of the Clarion-Clipperton Zone.",
+                    "sourceUrl": "https://isa.org.jm/wp-content/uploads/2026/07/2610966E.pdf",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "kayaks-confront-survey",
+                    "from": "us-ocean-regulators",
+                    "to": "cook-islands-activists",
+                    "label": "Nautilus seafloor survey protest",
+                    "type": "conflict",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "On 22 October 2025 in Rarotonga, Cook Islands activists in kayaks confronted the returning US-funded survey ship Nautilus with a 'Don't Mine the Moana' banner.",
+                    "sourceUrl": "https://pmn.co.nz/read/environment/don-t-mine-the-moana-cook-islanders-confront-us-vessel-over-seabed-mining-threat",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "nauru-revises-tmc-deal",
+                    "from": "tmc-contractors",
+                    "to": "naoero-gov",
+                    "label": "Signs trust-fund mining pact",
+                    "type": "support",
+                    "side": 0.16,
+                    "noShadow": true,
+                    "text": "In June 2025, Nauru and its sponsored contractor signed a revised agreement with The Metals Company channeling future seabed revenues into an intergenerational trust fund.",
+                    "sourceUrl": "https://www.nauru.gov.nr/government-information-office/media-release/media-release-nauru%2C-tmc-sign-new-agreement_6jun2025.aspx",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "ccz-collector-impacts",
+                    "from": "tmc-contractors",
+                    "to": "clarion-clipperton",
+                    "label": "37% fauna drop",
+                    "type": "pressure",
+                    "side": -0.18,
+                    "noShadow": true,
+                    "text": "A December 2025 study of a 2022 Clarion-Clipperton collector trial found macrofaunal density fell 37% and species richness fell 32% inside fresh tracks alongside 44-year-old 1979 scars.",
+                    "sourceUrl": "https://www.nature.com/articles/s41559-025-02911-4",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "naoero-sponsors-ccz",
+                    "from": "naoero-gov",
+                    "to": "clarion-clipperton",
+                    "label": "Sponsors NORI nodule trials",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Naoero sponsors Nauru Ocean Resources Inc. exploration work in the Clarion-Clipperton Zone, including co-funding environmental baseline and collector-impact research.",
+                    "sourceUrl": "https://www.nature.com/articles/s41559-025-02911-4",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "isa-extends-nori",
+                    "from": "isa-itlos",
+                    "to": "naoero-gov",
+                    "label": "5-year NORI extension; ITLOS",
+                    "type": "support",
+                    "side": 0.30,
+                    "noShadow": true,
+                    "text": "In July 2026, ITLOS ordered the ISA to clarify compliance-inquiry rules and the ISA Council granted a five-year exploration extension for Nauru Ocean Resources Inc.",
+                    "sourceUrl": "https://isa.org.jm/wp-content/uploads/2026/07/2610966E.pdf",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "mining-code-stalls",
+                    "from": "isa-itlos",
+                    "to": "clarion-clipperton",
+                    "label": "46 states back pause",
+                    "type": "pressure",
+                    "side": -0.30,
+                    "noShadow": true,
+                    "text": "The ISA closed its July 2026 session in Kingston without adopting a commercial Mining Code as 46 countries backed a moratorium or precautionary pause.",
+                    "sourceUrl": "https://deep-sea-conservation.org/news/governments-fail-to-protect-the-global-commons-as-isa-meeting-ends-without-action-while-calls-for-a-deep-sea-mining-moratorium-grow/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "us-advances-ccz-bid",
+                    "from": "us-ocean-regulators",
+                    "to": "clarion-clipperton",
+                    "label": "Advances unilateral CCZ bid",
+                    "type": "pressure",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Under an April 2025 executive order, NOAA advanced TMC USA's ~65,000-km2 commercial recovery bid in August 2026 while BOEM auctioned 31.5M acres off American Samoa.",
+                    "sourceUrl": "https://www.noaa.gov/news-release/noaa-advances-review-of-first-ever-deep-seabed-mining-commercial-recovery-application",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "cook-opposes-us-bid",
+                    "from": "cook-islands-activists",
+                    "to": "us-ocean-regulators",
+                    "label": "Opposes 65k-km2 US bid",
+                    "type": "conflict",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "At an October 2026 virtual US hearing, Cook Islands advocates testified on behalf of Ocean Ancestors against TMC USA's ~65,000-square-kilometre permit bid.",
+                    "sourceUrl": "https://tiscookislands.org/us-seabed-mining-bid-raises-concerns-for-cook-islands/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "isa-warns-unilateral",
+                    "from": "isa-itlos",
+                    "to": "us-ocean-regulators",
+                    "label": "Warns unilateral mining unlawful",
+                    "type": "conflict",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "ISA Secretary-General Leticia Carvalho warned that unilateral commercial mining in the international seabed area violates international law.",
+                    "sourceUrl": "https://tiscookislands.org/us-seabed-mining-bid-raises-concerns-for-cook-islands/",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Pacific split",
+                    "note": "Not drawn: While Naoero updated its sponsorship pact with The Metals Company, Palau backed a seabed-mining moratorium at the International Seabed Authority (Palau ISA Statement).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -12.0, "lng": -175.0, "dist": 0.48, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "tmc-contractors" },
+                        { "id": "naoero-gov", "preferredSide": "t", "note": "Trust-fund pact" },
+                        { "id": "us-ocean-regulators", "preferredSide": "l", "note": "Funds survey ship" },
+                        { "id": "cook-islands-activists", "preferredSide": "r", "note": "Rarotonga protest" }
+                    ],
+                    "connections": ["kayaks-confront-survey", "nauru-revises-tmc-deal"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Seafloor scars",
+                    "note": "Not drawn: UK researchers examining a 1979 collector track 4,700 metres deep found physical furrows intact 44 years later and large attached fauna still scarce (Nature).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 4.0, "lng": -158.0, "dist": 0.68, "tilt": 15 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "tmc-contractors" },
+                        { "id": "naoero-gov", "preferredSide": "b", "note": "NORI sponsor" },
+                        { "id": "clarion-clipperton", "preferredSide": "b", "note": "4,700m plain" }
+                    ],
+                    "connections": ["ccz-collector-impacts", "naoero-sponsors-ccz"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Kingston talks",
+                    "note": "Not drawn: After ending July 2026 talks in Kingston without a commercial code, ISA delegates requested a roadmap toward March 2027 negotiations (ISA).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 4.0, "lng": -158.0, "dist": 0.68, "tilt": 15 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "isa-itlos" },
+                        { "id": "naoero-gov", "preferredSide": "b", "note": "Due-process plea" },
+                        { "id": "clarion-clipperton", "preferredSide": "b", "note": "2027 roadmap" }
+                    ],
+                    "connections": ["isa-extends-nori", "mining-code-stalls"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "US permits",
+                    "note": "Not drawn: High bids totalled US$6 million when BOEM auctioned 31.5 million offshore acres near American Samoa in November 2026 (BOEM).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -10.0, "lng": -160.0, "dist": 0.64, "tilt": 15 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "isa-itlos" },
+                        { "id": "us-ocean-regulators", "preferredSide": "t", "note": "31.5M-acre sale" },
+                        { "id": "cook-islands-activists", "preferredSide": "r", "note": "Oct 2026 hearing" },
+                        { "id": "clarion-clipperton", "preferredSide": "b", "note": "65k-km2 US bid" }
+                    ],
+                    "connections": ["us-advances-ccz-bid", "cook-opposes-us-bid", "isa-warns-unilateral"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Cook Islands advocates, Naoero, the Clarion-Clipperton Zone, US offshore regulators, the ISA and ITLOS, and The Metals Company.",
+                    "note": "Not drawn: ISA headquarters in Kingston, Jamaica and 46 moratorium-supporting capitals worldwide shape rules governing the Pacific abyssal plain.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -2.0, "lng": -164.0, "dist": 1.22, "tilt": 14 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "south-pacific-islands-cluster",
+                            "name": "South Pacific: 2",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": -17.5,
+                            "lng": -165.0,
+                            "preferredSide": "b",
+                            "memberIds": ["us-ocean-regulators", "cook-islands-activists"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "isa-itlos" },
+                        { "id": "tmc-contractors" },
+                        { "id": "naoero-gov", "preferredSide": "l" },
+                        { "id": "us-ocean-regulators" },
+                        { "id": "cook-islands-activists" },
+                        { "id": "clarion-clipperton", "preferredSide": "r" }
+                    ],
+                    "connections": [
+                        "kayaks-confront-survey",
+                        "nauru-revises-tmc-deal",
+                        "ccz-collector-impacts",
+                        "naoero-sponsors-ccz",
+                        "isa-extends-nori",
+                        "mining-code-stalls",
+                        "us-advances-ccz-bid",
+                        "cook-opposes-us-bid",
+                        "isa-warns-unilateral"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "vanuatu-pacific-icj-climate-opinion",

@@ -2964,7 +2964,304 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "narration": "Beyond garments, graduation reshapes the legal rules behind everyday medicine [8]. Under WTO TRIPS Article 66.1, least developed countries hold a pharmaceutical patent waiver running until 1 January 2033, or only until a country leaves the LDC list [9]. Postponing graduation to 24 November 2029 gives Bangladeshi generic drugmakers three extra years to prepare for full patent compliance and higher licensing costs [8][9]. Without domestic active-ingredient capacity, patients could face steeper prices for newer patented therapies [8].\n\nAdjustment also stretches across finance, ports, and factory floors. Bangladesh ratified all 10 fundamental International Labour Organization conventions, yet garment leaders warn that buyers' stricter rules of origin and green standards will squeeze margins unless energy and logistics improve [6][8]. Concessional loans will gradually harden alongside shifting trade terms, demanding broader domestic tax revenue [8]. Deep global interdependence links Geneva patent clauses and Brussels customs forms directly to wages and medicine prices in Dhaka.",
                 "focusQuestion": "How can graduation preserve development gains for workers and patients as formal preferences change?"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Bangladesh",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict national boundaries across South Asia and the Bay of Bengal, while UN LDC and EU trade rules operate internationally.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/bangladesh-region.jpg",
+                    "bounds": [82, 16, 98, 30],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/bangladesh-local.jpg",
+                    "bounds": [87, 20, 94, 27],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Bangladesh",
+                    "latitude": 24.4,
+                    "longitude": 89.9,
+                    "gazetteer": "GeoNames 1210997 (People's Republic of Bangladesh)"
+                },
+                {
+                    "name": "India",
+                    "latitude": 23.6,
+                    "longitude": 86.8,
+                    "gazetteer": "GeoNames 1269750 (Republic of India)"
+                },
+                {
+                    "name": "Myanmar",
+                    "latitude": 21.0,
+                    "longitude": 94.2,
+                    "gazetteer": "GeoNames 1327865 (Myanmar)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "dhaka-gov",
+                    "name": "Bangladesh",
+                    "level": "state",
+                    "role": "Filed the February 2026 UN crisis-response deferral citing banking stress, energy shortages, and Rohingya hosting costs; opened EU FTA talks in December 2026; and prepares generic drugmakers for 2029 TRIPS graduation.",
+                    "sourceUrl": "https://ssgp.erd.gov.bd/news-posts/cdp-recommends-favorable-consideration-of-bangladeshs-request-for-extension-of-ldc-graduation-preparatory-period/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Dhaka",
+                        "latitude": 23.8103,
+                        "longitude": 90.4125,
+                        "gazetteer": "GeoNames 1185241 (Dhaka, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "chattogram-exporters",
+                    "name": "Chattogram & apparel",
+                    "level": "local",
+                    "role": "Main seaport and garment export corridor shipping roughly 94% textiles and apparel within EUR 21.2B of EU purchases while targeting 25% non-garment exports and three million certified workers by 2029.",
+                    "sourceUrl": "https://en.prothomalo.com/business/local/21zjbf1i2n",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Chattogram",
+                        "latitude": 22.3569,
+                        "longitude": 91.7832,
+                        "gazetteer": "GeoNames 1205733 (Chattogram, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "coxs-bazar-hosting",
+                    "name": "Cox's Bazar",
+                    "level": "local",
+                    "role": "Southeastern district bearing Rohingya refugee hosting costs cited by Dhaka on 18 February 2026 alongside banking and energy pressures when requesting emergency LDC graduation deferral.",
+                    "sourceUrl": "https://en.prothomalo.com/bangladesh/addcsizr3s",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Cox's Bazar",
+                        "latitude": 21.4272,
+                        "longitude": 92.0058,
+                        "gazetteer": "GeoNames 1336134 (Cox's Bazar, Bangladesh)"
+                    }
+                },
+                {
+                    "id": "eu-commission",
+                    "name": "EU Commission",
+                    "level": "regional",
+                    "role": "Absorbs EUR 21.2B of Bangladeshi goods under Everything But Arms duty-free rules (only 0.5% of EU imports), opened preliminary FTA talks in December 2026, and enforces 32-convention GSP+ and apparel-safeguard thresholds.",
+                    "sourceUrl": "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "un-wto",
+                    "name": "UN & WTO",
+                    "level": "global",
+                    "role": "UN General Assembly resolution A/RES/81/8 moved graduation to 24 November 2029 with annual CDP reform checks, also extending Bangladesh's WTO TRIPS Article 66.1 pharmaceutical patent waiver by three years.",
+                    "sourceUrl": "https://www.un.org/ldcportal/en/content/bangladesh-graduation-status",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "hosting-strain-deferral",
+                    "from": "coxs-bazar-hosting",
+                    "to": "dhaka-gov",
+                    "label": "Hosting costs back deferral",
+                    "type": "pressure",
+                    "side": -0.28,
+                    "noShadow": true,
+                    "text": "On 18 February 2026, Dhaka invoked Rohingya hosting costs alongside banking stress, energy shortages, and trade volatility in its emergency LDC deferral plea.",
+                    "sourceUrl": "https://en.prothomalo.com/bangladesh/addcsizr3s",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "roadmap-diversifies-ports",
+                    "from": "dhaka-gov",
+                    "to": "chattogram-exporters",
+                    "label": "25% non-garment export goal",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Dhaka's 2026-2029 transition roadmap pledges to lift non-garment exports from roughly 19% to 25% and certify three million workers as Bangladesh ranks 105th in global innovation.",
+                    "sourceUrl": "https://www.tbsnews.net/thoughts/ldc-graduation-bangladesh-cannot-graduate-low-cost-labour-alone-1608981",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "unga-delays-graduation",
+                    "from": "un-wto",
+                    "to": "dhaka-gov",
+                    "label": "Defers exit to 2029",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "On 29 October 2026, the UN General Assembly unanimously adopted resolution A/RES/81/8 postponing Bangladesh's LDC graduation to 24 November 2029.",
+                    "sourceUrl": "https://policy.desa.un.org/themes/cdp-news-and-events/news/general-assembly-resolution-on-the-graduation-of-bangladesh-and?language_content_entity=en",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "cdp-annual-oversight",
+                    "from": "dhaka-gov",
+                    "to": "un-wto",
+                    "label": "Annual CDP reform reports",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Resolution A/RES/81/8 requires annual reform progress reports to the UN Committee for Development Policy while CPD economists urge deep tax and banking overhaul.",
+                    "sourceUrl": "https://cpd.org.bd/deferring-bangladeshs-ldc-graduation-and-the-road-ahead/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "eu-eba-leverage",
+                    "from": "eu-commission",
+                    "to": "chattogram-exporters",
+                    "label": "EUR 21.2B EBA apparel",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Europe absorbs EUR 21.2 billion of Bangladeshi goods duty-free under Everything But Arms, and WTO estimates warn preference loss could cost up to US$8 billion annually.",
+                    "sourceUrl": "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "fta-talks-open",
+                    "from": "dhaka-gov",
+                    "to": "eu-commission",
+                    "label": "Opens Dec 2026 FTA",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Bangladeshi and EU negotiators opened preliminary free-trade talks in Brussels in December 2026 and scheduled a second round in Dhaka for April 2027.",
+                    "sourceUrl": "https://en.prothomalo.com/business/local/21zjbf1i2n",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "trips-pharma-waiver",
+                    "from": "un-wto",
+                    "to": "dhaka-gov",
+                    "label": "Extends TRIPS drug waiver",
+                    "type": "support",
+                    "side": -0.34,
+                    "noShadow": true,
+                    "text": "Deferring LDC exit to November 2029 gives Bangladeshi generic drugmakers three extra years under WTO TRIPS Article 66.1 before full pharmaceutical patent compliance begins.",
+                    "sourceUrl": "https://www.wto.org/english/tratop_e/trips_e/ldc_e.htm",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "green-rules-squeeze-ports",
+                    "from": "eu-commission",
+                    "to": "chattogram-exporters",
+                    "label": "GSP+ & origin rules",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Qualifying for Europe's GSP+ demands enforcing 32 international conventions and navigating apparel safeguard caps alongside stricter green and origin rules.",
+                    "sourceUrl": "https://www.tbsnews.net/bangladesh/bangladesh-gets-3-more-years-ldc-graduation-1587421",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Home readiness",
+                    "note": "Not drawn: In Gazipur shirt factories north of Dhaka, managers priced spring 2027 orders around post-LDC European tariff risk while Bangladesh ranked 105th of 139 in WIPO's Innovation Index (Prothom Alo; TBS).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 22.5, "lng": 90.8, "dist": 0.12, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "dhaka-gov", "preferredSide": "l", "note": "Feb 2026 deferral plea" },
+                        { "id": "chattogram-exporters", "preferredSide": "r", "note": "3M worker skill goal" },
+                        { "id": "coxs-bazar-hosting", "preferredSide": "r", "note": "Refugee hosting strain" }
+                    ],
+                    "connections": ["hosting-strain-deferral", "roadmap-diversifies-ports"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "UN 2029 gate",
+                    "note": "Not drawn: Delegations from Uruguay, France, Canada, and the European Union backed A/RES/81/8 while CPD fellow Fahmida Khatun warned time alone cannot fix structural bottlenecks (Prothom Alo; CPD).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 23.4, "lng": 90.4, "dist": 0.14, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-wto" },
+                        { "id": "dhaka-gov", "preferredSide": "r", "note": "24 Nov 2029 exit date" }
+                    ],
+                    "connections": ["unga-delays-graduation", "cdp-annual-oversight"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "EU EBA & FTA",
+                    "note": "Not drawn: Bangladesh supplies just 0.5% of total EU goods imports, and apparel safeguard caps currently block automatic GSP+ qualification when standard tariffs would jump to 9-12% (Prothom Alo; Daily Star).",
+                    "levels": ["local", "state", "regional"],
+                    "cam": { "lat": 22.9, "lng": 90.9, "dist": 0.16, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "eu-commission" },
+                        { "id": "dhaka-gov", "preferredSide": "l", "note": "Apr 2027 Dhaka round" },
+                        { "id": "chattogram-exporters", "preferredSide": "r", "note": "64%+ EU garment duty-free" }
+                    ],
+                    "connections": ["eu-eba-leverage", "fta-talks-open"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "TRIPS & labor",
+                    "note": "Not drawn: Without expanded domestic active-pharmaceutical-ingredient production, ending TRIPS patent waivers in November 2029 risks raising prices for newer patented therapies (TBS; WTO).",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 22.9, "lng": 90.9, "dist": 0.16, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-wto" },
+                        { "id": "eu-commission" },
+                        { "id": "dhaka-gov", "preferredSide": "l", "note": "Generic pharma window" },
+                        { "id": "chattogram-exporters", "preferredSide": "r", "note": "10 core ILO conventions" }
+                    ],
+                    "connections": ["trips-pharma-waiver", "green-rules-squeeze-ports"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Dhaka, Chattogram's garment-export port, Cox's Bazar hosting pressures, the European Commission, and UN/WTO graduation and patent rules.",
+                    "note": "Not drawn: Concessional lenders and non-European preference partners in Canada, the UK, and Japan also adjust terms around 2029 graduation.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 23.2, "lng": 90.8, "dist": 0.42, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "bangladesh-corridor-cluster",
+                            "name": "Bangladesh hubs: 3",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 23.0,
+                            "lng": 91.1,
+                            "preferredSide": "r",
+                            "memberIds": ["dhaka-gov", "chattogram-exporters", "coxs-bazar-hosting"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "un-wto" },
+                        { "id": "eu-commission" },
+                        { "id": "dhaka-gov" },
+                        { "id": "chattogram-exporters" },
+                        { "id": "coxs-bazar-hosting" }
+                    ],
+                    "connections": [
+                        "hosting-strain-deferral",
+                        "roadmap-diversifies-ports",
+                        "unga-delays-graduation",
+                        "cdp-annual-oversight",
+                        "eu-eba-leverage",
+                        "fta-talks-open",
+                        "trips-pharma-waiver",
+                        "green-rules-squeeze-ports"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "kyrgyzstan-tajikistan-border-peace",

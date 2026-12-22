@@ -2,6 +2,17 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-12-22 - Antigravity - PR #86 Batch 9 Actor Maps (`feat/actor-map-rollout-9`; DO NOT MERGE - awaiting owner sign-off)
+- **Prior Live Merge (`main` at `0bc1610`):** Squash-merged PR #85 (`feat/actor-map-rollout-8`, Batch 8: Mongolia, Indonesia Nickel, Australia-Meta, EU AI Act -> `34` of 40 actor maps), deleted remote/local branch, passed `CI` and `Secret Scan` on `0bc1610`, and verified live production (`https://globalcommandcenter2026.netlify.app`) across `1440x900` and `390x844` with `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
+- **Batch 9 (`feat/actor-map-rollout-9`, PR #86; strictly data, terrain assets, and `expectedActorMaps.mjs` registry only - `0` component/test edits, `KNOWN_MAIN_PLACE_GRAZES`, `countries-50m.json`, and `source-health-targets.json` untouched):**
+  - Added 3 interactive 3D/2D `actorMap` rollouts (`34 -> 37` of 40 active briefings), each grounded solely in existing briefing sources with GeoNames-verified coordinates, neutral `boundaryNote`, `0` U+2014 em dashes, and `0` clusters in numbered steps:
+    - `bangladesh-ldc-graduation-decision` (`src/cases/active/asia-pacific-2026.mjs`): `5` actors, `8` connections, 4 steps + `all`, `bangladesh-corridor-cluster` in `step all`, `bangladesh-{region,local}.{jpg,webp}` (`<= 455 KB` JPG / `283 KB` WebP).
+    - `pacific-seabed-governance` (`src/cases/active/pacific-islands-2026.mjs`): `6` actors, `9` connections, 4 steps + `all`, `south-pacific-islands-cluster` in `step all`, `pacific-seabed-{region,local}.{jpg,webp}` (`<= 99 KB` JPG / `40 KB` WebP).
+    - `who-pathogen-access-benefit-sharing` (`src/cases/active/global-institutions-2026.mjs`): `6` actors, `8` connections, 4 steps + `all`, `africa-pabs-cluster` anchored on Addis Ababa in `step all`, `who-pabs-{region,local}.{jpg,webp}` (`<= 274 KB` JPG / `131 KB` WebP).
+  - Updated `scripts/fetch-actor-map-assets.mjs` (6 new NASA Blue Marble terrain specs) and `src/__tests__/_helpers/expectedActorMaps.mjs` (`34 -> 37`).
+- **Verified:** `npm run sources:manifest` (`557` targets / `40` cases), `npm run content:voice-check` (`40/40` clean, `0` issues), `npm test` (`108/108` passing across 1440px/390px 3D & flat geometry, zero overlaps, zero U+2014 em dashes), `npm run build` (`✓ built in 10.25s`).
+- **Unfinished / Next:** Complete CI + Deploy Preview #86 browser QA across `1440x900` and `390x844`; hold PR #86 for explicit owner sign-off. Only 3 briefings remain for final Batch 10 (`high-seas-bbnj-implementation`, `vanuatu-pacific-icj-climate-opinion`, `ilo-seafarers-global-wage-floor`).
+
 ## 2026-12-22 - Antigravity - PR #85 Batch 8 Actor Maps (`feat/actor-map-rollout-8`; DO NOT MERGE - awaiting owner sign-off)
 - **Prior Live Merge (`main` at `f4ba487`):** Squash-merged PR #84 (`feat/actor-map-rollout-7`, Batch 7: USMCA, Mekong, Amazon, Rio Bravo -> `30` of 40 actor maps), deleted remote/local branch, passed `CI` and `Secret Scan` on `f4ba487`, and verified live production (`https://globalcommandcenter2026.netlify.app`) across `1440x900` and `390x844` with `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
 - **Batch 8 (`feat/actor-map-rollout-8`, PR #85; strictly data, terrain assets, and `expectedActorMaps.mjs` registry only - `0` component/test edits, `KNOWN_MAIN_PLACE_GRAZES`, `countries-50m.json`, and `source-health-targets.json` untouched):**

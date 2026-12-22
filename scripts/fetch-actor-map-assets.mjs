@@ -500,6 +500,48 @@ const TEXTURES = [
         height: 1600,
         quality: 74,
     },
+    {
+        file: 'bangladesh-region.jpg',
+        bbox: [82, 16, 98, 30],
+        width: 1920,
+        height: 1680,
+        quality: 75,
+    },
+    {
+        file: 'bangladesh-local.jpg',
+        bbox: [87, 20, 94, 27],
+        width: 1820,
+        height: 1820,
+        quality: 74,
+    },
+    {
+        file: 'pacific-seabed-region.jpg',
+        bbox: [-178, -28, -108, 24],
+        width: 2100,
+        height: 1560,
+        quality: 75,
+    },
+    {
+        file: 'pacific-seabed-local.jpg',
+        bbox: [130, -14, 180, 14],
+        width: 2000,
+        height: 1120,
+        quality: 75,
+    },
+    {
+        file: 'who-pabs-region.jpg',
+        bbox: [-12, -40, 116, 22],
+        width: 2048,
+        height: 992,
+        quality: 74,
+    },
+    {
+        file: 'who-pabs-local.jpg',
+        bbox: [-6, -38, 48, 16],
+        width: 1800,
+        height: 1800,
+        quality: 74,
+    },
 ];
 
 // Matches the mockup's Canvas 2D compositing pass byte-for-byte:
