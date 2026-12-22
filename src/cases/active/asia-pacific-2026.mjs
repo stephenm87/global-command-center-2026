@@ -4136,7 +4136,344 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "caseId": "zambia-electricity-reset-climate-access",
                 "note": "Compare copper-reliant transition pressures in Mongolia's South Gobi with Zambia's climate-stressed power and mining bargain."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Mongolia",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict international boundaries across Mongolia, China, and Russia, not mining-license perimeters or seasonal herding pastures.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/mongolia-region.jpg",
+                    "bounds": [92, 36, 122, 56],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/mongolia-local.jpg",
+                    "bounds": [99, 39, 113, 51],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Mongolia",
+                    "latitude": 46.8,
+                    "longitude": 103.5,
+                    "gazetteer": "GeoNames 2029969 (Mongolia)"
+                },
+                {
+                    "name": "China",
+                    "latitude": 38.8,
+                    "longitude": 108.5,
+                    "gazetteer": "GeoNames 1814991 (People's Republic of China)"
+                },
+                {
+                    "name": "Russia",
+                    "latitude": 53.5,
+                    "longitude": 106.2,
+                    "gazetteer": "GeoNames 2017370 (Russian Federation)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "ulaanbaatar-gov",
+                    "name": "Mongolia (Ulaanbaatar)",
+                    "level": "state",
+                    "role": "Advances legislation reserving at least 60% of strategic-deposit benefits for citizens, manages the US$1.336B Future Heritage Fund, and adopted the December 2025 Just Energy Transition Framework amid 12% June 2026 inflation.",
+                    "sourceUrl": "https://mongolia.gov.mn/news/view/27582",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Ulaanbaatar",
+                        "latitude": 47.8864,
+                        "longitude": 106.9057,
+                        "gazetteer": "GeoNames 2028462 (Ulaanbaatar, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "noyon-herders",
+                    "name": "Noyon herders",
+                    "level": "local",
+                    "role": "South Gobi herding families in Noyon District adapting to dried springs and multi-year drought without statutory pasture titles, supported by August 2026 Red Cross resilience meetings and MNT 306,000 wealth-fund dividends.",
+                    "sourceUrl": "https://www.ifrc.org/article/water-weather-and-way-life-herders-adapt-changing-climate-mongolias-gobi",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Noyon District",
+                        "latitude": 43.1,
+                        "longitude": 102.1,
+                        "gazetteer": "GeoNames 6618800 (Noyon District, Umnugovi, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "oyu-tolgoi-mine",
+                    "name": "Oyu Tolgoi & Khanbogd",
+                    "level": "local",
+                    "role": "Flagship South Gobi copper-gold complex cushioning coal price drops while researchers found only 12 of more than 75 recommended herder wells built and fewer than half of 250 compensated households still herding.",
+                    "sourceUrl": "https://news.mongabay.com/2024/08/rio-tinto-linked-mine-still-not-fulfilling-promises-to-mongolian-herders/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Khanbogd",
+                        "latitude": 43.008,
+                        "longitude": 106.843,
+                        "gazetteer": "GeoNames 6618794 (Khanbogd / Oyu Tolgoi, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "gashuunsukhait-port",
+                    "name": "Gashuunsukhait",
+                    "level": "local",
+                    "role": "Southern border port where crews finished track laying on 8 December 2026 for the 9.91-km Gashuunsukhait-Ganqmod dual-gauge railway built to carry 30 million tonnes of freight annually from 2027.",
+                    "sourceUrl": "https://www.globaltimes.cn/page/202612/1375908.shtml",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Gashuunsukhait",
+                        "latitude": 42.58,
+                        "longitude": 107.47,
+                        "gazetteer": "GeoNames 6618794 (Gashuunsukhait port, Khanbogd, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "china-buyers",
+                    "name": "China (buyers)",
+                    "level": "state",
+                    "role": "Absorbed nearly all of Mongolia's record 89.7 million tonnes of 2025 coal exports while softer steel demand cut coal export value 34% to US$5.8B; also controls roughly half of global copper smelting.",
+                    "sourceUrl": "https://capitalmarkets.mn/insights/mongolia-s-coal-record-volumes-tough-prices-2025-review-2026-outlook",
+                    "location": {
+                        "kind": "area",
+                        "label": "China (Inner Mongolia)",
+                        "countries": ["China"],
+                        "anchor": {
+                            "latitude": 39.8,
+                            "longitude": 110.2,
+                            "gazetteer": "GeoNames 2038432 (Inner Mongolia coal-copper corridor near Baotou, China)"
+                        }
+                    }
+                },
+                {
+                    "id": "russia-fuel",
+                    "name": "Russia (fuel)",
+                    "level": "state",
+                    "role": "Northern fuel supplier whose bilateral supply agreements cushioned Mongolian household gasoline costs even as June 2026 headline inflation rebounded to 12.0%.",
+                    "sourceUrl": "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation",
+                    "location": {
+                        "kind": "area",
+                        "label": "Russia (East Siberia)",
+                        "countries": ["Russia"],
+                        "anchor": {
+                            "latitude": 52.2978,
+                            "longitude": 104.2964,
+                            "gazetteer": "GeoNames 2023469 (Irkutsk, Russia)"
+                        }
+                    }
+                },
+                {
+                    "id": "undp-imf",
+                    "name": "UNDP & IMF",
+                    "level": "global",
+                    "role": "UNDP co-published Mongolia's December 2025 Just Energy Transition Framework while the IMF's 2026 Article IV review urged clearer Minerals and Foreign Investment laws and tighter fiscal buffers.",
+                    "sourceUrl": "https://www.undp.org/mongolia/publications/just-energy-transition-framework",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "pasture-rights-gap",
+                    "from": "ulaanbaatar-gov",
+                    "to": "noyon-herders",
+                    "label": "No pasture land titles",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "As dried springs and five-year drought squeezed Umnugovi pastures, Mongolian law still left nomadic herders without formal land titles or free, prior, and informed consent.",
+                    "sourceUrl": "https://news.mongabay.com/2024/08/rio-tinto-linked-mine-still-not-fulfilling-promises-to-mongolian-herders/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "wells-shortfall-khanbogd",
+                    "from": "oyu-tolgoi-mine",
+                    "to": "noyon-herders",
+                    "label": "12 of 75+ wells",
+                    "type": "pressure",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "Researchers checking Oyu Tolgoi's 2017 community pledges across South Gobi pastures found only 12 of more than 75 recommended wells built while fewer than half of compensated families still herded.",
+                    "sourceUrl": "https://news.mongabay.com/2024/08/rio-tinto-linked-mine-still-not-fulfilling-promises-to-mongolian-herders/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "strategic-deposit-push",
+                    "from": "ulaanbaatar-gov",
+                    "to": "oyu-tolgoi-mine",
+                    "label": "60% citizen benefit push",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "In May 2026, Prime Minister Uchral pressed legislation guaranteeing citizens at least 60% of strategic-deposit benefits while proposals to expand the list from 16 to 63 deposits chilled new exploration.",
+                    "sourceUrl": "https://mongolia.gov.mn/news/view/27582",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "imf-urges-mineral-clarity",
+                    "from": "undp-imf",
+                    "to": "ulaanbaatar-gov",
+                    "label": "Urges clearer mineral laws",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "The IMF's 2026 Article IV review urged Parliament to clarify Minerals and Foreign Investment laws as shifting equity rules deterred fresh exploration capital.",
+                    "sourceUrl": "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "ganqmod-rail-link",
+                    "from": "gashuunsukhait-port",
+                    "to": "china-buyers",
+                    "label": "30Mt cross-border rail link",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "Completed on 8 December 2026, the 9.91-km Gashuunsukhait-Ganqmod dual-gauge railway adds 30 million tonnes of annual cross-border freight capacity starting in 2027.",
+                    "sourceUrl": "https://www.globaltimes.cn/page/202612/1375908.shtml",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "coal-revenue-drop",
+                    "from": "china-buyers",
+                    "to": "ulaanbaatar-gov",
+                    "label": "Coal earnings drop 34%",
+                    "type": "pressure",
+                    "side": -0.30,
+                    "noShadow": true,
+                    "text": "Even as Mongolia shipped a record 89.7 million tonnes of coal in 2025, weaker Chinese steel demand cut coal export revenue 34% to US$5.8 billion.",
+                    "sourceUrl": "https://capitalmarkets.mn/insights/mongolia-s-coal-record-volumes-tough-prices-2025-review-2026-outlook",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "russia-cushions-fuel",
+                    "from": "russia-fuel",
+                    "to": "ulaanbaatar-gov",
+                    "label": "Fuel deals cushion gasoline",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Russian fuel supply agreements cushioned Mongolian household gasoline prices even as imported costs and meat prices lifted June 2026 inflation to 12.0%.",
+                    "sourceUrl": "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "undp-transition-framework",
+                    "from": "undp-imf",
+                    "to": "ulaanbaatar-gov",
+                    "label": "Just Energy Transition plan",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Published in December 2025 by the Ministry of Energy and UNDP, the Just Energy Transition Framework links phased coal transition to grid modernization and worker protection.",
+                    "sourceUrl": "https://www.undp.org/mongolia/publications/just-energy-transition-framework",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Steppe water",
+                    "note": "Not drawn: In August 2026, Noyon herders Oyungerel and Munkhchuluun joined Red Cross climate-resilience meetings to stay on ancestral pasture after a five-year drought (IFRC).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 44.6, "lng": 103.8, "dist": 0.22, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "ulaanbaatar-gov", "preferredSide": "t", "note": "No pasture titles" },
+                        { "id": "noyon-herders", "preferredSide": "r", "note": "Dried Gobi springs" },
+                        { "id": "oyu-tolgoi-mine", "preferredSide": "t", "note": "60 community pledges" }
+                    ],
+                    "connections": ["pasture-rights-gap", "wells-shortfall-khanbogd"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Subsoil rules",
+                    "note": "Not drawn: Under the 2024 Sovereign Wealth Fund law, citizen savings dividends rose to MNT 306,000 in 2025 while the Future Heritage Fund reached US$1.336 billion (SWF Mongolia).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 45.2, "lng": 106.5, "dist": 0.22, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "undp-imf" },
+                        { "id": "ulaanbaatar-gov", "preferredSide": "r", "note": "34-50% state equity" },
+                        { "id": "oyu-tolgoi-mine", "preferredSide": "l", "note": "Exploration chill warning" }
+                    ],
+                    "connections": ["strategic-deposit-push", "imf-urges-mineral-clarity"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Southern rail",
+                    "note": "Not drawn: Surging copper output from Oyu Tolgoi helped cushion lower coal prices, yet China also controls roughly half of global copper-smelting capacity (IMF; IEA).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 43.8, "lng": 108.2, "dist": 0.28, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "ulaanbaatar-gov", "preferredSide": "t", "note": "89.7Mt coal shipped" },
+                        { "id": "gashuunsukhait-port", "preferredSide": "l", "note": "9.91-km second rail" },
+                        { "id": "china-buyers", "preferredSide": "r", "note": "US$5.8B coal receipts" }
+                    ],
+                    "connections": ["ganqmod-rail-link", "coal-revenue-drop"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Energy & fiscal",
+                    "note": "Not drawn: Mid-year spending cuts and reserve drawdowns after the 2025 coal price drop left Mongolia with narrow fiscal buffers ahead of 2027 elections (IMF).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 49.8, "lng": 105.6, "dist": 0.22, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "undp-imf" },
+                        { "id": "russia-fuel", "preferredSide": "l", "note": "Gasoline supply deals" },
+                        { "id": "ulaanbaatar-gov", "preferredSide": "r", "note": "12.0% June inflation" }
+                    ],
+                    "connections": ["russia-cushions-fuel", "undp-transition-framework"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Ulaanbaatar, Noyon herders, Oyu Tolgoi, Gashuunsukhait's new border railway, Chinese mineral buyers, Russian fuel supplies, and UNDP/IMF advisers.",
+                    "note": "Not drawn: Additional coal crossings, provincial herder soums, and domestic grid plants extend across Mongolia beyond the four headline pins.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 46.0, "lng": 106.0, "dist": 0.48, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "south-gobi-corridor-cluster",
+                            "name": "South Gobi: 3",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": 42.9,
+                            "lng": 105.5,
+                            "preferredSide": "l",
+                            "memberIds": ["noyon-herders", "oyu-tolgoi-mine", "gashuunsukhait-port"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "undp-imf" },
+                        { "id": "russia-fuel", "preferredSide": "l" },
+                        { "id": "ulaanbaatar-gov", "preferredSide": "r" },
+                        { "id": "noyon-herders" },
+                        { "id": "oyu-tolgoi-mine" },
+                        { "id": "gashuunsukhait-port" },
+                        { "id": "china-buyers", "preferredSide": "r" }
+                    ],
+                    "connections": [
+                        "pasture-rights-gap",
+                        "wells-shortfall-khanbogd",
+                        "strategic-deposit-push",
+                        "imf-urges-mineral-clarity",
+                        "ganqmod-rail-link",
+                        "coal-revenue-drop",
+                        "russia-cushions-fuel",
+                        "undp-transition-framework"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "indonesia-nickel-development-bargain",
@@ -4548,7 +4885,319 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "narration": "Near Morowali's IMIP complex, fisher Lukman pushed his boat three kilometers offshore after runoff stained coastal waters red [8]. A March 2025 tailings collapse killed three workers before inspectors uncovered 12 million metric tonnes of illegal tailings that June [8]. In April 2026, Indonesia's national rights commission documented a 26% jump in Central Sulawesi respiratory cases to 305,191, with dormitories sitting 50 meters from smokestacks [6].\n\nScrutiny also reached Raja Ampat, home to roughly 75% of known coral species and named a UNESCO Biosphere Reserve in September 2025 [7]. Authorities revoked four of five local permits in June 2025, yet reopened state-owned PT Gag Nikel that September despite a February 2026 ministry audit logging 24 violations [7]. Across Halmahera's IWIP, Lelilef Sawai respiratory cases jumped from 434 in 2020 to 10,579 in 2023 [6]. Without enforceable health and ecological safeguards, green-transition branding loses both local and international legitimacy.",
                 "focusQuestion": "Which safeguards make battery-mineral growth compatible with local livelihoods and credible clean-technology claims?"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Indonesia",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict national boundaries across the Indonesian archipelago, not mining-concession blocks or marine biosphere zones.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/indonesia-nickel-region.jpg",
+                    "bounds": [98, -14, 138, 8],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/indonesia-nickel-local.jpg",
+                    "bounds": [104, -9, 134, 4],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Indonesia",
+                    "latitude": -2.2,
+                    "longitude": 118.0,
+                    "gazetteer": "GeoNames 1643084 (Republic of Indonesia)"
+                },
+                {
+                    "name": "Malaysia",
+                    "latitude": 2.6,
+                    "longitude": 113.2,
+                    "gazetteer": "GeoNames 1733045 (Malaysia)"
+                },
+                {
+                    "name": "Philippines",
+                    "latitude": 7.1,
+                    "longitude": 125.4,
+                    "gazetteer": "GeoNames 1694008 (Republic of the Philippines)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "jakarta-gov",
+                    "name": "Indonesia",
+                    "level": "state",
+                    "role": "Enforces raw-nickel export bans and annual RKAB quota curbs amid an ~800,000-ton global glut, logged IDR 335.1T in Jan-Sep 2026 mineral-processing investment, appealed WTO DS592, and reopened state-owned PT Gag Nikel.",
+                    "sourceUrl": "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Jakarta",
+                        "latitude": -6.2088,
+                        "longitude": 106.8456,
+                        "gazetteer": "GeoNames 1642911 (Jakarta, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "morowali-imip",
+                    "name": "Morowali",
+                    "level": "local",
+                    "role": "Central Sulawesi nickel-processing hub where inspectors uncovered 12 million tonnes of illegal tailings after a fatal March 2025 collapse, coastal waters turned red, and provincial respiratory cases rose 26% to 305,191.",
+                    "sourceUrl": "https://dialogue.earth/en/pollution/indonesian-coastal-villages-in-the-dark-over-nickel-pollution/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Morowali",
+                        "latitude": -2.996,
+                        "longitude": 121.948,
+                        "gazetteer": "GeoNames 1650763 (Bahodopi / Morowali IMIP, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "weda-bay-iwip",
+                    "name": "Weda Bay",
+                    "level": "local",
+                    "role": "Halmahera industrial processing park anchored by foreign smelting capital where Lelilef Sawai respiratory cases jumped from 434 in 2020 to 10,579 in 2023 alongside Indigenous land concerns.",
+                    "sourceUrl": "https://news.mongabay.com/2026/05/indonesias-nickel-boom-linked-to-rising-illness-and-worker-harm-reports-find/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Weda Bay",
+                        "latitude": 0.474,
+                        "longitude": 127.955,
+                        "gazetteer": "GeoNames 1638097 (Lelilef / Weda Bay IWIP, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "raja-ampat-reefs",
+                    "name": "Raja Ampat",
+                    "level": "local",
+                    "role": "UNESCO Biosphere Reserve hosting roughly 75% of known coral species where Jakarta revoked four of five local permits in June 2025 yet reopened PT Gag Nikel despite 24 audited violations.",
+                    "sourceUrl": "https://news.mongabay.com/2026/08/mining-threat-persists-in-raja-ampat-indonesias-amazon-of-the-seas/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Raja Ampat",
+                        "latitude": -0.234,
+                        "longitude": 130.516,
+                        "gazetteer": "GeoNames 1622293 (Waisai / Raja Ampat, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "chinese-smelter-capital",
+                    "name": "HPAL consortia",
+                    "level": "global",
+                    "role": "Chinese-backed industrial consortia supplying high-pressure acid leaching technology and smelter capital that helped Indonesia and China drive over 75% of refined mineral growth, while BHRRC logged 90 nickel abuse allegations.",
+                    "sourceUrl": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "wto-eu-buyers",
+                    "name": "WTO & EU",
+                    "level": "global",
+                    "role": "WTO DS592 panel ruling against Jakarta's raw-nickel ban after the EU's complaint, alongside Western EV buyers enforcing ESG and labor screens where Indonesian rules met 39% to 51% of global benchmarks.",
+                    "sourceUrl": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "rkab-curbs-morowali",
+                    "from": "jakarta-gov",
+                    "to": "morowali-imip",
+                    "label": "Tightens RKAB nickel quotas",
+                    "type": "pressure",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "On 2 November 2026, Energy Minister Bahlil Lahadalia urged miners to curb output via annual RKAB work plans as an ~800,000-ton global glut pulled prices near US$15,000 per ton.",
+                    "sourceUrl": "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "downstreaming-funds-weda",
+                    "from": "jakarta-gov",
+                    "to": "weda-bay-iwip",
+                    "label": "IDR 335.1T mineral processing",
+                    "type": "support",
+                    "side": 0.30,
+                    "noShadow": true,
+                    "text": "Between January and September 2026, IDR 480.0 trillion flowed into downstreaming and IDR 335.1 trillion into mineral processing across industrial hubs like Weda Bay and Morowali.",
+                    "sourceUrl": "https://invest.jakarta.go.id/news/318/indonesia-maintains-positive-investment-realization-in-q3-2026",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "hpal-anchors-morowali",
+                    "from": "chinese-smelter-capital",
+                    "to": "morowali-imip",
+                    "label": "HPAL plants; 90 allegations",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Chinese-backed smelters sped processing scale in Sulawesi while an August 2026 BHRRC tally recorded 90 nickel-linked abuse allegations in Indonesia.",
+                    "sourceUrl": "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "hpal-expands-weda",
+                    "from": "chinese-smelter-capital",
+                    "to": "weda-bay-iwip",
+                    "label": "72% top refining share",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Foreign capital and HPAL technology at complexes like Halmahera's IWIP helped Indonesia and China drive over 75% of global refined mineral supply growth.",
+                    "sourceUrl": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "wto-ds592-ruling",
+                    "from": "wto-eu-buyers",
+                    "to": "jakarta-gov",
+                    "label": "DS592 faults export ban",
+                    "type": "conflict",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "A WTO panel ruled in EU-initiated dispute DS592 that Indonesia's raw-nickel ban violated trade rules, though Jakarta's appeal into the defunct Appellate Body froze enforcement.",
+                    "sourceUrl": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "esg-screens-smelters",
+                    "from": "wto-eu-buyers",
+                    "to": "morowali-imip",
+                    "label": "39-51% ESG benchmark gap",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Western automakers and labor monitors screened high-emission nickel as a June 2026 ministry-WRI study found domestic rules met only 39% to 51% of global ESG benchmarks.",
+                    "sourceUrl": "https://www.lowyinstitute.org/the-interpreter/indonesia-downstreaming-dilemma",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "tailings-audit-morowali",
+                    "from": "jakarta-gov",
+                    "to": "morowali-imip",
+                    "label": "12Mt illegal tailings found",
+                    "type": "conflict",
+                    "side": 0.30,
+                    "noShadow": true,
+                    "text": "After a fatal March 2025 tailings collapse at IMIP and red coastal runoff, inspectors uncovered 12 million tonnes of illegal tailings while Central Sulawesi respiratory cases hit 305,191.",
+                    "sourceUrl": "https://dialogue.earth/en/pollution/indonesian-coastal-villages-in-the-dark-over-nickel-pollution/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "gag-nikel-reopened",
+                    "from": "jakarta-gov",
+                    "to": "raja-ampat-reefs",
+                    "label": "Reopens PT Gag Nikel",
+                    "type": "pressure",
+                    "side": 0.36,
+                    "noShadow": true,
+                    "text": "Despite revoking four Raja Ampat permits in June 2025, authorities reopened state-owned PT Gag Nikel that September even as an audit logged 24 violations.",
+                    "sourceUrl": "https://news.mongabay.com/2026/08/mining-threat-persists-in-raja-ampat-indonesias-amazon-of-the-seas/",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Downstreaming",
+                    "note": "Not drawn: Processing jobs in Southeast Sulawesi rose only from 5.1% in 2015 to 9.6% in 2024, while farming and fishing still employ 34.2% of workers (Lowy Institute).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": -3.2, "lng": 119.0, "dist": 0.56, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "jakarta-gov", "preferredSide": "t", "note": "RKAB quotas" },
+                        { "id": "morowali-imip", "preferredSide": "b", "note": "IMIP park" },
+                        { "id": "weda-bay-iwip", "preferredSide": "t", "note": "IWIP park" }
+                    ],
+                    "connections": ["rkab-curbs-morowali", "downstreaming-funds-weda"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "HPAL & capital",
+                    "note": "Not drawn: Field interviews in Southeast Sulawesi found workers from Java and China filling technical and managerial posts while local residents remained concentrated in low-paid manual roles (Lowy Institute).",
+                    "levels": ["local", "global"],
+                    "cam": { "lat": -1.8, "lng": 124.8, "dist": 0.28, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "chinese-smelter-capital" },
+                        { "id": "morowali-imip", "preferredSide": "l", "note": "IMIP HPAL smelters" },
+                        { "id": "weda-bay-iwip", "preferredSide": "l", "note": "IWIP industrial park" }
+                    ],
+                    "connections": ["hpal-anchors-morowali", "hpal-expands-weda"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "WTO & ESG",
+                    "note": "Not drawn: Only about 4% of Indonesian nickel currently enters electric-vehicle batteries rather than stainless steel as US and European buyers weigh emissions and forced-labor screens (Lowy Institute; Mongabay).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -4.6, "lng": 116.0, "dist": 0.48, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "wto-eu-buyers" },
+                        { "id": "jakarta-gov", "preferredSide": "t", "note": "Appeals WTO DS592" },
+                        { "id": "morowali-imip", "preferredSide": "b", "note": "39-51% ESG match" }
+                    ],
+                    "connections": ["wto-ds592-ruling", "esg-screens-smelters"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Reefs & health",
+                    "note": "Not drawn: Across Halmahera's IWIP corridor, Lelilef Sawai respiratory cases jumped from 434 in 2020 to 10,579 in 2023 while Morowali fisher Lukman pushed 3 km offshore past red runoff (Mongabay; Dialogue Earth).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": -3.2, "lng": 120.2, "dist": 0.60, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "jakarta-gov", "preferredSide": "t", "note": "Permits audit" },
+                        { "id": "morowali-imip", "preferredSide": "b", "note": "305k cases" },
+                        { "id": "raja-ampat-reefs", "preferredSide": "b", "note": "75% corals" }
+                    ],
+                    "connections": ["tailings-audit-morowali", "gag-nikel-reopened"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Jakarta regulators, Morowali, Weda Bay, Raja Ampat's coral biosphere, Chinese HPAL consortia, and WTO/EU market gatekeepers.",
+                    "note": "Not drawn: Smallholder fishers, nickeling islands across Southeast Sulawesi and Maluku, and downstream stainless-steel buyers extend beyond the four mapped pins.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -3.6, "lng": 119.5, "dist": 0.64, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "east-indonesia-nickel-cluster",
+                            "name": "Nickel hubs: 3",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": -1.6,
+                            "lng": 125.0,
+                            "preferredSide": "b",
+                            "memberIds": ["morowali-imip", "weda-bay-iwip", "raja-ampat-reefs"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "chinese-smelter-capital" },
+                        { "id": "wto-eu-buyers" },
+                        { "id": "jakarta-gov", "preferredSide": "r" },
+                        { "id": "morowali-imip" },
+                        { "id": "weda-bay-iwip" },
+                        { "id": "raja-ampat-reefs" }
+                    ],
+                    "connections": [
+                        "rkab-curbs-morowali",
+                        "downstreaming-funds-weda",
+                        "hpal-anchors-morowali",
+                        "hpal-expands-weda",
+                        "wto-ds592-ruling",
+                        "esg-screens-smelters",
+                        "tailings-audit-morowali",
+                        "gag-nikel-reopened"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "mekong-energy-food-bargain",
@@ -6803,6 +7452,304 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "caseId": "sri-lanka-imf-debt-sovereignty",
                 "note": "Compare external fiscal rules shaping sovereign tax choices in Sri Lanka with Australia taxing multinational digital ad money."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Australia",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict Australia's national coastline and state context, while digital platform rules apply nationwide across Australian advertising revenue.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/australia-meta-region.jpg",
+                    "bounds": [130, -46, 160, -24],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/australia-meta-local.jpg",
+                    "bounds": [142, -41, 154, -31],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Australia",
+                    "latitude": -32.8,
+                    "longitude": 145.5,
+                    "gazetteer": "GeoNames 2077456 (Commonwealth of Australia)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "canberra-gov",
+                    "name": "Australia (Canberra)",
+                    "level": "state",
+                    "role": "Parliament, Treasury, and the Australian Taxation Office enacted the February 2021 News Media Bargaining Code and passed the August 2026 2.75% News Bargaining Incentive on platforms earning over A$250M in Australian ad sales.",
+                    "sourceUrl": "https://www.ato.gov.au/about-ato/new-legislation/in-detail/businesses/news-bargaining-incentive",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Canberra",
+                        "latitude": -35.2809,
+                        "longitude": 149.13,
+                        "gazetteer": "GeoNames 2172517 (Canberra, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "morwell-regional-press",
+                    "name": "Regional press",
+                    "level": "local",
+                    "role": "Country Press Australia and local papers led by Morwell's Latrobe Valley Express manager Bruce Ellen, authorized to bargain collectively in August 2021 and backing the 2026 advertising levy after Meta's contract exit.",
+                    "sourceUrl": "https://www.cjr.org/business_of_news/australia-pressured-google-and-facebook-to-pay-for-journalism-is-america-next.php",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Morwell",
+                        "latitude": -38.2356,
+                        "longitude": 146.3917,
+                        "gazetteer": "GeoNames 2156825 (Morwell, Victoria, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "sydney-broadcasters-accc",
+                    "name": "Sydney media & ACCC",
+                    "level": "local",
+                    "role": "National broadcasters including SBS and city publishers alongside competition watchdog ACCC, which cleared collective bargaining in 2021 before Meta's 2024 contract lapse cut about A$70M a year.",
+                    "sourceUrl": "https://www.accc.gov.au/by-industry/digital-platforms-and-services/news-media-bargaining-code/news-media-bargaining-code",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Sydney",
+                        "latitude": -33.8688,
+                        "longitude": 151.2093,
+                        "gazetteer": "GeoNames 2147714 (Sydney, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "meta-platform",
+                    "name": "Meta (Facebook)",
+                    "level": "global",
+                    "role": "Blocked Australian news feeds for eight days in February 2021, closed its Facebook News tab and let 13 deals worth ~A$70M/year lapse in 2024, and criticized the 2026 levy under AUSFTA.",
+                    "sourceUrl": "https://www.aljazeera.com/economy/2026/6/4/grossly-unfair-meta-slams-australias-bid-to-make-platforms-pay-for-news",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "google-platform",
+                    "name": "Google",
+                    "level": "global",
+                    "role": "Signed commercial deals alongside Facebook totaling roughly A$200M a year across more than 30 agreements from 2021 (including SBS) and falls under the 2026 search threshold above 10M monthly Australian users.",
+                    "sourceUrl": "https://www.cjr.org/business_of_news/australia-pressured-google-and-facebook-to-pay-for-journalism-is-america-next.php",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "facebook-news-blackout",
+                    "from": "meta-platform",
+                    "to": "morwell-regional-press",
+                    "label": "8-day news feed blackout",
+                    "type": "conflict",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "On 18 February 2021, Facebook blocked Australian news for eight days and swept up bushfire, health, and crisis-support pages before restoring feeds after code amendments.",
+                    "sourceUrl": "https://about.fb.com/news/2021/02/changes-to-sharing-and-viewing-news-on-facebook-in-australia/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "parliament-passes-code",
+                    "from": "canberra-gov",
+                    "to": "meta-platform",
+                    "label": "Enacts 2021 Bargaining Code",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Parliament passed the News Media Bargaining Code on 25 February 2021 with early-warning designation terms, prompting Facebook to restore Australian news feeds the next day.",
+                    "sourceUrl": "https://www.accc.gov.au/by-industry/digital-platforms-and-services/news-media-bargaining-code/news-media-bargaining-code",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "accc-clears-country-press",
+                    "from": "sydney-broadcasters-accc",
+                    "to": "canberra-gov",
+                    "label": "Clears collective press talks",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "In August 2021, competition regulators authorized Country Press Australia's regional newspapers to bargain collectively with major digital platforms under the code.",
+                    "sourceUrl": "https://www.accc.gov.au/by-industry/digital-platforms-and-services/news-media-bargaining-code/news-media-bargaining-code",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "google-signs-deals",
+                    "from": "google-platform",
+                    "to": "sydney-broadcasters-accc",
+                    "label": "A$200M/yr deals incl. SBS",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "To avoid formal designation, Google and Facebook signed over 30 private newsroom deals worth roughly A$200 million a year, though Facebook excluded public broadcaster SBS while Google paid it.",
+                    "sourceUrl": "https://www.cjr.org/business_of_news/australia-pressured-google-and-facebook-to-pay-for-journalism-is-america-next.php",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "meta-ends-contracts",
+                    "from": "meta-platform",
+                    "to": "sydney-broadcasters-accc",
+                    "label": "Ends A$70M/yr news deals",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "In March 2024, Meta announced it would close its Facebook News tab and stop renewing 13 expiring Australian publisher contracts worth roughly A$70 million a year.",
+                    "sourceUrl": "https://www.aljazeera.com/economy/2024/3/1/facebook-owner-meta-to-end-deals-funding-news-in-australia-germany-france",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "ministers-prepare-levy",
+                    "from": "canberra-gov",
+                    "to": "sydney-broadcasters-accc",
+                    "label": "Prepares tax after walkout",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Ministers condemned Meta's 2024 contract exit and pivoted toward a tax incentive because designation risked triggering a Canada-style total news block.",
+                    "sourceUrl": "https://7news.com.au/news/new-plan-to-force-tech-giants-meta-and-google-to-renew-deals-with-australian-news-publishers-c-17053283",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "nbi-ad-levy",
+                    "from": "canberra-gov",
+                    "to": "meta-platform",
+                    "label": "2.75% digital ad tax",
+                    "type": "pressure",
+                    "side": -0.28,
+                    "noShadow": true,
+                    "text": "Passed on 20 August 2026, the News Bargaining Incentive charges 2.75% on covered platforms earning over A$250 million in Australian digital ad revenue unless offset by news deals.",
+                    "sourceUrl": "https://www.ato.gov.au/about-ato/new-legislation/in-detail/businesses/news-bargaining-incentive",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "meta-ausfta-protest",
+                    "from": "meta-platform",
+                    "to": "canberra-gov",
+                    "label": "Cites AUSFTA trade breach",
+                    "type": "conflict",
+                    "side": 0.34,
+                    "noShadow": true,
+                    "text": "Meta attacked the News Bargaining Incentive proposal as an unfair tax that conflicts with the Australia-United States Free Trade Agreement.",
+                    "sourceUrl": "https://about.fb.com/news/2026/06/metas-response-to-australias-proposed-news-bargaining-incentive/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "nbi-backs-regional-press",
+                    "from": "canberra-gov",
+                    "to": "morwell-regional-press",
+                    "label": "Offsets fund media deals",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Backed by regional newspaper groups, the August 2026 law lets platforms lower their tax bill by signing paid journalism deals across eight media categories.",
+                    "sourceUrl": "https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/nbi-legislation-finalised",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "2021 blackout",
+                    "note": "Not drawn: Emergency bushfire alerts, health clinics, and domestic-violence support pages lost visibility alongside newsrooms during Facebook's eight-day February 2021 block (RACGP; Business Insider).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -37.2, "lng": 147.8, "dist": 0.16, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "meta-platform" },
+                        { "id": "canberra-gov", "preferredSide": "r", "note": "2021 Bargaining Code" },
+                        { "id": "morwell-regional-press", "preferredSide": "r", "note": "Latrobe Valley Express" }
+                    ],
+                    "connections": ["facebook-news-blackout", "parliament-passes-code"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Private deals",
+                    "note": "Not drawn: News links accounted for under 4% of Facebook user feeds, yet small regional outlets depended heavily on social referrals to reach local readers (Facebook Newsroom; CJR).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -35.8, "lng": 149.2, "dist": 0.16, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "google-platform" },
+                        { "id": "canberra-gov", "preferredSide": "l", "note": "Avoids designation" },
+                        { "id": "sydney-broadcasters-accc", "preferredSide": "r", "note": "30+ deals; SBS split" }
+                    ],
+                    "connections": ["accc-clears-country-press", "google-signs-deals"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "2024 walkout",
+                    "note": "Not drawn: Meta had already blocked all news links across Canada in 2023 and declined to rule out a similar Australian block if formally designated for arbitration (AEI; 7News).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -35.8, "lng": 149.2, "dist": 0.16, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "meta-platform" },
+                        { "id": "canberra-gov", "preferredSide": "l", "note": "Pivots to tax design" },
+                        { "id": "sydney-broadcasters-accc", "preferredSide": "r", "note": "13 contracts lapse" }
+                    ],
+                    "connections": ["meta-ends-contracts", "ministers-prepare-levy"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "2.75% ad tax",
+                    "note": "Not drawn: The News Bargaining Incentive covers social platforms above 5 million monthly Australian users and search engines above 10 million earning over A$250M locally (ATO; KPMG).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -37.2, "lng": 147.8, "dist": 0.16, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "meta-platform" },
+                        { "id": "canberra-gov", "preferredSide": "r", "note": "Aug 2026 NBI law" },
+                        { "id": "morwell-regional-press", "preferredSide": "r", "note": "Regional press offset" }
+                    ],
+                    "connections": ["nbi-ad-levy", "meta-ausfta-protest", "nbi-backs-regional-press"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Canberra lawmakers and tax authorities, regional newspapers in Morwell, Sydney broadcasters and the ACCC, Meta, and Google.",
+                    "note": "Not drawn: Commercial offset eligibility spans eight Australian media groups nationwide beyond Victoria and New South Wales.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -36.5, "lng": 148.5, "dist": 0.42, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "nsw-act-cluster",
+                            "name": "Canberra & Sydney: 2",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -34.5,
+                            "lng": 150.2,
+                            "preferredSide": "r",
+                            "memberIds": ["canberra-gov", "sydney-broadcasters-accc"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "meta-platform" },
+                        { "id": "google-platform" },
+                        { "id": "morwell-regional-press", "preferredSide": "r" },
+                        { "id": "canberra-gov" },
+                        { "id": "sydney-broadcasters-accc" }
+                    ],
+                    "connections": [
+                        "facebook-news-blackout",
+                        "parliament-passes-code",
+                        "accc-clears-country-press",
+                        "google-signs-deals",
+                        "meta-ends-contracts",
+                        "ministers-prepare-levy",
+                        "nbi-ad-levy",
+                        "meta-ausfta-protest",
+                        "nbi-backs-regional-press"
+                    ]
+                }
+            ]
+        }
     }
 ];
