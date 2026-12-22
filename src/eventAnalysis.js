@@ -1,11 +1,11 @@
-// eventAnalysis.js — Generates 5W1H analysis and Global Challenges from event data
+// eventAnalysis.js: Generates 5W1H analysis and Global Challenges from event data
 // Parallels the GloPo Companion case library format
 import { getCaseReviewNotice } from './navigationState.mjs';
 
 // Map Broad_Category → relevant IB HL Global Challenges
 const CATEGORY_CHALLENGES = {
     'Geopolitics & Conflict': {
-        Security: (event) => `This event directly relates to global security dynamics. ${event['Entity/Subject'] || 'The actors involved'} demonstrate how geopolitical tensions create security dilemmas—where one actor's defensive measures are perceived as offensive by others, potentially escalating conflict.`,
+        Security: (event) => `This event directly relates to global security dynamics. ${event['Entity/Subject'] || 'The actors involved'} demonstrate how geopolitical tensions create security dilemmas, where one actor's defensive measures are perceived as offensive by others, potentially escalating conflict.`,
         Borders: (event) => `${event['Entity/Subject'] || 'This situation'} raises critical questions about territorial sovereignty and border integrity. In an interconnected world, ${event['Key Player/Organization'] || 'major powers'} must navigate the tension between national borders and transnational security threats.`,
         Identity: (event) => `The conflict involving ${event['Entity/Subject'] || 'these actors'} is deeply tied to questions of national and cultural identity. Competing narratives about who 'belongs' and who has legitimate claims shape both the causes and the potential resolution of this dispute.`
     },
@@ -32,7 +32,7 @@ const CATEGORY_CHALLENGES = {
     'Environment & Energy': {
         Environment: (event) => `${event['Entity/Subject'] || 'This environmental issue'} is a defining challenge of our era. Climate change and resource depletion do not respect borders, making this fundamentally a question of global governance and collective action.`,
         Security: (event) => `Environmental changes around ${event['Entity/Subject'] || 'this issue'} have direct security implications. Resource scarcity, climate-driven migration, and competition for energy sources are increasingly recognized as threats to national and human security.`,
-        Poverty: (event) => `Environmental degradation disproportionately impacts the world's poorest communities. ${event['Entity/Subject'] || 'This development'} illustrates how environmental challenges and poverty are interlinked—those who contribute least to the problem often suffer the most.`
+        Poverty: (event) => `Environmental degradation disproportionately impacts the world's poorest communities. ${event['Entity/Subject'] || 'This development'} illustrates how environmental challenges and poverty are interlinked: those who contribute least to the problem often suffer the most.`
     },
     'Culture & Entertainment': {
         Identity: (event) => `${event['Entity/Subject'] || 'This cultural development'} reflects how globalization both homogenizes and fragments cultural identities. Soft power through culture shapes how nations are perceived and how citizens understand their place in the world.`,
@@ -40,6 +40,26 @@ const CATEGORY_CHALLENGES = {
         Borders: (event) => `Cultural flows around ${event['Entity/Subject'] || 'this area'} transcend national borders, challenging state attempts to control information and cultural narratives. This raises questions about cultural sovereignty in a globalized world.`
     }
 };
+
+const PUBLISHER_DOMAIN_PATTERN = /\b[a-z0-9-]+\.(?:com|org|net|int|edu|gov|co\.[a-z]{2})\b/i;
+
+export function isPublisherOnlyActor(event) {
+    if (!event || event.isCaseStudy) return false;
+    const players = String(event['Key Player/Organization'] || '').trim();
+    const source = String(event.Source || '').trim();
+    if (!players) return true;
+    if (source && players.toLowerCase() === source.toLowerCase()) return true;
+    if (event.isLive && (PUBLISHER_DOMAIN_PATTERN.test(players) || /^(news source|un news|reliefweb|allafrica)$/i.test(players))) {
+        return true;
+    }
+    return false;
+}
+
+function cleanLiveImpact(impact) {
+    const raw = String(impact || '').trim();
+    if (!raw || /open link to read full report at source/i.test(raw)) return '';
+    return raw;
+}
 
 /**
  * Generate 5W1H analysis from event data fields
@@ -79,15 +99,25 @@ export function generate5W1H(event, referenceDate) {
         && Number.isFinite(Number.parseFloat(event.Longitude))
         && event.coverage?.locationPrecision !== 'global-unmapped';
 
+    const publisherOnly = isPublisherOnlyActor(event);
+    const analyticalActors = publisherOnly ? 'The state and non-state actors involved' : players;
+    const effectiveImpact = event.isLive ? cleanLiveImpact(impact) : impact;
+    const sourceName = event.Source || players;
+    const regionLabel = event.coverage?.region ? ` · ${event.coverage.region}` : '';
+
     return {
-        who: `Primary actors: ${entity}. Key players: ${players}.`,
-        what: `${topic}${impact ? '. ' + impact.substring(0, 200) : ''}`,
+        who: publisherOnly
+            ? `Reported by ${sourceName}${regionLabel}. Open the source article to identify the named state and non-state actors.`
+            : `Primary actors: ${entity}. Key players: ${players}.`,
+        what: effectiveImpact && effectiveImpact !== topic
+            ? `${topic}${effectiveImpact ? '. ' + effectiveImpact.substring(0, 200) : ''}`
+            : (topic || entity),
         where: hasValidCoords
-            ? `Geolocation: ${parseFloat(event.Latitude).toFixed(1)}°, ${parseFloat(event.Longitude).toFixed(1)}° — ${entity}`
-            : `Global / Transnational (no single map pin) — ${entity}`,
+            ? `Geolocation: ${parseFloat(event.Latitude).toFixed(1)}°, ${parseFloat(event.Longitude).toFixed(1)}°${event.coverage?.matchedPlace ? ` (${event.coverage.matchedPlace})` : ''} · ${entity}`
+            : `Global / Transnational (no single map pin) · ${entity}`,
         when: timeline,
-        why: generateWhy(category, entity, impact),
-        how: generateHow(category, players, impact)
+        why: generateWhy(category, entity, effectiveImpact),
+        how: generateHow(category, analyticalActors, effectiveImpact)
     };
 }
 
@@ -140,7 +170,7 @@ export function getGlobalChallenges(event) {
             prompts.push(['Environment', `${title} connects environmental change or resource policy to questions of consent, justice, and long-term governance. ${reviewed}${uncertainty}`]);
         }
         if (/humanitarian|displacement|local participation|asymmetric|industrial|trade/.test(issueText)) {
-            prompts.push(['Equality', `${title} invites analysis of who receives protection, bargaining power, economic benefit, and voice—and who bears the costs. ${reviewed}${uncertainty}`]);
+            prompts.push(['Equality', `${title} invites analysis of who receives protection, bargaining power, economic benefit, and voice, and who bears the costs. ${reviewed}${uncertainty}`]);
         }
         if (/technology|mineral|supply-chain/.test(issueText)) {
             prompts.push(['Technology', `${title} shows how infrastructure, production networks, or strategic materials can redistribute political and economic power. ${reviewed}${uncertainty}`]);
@@ -150,10 +180,13 @@ export function getGlobalChallenges(event) {
     }
     const category = event.Broad_Category;
     const challengeGenerators = CATEGORY_CHALLENGES[category] || {};
+    const normalizedEvent = isPublisherOnlyActor(event)
+        ? { ...event, 'Key Player/Organization': 'the state and non-state actors involved' }
+        : event;
 
     const result = {};
     Object.entries(challengeGenerators).forEach(([challenge, generator]) => {
-        result[challenge] = generator(event);
+        result[challenge] = generator(normalizedEvent);
     });
     return result;
 }

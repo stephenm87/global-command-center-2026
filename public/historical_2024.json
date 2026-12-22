@@ -12,7 +12,7 @@
     },
     {
         "Topic/Sector": "Russia–Ukraine War: F-16s & Kursk Incursion",
-        "Entity/Subject": "Ukraine receives F-16 jets from Western allies; launches surprise incursion into Russia's Kursk region — first foreign occupation of Russian territory since WWII",
+        "Entity/Subject": "Ukraine receives F-16 jets from Western allies; launches surprise incursion into Russia's Kursk region, the first foreign occupation of Russian territory since WWII",
         "Key Player/Organization": "Zelensky, Putin, NATO allies, US/EU military aid coalitions",
         "Expected Impact/Value": "Ukraine seizes 1,000+ km² of Russian territory; morale boost; Russia redirects forces; Western red lines on escalation continue shifting",
         "Broad_Category": "Geopolitics & Conflict",
@@ -47,7 +47,7 @@
         "Topic/Sector": "Climate Finance COP29 – Baku Deal",
         "Entity/Subject": "COP29 in Baku agrees $300bn/year climate finance target for developing nations by 2035; developing nations call it 'peanuts'",
         "Key Player/Organization": "UNFCCC, Azerbaijan COP29 Presidency, G77, EU, US",
-        "Expected Impact/Value": "$300bn/yr pledged — far short of $1.3trn demanded; developing nations walk out; no fossil fuel phase-out language progress",
+        "Expected Impact/Value": "$300bn/yr pledged, far short of $1.3trn demanded; developing nations walk out; no fossil fuel phase-out language progress",
         "Broad_Category": "Environment & Energy",
         "Timeline": "2024",
         "Latitude": "40.4093",
@@ -66,7 +66,7 @@
         "url": "https://www.bbc.com/news/world-middle-east-67869958"
     },
     {
-        "Topic/Sector": "Global Elections Supercycle — 60+ Nations Vote",
+        "Topic/Sector": "Global Elections Supercycle: 60+ Nations Vote",
         "Entity/Subject": "Record 4 billion people in 60+ countries go to elections in 2024; India, EU, UK, Mexico, South Africa, Indonesia vote",
         "Key Player/Organization": "Modi (India), Scholz/von der Leyen (EU), Starmer (UK), Sheinbaum (Mexico)",
         "Expected Impact/Value": "Rise of right-wing populism across EU; incumbents punished globally over cost of living; democratic resilience tested amid AI disinformation",
@@ -99,7 +99,7 @@
         "url": "https://www.bbc.com/news/world-asia-68880416"
     },
     {
-        "Topic/Sector": "Sudan — World's Largest Humanitarian Crisis",
+        "Topic/Sector": "Sudan: World's Largest Humanitarian Crisis",
         "Entity/Subject": "Sudan war enters second year; 25 million face acute hunger; RSF accused of genocide in Darfur; Khartoum falls to chaos",
         "Key Player/Organization": "SAF (al-Burhan), RSF (Hemedti), UN WFP, AU",
         "Expected Impact/Value": "Largest displacement crisis in world history surpassing Ukraine; famine declared in parts of Darfur; ICC investigations launched",
@@ -121,7 +121,7 @@
         "url": "https://www.bbc.com/news/world-asia-67869958"
     },
     {
-        "Topic/Sector": "AI Governance — Bletchley Park & Seoul Summits",
+        "Topic/Sector": "AI Governance: Bletchley Park & Seoul Summits",
         "Entity/Subject": "Bletchley Park AI Safety Declaration signed by 28 countries; Seoul AI Summit advances global safety frameworks",
         "Key Player/Organization": "UK PM Sunak, Biden, China representatives, OpenAI, DeepMind",
         "Expected Impact/Value": "First international AI safety agreements; frontier model testing regimes established; race between AI safety and capability continues",
@@ -143,7 +143,7 @@
         "url": "https://www.bbc.com/news/articles/c9dl4q517npo"
     },
     {
-        "Topic/Sector": "Venezuela Election Crisis — Disputed Maduro Win",
+        "Topic/Sector": "Venezuela Election Crisis: Disputed Maduro Win",
         "Entity/Subject": "Maduro claims disputed election victory; opposition shows tally sheets proving Gonzalez won; mass protests; international condemnation",
         "Key Player/Organization": "Maduro, Edmundo González, María Corina Machado, US, Carter Center",
         "Expected Impact/Value": "Carter Center refuses to validate result; US/EU reject results; González flees to Spain; authoritarian consolidation deepens",
@@ -154,7 +154,7 @@
         "url": "https://www.bbc.com/news/world-latin-america-61327649"
     },
     {
-        "Topic/Sector": "Global Economy — Soft Landing Achieved",
+        "Topic/Sector": "Global Economy: Soft Landing Achieved",
         "Entity/Subject": "US economy achieves rare soft landing; Fed begins rate cuts in September; eurozone avoids recession but growth weak",
         "Key Player/Organization": "Fed (Powell), ECB (Lagarde), IMF, World Bank",
         "Expected Impact/Value": "US inflation falls to 2.5%; Fed cuts rates 75bps; global growth at 3.2%; developing markets still constrained by debt",
@@ -165,7 +165,7 @@
         "url": "https://www.bbc.com/news/business-68914123"
     },
     {
-        "Topic/Sector": "Taiwan Election — Pro-Independence Lai Wins",
+        "Topic/Sector": "Taiwan Election: Pro-Independence Lai Wins",
         "Entity/Subject": "Lai Ching-te wins Taiwan presidential election; Beijing warns of 'war' and conducts military exercises",
         "Key Player/Organization": "Lai Ching-te (DPP), Hou Yu-ih (KMT), Xi Jinping, PLA",
         "Expected Impact/Value": "Third consecutive DPP victory; China escalates Strait tensions; Taiwan Relations Act tested; US reaffirms arms sales",
@@ -176,7 +176,7 @@
         "url": "https://www.bbc.com/news/world-asia-67970036"
     },
     {
-        "Topic/Sector": "Haiti Gang Crisis — State Collapse",
+        "Topic/Sector": "Haiti Gang Crisis: State Collapse",
         "Entity/Subject": "Gangs led by Barbecue seize 80% of Port-au-Prince; PM resigns; Kenyan-led multinational security force deploys",
         "Key Player/Organization": "Jimmy Chérizier 'Barbecue', Haitian National Police, Kenya (MSS), UN",
         "Expected Impact/Value": "2,500+ killed in first half of 2024; state institutions collapse; UN authorizes mission; human trafficking and famine warnings",
@@ -187,7 +187,7 @@
         "url": "https://www.bbc.com/news/world-latin-america-68574025"
     },
     {
-        "Topic/Sector": "UK Labour Landslide — End of Conservative Era",
+        "Topic/Sector": "UK Labour Landslide: End of Conservative Era",
         "Entity/Subject": "Labour wins UK election by largest majority in history; Conservatives suffer worst defeat since 1906",
         "Key Player/Organization": "Keir Starmer, Rishi Sunak, Labour, Conservative Party",
         "Expected Impact/Value": "14-year Conservative government ends; Starmer pledges rejoin EU single market talks; closer EU-UK relations expected; economic reset",
@@ -198,7 +198,7 @@
         "url": "https://www.bbc.com/news/election/2024/uk/results"
     },
     {
-        "Topic/Sector": "EU Far-Right Surge — European Parliament Elections",
+        "Topic/Sector": "EU Far-Right Surge: European Parliament Elections",
         "Entity/Subject": "Far-right gains in European Parliament elections; Le Pen's party wins France; Meloni consolidates; Macron calls snap elections",
         "Key Player/Organization": "Marine Le Pen, Giorgia Meloni, Orbán, Macron, von der Leyen",
         "Expected Impact/Value": "Right bloc grows in Euro Parliament; von der Leyen re-elected with right support; EU Green Deal at risk; immigration dominates agenda",
@@ -220,7 +220,7 @@
         "url": "https://www.bbc.com/news/world-asia-china-66883137"
     },
     {
-        "Topic/Sector": "Paris Olympics — Geopolitics & Sport",
+        "Topic/Sector": "Paris Olympics: Geopolitics & Sport",
         "Entity/Subject": "Paris 2024 Olympics held amid heightened security; Russia/Belarus excluded from team events; Palestinian athletes compete; ceasefire calls ignored",
         "Key Player/Organization": "IOC (Bach), Emmanuel Macron, Russian/Belarusian athletes, Palestine Olympic Committee",
         "Expected Impact/Value": "Largest sporting event amid active conflicts; 10,714 athletes; $9bn budget; French soft power deployed; protest politics thwarted",
@@ -286,7 +286,7 @@
         "url": "https://www.bbc.com/news/business-59054506"
     },
     {
-        "Topic/Sector": "South Korea Political Crisis — Martial Law",
+        "Topic/Sector": "South Korea Political Crisis: Martial Law",
         "Entity/Subject": "President Yoon declares surprise martial law in December 2024; National Assembly votes to lift it within hours; Yoon impeached",
         "Key Player/Organization": "President Yoon Suk-yeol, South Korean National Assembly, Opposition, Military",
         "Expected Impact/Value": "First martial law since 1980; swiftly reversed; Yoon impeached by parliament; South Korea political crisis ahead of 2025",
@@ -297,7 +297,7 @@
         "url": "https://www.bbc.com/news/articles/c9dl4q575pko"
     },
     {
-        "Topic/Sector": "Indonesia — World's Largest Muslim Democracy Votes",
+        "Topic/Sector": "Indonesia: World's Largest Muslim Democracy Votes",
         "Entity/Subject": "Prabowo Subianto wins Indonesia's presidential election; Jokowi era ends; military-linked figure leads world's 4th largest nation",
         "Key Player/Organization": "Prabowo Subianto, Gibran Rakabuming (Jokowi's son), Jokowi",
         "Expected Impact/Value": "Indonesia charts semi-independent ASEAN path; Prabowo's human rights record scrutinized; 270 million citizens; strategic Indo-Pacific pivot",
@@ -308,7 +308,7 @@
         "url": "https://www.bbc.com/news/world-asia-68455523"
     },
     {
-        "Topic/Sector": "AI Models — GPT-4o, Claude 3, Gemini Ultra",
+        "Topic/Sector": "AI Models: GPT-4o, Claude 3, Gemini Ultra",
         "Entity/Subject": "Frontier AI models achieve near-human reasoning; OpenAI, Anthropic, Google race to advance multimodal capabilities",
         "Key Player/Organization": "OpenAI, Anthropic, Google DeepMind, Meta, xAI",
         "Expected Impact/Value": "AI automates knowledge work at scale; education and journalism transformed; $200bn in global AI investment; safety debates intensify",
@@ -319,7 +319,7 @@
         "url": "https://www.bbc.com/news/technology-68913486"
     },
     {
-        "Topic/Sector": "Nobel Peace Prize — Nihon Hidankyo",
+        "Topic/Sector": "Nobel Peace Prize: Nihon Hidankyo",
         "Entity/Subject": "Japanese atomic bomb survivors (hibakusha) organization wins Nobel Peace Prize for nuclear disarmament advocacy",
         "Key Player/Organization": "Nihon Hidankyo, Norwegian Nobel Committee",
         "Expected Impact/Value": "Message against nuclear weapons renewed amid Russia's nuclear threats in Ukraine; hibakusha testimonies reach new global generation",

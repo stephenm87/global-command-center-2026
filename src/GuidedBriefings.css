@@ -319,6 +319,12 @@
     font: var(--briefing-secondary-size)/1.5 'Roboto Mono', monospace;
 }
 
+.briefing-update-banner--snapshot {
+    border-color: rgba(148, 163, 184, 0.42);
+    background: rgba(15, 23, 42, 0.72);
+    color: #cbd5e1;
+}
+
 .briefing-successor-btn {
     min-height: 44px;
     padding: 8px 14px;
@@ -1385,6 +1391,7 @@
     border-top: 3px solid var(--tour-color);
     border-radius: 9px;
     background: var(--briefing-raised);
+    overflow-wrap: anywhere;
 }
 
 .key-figure-tile strong {
@@ -1406,6 +1413,10 @@
 .key-figure-tile > small {
     color: var(--briefing-muted);
     font: var(--briefing-label-size)/1.4 'Roboto Mono', monospace;
+}
+
+@media (max-width: 900px) {
+    .key-figures-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 .timeline-strip li.is-step-relevant {

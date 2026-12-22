@@ -1,5 +1,6 @@
 import { useId, useState } from 'react';
 import { readStoredJson, writeStoredJson } from '../localState.mjs';
+import { safeHttpUrl } from '../navigationState.mjs';
 
 export const GO_DEEPER_STORAGE_KEY = 'gcc.briefings.goDeeperOpen';
 
@@ -107,13 +108,19 @@ export function SourceLinks({ urls, sourceIndex, label = 'Source' }) {
             {list.map((url, index) => {
                 const source = sourceIndex.get(url);
                 const prefix = source?.number ? `[${source.number}] ` : '';
+                const safeUrl = safeHttpUrl(url);
+                const text = source ? `${prefix}${source.publisher}${source.dateLabel ? `, ${source.dateLabel}` : ''}` : 'Open source';
                 return (
                     <span key={url}>
                         {index > 0 && '; '}
-                        <a href={url} target="_blank" rel="noopener noreferrer">
-                            {source ? `${prefix}${source.publisher}${source.dateLabel ? `, ${source.dateLabel}` : ''}` : 'Open source'}
-                            <span className="sr-only"> (opens in a new tab)</span>
-                        </a>
+                        {safeUrl ? (
+                            <a href={safeUrl} target="_blank" rel="noopener noreferrer">
+                                {text}
+                                <span className="sr-only"> (opens in a new tab)</span>
+                            </a>
+                        ) : (
+                            <span>{text}</span>
+                        )}
                     </span>
                 );
             })}
@@ -123,31 +130,12 @@ export function SourceLinks({ urls, sourceIndex, label = 'Source' }) {
 
 export function StepNarration({ narration, sourceByNumber, onJumpToSource }) {
     const paragraphs = splitNarration(narration);
-    const [expanded, setExpanded] = useState(false);
-    const moreId = useId();
     if (paragraphs.length === 0) return null;
-    const [first, ...rest] = paragraphs;
     return (
         <div className="briefing-narration">
-            <p>{renderCitedText(first, sourceByNumber, onJumpToSource)}</p>
-            {rest.length > 0 && (
-                <>
-                    <div id={moreId} hidden={!expanded}>
-                        {rest.map((paragraph, index) => (
-                            <p key={index}>{renderCitedText(paragraph, sourceByNumber, onJumpToSource)}</p>
-                        ))}
-                    </div>
-                    <button
-                        type="button"
-                        className="briefing-read-more"
-                        aria-expanded={expanded}
-                        aria-controls={moreId}
-                        onClick={() => setExpanded(value => !value)}
-                    >
-                        {expanded ? 'Show less' : 'Read more: what this shows'}
-                    </button>
-                </>
-            )}
+            {paragraphs.map((paragraph, index) => (
+                <p key={index}>{renderCitedText(paragraph, sourceByNumber, onJumpToSource)}</p>
+            ))}
         </div>
     );
 }

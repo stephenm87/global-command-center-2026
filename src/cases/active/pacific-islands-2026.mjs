@@ -44,12 +44,12 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
         "whyItMatters": "The world's first bilateral climate-mobility treaty links permanent migration rights, enduring statehood recognition, coastal engineering, and strategic security leverage in a single bargain.",
         "updatedAt": "2026-11-29",
         "confidence": "high",
-        "uncertainty": "High registration in the first ballot—8,750 people, or more than half of Tuvalu's citizens—reflected families keeping their options open rather than immediate departure by every registrant [10]. Selection under the 2026–27 intake runs from 9 June 2026 through 30 June 2027, and long-term workforce loss remains contested [1, 5].",
+        "uncertainty": "High registration in the first ballot (8,750 people, or more than half of Tuvalu's citizens) reflected families keeping their options open rather than immediate departure by every registrant [10]. Selection under the 2026–27 intake runs from 9 June 2026 through 30 June 2027, and long-term workforce loss remains contested [1, 5].",
         "sensitivity": "high",
         "editorialCaution": "Describe the Falepili Mobility Pathway as permanent-residence mobility rather than refugee status, highlight Tuvaluan constitutional leadership, and distinguish registration from actual departure.",
         "featured": false,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-29",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-27",
         "coordinates": {
             "latitude": -8.5211,
             "longitude": 179.1962
@@ -344,6 +344,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty",
                 "https://www.abc.net.au/news/2026-05-21/tuvalu-australia-falepili-visa-climate-migration-pacific/106674754",
                 "https://www.uts.edu.au/news/2026/10/whose-security-counts-in-the-pacific",
+                "https://devpolicy.org/hope-in-tuvalus-climate-change-response-from-falepili-to-digital-nation-20260220/",
                 "https://carnegieendowment.org/research/2025/09/australia-tuvalu-falepili-union-the-first-bilateral-climate-mobility-treaty",
                 "https://ojs.victoria.ac.nz/vuwlr/article/view/10760"
             ]
@@ -359,7 +360,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
             {
                 "value": "8,750",
                 "unit": "2025 ballot registrants",
-                "label": "People who registered for the first Falepili visa ballot in 2025—more than half of Tuvalu's citizens—before random invitations to apply",
+                "label": "People who registered for the first Falepili visa ballot in 2025, more than half of Tuvalu's citizens, before random invitations to apply",
                 "asOf": "2025 inaugural ballot",
                 "sourceUrl": "https://devpolicy.org/mobility-provisions-in-recent-australia-pacific-bilateral-agreements-20260911/"
             },
@@ -658,7 +659,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 {
                     "key": "1",
                     "shortLabel": "Tides & statehood",
-                    "note": "Not drawn: Devpolicy reported 8,750 registrants—more than half of Tuvalu's citizens—in the first 2025 visa ballot, reflecting families keeping future options open rather than immediate departure by all.",
+                    "note": "Not drawn: Devpolicy reported 8,750 registrants (more than half of Tuvalu's citizens) in the first 2025 visa ballot, reflecting families keeping future options open rather than immediate departure by all.",
                     "levels": [
                         "local",
                         "state"
@@ -920,7 +921,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2025-07-18",
-                "narration": "In May 2026, Falepili visa recipient Tevaogali Elisala sat at home in Tuvalu with her four-year-old son, Alfred, on her knee before leaving for Australia [1]. \"I don't want to leave,\" she said, explaining that even as islanders try to build seawalls along the coast, seawater keeps \"seeping in from the ground\" [1]. At high tide, the ocean surges through the ground and floods critical infrastructure, including Tuvalu's only international airport runway [1].\n\nTuvalu amended its constitution in October 2023 to fix its maritime baselines permanently, and Prime Minister Feleti Teo praised the Falepili Union—in force since August 2024—for legally recognizing Tuvalu's future statehood and sovereignty [2, 8, 13]. Under the treaty, Australia offers up to 280 permanent resident visas a year by ballot [2]. In the first ballot, in 2025, 8,750 people registered [10]. Those selected were invited to apply [4]. Sovereignty—continuing legal recognition of statehood and ocean rights—now holds in Tuvaluan and bilateral treaty law even if land recedes.",
+                "narration": "In May 2026, Falepili visa recipient Tevaogali Elisala sat at home in Tuvalu with her four-year-old son, Alfred, on her knee before leaving for Australia. \"I don't want to leave,\" she said, explaining that even as islanders try to build seawalls along the coast, seawater keeps \"seeping in from the ground\". At high tide, the ocean surges through the ground and floods critical infrastructure, including Tuvalu's only international airport runway [1].\n\nTuvalu amended its constitution in October 2023 to fix its maritime baselines permanently [13]. Prime Minister Feleti Teo praised the Falepili Union, in force since August 2024, for legally recognizing Tuvalu's future statehood and sovereignty [2, 8]. Under the treaty, Australia offers up to 280 permanent resident visas a year by ballot [2]. In the first ballot, in 2025, 8,750 people registered [10]. Those selected were invited to apply [4]. Enduring sovereignty over statehood and ocean borders now holds in both Tuvaluan and bilateral treaty law even if land recedes.",
                 "focusQuestion": "How can legal treaties protect a microstate's sovereign borders even as rising seas erode physical land?"
             },
             {
@@ -930,7 +931,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-06-01",
-                "narration": "In May 2026, while registration ran for the second annual visa ballot, former Tuvalu Prime Minister Enele Sopoaga condemned the treaty as \"interventionist\" and \"imperialistic\" [1, 5]. He argued that job and partnership promises covered over Australia's refusal to commit to cutting the greenhouse gas emissions warming Tuvalu [1]. Feleti Teo, the current prime minister, had earlier voiced concern that the treaty's security terms could limit Tuvalu's sovereignty [3].\n\nAlongside the visa pathway, Australia pledged more than A$110 million for coastal adaptation, budget support, Tuvalu's first undersea cable, and a national security coordination centre [3]. Under the treaty, both governments must mutually agree on any security or defence partnership in Tuvalu with another state or entity, even as Funafuti keeps diplomatic ties with Taiwan [1, 2, 14]. Power—tying urgent climate finance and residency access to joint control over security ties—tilts bargaining toward Canberra.",
+                "narration": "In May 2026, while registration ran for the second annual visa ballot, former Tuvalu Prime Minister Enele Sopoaga condemned the treaty as \"interventionist\" and \"imperialistic\" [1, 5]. He argued that job and partnership promises covered over Australia's refusal to commit to cutting the greenhouse gas emissions warming Tuvalu [1]. Feleti Teo, the current prime minister, had earlier voiced concern that the treaty's security terms could limit Tuvalu's sovereignty [3].\n\nAlongside the visa pathway, Australia pledged more than A$110 million for coastal adaptation, budget support, Tuvalu's first undersea cable, and a national security coordination centre [3]. Under the treaty, both governments must mutually agree on any security or defence partnership in Tuvalu with another state or entity, even as Funafuti keeps diplomatic ties with Taiwan [1, 2, 14]. Tying urgent climate finance and residency access to joint control over security ties tilts bargaining power toward Canberra.",
                 "focusQuestion": "Why did Tuvaluan opposition leaders call the security clauses an unequal restriction on foreign policy?"
             },
             {
@@ -940,7 +941,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2024-08-28",
-                "narration": "On Funafuti's shoreline in May 2026, Tuvalu Climate Change Minister Maina Talia stood on newly pumped lagoon sand where his house once sat on the beach, saying the raised land assures children of a future at home [1]. Elsewhere on the island, Stella Futiga, one of Tuvalu's first female camera operators at the Tuvalu Broadcasting Corporation, prepared to leave journalism for aged-care work in regional Victoria so her daughter could have \"a better life\" [1].\n\nAustralian coastal engineer James Lewis said dredging had expanded Tuvalu's landmass by more than 10%, part of a UN-backed coastal project costing close to US$55 million so far [1, 9]. Yet Sopoaga warned that many people leaving are aged 18 to 45, the country's active workforce [1]. Average annual incomes in Tuvalu sit just over A$22,000, and Australian officials note visa holders can send remittances home [1, 2]. Interdependence—households drawing on Australian wages while island services rely on local workers—links both countries.",
+                "narration": "On Funafuti's shoreline in May 2026, Climate Change Minister Maina Talia stood on newly pumped lagoon sand where his house once stood. The raised land, he said, assures children of a future at home [1]. Elsewhere, Stella Futiga, one of Tuvalu's first female camera operators at the national broadcaster, prepared to leave journalism. She planned aged-care work in regional Victoria so her daughter could have \"a better life\" [1].\n\nAustralian coastal engineer James Lewis said dredging had expanded Tuvalu's landmass by more than 10%, part of a UN-backed coastal project costing close to US$55 million so far [1, 9]. Yet Sopoaga warned that many people leaving are aged 18 to 45, the country's active workforce [1]. Average annual incomes in Tuvalu sit just over A$22,000, and Australian officials note visa holders can send remittances home [1, 2]. Economic interdependence links both countries as households earn Australian wages while island services need workers.",
                 "focusQuestion": "How can outward migration simultaneously finance family resilience and hollow out an island's local workforce?"
             },
             {
@@ -950,7 +951,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-10",
-                "narration": "In October 2026, Australian Prime Minister Anthony Albanese and Climate Change and Energy Minister Chris Bowen visited Tuvalu for a pre-COP leaders' event [6]. In Australia, opposition spokesman Dan Tehan dismissed the A$20 million regional meeting in Fiji and Tuvalu as a \"farce\" [3]. Back in May, Minister Maina Talia had rejected calling citizens \"climate migrants,\" saying the treaty gives people options to work abroad and always come home, while Australian High Commissioner David Charlton called the pathway two-way [1, 4].\n\nAustralia also budgeted an estimated A$46 million in development aid to Tuvalu for 2026-27 [7]. Yet researcher Jess Marinaccio notes that return airfares of about US$1,600 make frequent visits home costly, and analysts point out that bilateral mobility deals say nothing about people forced to move suddenly after a disaster [10, 12]. Legitimacy—public trust that a wealthy neighbour acts as a fair climate partner rather than a patron—depends on pairing mobility with deeper emissions cuts.",
+                "narration": "In October 2026, Australian Prime Minister Anthony Albanese and Climate Change and Energy Minister Chris Bowen visited Tuvalu for a pre-COP leaders' event [6]. In Australia, opposition spokesman Dan Tehan dismissed the A$20 million regional meeting in Fiji and Tuvalu as a \"farce\" [3]. Back in May, Minister Maina Talia had rejected calling citizens \"climate migrants,\" saying the treaty gives people options to work abroad and always come home, while Australian High Commissioner David Charlton called the pathway two-way [1, 4].\n\nAustralia also budgeted an estimated A$46 million in development aid to Tuvalu for 2026-27 [7]. Yet researcher Jess Marinaccio notes that return airfares of about US$1,600 make frequent visits home costly, and analysts point out that bilateral mobility deals say nothing about people forced to move suddenly after a disaster [10, 12]. Pairing mobility with deeper emissions cuts is what builds legitimacy, showing a wealthy neighbour acts as a partner rather than a patron.",
                 "focusQuestion": "Why do scholars say 280 voluntary visas cannot replace disaster assistance or global emissions cuts?"
             }
         ],
@@ -1020,8 +1021,8 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Keep International Seabed Authority negotiations over areas beyond national jurisdiction distinct from Exclusive Economic Zone or US federal Outer Continental Shelf leasing, and use Republic of Nauru for 2025 events and Republic of Naoero from January 2026 onward.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-13",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-27",
         "coordinates": {
             "latitude": 12,
             "longitude": -135
@@ -1107,7 +1108,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "publishedAt": "2025-03-28",
                 "url": "https://isa.org.jm/news/the-council-of-the-international-seabed-authority-concludes-part-i-of-its-thirtieth-session/",
                 "perspective": "Official ISA record of Secretary-General Leticia Carvalho's legal warning against unilateral US mining permits",
-                "supports": "Supports Secretary-General Leticia Carvalho formally warning the ISA Council on 28 March 2025—after TMC announced plans to apply under US regulations—that unilateral actions outside UNCLOS and the 1994 Agreement violate international law."
+                "supports": "Supports Secretary-General Leticia Carvalho formally warning the ISA Council on 28 March 2025, after TMC announced plans to apply under US regulations, that unilateral actions outside UNCLOS and the 1994 Agreement violate international law."
             },
             {
                 "title": "Unleashing America's Offshore Critical Minerals and Resources (Executive Order 14285 of April 24, 2025)",
@@ -1206,7 +1207,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "supports": "Supports Mauritius, Mozambique, and the Republic of the Congo lifting the coalition supporting a moratorium or precautionary pause on deep-sea mining to 46 countries by 31 July 2026."
             }
         ],
-        "background": "Potato-sized polymetallic nodules rich in critical metals such as cobalt and nickel lie across abyssal plains including the Clarion–Clipperton Zone between Hawaii and Mexico [3, 13]. Under the UN Convention on the Law of the Sea, international seabed minerals belong to the common heritage of humankind and fall under the International Seabed Authority in Kingston, Jamaica [6, 15].\n\nPacific island states hold sharply divided positions. The Republic of Nauru—renamed Naoero in January 2026—and Tonga sponsor exploration areas for subsidiaries of The Metals Company, while the Cook Islands and US announced joint seabed research within Cook Islands waters in August 2025 [1, 8, 10]. Nauru's agreement channels most financial benefits into an intergenerational trust fund [1]. By contrast, Kiribati's state enterprise Marawa ended its contractor services agreement in March 2025 while keeping its exploration contract, and Palau championed a moratorium [9, 12]. In September 2026, Pacific Islands Forum leaders backed a regional approach respecting both national seabed rights and the UN ocean treaty [14]. Meanwhile, the US acted outside that treaty in April 2025 to expedite domestic permits [6, 7, 15].\n\nIndigenous activists and Palau's president warn that deep-sea mining four kilometres down threatens ocean ecosystems, cultural ties, and future generations [4, 12]. Peer-reviewed studies document 44-year seafloor tracks and reduced biodiversity inside fresh collector ruts [3, 17].",
+        "background": "Potato-sized polymetallic nodules rich in critical metals such as cobalt and nickel lie across abyssal plains including the Clarion–Clipperton Zone between Hawaii and Mexico [3, 13]. Under the UN Convention on the Law of the Sea, international seabed minerals belong to the common heritage of humankind and fall under the International Seabed Authority in Kingston, Jamaica [6, 15].\n\nPacific island states hold sharply divided positions. The Republic of Nauru (renamed Naoero in January 2026) and Tonga sponsor exploration areas for subsidiaries of The Metals Company [1, 10]. The Cook Islands and US announced joint seabed research within Cook Islands waters in August 2025 [8]. Nauru channels most financial benefits into an intergenerational trust fund [1]. By contrast, Kiribati's state enterprise Marawa ended its contractor services agreement in March 2025 while keeping its exploration contract, and Palau championed a moratorium [9, 12]. In September 2026, Pacific Islands Forum leaders backed a regional approach respecting national seabed rights and the UN ocean treaty [14]. Meanwhile, the US acted outside that treaty in April 2025 to expedite domestic permits [6, 7, 15].\n\nIndigenous activists and Palau's president warn that deep-sea mining four kilometres down threatens ocean ecosystems, cultural ties, and future generations [4, 12]. Peer-reviewed studies document 44-year seafloor tracks and reduced biodiversity inside fresh collector ruts [3, 17].",
         "backgroundSources": [
             "https://www.nauru.gov.nr/government-information-office/media-release/media-release-nauru%2C-tmc-sign-new-agreement_6jun2025.aspx",
             "https://www.nature.com/articles/s41586-025-08921-3",
@@ -1240,7 +1241,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
             },
             {
                 "term": "Sponsoring state",
-                "definition": "A treaty member state—such as Naoero, Tonga, Kiribati, or the Cook Islands—that backs an entity's approved exploration contract before the International Seabed Authority.",
+                "definition": "A treaty member state, such as Naoero, Tonga, Kiribati, or the Cook Islands, that backs an entity's approved exploration contract before the International Seabed Authority.",
                 "sourceUrl": "https://isa.org.jm/wp-content/uploads/2026/02/2601566E.pdf"
             }
         ],
@@ -1418,7 +1419,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2025-10-22",
-                "narration": "On 22 October 2025 in Rarotonga, four Cook Islands activists in kayaks confronted the returning US-funded research ship Nautilus [4]. Holding a \"Don't Mine the Moana\" banner, protesters challenged its three-week seafloor mineral survey [4]. Louisa Castledine, spokesperson for the Ocean Ancestors collective, called it \"a corporate takeover of our ocean\" [4].\n\nElsewhere in the Pacific, on 4 June 2025, the Republic of Nauru announced it and its sponsored contractor had signed a revised agreement with The Metals Company [1]. Under it, Nauru will channel most financial benefits into an intergenerational trust fund [1]. In January 2026, lawmakers unanimously changed the country's name to the Republic of Naoero [10]. In July, its delegation defended due process, meaning fair procedures in an official inquiry [10]. By contrast, Palau backed a mining moratorium [12]. Legitimacy—public acceptance that authority and rules are rightful—strains when Pacific neighbours split between revenue and precaution.",
+                "narration": "On 22 October 2025 in Rarotonga, four Cook Islands activists in kayaks confronted the returning US-funded research ship Nautilus. Holding a \"Don't Mine the Moana\" banner, protesters challenged its three-week seafloor mineral survey. Louisa Castledine, spokesperson for the Ocean Ancestors collective, called it \"a corporate takeover of our ocean\" [4].\n\nElsewhere in the Pacific, on 4 June 2025, the Republic of Nauru announced it and its sponsored contractor had signed a revised agreement with The Metals Company [1]. Under it, Nauru will channel most financial benefits into an intergenerational trust fund [1]. In January 2026, lawmakers unanimously changed the country's name to the Republic of Naoero [10]. In July, its delegation defended due process, meaning fair procedures in an official inquiry [10]. By contrast, Palau backed a mining moratorium [12]. Public legitimacy strains when Pacific neighbours split sharply between mineral revenue and ocean precaution.",
                 "focusQuestion": "Why do Pacific governments and islanders disagree over whether seabed mineral partnerships represent self-determination or ocean dispossession?"
             },
             {
@@ -1428,7 +1429,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2025-03-26",
-                "narration": "Between 14 February and 12 March 2023 in the Clarion–Clipperton Zone, Daniel O. B. Jones, a UK oceanographer, and Adrian G. Glover, a UK museum biologist, led a robotic seafloor survey [3]. They examined a March 1979 mining-machine site around 4,700 metres deep [3]. Their March 2025 study reported seafloor furrows still visible 44 years later [3]. Mobile creatures lived in disturbed tracks, yet large attached animals stayed scarce [3].\n\nA second study published in December 2025 examined a 2022 collector trial in the same Pacific zone [17]. Inside those fresh tracks, the density of small sediment-dwelling animals fell by 37% [17]. Species richness there also dropped by 32% [17]. A UK public research council funded the first study, while The Metals Company funded the second through its Nauru-sponsored subsidiary and a UK council grant supported its lead author [3, 17]. Interdependence—mutual reliance across borders on shared systems—links state mineral plans to slow-recovering habitats in shared international waters.",
+                "narration": "Between 14 February and 12 March 2023 in the Clarion–Clipperton Zone, Daniel O. B. Jones, a UK oceanographer, and Adrian G. Glover, a UK museum biologist, led a robotic seafloor survey. They examined a March 1979 mining-machine site around 4,700 metres deep. Their March 2025 study reported seafloor furrows still visible 44 years later. Mobile creatures lived in disturbed tracks, yet large attached animals stayed scarce [3].\n\nA second study published in December 2025 examined a 2022 collector trial in the same Pacific zone. Inside those fresh tracks, the density of small sediment-dwelling animals fell by 37%. Species richness there also dropped by 32% [17]. A UK public research council funded the first study, while The Metals Company funded the second through its Nauru-sponsored subsidiary and a UK council grant supported its lead author [3, 17]. Ecological interdependence links national mineral plans to slow-recovering habitats across shared international waters.",
                 "focusQuestion": "How do decades-old collector tracks and reduced seabed biodiversity complicate promises that commercial mining impacts can be easily reversed?"
             },
             {
@@ -1438,7 +1439,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-07-31",
-                "narration": "On 30 May 2026, two Pacific-sponsored mining contractors challenged an International Seabed Authority compliance inquiry [11]. They asked the Seabed Disputes Chamber of the International Tribunal for the Law of the Sea for provisional measures—temporary court orders while a case is heard [11]. Both firms sought a fair chance to understand and answer the case against them before the inquiry advanced [10]. On 18 July, without halting the inquiry, the Chamber unanimously ordered the Authority to clarify its rules and questions [11].\n\nIn July, the Authority's Council debated draft exploitation rules in Kingston, Jamaica [2, 15]. On 20 July, it approved a five-year extension for Nauru Ocean Resources Inc.'s exploration contract [11]. Yet the session closed on 31 July without adopting a commercial mining code [15]. Delegates requested a roadmap for March 2027 [15]. By 31 July, 46 countries backed a moratorium or precautionary pause [18]. Sovereignty—a state's supreme legal authority to govern itself—slowed agreement in Kingston as member states divided over binding seabed rules.",
+                "narration": "On 30 May 2026, two Pacific-sponsored mining contractors challenged an International Seabed Authority compliance inquiry [11]. They asked the Seabed Disputes Chamber of the International Tribunal for the Law of the Sea for provisional measures, meaning temporary court orders while a case is heard [11]. Both firms sought a fair chance to understand and answer the case against them before the inquiry advanced [10]. On 18 July, without halting the inquiry, the Chamber unanimously ordered the Authority to clarify its rules and questions [11].\n\nIn July, the Authority's Council debated draft exploitation rules in Kingston, Jamaica [2, 15]. On 20 July, it approved a five-year extension for Nauru Ocean Resources Inc.'s exploration contract [11]. Yet the session closed on 31 July without adopting a commercial mining code [15]. Delegates requested a roadmap for March 2027 [15]. By 31 July, 46 countries backed a moratorium or precautionary pause [18]. Competing assertions of state sovereignty slowed agreement in Kingston as member states divided over binding seabed rules.",
                 "focusQuestion": "What happens to collective UN oversight of the global commons when member states cannot agree on a commercial mining code?"
             },
             {
@@ -1448,7 +1449,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-11-19",
-                "narration": "On 28 March 2025, Leticia Carvalho, secretary-general of the International Seabed Authority, warned that unilateral mining in the international seabed area violates international law [6]. She spoke after The Metals Company announced plans for its US subsidiary to seek domestic permits [6]. An April 2025 US executive order then directed faster permitting under the US Deep Seabed Hard Mineral Resources Act [7]. On 19 August 2026, US ocean regulators advanced that subsidiary's Clarion–Clipperton Zone recovery bid [13].\n\nAt a virtual US public hearing on 13 October 2026, Cook Islands advocates spoke on behalf of Ocean Ancestors, a collective of local environmental groups, to oppose the approximately 65,000-square-kilometre bid [5, 13]. Alanna Smith, director of Te Ipukarea Society, warned that unilateral permits risk excluding smaller states [5]. Separately, on 19 November off American Samoa, US officials auctioned federal offshore leases across 31.5 million acres [16]. High bids totalled US$6 million [16]. Power—the ability to make outcomes happen or shape others' choices—lets major states test multilateral rules through unilateral action.",
+                "narration": "On 28 March 2025, Leticia Carvalho, secretary-general of the International Seabed Authority, warned that unilateral mining in the international seabed area violates international law [6]. She spoke after The Metals Company announced plans for its US subsidiary to seek domestic permits [6]. An April 2025 US executive order then directed faster permitting under the US Deep Seabed Hard Mineral Resources Act [7]. On 19 August 2026, US ocean regulators advanced that subsidiary's Clarion–Clipperton Zone recovery bid [13].\n\nAt a virtual US public hearing on 13 October 2026, Cook Islands advocates spoke on behalf of Ocean Ancestors, a collective of local environmental groups, to oppose the approximately 65,000-square-kilometre bid [5, 13]. Alanna Smith, director of Te Ipukarea Society, warned that unilateral permits risk excluding smaller states [5]. Separately, on 19 November off American Samoa, US officials auctioned federal offshore leases across 31.5 million acres [16]. High bids totalled US$6 million [16]. Unilateral permitting shows how major-state power can test multilateral rules outside collective UN oversight.",
                 "focusQuestion": "How does unilateral US permit processing under domestic law challenge the International Seabed Authority's mandate in international waters?"
             }
         ],
@@ -1502,15 +1503,15 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
             "USA"
         ],
         "statusSummary": "Pacific Small Island Developing States emit only 0.03% of global greenhouse gases yet face rising seas that threaten low-lying islands [7]. Championing a student campaign from Vanuatu, the General Assembly sought an International Court of Justice ruling where 96 states and eleven organizations testified [2, 5, 6]. In July 2025, fourteen participating judges issued a unanimous advisory opinion [2, 9]. The General Assembly backed Vanuatu's follow-up text 141–8 in May 2026 before COP31 closed without a pact [3, 4, 8].",
-        "whyItMatters": "Vanuatu's campaign shows how small island states emitting 0.03% of global greenhouse gas emissions can use international courts and UN coalitions to establish legal duties on climate harm—while May 2026 US/producer dissent and November 2026 COP31 failure expose the gap between legal clarity and enforcement [2, 4, 7, 8].",
+        "whyItMatters": "Vanuatu's campaign shows how small island states emitting 0.03% of global greenhouse gas emissions can use international courts and UN coalitions to establish legal duties on climate harm, while May 2026 US/producer dissent and November 2026 COP31 failure expose the gap between legal clarity and enforcement [2, 4, 7, 8].",
         "updatedAt": "2026-11-25",
         "confidence": "high",
-        "uncertainty": "How domestic courts and the UN Secretary-General's eighty-second-session compliance report will operationalize non-binding ICJ reparation standards—backed 141–8–28 at the Assembly—after COP31's Antalya deadlock remains unsettled.",
+        "uncertainty": "How domestic courts and the UN Secretary-General's eighty-second-session compliance report will operationalize non-binding ICJ reparation standards (backed 141–8–28 at the Assembly) after COP31's Antalya deadlock remains unsettled.",
         "sensitivity": "standard",
         "editorialCaution": "Distinguish Vanuatu's global ICJ advisory-opinion campaign and UNGA maritime continuity affirmations from separate Pacific bilateral mobility pacts (such as Tuvalu's Falepili Union) and International Seabed Authority mining rules.",
         "featured": true,
-        "reviewCadenceDays": 14,
-        "reviewBy": "2026-12-09",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-24",
         "coordinates": {
             "latitude": -17.7333,
             "longitude": 168.3273
@@ -1671,7 +1672,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2019",
-                "narration": "In 2019, a circle of 27 law students at the University of the South Pacific in Port Vila began challenging climate inaction [5]. Living with king tides flooding island homes and cyclones erasing infrastructure, organizers joined later that year by Vishal Prasad grew tired of broken summit promises [5]. Fourteen Pacific small island developing states generated only 0.03% of global greenhouse gases, yet warming oceans threatened low-lying nations [7]. Instead of lobbying another climate conference, the students urged Pacific leaders to carry climate harm before the world's highest court [5, 6].\n\nYouth activists lacking military or fossil-fuel wealth sought leverage through international law [5]. Power—the ability to reshape other actors' choices and agendas—need not depend on coercion or size. By framing emissions as a legal duty, Vanuatu's grassroots movement pulled reluctant emitters onto unfamiliar terrain.",
+                "narration": "In 2019, a circle of 27 law students at the University of the South Pacific in Port Vila began challenging climate inaction [5]. Living with king tides flooding island homes and cyclones erasing infrastructure, organizers joined later that year by Vishal Prasad grew tired of broken summit promises [5]. Fourteen Pacific small island developing states generated only 0.03% of global greenhouse gases, yet warming oceans threatened low-lying nations [7]. Instead of lobbying another climate conference, the students urged Pacific leaders to carry climate harm before the world's highest court [5, 6].\n\nYouth activists lacking military or fossil-fuel wealth sought leverage through international law [5]. Diplomatic and legal power need not depend on coercion or size. By framing emissions as a legal duty, Vanuatu's grassroots movement pulled reluctant emitters onto unfamiliar terrain.",
                 "focusQuestion": "How can 27 university students in a small island state bring major global emitters before the International Court of Justice?"
             },
             {
@@ -1681,7 +1682,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2023-03-29",
-                "narration": "On 29 March 2023, Pacific envoys gathered inside New York's General Assembly hall as UN member states adopted Vanuatu's International Court of Justice request by consensus [6, 14]. Vanuatu's foreign ministry had spent eighteen months building cross-regional backing after championing the youth proposal in 2021 [3, 6]. In all, 132 nations co-sponsored the request and no state forced a recorded vote against it [6]. That solidarity opened historic winter hearings in The Hague where 96 states and eleven international organizations testified [2].\n\nCollective diplomacy allowed small island nations to lock formal legal questions onto the United Nations docket ahead of major emitters [6]. Sovereignty—supreme state authority over territory and people—also encompasses defending unchanging ocean borders despite rising seas [4]. Pacific delegations insisted that eroding coastlines must never erase maritime rights or recognized statehood.",
+                "narration": "On 29 March 2023, Pacific envoys gathered inside New York's General Assembly hall as UN member states adopted Vanuatu's International Court of Justice request by consensus [6, 14]. Vanuatu's foreign ministry had spent eighteen months building cross-regional backing after championing the youth proposal in 2021 [3, 6]. In all, 132 nations co-sponsored the request and no state forced a recorded vote against it [6]. That solidarity opened historic winter hearings in The Hague where 96 states and eleven international organizations testified [2].\n\nCollective diplomacy allowed small island nations to lock formal legal questions onto the United Nations docket ahead of major emitters [6]. For island nations, sovereignty also means defending permanent ocean borders despite rising seas [4]. Pacific delegations insisted that eroding coastlines must never erase maritime rights or recognized statehood.",
                 "focusQuestion": "Why did Pacific diplomats connect the ICJ climate referral directly to preserving statehood and maritime boundaries?"
             },
             {
@@ -1691,7 +1692,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2025-07-23",
-                "narration": "On 23 July 2025, judges at the Peace Palace in The Hague delivered a landmark advisory opinion on state climate obligations [9]. All fourteen participating judges spoke with rare unanimity across the bench to clarify existing international law [2]. The judges concluded that treaties and customary rules require states to exercise due diligence—taking active preventive care to regulate private polluters [2, 9]. Breaching those legal obligations constitutes a wrongful act that can trigger duties to halt harm and make full reparation [2, 9].\n\nFossil-fuel licensing in distant industrialized economies sends rising water onto Pacific shores across one shared global atmosphere. Interdependence—mutual cross-border vulnerability connecting states—means national pollution choices carry direct duties under ocean and human rights law [4, 9]. The judges rejected claims that climate treaties shield polluters from wider legal accountability [9].",
+                "narration": "On 23 July 2025, judges at the Peace Palace in The Hague delivered a landmark advisory opinion on state climate obligations [9]. All fourteen participating judges spoke with rare unanimity across the bench to clarify existing international law [2]. The judges concluded that treaties and customary rules require states to exercise due diligence, taking active preventive care to regulate private polluters [2, 9]. Breaching those legal obligations constitutes a wrongful act that can trigger duties to halt harm and make full reparation [2, 9].\n\nFossil-fuel licensing in distant industrialized economies sends rising water onto Pacific shores across one shared global atmosphere. Cross-border interdependence means national pollution choices carry direct legal duties under ocean and human rights law [4, 9]. The judges rejected claims that climate treaties shield polluters from wider legal accountability [9].",
                 "focusQuestion": "Why did the ICJ rule that existing human rights, ocean, and customary laws bind states alongside climate treaties?"
             },
             {
@@ -1701,7 +1702,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-05-20",
-                "narration": "On 20 May 2026, Vanuatu's Ambassador Odo Tevi warned the General Assembly that United Nations credibility on climate action hung in the balance [1, 3]. Member states then approved Vanuatu's follow-up resolution by 141 votes to eight, defeating hostile amendments from major oil exporters [4, 11]. Eight dissenting states—including the United States, Russia, and Saudi Arabia—voted against the adopted text [4]. Washington rejected its fossil-fuel demands as improper political mandates built on non-binding legal advice [10].\n\nThat divided vote exposed colliding claims over national autonomy whenever fossil-fuel exporters guard domestic oil and gas development [3, 10]. Sovereignty—national independence from external interference—was invoked both by oil producers resisting climate rulings and by island states defending survival. Even without international enforcement forces, Assembly backing could help litigants pressing domestic climate suits over time [13].",
+                "narration": "On 20 May 2026, Vanuatu's Ambassador Odo Tevi warned the General Assembly that United Nations credibility on climate action hung in the balance [1, 3]. Member states then approved Vanuatu's follow-up resolution by 141 votes to eight, defeating hostile amendments from major oil exporters [4, 11]. Eight dissenting states, including the United States, Russia, and Saudi Arabia, voted against the adopted text [4]. Washington rejected its fossil-fuel demands as improper political mandates built on non-binding legal advice [10].\n\nThat divided vote exposed colliding claims over national autonomy whenever fossil-fuel exporters guard domestic oil and gas development [3, 10]. Both oil producers resisting climate rulings and island states defending survival invoked sovereignty to justify opposing positions. Even without international enforcement forces, Assembly backing could help litigants pressing domestic climate suits over time [13].",
                 "focusQuestion": "Why did the United States and Saudi Arabia oppose welcoming a non-binding ICJ opinion in the General Assembly?"
             },
             {
@@ -1711,7 +1712,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-11-22",
-                "narration": "On 22 November 2026, United Nations climate talks in Antalya closed after overtime discussions failed to produce any final consensus pact [8]. The co-presidents could not bridge deep fossil-fuel disputes as the European Union, Panama, and the Marshall Islands rejected a weakened draft text [8]. Island delegates warned that retreating from transition pledges abandoned vulnerable communities enduring floods and rising heat [8]. Vanuatu's unanimous court victory now collides with stalemated diplomacy ahead of the next talks in Addis Ababa [1, 8].\n\nRepeated summit breakdowns expose consensus negotiations' limits while elevating legal accountability across international climate governance [3, 8]. Legitimacy—whether states treat rules and institutions as rightful—divides when UN majorities back court obligations while major producers resist transition texts [8]. Court rulings gain practical force as national judges, parliaments, and voters—alongside future claims and talks—act on legal duties [6, 13].",
+                "narration": "On 22 November 2026, United Nations climate talks in Antalya closed after overtime discussions failed to produce any final consensus pact. The co-presidents could not bridge deep fossil-fuel disputes as the European Union, Panama, and the Marshall Islands rejected a weakened draft text. Island delegates warned that retreating from transition pledges abandoned vulnerable communities enduring floods and rising heat [8]. Vanuatu's unanimous court victory now collides with stalemated diplomacy ahead of the next talks in Addis Ababa [1, 8].\n\nRepeated summit breakdowns expose consensus negotiations' limits while elevating legal accountability across international climate governance [3, 8]. Institutional legitimacy divides when UN majorities back court obligations while major producers resist transition texts [8]. Court rulings gain practical force as national judges, parliaments, and voters, alongside future claims and talks, act on legal duties [6, 13].",
                 "focusQuestion": "When annual UN climate summits deadlock as at COP31, what real power do advisory court opinions retain?"
             }
         ],
@@ -1744,12 +1745,12 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
             },
             {
                 "term": "Due diligence obligation",
-                "definition": "The binding duty under treaty and customary international law for states to use all means at their disposal—including regulating private polluters—to prevent significant climate harm.",
+                "definition": "The binding duty under treaty and customary international law for states to use all means at their disposal, including regulating private polluters, to prevent significant climate harm.",
                 "sourceUrl": "https://www.icj-cij.org/sites/default/files/case-related/187/187-20250723-pre-01-00-en.pdf"
             },
             {
                 "term": "Erga omnes obligations",
-                "definition": "Legal duties owed to the international community as a whole—covering global commons like the atmosphere and high seas—so any state holds a legal interest in compliance.",
+                "definition": "Legal duties owed to the international community as a whole, covering global commons like the atmosphere and high seas, so any state holds a legal interest in compliance.",
                 "sourceUrl": "https://www.icj-cij.org/sites/default/files/case-related/187/187-20250723-pre-01-00-en.pdf"
             },
             {
@@ -1759,7 +1760,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
             },
             {
                 "term": "State responsibility and reparation",
-                "definition": "Customary legal consequences for breaching climate duties—including stopping wrongful emissions policies, guarantees of non-repetition, and restitution or compensation where direct causation holds.",
+                "definition": "Customary legal consequences for breaching climate duties, including stopping wrongful emissions policies, guarantees of non-repetition, and restitution or compensation where direct causation holds.",
                 "sourceUrl": "https://www.icj-cij.org/sites/default/files/case-related/187/187-20250723-pre-01-00-en.pdf"
             }
         ],
@@ -1785,6 +1786,7 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 "sourceUrls": [
                     "https://www.amnesty.org/en/latest/campaigns/2026/05/how-students-from-the-pacific-took-the-fight-against-climate-change-to-the-worlds-top-court/",
                     "https://healthpolicy-watch.news/un-backs-landmark-icj-climate-crisis-ruling-defying-us-and-petrostates/",
+                    "https://www.ohchr.org/en/press-releases/2026/03/un-experts-urge-states-support-general-assembly-resolution-operationalising",
                     "https://news.un.org/en/story/2026/11/1168855"
                 ]
             },

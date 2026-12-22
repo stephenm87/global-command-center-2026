@@ -94,16 +94,16 @@ When a location or case-text reference stands for a state whose claimed capital 
 
 Deepened briefings (`briefingVersion: 2`) follow `docs/BRIEFING_VOICE.md` and pair layered study modules with strict source verification:
 
-- **Step narration (`90–160` words, excluding `[n]` markers):** Step 1 opens with a concrete scene. Every waypoint `narration` splits into **two short paragraphs** separated by `\n\n`, written in plain, natural classroom prose without journalist-memo clutter. Routine citations use 1-based numbered source markers (`[1]`, `[2, 5]`, ordered across `sources` followed by `supplementalSources`) linking to `#briefing-source-n`; in-sentence attribution is reserved for contested claims and one side's assertions. Optional `conceptInFocus` comes from `['Power', 'Sovereignty', 'Legitimacy', 'Interdependence']`, and optional `relatedTimelineDate` links at most one timeline event per step (`Related to this step`).
+- **Step narration (`90–160` words, excluding `[n]` markers; `120–160` words for new/upgraded `v2`):** Step 1 (and every step on new/upgraded cases) opens with a concrete scene. Every waypoint `narration` splits into **two visible paragraphs** separated by `\n\n` (both displayed open by default), written in plain, natural classroom prose without journalist-memo clutter or em dashes (`U+2014`). Routine citations use grouped 1-based numbered source markers (`[1]`, `[2, 5]`, ordered across `sources` followed by `supplementalSources`) linking to `#briefing-source-n` without repeating the same `[n]` on `3+` consecutive sentences; in-sentence attribution is reserved for contested claims and one side's assertions. Optional `conceptInFocus` comes from `['Power', 'Sovereignty', 'Legitimacy', 'Interdependence']` (varied naturally without repeated dictionary-definition closings), and optional `relatedTimelineDate` links at most one timeline event per step (`Related to this step`).
 - **`background` (`120–200` words, excluding `[n]` markers):** Split into `2–3` paragraphs (`\n\n`) explaining how the dispute developed and how key mechanisms work in plain English, backed by `[n]` markers and `backgroundSources`.
 - **`keyTerms` (`3–6` entries):** `{ term, definition, sourceUrl }`, preferring institutional sources and matching a case `source` or `supplementalSource` URL.
-- **`debate` (`2–3` entries):** `{ claim, counterClaim, claimBy, counterBy, sourceUrls }` contrasting attributed perspectives with no editorial verdict.
+- **`debate` (`2–3` entries; `3` for new/upgraded `v2`):** `{ claim, counterClaim, claimBy, counterBy, sourceUrls }` contrasting attributed perspectives with no editorial verdict.
 - **`watchFor` (`2–4` entries):** `{ date, indicator, sourceUrl }` citing scheduled events, mandates, or formal reviews (indicators only, never predictions).
 - **`examPrompts` (`2` prompts):** Original IB Global Politics Paper 2 analytical questions using syllabus command terms.
 - **`influenceCheck` (`3` stages):** `Setting the agenda`, `The formal decision`, and `What changed in practice`, each `{ stage, rating, evidence, sourceUrls }` (`STRONG` | `MIXED` | `WEAK`, displayed as an explicit editorial assessment).
 - **`conceptLens`:** Plain-English `1–2`-sentence entries under `{ power, sovereignty, legitimacy, interdependence }`, omitting any concept that does not apply (rendered `2×2` on desktop).
 - **`essayBuilder`:** `{ prompt, claim, evidence, counterClaim, judgment, sourceUrls }` worked 4-step Paper 2 paragraph answering one `examPrompts` item.
-- **C3 Tier 2 fields:** `timeline` (`3–6` `{ date, label, sourceUrl }` events; never using source publish date as event date unless reporting that day's event), `keyFigures` (`0–3` `{ value, unit, label, asOf, sourceUrl }` matching figures in `statusSummary` or `uncertainty`), `concepts` (Unit 1 core four), and `ibThemes` (`peace-and-conflict`, `rights-and-justice`, `development-and-sustainability`).
+- **C3 Tier 2 fields & credibility floor:** `timeline` (`3–6` `{ date, label, sourceUrl }` events; never using source publish date as event date unless reporting that day's event), `keyFigures` (`2–3` matching figures in `statusSummary` or `uncertainty`), `concepts` (Unit 1 core four), and `ibThemes` (`peace-and-conflict`, `rights-and-justice`, `development-and-sustainability`). Every active `v2` briefing carries **`8–12+` total verified sources** (`3` core perspectives + supplemental primary sources, no padding), cites every listed source in narration/`background` or depth modules, contains **zero em dashes (`U+2014`)**, and attaches open `alternateUrls` when a primary link returns `403`/paywall.
 - **Direct quotes & role check:** Any direct quote must be `<= 25` words, attributed, and linked; all `briefingVersion: 2` map locations must declare non-empty `role`.
 
 ## Lifecycle & non-destructive archival (`status: 'active' | 'archived'`)
@@ -121,8 +121,8 @@ Before adding or renewing a case:
 2. Open all three core URLs and confirm the title, publisher, date, HTTPS destination, and claims listed in `supports`.
 3. Check for newer local, institutional, and independent evidence, not merely a newer institutional announcement.
 4. Re-read the status, uncertainty, sensitivity, map roles, and every waypoint narration for overstatement or changed conditions.
-5. Set `updatedAt` to the date through which the status was substantively checked, select a risk-appropriate `reviewCadenceDays`, and set `reviewBy = addDays(updatedAt, reviewCadenceDays)` explicitly.
-6. Run `npm run content:staleness`, `npm test`, `npm run build`, and a browser pass through Briefings and the Editorial Cases globe layer.
+5. Set `updatedAt` to the date through which the status was substantively checked, select a risk-appropriate `reviewCadenceDays` (`90d` high-sensitivity term snapshots, `180d` standard semester snapshots), and set `reviewBy = addDays(updatedAt, reviewCadenceDays)` explicitly.
+6. Run `npm run content:staleness`, `npm run content:voice-check -- --strict --case=<id>`, `npm test`, `npm run build`, and a browser pass through Briefings and the Editorial Cases globe layer.
 
 ## Discovery behavior & link health
 

@@ -51,8 +51,8 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Distinguish treaty entry into force from future protected-area designations, and note that non-ratifiers are not bound by treaty obligations.",
         "featured": true,
-        "reviewCadenceDays": 90,
-        "reviewBy": "2027-02-27",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-28",
         "map": {
             "mode": "global",
             "locations": [
@@ -293,10 +293,11 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "claimBy": "Belgium & Chile Foreign Ministries (6 November 2026)",
                 "claim": "Pairing a main secretariat in Valparaíso with technical data infrastructure in Brussels bridges North and South to ease a decision at the first conference [13].",
                 "counterBy": "Chinese Foreign Ministry Spokesperson Mao Ning (12 November 2026)",
-                "counterClaim": "Announcing an unconsulted split package across two continents is problematic in at least six respects—including treaty rules, fairness, efficiency, and cost—whereas Xiamen offers a single host [17].",
+                "counterClaim": "Announcing an unconsulted split package across two continents is problematic in at least six respects (including treaty rules, fairness, efficiency, and cost), whereas Xiamen offers a single host [17].",
                 "sourceUrls": [
                     "https://diplomatie.belgium.be/en/news/belgium-and-chile-decide-join-their-candidatures-seat-bbnj-secretariat",
-                    "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261112_12058413.html"
+                    "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261112_12058413.html",
+                    "https://www.un.org/bbnjagreement/en/third-session-23-march-2-april-2026"
                 ]
             },
             {
@@ -439,7 +440,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-01-17",
-                "narration": "At a UN biodiversity summit in Cali, Colombia, in October 2024, Indigenous Rapa Nui ocean advocate Sebastián Yankovic Pakarati described how his South Pacific island community of 8,000 people fishes from small artisanal boats [18]. Foreign fleets crowd the edge of Chile's exclusive economic zone, making local fish scarcer [18]. He called for the Salas y Gómez and Nazca ridges to be protected under the High Seas Treaty [18]. In September 2025, Morocco and Sierra Leone pushed the pact past its 60-country threshold [5].\n\nWhen the treaty took effect on 17 January 2026, Alliance of Small Island States Chair Ilana Seid of Palau urged fair implementation, and Rena Lee, who presided over the treaty negotiations, praised multilateral dialogue [1, 4]. International waters cover two-thirds of the ocean beyond coastal borders [5, 16]. Parties can now propose sanctuaries and require impact studies, and by September 2026, 100 parties had joined [4, 11]. Sovereignty—a state's authority over its land and coastal waters—ends at national limits, requiring shared rules on open seas.",
+                "narration": "At a UN biodiversity summit in Cali, Colombia, in October 2024, Indigenous Rapa Nui ocean advocate Sebastián Yankovic Pakarati described how his South Pacific island community of 8,000 people fishes from small artisanal boats. Foreign fleets crowd the edge of Chile's exclusive economic zone, making local fish scarcer. He called for the Salas y Gómez and Nazca ridges to be protected under the High Seas Treaty [18]. In September 2025, Morocco and Sierra Leone pushed the pact past its 60-country threshold [5].\n\nWhen the treaty took effect on 17 January 2026, Alliance of Small Island States Chair Ilana Seid of Palau urged fair implementation, and Rena Lee, who presided over the treaty negotiations, praised multilateral dialogue [1, 4]. International waters cover two-thirds of the ocean beyond coastal borders [5, 16]. Parties can now propose sanctuaries and require impact studies, and by September 2026, 100 parties had joined [4, 11]. Because national sovereignty ends at coastal limits, protecting the open ocean requires shared international rules.",
                 "focusQuestion": "Why did high-seas waters lack comprehensive protection before countries agreed to share rules beyond coastal borders?"
             },
             {
@@ -449,7 +450,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-04-02",
-                "narration": "In late March 2026 at United Nations Headquarters in New York, Co-Chairs Janine Coye-Felson of Belize and Adam McCarthy of Australia opened the third preparatory session for the treaty [3]. More than 200 government and civil-society delegates debated conference voting rules, scientific panels, and treaty finances [3]. When talks closed on 2 April 2026, Palau warned that \"the Ocean is not collateral to other processes,\" and Fiji urged governments to stop running down the clock [3].\n\nAhead of entry into force, major fishing nations China, Japan, and Brazil joined in time to secure seats in negotiating procedural rules and funding before the first conference [7]. Although 88 parties had ratified by April, Japan and Türkiye pressed for secret ballots on general matters, while Russia said that, if it took part in decisions, it would not join the consensus, meaning agreement without formal objection [3]. Power—maritime states using procedural rules to guard national positions—complicated talks before the summit.",
+                "narration": "In late March 2026 at United Nations Headquarters in New York, Co-Chairs Janine Coye-Felson of Belize and Adam McCarthy of Australia opened the third preparatory session for the treaty. More than 200 government and civil-society delegates debated conference voting rules, scientific panels, and treaty finances. When talks closed on 2 April 2026, Palau warned that \"the Ocean is not collateral to other processes,\" and Fiji urged governments to stop running down the clock [3].\n\nAhead of entry into force, major fishing nations China, Japan, and Brazil joined in time to secure seats in negotiating procedural rules and funding before the first conference [7]. By April, 88 parties had ratified, yet Japan and Türkiye pressed for secret ballots on general matters. Russia added that if it took part in decisions, it would not join a consensus, meaning agreement without formal objection [3]. Procedural power let major maritime states use voting rules to guard national positions before the summit.",
                 "focusQuestion": "How can procedural rules such as consensus voting protect large fishing states from unwanted treaty decisions?"
             },
             {
@@ -459,7 +460,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-09-23",
-                "narration": "In late September 2026, Greenpeace Australia Pacific campaigner Elle Lawless urged Canberra to champion a large high-seas sanctuary in the Tasman Sea between Australia and New Zealand [11]. That same week, ratifications deposited by Australia, Papua New Guinea, Brunei Darussalam, Canada, Germany, and Zimbabwe lifted treaty deposits to 100, and High Seas Alliance Director Rebecca Hubbard urged strong summit decisions [11]. Earlier, the European Union had backed a 40 million euro programme to help developing countries implement the pact [6].\n\nPacific leaders warned that legal text alone falls short without predictable funding and formal representation. Palau President Surangel Whipps Jr. cautioned that \"Finance cannot be an afterthought,\" and Pacific island negotiators proposed giving Indigenous traditional-knowledge holders seats on scientific panels [8, 9]. Meanwhile, pharmaceutical and biotech firms increasingly seek marine genetic material [16]. Legitimacy—public trust that global rules govern fairly rather than favour rich states—depends on equitable funding and seats.",
+                "narration": "In late September 2026, Greenpeace Australia Pacific campaigner Elle Lawless urged Canberra to champion a large high-seas sanctuary in the Tasman Sea between Australia and New Zealand [11]. That same week, ratifications deposited by Australia, Papua New Guinea, Brunei Darussalam, Canada, Germany, and Zimbabwe lifted treaty deposits to 100, and High Seas Alliance Director Rebecca Hubbard urged strong summit decisions [11]. Earlier, the European Union had backed a 40 million euro programme to help developing countries implement the pact [6].\n\nPacific leaders warned that legal text alone falls short without predictable funding and formal representation. Palau President Surangel Whipps Jr. cautioned that \"Finance cannot be an afterthought,\" and Pacific island negotiators proposed giving Indigenous traditional-knowledge holders seats on scientific panels [8, 9]. Meanwhile, pharmaceutical and biotech firms increasingly seek marine genetic material [16]. The treaty's legitimacy depends on equitable funding and formal seats, showing global rules govern fairly rather than favouring wealthy states.",
                 "focusQuestion": "Why do Pacific island states tie the treaty's legitimacy directly to funding and Indigenous representation?"
             },
             {
@@ -469,7 +470,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-11-12",
-                "narration": "On 12 November 2026 at a press conference in Beijing, Chinese Foreign Ministry spokesperson Mao Ning formally objected to Belgium and Chile's merged secretariat bid while promoting China's candidate city of Xiamen [17]. On 6 November, Brussels and Santiago had combined their bids so Valparaíso would host the main secretariat while Brussels would house the clearing-house mechanism—the shared online hub for genetic research notices and conservation data [13]. Mao Ning called the unconsulted merger an \"unauthorized backroom deal\" flawed in at least six respects [17].\n\nInternational legal analysts also questioned whether the treaty permits splitting its seat across continents [14]. Parties open their first conference on 11 January 2027 in New York to settle voting rules, sanctuary review procedures, and a host city [2, 12]. Non-parties hold no vote and remain outside treaty duties even as scientists file initial genetic notices [2, 12, 16]. Interdependence—shared reliance on connected currents and migratory marine life—means opt-outs weaken conservation everywhere.",
+                "narration": "On 12 November 2026 at a press conference in Beijing, Chinese Foreign Ministry spokesperson Mao Ning formally objected to Belgium and Chile's merged secretariat bid while promoting China's candidate city of Xiamen [17]. On 6 November, Brussels and Santiago combined their bids so Valparaíso would host the main secretariat while Brussels would house the clearing-house mechanism, the shared online hub for genetic research notices and conservation data [13]. Mao Ning called the unconsulted merger an \"unauthorized backroom deal\" flawed in at least six respects [17].\n\nInternational legal analysts also questioned whether the treaty permits splitting its seat across continents [14]. Parties open their first conference on 11 January 2027 in New York to settle voting rules, sanctuary review procedures, and a host city [2, 12]. Non-parties hold no vote and remain outside treaty duties even as scientists file initial genetic notices [2, 12, 16]. Because ocean currents and migratory species bind every coast in deep interdependence, major opt-outs weaken conservation everywhere.",
                 "focusQuestion": "Why does a treaty governing nearly half of Earth's surface struggle when states split over its headquarters and non-parties opt out?"
             }
         ],
@@ -533,8 +534,8 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Keep coverage at the governance level: do not include operational details that could facilitate pathogen acquisition, modification, or misuse. Attribute negotiating positions, distinguish equity concerns from scientific claims, and avoid treating countries, researchers, manufacturers, or regions as monoliths.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-17",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-15",
         "map": {
             "mode": "global",
             "locations": [
@@ -704,7 +705,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2021-02-24",
-                "narration": "On 24 February 2021, 600,000 COVID-19 vaccine doses arrived in Accra, Ghana [10]. Ghana was the first country outside India to receive doses through COVAX, a global purchasing pool meant to share vaccines fairly [10]. By November 2023, fewer than one in three people in low-income countries had received a dose [11]. In high-income countries, nearly four in five had [11].\n\nThe World Health Organization (WHO) Pandemic Agreement, adopted on 20 May 2025, proposes a trade [5]. Its Pathogen Access and Benefit-Sharing (PABS) system works both ways [2]. Countries would quickly share samples and genetic data of pathogens with pandemic potential [2]. In return, they would gain fair access to resulting vaccines, tests, and treatments [2]. Participating manufacturers would give WHO rapid access targeting 20% of production [5]. Detailed rules remain under negotiation [2]. Because each side depends on the other, each wants obligations fixed in advance.",
+                "narration": "On 24 February 2021, 600,000 COVID-19 vaccine doses arrived in Accra, Ghana [10]. Ghana was the first country outside India to receive doses through COVAX, a global purchasing pool meant to share vaccines fairly [10]. By November 2023, fewer than one in three people in low-income countries had received a dose [11]. In high-income countries, nearly four in five had [11].\n\nThe World Health Organization (WHO) Pandemic Agreement, adopted on 20 May 2025, proposes a trade [5]. Its Pathogen Access and Benefit-Sharing (PABS) system works both ways. Countries would quickly share samples and genetic data of pathogens with pandemic potential. In return, they would gain fair access to resulting vaccines, tests, and treatments [2]. Participating manufacturers would give WHO rapid access targeting 20% of production [5]. Detailed rules remain under negotiation [2]. Because each side depends on the other, each wants obligations fixed in advance.",
                 "focusQuestion": "Which obligations must be predictable in advance for both rapid sharing and equitable response?"
             },
             {
@@ -714,7 +715,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2021-11-24",
-                "narration": "On 24 November 2021, South Africa notified WHO of the Omicron variant of COVID-19 [9]. Within days, countries banned flights from southern Africa [9]. WHO's Africa director praised South Africa's and Botswana's \"speed and transparency\" and said such bans attack global solidarity [9]. In April 2026, African ambassadors met in Geneva to coordinate a common position [1]. The African Union noted the Agreement was adopted \"to prevent a repeat of COVID-era inequities\" [1].\n\nThe African Group, Africa's negotiating bloc, wants enforceable benefit-sharing duties [13, 14]. Zimbabwe, speaking for the group, said a system without enforceability becomes charity, and \"charity is not equity\" [14]. In March 2026, the group rejected a draft text, seeking guaranteed benefits and commercial contracts [13]. In 2007, Indonesia withheld influenza samples, arguing poorer countries could not afford resulting vaccines [8]. A sharing system earns legitimacy only when sharers trust they will benefit.",
+                "narration": "On 24 November 2021, South Africa notified WHO of the Omicron variant of COVID-19. Within days, countries banned flights from southern Africa. WHO's Africa director praised South Africa's and Botswana's \"speed and transparency\" and said such bans attack global solidarity [9]. In April 2026, African ambassadors met in Geneva to coordinate a common position [1]. The African Union noted the Agreement was adopted \"to prevent a repeat of COVID-era inequities\" [1].\n\nThe African Group, Africa's negotiating bloc, wants enforceable benefit-sharing duties [13, 14]. Zimbabwe, speaking for the group, said a system without enforceability becomes charity, and \"charity is not equity\" [14]. In March 2026, the group rejected a draft text, seeking guaranteed benefits and commercial contracts [13]. In 2007, Indonesia withheld influenza samples, arguing poorer countries could not afford resulting vaccines [8]. A sharing system earns legitimacy only when sharers trust they will benefit.",
                 "focusQuestion": "How should benefits be allocated so that countries providing materials and information can trust the system during an emergency?"
             },
             {
@@ -724,7 +725,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2025-05-20",
-                "narration": "A shared sample is only a starting point. Making vaccines also takes factories, patents, and know-how. Technology transfer means a company passes on the data and skills that others need to make its product [11]. The Pandemic Agreement asks for such transfer \"as mutually agreed\" [12]. Two legal scholars call that \"effectively, voluntary\" [12]. Developing countries had wanted binding duties [12].\n\nThe European Union and industry resist compulsion. The European Union said a PABS system \"can only encourage, as opposed to compel or coerce\" companies to join [14]. The pharmaceutical industry's federation warned that mandatory payments would discourage participation [14]. Factories alone do not settle access either. A South African firm licensed to make a COVID-19 vaccine saw its production lines sit idle for lack of orders [11]. Power in this bargain follows production capacity. That is why negotiators fight over contracts, not only over principles.",
+                "narration": "A shared sample is only a starting point. Making vaccines also takes factories, patents, and know-how. Technology transfer means a company passes on the data and skills that others need to make its product [11]. The Pandemic Agreement asks for such transfer \"as mutually agreed\". Two legal scholars call that \"effectively, voluntary\". Developing countries had wanted binding duties [12].\n\nThe European Union and industry resist compulsion. The European Union said a PABS system \"can only encourage, as opposed to compel or coerce\" companies to join [14]. The pharmaceutical industry's federation warned that mandatory payments would discourage participation [14]. Factories alone do not settle access either. A South African firm licensed to make a COVID-19 vaccine saw its production lines sit idle for lack of orders [11]. Power in this bargain follows production capacity. That is why negotiators fight over contracts, not only over principles.",
                 "focusQuestion": "Which combination of contracts, financing, licensing, and manufacturing commitments can sustain innovation and timely access?"
             },
             {
@@ -734,7 +735,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-11-13",
-                "narration": "From 2 to 13 November 2026, government negotiators met in Geneva [2]. They form the Intergovernmental Working Group (IGWG), created by WHO member states to draft the PABS annex [4]. The annex is a detailed rulebook attached to the Agreement [2]. WHO reported progress on benefit-sharing within \"a legally binding framework\" [2]. Talks resume on 11 January 2027, aiming for adoption at the World Health Assembly in May 2027 [2].\n\nAdoption starts the work rather than finishing it. The Agreement opens for signature only after the annex is adopted [5]. It takes effect once 60 states ratify, or formally approve, it [5]. WHO cannot direct national laws, order lockdowns, or impose vaccine mandates [5]. Two legal scholars note it has no compliance or enforcement measures [12]. As of September 2025, the United States was not taking part [11]. Sovereignty is protected; accountability depends on what states deliver.",
+                "narration": "From 2 to 13 November 2026, government negotiators met in Geneva [2]. They form the Intergovernmental Working Group (IGWG), created by WHO member states to draft the PABS annex [4]. The annex is a detailed rulebook attached to the Agreement. WHO reported progress on benefit-sharing within \"a legally binding framework\". Talks resume on 11 January 2027, aiming for adoption at the World Health Assembly in May 2027 [2].\n\nAdoption starts the work rather than finishing it. The Agreement opens for signature only after the annex is adopted and takes effect once 60 states ratify, or formally approve, it. It also confirms that WHO cannot direct national laws, order lockdowns, or impose vaccine mandates [5]. Two legal scholars note it has no compliance or enforcement measures [12], and as of September 2025 the United States was not participating [11]. While national sovereignty remains protected, real accountability depends on what states deliver.",
                 "focusQuestion": "What should governments, WHO, laboratories, and participating manufacturers report so performance can be evaluated without exposing sensitive information?"
             }
         ],
@@ -888,6 +889,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             "counterClaim": "The European Union argues a system \"can only encourage, as opposed to compel or coerce\" companies, and industry warns that mandatory payments would discourage participation. Talks have already missed a May 2026 deadline.",
             "judgment": "On balance, a system that poorer states distrust would not deliver fast sharing, so equity and effectiveness are linked. However, rules that manufacturers will not join deliver no products, so equity has to be designed with them.",
             "sourceUrls": [
+                "https://www.bmj.com/content/392/bmj-2025-086069",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC2600156",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC12481221/",
                 "https://healthpolicy-watch.news/countries-deem-pathogen-sharing-draft-agreement-inadequate-at-start-of-text-based-talks/",
@@ -986,7 +988,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             "peace-and-conflict",
             "rights-and-justice"
         ],
-        "statusSummary": "As reviewed on 24 November 2026, five European states—Estonia, Latvia, Lithuania, Finland, and Poland—completed six-month withdrawals from the 1997 Ottawa Convention between December 2025 and February 2026, while Ukraine attempted an unprecedented wartime suspension that treaty members rejected. Russia, the United States, and China remain outside the accord. Meanwhile, 162 States Parties remain bound after Lebanon's accession took effect on 1 November 2026, even as the UN Human Rights Office cited global monitoring of 6,270 confirmed deaths and injuries (1,945 killed and 4,325 injured) in 2024.",
+        "statusSummary": "As reviewed on 24 November 2026, five European states (Estonia, Latvia, Lithuania, Finland, and Poland) completed six-month withdrawals from the 1997 Ottawa Convention between December 2025 and February 2026, while Ukraine attempted an unprecedented wartime suspension that treaty members rejected. Russia, the United States, and China remain outside the accord. Meanwhile, 162 States Parties remain bound after Lebanon's accession took effect on 1 November 2026, even as the UN Human Rights Office cited global monitoring of 6,270 confirmed deaths and injuries (1,945 killed and 4,325 injured) in 2024.",
         "whyItMatters": "The Ottawa Treaty rupture tests a core tension in global politics: whether humanitarian disarmament norms hold up once non-party warfare leads democratic states to reclaim banned defensive weapons.",
         "updatedAt": "2026-11-24",
         "confidence": "high",
@@ -994,8 +996,8 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
         "sensitivity": "high",
         "editorialCaution": "Distinguish anti-personnel mines (banned under Ottawa Article 2(1), including person-triggered presence, proximity, or contact fuses) from anti-vehicle mines (regulated under CCW Protocol II), and distinguish lawful peacetime withdrawal taking effect after Article 20's waiting period from Ukraine's contested wartime suspension invoked under the Vienna Convention.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-24",
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-02-22",
         "coordinates": {
             "latitude": 59.9139,
             "longitude": 10.7522
@@ -1164,7 +1166,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspective": "Evidence that treaty expansion continued as Lebanon acceded on 1 May 2026 despite active regional conflict and 15.79 sq km of contamination"
             },
             {
-                "title": "Anti-Personnel Mine Ban Convention — Procedural History",
+                "title": "Anti-Personnel Mine Ban Convention: Procedural History",
                 "publisher": "United Nations Audiovisual Library of International Law",
                 "sourceType": "living-reference",
                 "dateLabel": "March 2010",
@@ -1534,7 +1536,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                     "side": 0.12,
                     "sideFlat": -0.12,
                     "noShadow": true,
-                    "text": "In its UN withdrawal notification, Poland cited aggressive actions by Russia and Belarus—including the war in Ukraine—as forcing its Ottawa exit and stronger border deterrence.",
+                    "text": "In its UN withdrawal notification, Poland cited aggressive actions by Russia and Belarus (including the war in Ukraine) as forcing its Ottawa exit and stronger border deterrence.",
                     "sourceUrl": "https://treaties.un.org/doc/Publication/CN/2025/CN.421.2025-Eng.pdf",
                     "steps": [
                         3,
@@ -1926,7 +1928,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "1999-03-01",
-                "narration": "In February 2025, Mines Advisory Group deminers finished clearing mines and unexploded munitions across 13 villages in Lebanon, letting West Bekaa resident Salim Hazra graze sheep safely [17]. Yet on 16 June 2026, United Nations (UN) human-rights officials in Geneva warned governments that anti-personnel mines still kill civilians decades after wars end [4]. Global monitors cited there had logged 6,270 confirmed deaths and injuries in 2024 [4]. Where casualty status was known, roughly 90% were civilians [4].\n\nGovernments forged the treaty after earlier UN talks fell short of a total ban, with 122 states signing in Ottawa in December 1997 [16]. Taking effect in March 1999, it outlawed using, stockpiling, producing, or transferring anti-personnel mines while leaving anti-vehicle mines under separate rules [2, 10]. Russia, China, and the US never ratified the pact [2, 3]. Even so, broad adherence built legitimacy—shared conviction that rules protecting civilians are rightful.",
+                "narration": "In February 2025, Mines Advisory Group deminers finished clearing mines and unexploded munitions across 13 villages in Lebanon, letting West Bekaa resident Salim Hazra graze sheep safely [17]. Yet on 16 June 2026, United Nations (UN) human-rights officials in Geneva warned governments that anti-personnel mines still kill civilians decades after wars end. Global monitors cited there had logged 6,270 confirmed deaths and injuries in 2024. Where casualty status was known, roughly 90% were civilians [4].\n\nGovernments forged the treaty after earlier UN talks fell short of a total ban, with 122 states signing in Ottawa in December 1997 [16]. Taking effect in March 1999, it outlawed using, stockpiling, producing, or transferring anti-personnel mines while leaving anti-vehicle mines under separate rules [2, 10]. Russia, China, and the US never ratified the pact [2, 3]. Even so, broad adherence built lasting legitimacy, grounding a shared conviction that rules protecting civilians are rightful.",
                 "focusQuestion": "Why could middle powers and NGOs create a binding total ban without superpower approval, yet not bind superpower armies?"
             },
             {
@@ -1936,7 +1938,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2024-11-20",
-                "narration": "By 20 November 2024, President Joe Biden had approved supplying non-persistent anti-personnel mines to Ukrainian forces resisting Russian advances [13]. Russia never joined the treaty and holds the world's largest anti-personnel stockpile. During 2023, Russian units laid dense minefields across a defensive belt exceeding 800 kilometers in occupied Ukraine [3]. Ukrainian soldiers in front-line trenches faced an enemy unbound by Ottawa rules.\n\nThe approved US mines carried battery timers meant to render them inactive within hours or days [13]. By December 2025, Pentagon officials had reportedly dropped geographic limits on American mine use, campaigners noted [14]. Because Ottawa bans every person-triggered anti-personnel mine regardless of timers, the International Committee of the Red Cross (ICRC) warned that combat failures still leave mines lethal to civilians [10]. Combat needs thus pitted raw power—forcing opponents' choices through military escalation—directly against humanitarian restraint.",
+                "narration": "By 20 November 2024, President Joe Biden had approved supplying non-persistent anti-personnel mines to Ukrainian forces resisting Russian advances [13]. Russia never joined the treaty and holds the world's largest anti-personnel stockpile. During 2023, Russian units laid dense minefields across a defensive belt exceeding 800 kilometers in occupied Ukraine [3]. Ukrainian soldiers in front-line trenches faced an enemy unbound by Ottawa rules.\n\nThe approved US mines carried battery timers meant to render them inactive within hours or days [13]. By December 2025, Pentagon officials had reportedly dropped geographic limits on American mine use, campaigners noted [14]. Because Ottawa bans every person-triggered anti-personnel mine regardless of timers, the International Committee of the Red Cross (ICRC) warned that combat failures still leave mines lethal to civilians [10]. Combat pressures thus pitted raw military power directly against humanitarian restraint.",
                 "focusQuestion": "What happens to mutual restraint rules when a non-party uses banned weapons against a treaty member in full-scale war?"
             },
             {
@@ -1946,7 +1948,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-02-20",
-                "narration": "On 19 February 2026, Polish Prime Minister Donald Tusk announced forces could deploy border mines if emerging threats required it after Poland's exit took effect the next day [11]. Officials said crews could lay border mines within 48 hours. Estonia, Latvia, and Lithuania had left in December 2025, followed by Finland in January 2026, while neighboring Norway remained a party [2]. Under the convention, withdrawal takes six months after formal notice unless armed conflict intervenes [3, 6].\n\nPeacetime departures cleared legal space for national border defenses. Warsaw linked its exit to East Shield fortifications and consulted arms manufacturers on up to 14.7 million operational mines [1, 11]. Baltic defense lines and Finland's 2027 domestic production plans pursued similar deterrence [3, 12]. Leaving the ban, Lithuania affirmed that the Geneva Conventions still bind its troops [6]. Even so, state sovereignty—supreme legal authority over national territory and defense choices—ultimately outweighed treaty permanence.",
+                "narration": "On 19 February 2026, Polish Prime Minister Donald Tusk announced forces could deploy border mines if emerging threats required it after Poland's exit took effect the next day [11]. Officials said crews could lay border mines within 48 hours. Estonia, Latvia, and Lithuania had left in December 2025, followed by Finland in January 2026, while neighboring Norway remained a party [2, 9]. Under the convention, withdrawal takes six months after formal notice unless armed conflict intervenes [3, 6].\n\nPeacetime departures cleared legal space for national border defenses. Warsaw linked its exit to East Shield fortifications and consulted arms manufacturers on up to 14.7 million operational mines [1, 11]. Baltic defense lines and Finland's 2027 domestic production plans pursued similar deterrence [3, 12]. Leaving the ban, Lithuania affirmed that the Geneva Conventions still bind its troops [6]. Even so, assertions of state sovereignty over national territory and defense choices ultimately outweighed treaty permanence.",
                 "focusQuestion": "When states follow legal peacetime withdrawal rules, does leaving strengthen sovereign legitimacy or weaken collective security?"
             },
             {
@@ -1956,7 +1958,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2025-07-17",
-                "narration": "On 18 July 2025, Ukrainian diplomats notified the UN that Kyiv was suspending Ottawa obligations from the previous day under the Vienna Convention on the Law of Treaties [8]. Ongoing armed conflict delays treaty withdrawal even after the six-month clock runs out [3]. Blocked from exiting mid-war, Ukraine turned to that general treaty rulebook for relief. Legal scholar Robert Kolb examined whether Russia's mass mine warfare created a fundamental change of circumstances [5].\n\nFellow treaty members rejected Kyiv's move outright. Switzerland filed a formal diplomatic objection to the wartime freeze. At their December 2025 gathering, Ottawa parties concluded the convention allows no suspension clause and insisted Ukraine remains legally bound [5]. While Kolb noted extreme-change arguments can still operate under treaty law, member states affirmed that shared humanitarian law limits sovereignty—a state's supreme legal authority to act independently—even during war.",
+                "narration": "On 18 July 2025, Ukrainian diplomats notified the UN that Kyiv was suspending Ottawa obligations from the previous day under the Vienna Convention on the Law of Treaties [8]. Ongoing armed conflict delays treaty withdrawal even after the six-month clock runs out [3]. Blocked from exiting mid-war, Ukraine turned to that general treaty rulebook for relief. Legal scholar Robert Kolb examined whether Russia's mass mine warfare created a fundamental change of circumstances [5].\n\nFellow treaty members rejected Kyiv's move outright. Switzerland filed a formal diplomatic objection to the wartime freeze. At their December 2025 gathering, Ottawa parties concluded the convention allows no suspension clause and insisted Ukraine remains legally bound [5]. While Kolb noted extreme-change arguments can still operate under treaty law, member states affirmed that shared humanitarian law limits national sovereignty even during war.",
                 "focusQuestion": "Should international humanitarian treaties bind an invaded state under wartime pressure when the aggressor itself refuses to join?"
             },
             {
@@ -1966,7 +1968,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-05-01",
-                "narration": "On 12 October 2026, advocates at the International Campaign to Ban Landmines (ICBL) urged global leaders to prevent planned renewed anti-personnel mine production in Poland and Finland. Their appeal exposed legal friction inside the European Union (EU). Under Ottawa's non-assistance clause, continuing members may never assist prohibited anti-personnel mines, which campaigners argue bars helping finance them. If Latvia's 28.3 million euro purchase involved banned mines, shared EU defense funds could implicate 22 remaining parties [1].\n\nTreaty participation held firm despite five European exits. Lebanon joined in May 2026 amid regional fighting, bringing the pact into force for Lebanon in November and keeping 162 states bound [2, 15]. Worldwide, at least 58 states and territories faced anti-personnel mine contamination in 2025. Over seven years through 2025, donations to a UN mine-action trust fund dropped sharply. Contributions shrank from US$125 million to US$46 million [4]. Shrinking budgets and linked alliances highlight interdependence—mutual reliance across shared treaties and financing rules.",
+                "narration": "On 12 October 2026, advocates at the International Campaign to Ban Landmines (ICBL) urged global leaders to prevent planned renewed anti-personnel mine production in Poland and Finland. Their appeal exposed legal friction inside the European Union (EU). Under Ottawa's non-assistance clause, continuing members may never assist prohibited anti-personnel mines, which campaigners argue bars helping finance them. If Latvia's 28.3 million euro purchase involved banned mines, shared EU defense funds could implicate 22 remaining parties [1].\n\nTreaty participation held firm despite five European exits. Lebanon joined in May 2026 amid regional fighting, bringing the pact into force for Lebanon in November and keeping 162 states bound [2, 15]. Worldwide, at least 58 states and territories faced anti-personnel mine contamination in 2025. Over seven years through 2025, donations to a UN mine-action trust fund dropped sharply. Contributions shrank from US$125 million to US$46 million [4]. Shrinking budgets and linked alliances expose deep interdependence across shared treaties and financing rules.",
                 "focusQuestion": "When allies split inside one economic bloc over banned weapons, can shared funding rules still preserve global disarmament norms?"
             }
         ],
@@ -2076,9 +2078,10 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             {
                 "stage": "The formal decision",
                 "rating": "MIXED",
-                "evidence": "Five European states completed lawful Article 20 withdrawals between Dec 2025 and Feb 2026 (including Finland on 10 January 2026), yet 162 states stayed bound under Article 3 clearance/destruction exceptions and Article 1(1)(c) non-assistance duties—with Lebanon acceding in May 2026 (at least 15.79 sq km contaminated end-2024)—while States Parties rejected Ukraine's Vienna Convention unilateral suspension (with treaty scholar Robert Kolb separately examining Article 62 hardship arguments).",
+                "evidence": "Five European states completed lawful Article 20 withdrawals between Dec 2025 and Feb 2026 (including Finland on 10 January 2026), yet 162 states stayed bound under Article 3 clearance/destruction exceptions and Article 1(1)(c) non-assistance duties, with Lebanon acceding in May 2026 (at least 15.79 sq km contaminated end-2024), while States Parties rejected Ukraine's Vienna Convention unilateral suspension (with treaty scholar Robert Kolb separately examining Article 62 hardship arguments).",
                 "sourceUrls": [
                     "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-5&src=TREATY",
+                    "https://valtioneuvosto.fi/en/-/236553176/finland-s-withdrawal-from-ottawa-convention-to-take-effect",
                     "https://lieber.westpoint.edu/ukraines-suspension-anti-personnel-mine-ban-convention/",
                     "https://www.hrw.org/news/2026/05/27/lebanon-joins-mine-ban-treaty",
                     "https://legal.un.org/avl/ha/cpusptam/cpusptam.html",
@@ -2106,7 +2109,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             "prompt": "Evaluate the extent to which asymmetric compliance by non-party great powers undermines international humanitarian treaties such as the Ottawa Convention.",
             "claim": "Non-party warfare exposes the structural fragility of humanitarian bans when frontline states conclude unilateral restraint threatens national survival, though institutional norms still restrain global legitimacy and allied financing.",
             "evidence": "Because Russia, China, and the United States never joined Ottawa, Russia's dense Ukraine minefields prompted five border NATO states to exit by February 2026 and Poland to consult on up to 14.7 million mines.",
-            "counterClaim": "Even after five exits, 162 countries remain States Parties—with Lebanon joining in May 2026—and treaty members rejected Ukraine's mid-war suspension while the ICRC disputed mines' modern utility against drones.",
+            "counterClaim": "Even after five exits, 162 countries remain States Parties, with Lebanon joining in May 2026, and treaty members rejected Ukraine's mid-war suspension while the ICRC disputed mines' modern utility against drones.",
             "judgment": "Overall, non-party asymmetry erodes humanitarian disarmament first on contested front lines while leaving peacetime norms intact globally unless major powers themselves abandon stigma.",
             "sourceUrls": [
                 "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-5&src=TREATY",
@@ -2203,8 +2206,8 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
         "sensitivity": "standard",
         "editorialCaution": "Distinguish the non-binding ILO recommended basic pay for an Able Seafarer under Guideline B2.2.4 from ITF-calculated overtime packages and binding ITF Uniform TCC collective bargaining contracts; do not treat the January 2026 basic floor as an automatic raise across every vessel.",
         "featured": true,
-        "reviewCadenceDays": 30,
-        "reviewBy": "2026-12-26",
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-05-25",
         "coordinates": {
             "latitude": 46.2298,
             "longitude": 6.1342
@@ -2381,7 +2384,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2025-07-16",
-                "narration": "On 16 July 2025 in southern Ukraine's port of Izmail, crew member Gaurav Joshi was patrolling the stranded cargo ship MT Nathan when a Russian drone exploded nearby. After an ownership dispute, Joshi and fourteen crewmates from India, Egypt, and Turkey had already spent three months abandoned aboard without wages or owner support. Harbor blasts shook their vessel while they remained trapped inside an active war zone [12].\n\nMerchant fleets transport more than 80% of global trade volume through commercial chains spanning distant owners, foreign registries, and overseas managers [8]. When companies flag vessels abroad, no single parliament can protect crew alone, and 6,223 sailors were abandoned across world ports in 2025 [6, 13]. Interdependence—mutual cross-border ties connecting global shipping to crew welfare—leaves seafarers relying on weak protections scattered across competing states.",
+                "narration": "On 16 July 2025 in southern Ukraine's port of Izmail, crew member Gaurav Joshi was patrolling the stranded cargo ship MT Nathan when a Russian drone exploded nearby. After an ownership dispute, Joshi and fourteen crewmates from India, Egypt, and Turkey had already spent three months abandoned aboard without wages or owner support. Harbor blasts shook their vessel while they remained trapped inside an active war zone [12].\n\nMerchant fleets transport more than 80% of global trade volume through commercial chains spanning distant owners, foreign registries, and overseas managers [8]. When companies flag vessels abroad, no single parliament can protect crew alone, and 6,223 sailors were abandoned across world ports in 2025 [6, 13]. Because global shipping interdependence ties commerce to crew welfare across borders, seafarers often rely on patchy protections scattered across competing states.",
                 "focusQuestion": "Why does a ship owned, flagged, and crewed across different countries make wage protection so difficult for any one state?"
             },
             {
@@ -2391,7 +2394,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2025-04-15",
-                "narration": "On 15 April 2025 in Geneva, shipowners and union leaders concluded bipartite wage talks inside the International Labour Organization (ILO) Joint Maritime Commission. Shipowner spokesperson Pål Tangen and union negotiator Mark Dickinson weighed living costs and currency swings across major crewing nations [2, 9]. Their settlement lifts an Able Seafarer's basic monthly floor to US$690 starting in January 2026. That benchmark covers regular workweeks up to 48 hours [4]. Follow-on annual increases raise the floor to US$715 by 2028 after Governing Body approval [4, 5].\n\nMaritime shipping is the only global industry to maintain an international minimum wage framework continuously since 1958 [3, 9]. Tangen said the outcome balanced crew welfare against global shipping sustainability [2, 9]. Legitimacy—acceptance that shared rules are fairly made—rests on shipowners and unions bargaining jointly through agreed formulas rather than unilateral edicts.",
+                "narration": "On 15 April 2025 in Geneva, shipowners and union leaders concluded bipartite wage talks inside the International Labour Organization (ILO) Joint Maritime Commission. Shipowner spokesperson Pål Tangen and union negotiator Mark Dickinson weighed living costs and currency swings across major crewing nations [2, 9]. Their settlement lifts an Able Seafarer's basic monthly floor to US$690 starting in January 2026. That benchmark covers regular workweeks up to 48 hours [4]. Follow-on annual increases raise the floor to US$715 by 2028 after Governing Body approval [4, 5].\n\nMaritime shipping is the only global industry to maintain an international minimum wage framework continuously since 1958 [3, 9]. Tangen said the outcome balanced crew welfare against global shipping sustainability [2, 9]. The wage floor's legitimacy rests on shipowners and unions bargaining jointly through agreed formulas rather than unilateral edicts.",
                 "focusQuestion": "Why do global shipowners negotiate wage increases inside the ILO instead of walking away from voluntary talks?"
             },
             {
@@ -2401,7 +2404,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-05-14",
-                "narration": "On 14 May 2026 in Australian waters, International Transport Workers' Federation (ITF) Assistant National Coordinator Matt Purcell exposed severe underpayment of Vietnamese and Indian crew aboard MSV ATN Glory. Under a company agreement, Indian Able Seamen earned just US$400 monthly, less than half the overtime-included ILO benchmark wage [1, 10]. In contrast, sailors under an ITF Uniform Total Crew Cost union contract earn US$1,950 monthly [11, 15]. Basic pay is US$690 monthly, while overtime, leave, and public-holiday pay bring that ILO benchmark example to US$1,212 [4, 10].\n\nAcross 147 countries, unionized federations raise shipboard pay through port inspections and binding collective agreements [9, 11]. Following Australian scrutiny, MSV ATN Glory's operator reluctantly committed to sign a union contract covering its crew [1]. Power—the ability to compel rivals into material concessions—turns non-binding Geneva pay floors into real raises wherever unions enforce agreements.",
+                "narration": "On 14 May 2026 in Australian waters, International Transport Workers' Federation (ITF) Assistant National Coordinator Matt Purcell exposed severe underpayment of Vietnamese and Indian crew aboard MSV ATN Glory. Under a company agreement, Indian Able Seamen earned just US$400 monthly, less than half the overtime-included ILO benchmark wage [1, 10]. In contrast, sailors under an ITF Uniform Total Crew Cost union contract earn US$1,950 monthly [11, 15]. Basic pay is US$690 monthly, while overtime, leave, and public-holiday pay bring that ILO benchmark example to US$1,212 [4, 10].\n\nAcross 147 countries, unionized federations raise shipboard pay through port inspections and binding collective agreements [9, 11]. Following Australian scrutiny, MSV ATN Glory's operator reluctantly committed to sign a union contract covering its crew [1]. Organized labor power turns non-binding Geneva pay floors into real raises wherever unions can enforce binding shipboard contracts.",
                 "focusQuestion": "How do seafarers' unions turn a non-binding Geneva pay floor into much higher binding monthly contracts?"
             },
             {
@@ -2411,7 +2414,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-05-23",
-                "narration": "Days after Australian inspectors caught severe underpayment on another foreign vessel, stranded sailors aboard the Turkish-owned Lady Mina reported abandonment in Las Palmas on 23 May 2026 [1, 14]. Union officer Gonzalo Galan inspected the vessel, and Spanish maritime authorities soon detained it in port. By July, six crewmates remained owed US$68,000, and investigators also flagged suspected forged security certificates [14].\n\nGeneva benchmarks remain non-binding guidance under the Maritime Labour Convention (MLC) because ocean vessels answer legally first to sovereign flag states [4, 6]. Updated shore-leave and key-worker rules adopted in June 2025, requiring written refusal reasons on request, are expected to take effect in December 2027 [6, 7]. Sovereignty—supreme legal authority over national territory and registered ships—still splits enforcement of crew wages between lax open registries and foreign port detentions.",
+                "narration": "Days after Australian inspectors caught severe underpayment on another foreign vessel, stranded sailors aboard the Turkish-owned Lady Mina reported abandonment in Las Palmas on 23 May 2026 [1, 14]. Union officer Gonzalo Galan inspected the vessel, and Spanish maritime authorities soon detained it in port. By July, six crewmates remained owed US$68,000, and investigators also flagged suspected forged security certificates [14].\n\nGeneva benchmarks remain non-binding guidance under the Maritime Labour Convention (MLC) because ocean vessels answer legally first to sovereign flag states [4, 6]. Updated shore-leave and key-worker rules adopted in June 2025, requiring written refusal reasons on request, are expected to take effect in December 2027 [6, 7]. Divided sovereignty over national territory and registered ships still splits crew wage enforcement between lax open registries and foreign port detentions.",
                 "focusQuestion": "When a flag state fails to police wages, how far can port inspections and new treaty rules close the gap?"
             }
         ],
@@ -2458,7 +2461,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             },
             {
                 "term": "Seafarer abandonment",
-                "definition": "Failure by a shipowner to pay contractual wages for at least two months, supply essentials, or repatriate crew—requiring MLC financial-security guarantees.",
+                "definition": "Failure by a shipowner to pay contractual wages for at least two months, supply essentials, or repatriate crew, triggering MLC financial-security guarantees.",
                 "sourceUrl": "https://www.itfseafarers.org/en/news/abandoned-and-unpaid-seafarers-left-stranded-owed-68000-las-palmas"
             }
         ],
@@ -2487,7 +2490,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             },
             {
                 "claimBy": "ILO Special Tripartite Committee (6 June 2025 Adoption Record)",
-                "claim": "Recognizing seafarers as key workers with visa-free shore leave—expected to enter into force in December 2027—strengthens crew protection worldwide [6, 7].",
+                "claim": "Recognizing seafarers as key workers with visa-free shore leave, expected to enter into force in December 2027, strengthens crew protection worldwide [6, 7].",
                 "counterBy": "ITF Las Palmas Inspector Gonzalo Galan & Coordinator Jacqueline Smith (9 July 2026)",
                 "counterClaim": "Even current Maritime Labour Convention security mandates fail when owners leave ships with forged certificates and six months of unpaid wages [14].",
                 "sourceUrls": [
@@ -2615,7 +2618,7 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
             },
             {
                 "date": "2026-05-14",
-                "label": "ITF Australian Inspectorate exposes Able Seafarers aboard foreign-flagged MSV ATN Glory paid US$400 monthly—below half of the union ILO scale.",
+                "label": "ITF Australian Inspectorate exposes Able Seafarers aboard foreign-flagged MSV ATN Glory paid US$400 monthly, below half of the union ILO scale.",
                 "sourceUrl": "https://www.mua.org.au/MUA/Content/News_Articles/2026/flags-convenience-ship-found-paying-seafarers-less-than-half-ILO-standard.aspx"
             },
             {

@@ -154,7 +154,7 @@
     letter-spacing: 2px;
 }
 
-/* Companion Button — secondary external pill so workspace tabs own primary hierarchy */
+/* Companion Button: secondary external pill so workspace tabs own primary hierarchy */
 .companion-btn {
     background: rgba(217, 70, 239, 0.12);
     color: #f5d0fe;
@@ -246,7 +246,7 @@
     justify-content: center;
 }
 
-/* Globe canvas — globe.gl manages pixel dimensions via .width()/.height() */
+/* Globe canvas: globe.gl manages pixel dimensions via .width()/.height() */
 .globe-container canvas {
     display: block;
 }
@@ -1003,7 +1003,7 @@
     color: #ff4400;
 }
 
-/* ── CRITICAL Escalation Connections Panel — Fixed floating overlay ───── */
+/* CRITICAL Escalation Connections Panel: Fixed floating overlay */
 .critical-connections-panel {
     position: fixed;
     bottom: 90px;
@@ -3314,10 +3314,10 @@
 }
 
 /* ══════════════════════════════════════════════════════════════════════════
-   ACCESSIBILITY & LOADING — Added for WCAG 2.1 compliance
+   ACCESSIBILITY & LOADING: Added for WCAG 2.1 compliance
    ══════════════════════════════════════════════════════════════════════════ */
 
-/* Skip navigation link — visible on focus for keyboard users */
+/* Skip navigation link: visible on focus for keyboard users */
 .skip-nav {
     position: absolute;
     top: -100%;
@@ -3340,7 +3340,7 @@
     outline-offset: 2px;
 }
 
-/* Logo h1 reset — inherits parent styles, no browser h1 defaults */
+/* Logo h1 reset: inherits parent styles, no browser h1 defaults */
 h1.logo-text {
     margin: 0;
     font-size: inherit;
@@ -3434,7 +3434,7 @@ input:focus-visible {
     outline-offset: 2px;
 }
 
-/* ── Reduced motion — respect user preference ────────────────────────────── */
+/* Reduced motion: respect user preference */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

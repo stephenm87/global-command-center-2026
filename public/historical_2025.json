@@ -1,6 +1,6 @@
 [
     {
-        "Topic/Sector": "Trump's Tariff War — Global Trade Shock",
+        "Topic/Sector": "Trump's Tariff War: Global Trade Shock",
         "Entity/Subject": "Trump imposes sweeping 25% tariffs on Canada/Mexico, 10–145% on China; retaliatory tariffs trigger global trade war",
         "Key Player/Organization": "Donald Trump, Xi Jinping, Trudeau, EU Commission, WTO",
         "Expected Impact/Value": "Global trade growth halves; US inflation spike; China retaliates with rare earth controls; WTO dispute mechanisms overwhelmed",
@@ -11,7 +11,7 @@
         "url": "https://www.bbc.com/news/articles/c4ge9ze8nvjo"
     },
     {
-        "Topic/Sector": "Gaza Ceasefire — Phase 1 Agreement",
+        "Topic/Sector": "Gaza Ceasefire: Phase 1 Agreement",
         "Entity/Subject": "Qatar-brokered ceasefire between Israel and Hamas; hostage exchanges begin; Gaza reconstruction faces political deadlock",
         "Key Player/Organization": "Qatar, Egypt, US (Hochstein/McGurk), Hamas, Netanyahu",
         "Expected Impact/Value": "44,000+ Palestinian deaths; hostages released in phases; reconstruction costs estimated $80bn+; two-state solution further complicated",
@@ -22,7 +22,7 @@
         "url": "https://www.bbc.com/news/articles/c7481xzgrk5o"
     },
     {
-        "Topic/Sector": "Russia–Ukraine War — US Peace Pressure",
+        "Topic/Sector": "Russia–Ukraine War: US Peace Pressure",
         "Entity/Subject": "Trump demands rapid ceasefire; freezes Ukraine military aid; Zelensky resists territorial concessions; Europe races to rearm",
         "Key Player/Organization": "Trump, Zelensky, Putin, Macron, von der Leyen",
         "Expected Impact/Value": "NATO unity tested; Europe pledges €800bn rearmament; Ukraine potentially cedes territory; frozen conflict scenarios discussed",
@@ -88,7 +88,7 @@
         "url": "https://www.bbc.com/news/articles/c4ge9ze8nvjo"
     },
     {
-        "Topic/Sector": "Sudan — Famine & Ongoing Genocide",
+        "Topic/Sector": "Sudan: Famine & Ongoing Genocide",
         "Entity/Subject": "UN declares famine in multiple Sudanese states; RSF accused of ethnic cleansing in Darfur; international response inadequate",
         "Key Player/Organization": "UN WFP, RSF (Hemedti), SAF, African Union",
         "Expected Impact/Value": "30 million facing acute hunger; worst humanitarian crisis globally; ICC opens genocide investigations; region destabilization spreads to Chad",
@@ -121,7 +121,7 @@
         "url": "https://www.bbc.com/news/world-middle-east-68839660"
     },
     {
-        "Topic/Sector": "South Korea — Constitutional Crisis",
+        "Topic/Sector": "South Korea: Constitutional Crisis",
         "Entity/Subject": "Constitutional Court rules on Yoon impeachment; snap election reshapes South Korean political landscape",
         "Key Player/Organization": "Yoon Suk-yeol, Constitutional Court, Opposition Democratic Party",
         "Expected Impact/Value": "Political vacuum undermines Korean Peninsula deterrence; North Korea provocation risk rises; US-ROK alliance temporarily weakened",
@@ -132,7 +132,7 @@
         "url": "https://www.bbc.com/news/articles/c9dl4q575pko"
     },
     {
-        "Topic/Sector": "Climate Extremes — 2025 Worst Records",
+        "Topic/Sector": "Climate Extremes: 2025 Worst Records",
         "Entity/Subject": "2025 on track as hottest year; California wildfires cause record damage; flooding in Europe and Southeast Asia kills thousands",
         "Key Player/Organization": "WMO, IPCC, FEMA, California Governor Newsom",
         "Expected Impact/Value": "LA wildfires cause $150bn+ in damages; global average 1.5°C threshold breached; insurance markets fail in high-risk regions",
@@ -165,7 +165,7 @@
         "url": "https://www.bbc.com/news/world-south-asia-66661580"
     },
     {
-        "Topic/Sector": "Global Debt Crisis — Developing Nations",
+        "Topic/Sector": "Global Debt Crisis: Developing Nations",
         "Entity/Subject": "Dozens of developing countries in debt distress; IMF bailouts multiply; G20 Common Framework fails to resolve restructuring",
         "Key Player/Organization": "IMF (Georgieva), World Bank, China (largest bilateral creditor), G20",
         "Expected Impact/Value": "Zambia, Sri Lanka, Ghana restructuring cases drag on; $1trn+ external debt burden in developing world; SDG financing gap widens to $4trn",
@@ -198,7 +198,7 @@
         "url": "https://www.bbc.com/news/world-africa-67370624"
     },
     {
-        "Topic/Sector": "Pope Francis Dies — New Pope Elected",
+        "Topic/Sector": "Pope Francis Dies: New Pope Elected",
         "Entity/Subject": "Pope Francis dies in April 2025; Conclave elects new Pope; global Catholic realignment with 1.3 billion followers",
         "Key Player/Organization": "Pope Francis, College of Cardinals, Vatican",
         "Expected Impact/Value": "1.3bn Catholics globally; successor sets social conservatism direction; Vatican's Global South focus under new leadership",
@@ -220,7 +220,7 @@
         "url": "https://www.bbc.com/news/world-asia-67484709"
     },
     {
-        "Topic/Sector": "Venezuela — González Returns, Maduro Crisis",
+        "Topic/Sector": "Venezuela: González Returns, Maduro Crisis",
         "Entity/Subject": "Exiled opposition leader González returns to Venezuela backed by US; Maduro government faces economic and political pressure",
         "Key Player/Organization": "Edmundo González, Maduro, María Corina Machado, US, Colombia",
         "Expected Impact/Value": "Political standoff risks Venezuelan state collapse; 7 million refugees in region; oil sanctions partially lifted and reimposed",
@@ -231,7 +231,7 @@
         "url": "https://www.bbc.com/news/world-latin-america-61327649"
     },
     {
-        "Topic/Sector": "China–Taiwan Strait — Military Pressure Mounts",
+        "Topic/Sector": "China–Taiwan Strait: Military Pressure Mounts",
         "Entity/Subject": "PLA conducts regular 'Joint Sword' exercises around Taiwan; record number of military incursions into ADIZ",
         "Key Player/Organization": "Xi Jinping, Lai Ching-te, PLA Eastern Theater, US 7th Fleet",
         "Expected Impact/Value": "US arms sales to Taiwan reach $20bn+; PLA rehearses blockade; TSMC chip dependency puts global tech at risk if conflict erupts",
@@ -242,7 +242,7 @@
         "url": "https://www.reuters.com/world/asia-pacific/china-launches-military-drills-encircling-taiwan-2023-04-08/"
     },
     {
-        "Topic/Sector": "Global Inequality — Wealth Concentration Report",
+        "Topic/Sector": "Global Inequality: Wealth Concentration Report",
         "Entity/Subject": "Oxfam reports world's richest 1% now own 45% of global wealth; billionaire wealth doubles post-pandemic",
         "Key Player/Organization": "Oxfam, World Economic Forum, UN Development Programme",
         "Expected Impact/Value": "Calls for billionaire taxes intensify; WEF Davos hosts wealth tax debate; social contract strain drives populist movements globally",
@@ -253,7 +253,7 @@
         "url": "https://www.bbc.com/news/business-66319011"
     },
     {
-        "Topic/Sector": "Energy Transition — Renewables Cross 40% Global Electricity",
+        "Topic/Sector": "Energy Transition: Renewables Cross 40% Global Electricity",
         "Entity/Subject": "Renewables generate 40%+ of global electricity for first time; solar cheaper than coal in 130+ countries; oil demand peaks",
         "Key Player/Organization": "IEA, IRENA, China (world's largest solar installer), EU",
         "Expected Impact/Value": "Energy transition accelerates despite political headwinds; $2trn annual clean energy investment; fossil fuel states face stranded asset risk",
@@ -275,7 +275,7 @@
         "url": "https://www.bbc.com/news/world-us-canada-67028087"
     },
     {
-        "Topic/Sector": "Sahel Islamist Insurgency — AES vs. ECOWAS",
+        "Topic/Sector": "Sahel Islamist Insurgency: AES vs. ECOWAS",
         "Entity/Subject": "Mali, Burkina Faso, Niger form Alliance of Sahel States (AES); withdraw from ECOWAS; Islamist territorial gains continue",
         "Key Player/Organization": "AES juntas, JNIM (al-Qaeda affiliate), ECOWAS, Russia/Wagner",
         "Expected Impact/Value": "West Africa fractures along pro-France vs. Russia axis; Islamist control of border regions displaces 3 million more; humanitarian crisis deepens",
@@ -297,7 +297,7 @@
         "url": "https://www.bbc.com/news/world-us-canada-66236856"
     },
     {
-        "Topic/Sector": "Africa's Debt-for-Equity Swap — China Deals",
+        "Topic/Sector": "Africa's Debt-for-Equity Swap: China Deals",
         "Entity/Subject": "China renegotiates African BRI debt deals; resource-backed loans scrutinized; debt-trap diplomacy debate intensifies",
         "Key Player/Organization": "China EXIM Bank, Zambia, Kenya, Ethiopia, IMF",
         "Expected Impact/Value": "African nations swap debt for port/railway control; $170bn Chinese investment in Africa; sovereignty debates; competing Western+ Alliance alternative",

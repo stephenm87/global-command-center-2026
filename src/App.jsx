@@ -779,7 +779,7 @@ function App() {
                                                 return (
                                                     <div className="news-action-panel">
                                                         <div className="news-action-title" role="status">
-                                                            ✅ SCAN COMPLETE — +{newsNodes.length} NODES PLOTTED
+                                                            ✅ SCAN COMPLETE: +{newsNodes.length} NODES PLOTTED
                                                         </div>
                                                         <div className="news-action-stats">
                                                             <span style={{ color: '#ff5c99' }}>⚔️ {conflictCount} Conflict</span>
@@ -799,7 +799,7 @@ function App() {
                                                                 type="button"
                                                                 className={`news-action-btn news-action-btn--globe${globeNewsOnly ? ' active' : ''}`}
                                                                 onClick={() => setGlobeNewsOnly(prev => !prev)}
-                                                                title={globeNewsOnly ? 'Showing news nodes only — click to restore all' : 'Filter globe to show only scanned news nodes'}
+                                                                title={globeNewsOnly ? 'Showing news nodes only (click to restore all)' : 'Filter globe to show only scanned news nodes'}
                                                             >
                                                                 {globeNewsOnly ? '🎯 NEWS ONLY ✓' : '🎯 FILTER GLOBE'}
                                                             </button>
@@ -1203,13 +1203,13 @@ function App() {
                             <div className="arc-entity-box" style={{ borderColor: `${arcClickedInfo.relHex}88` }}>
                                 <span className="arc-entity-label">PRIMARY LOCATION</span>
                                 <strong className="arc-entity-name">{arcClickedInfo.fromName}</strong>
-                                <p className="arc-entity-impact">{arcClickedInfo.fromImpact || '—'}</p>
+                                <p className="arc-entity-impact">{arcClickedInfo.fromImpact || 'N/A'}</p>
                             </div>
                             <div className="arc-entity-connector" style={{ color: arcClickedInfo.relHex }}>→</div>
                             <div className="arc-entity-box" style={{ borderColor: `${arcClickedInfo.relHex}88` }}>
                                 <span className="arc-entity-label">LINKED LOCATION</span>
                                 <strong className="arc-entity-name">{arcClickedInfo.toName}</strong>
-                                <p className="arc-entity-impact">{arcClickedInfo.toImpact || '—'}</p>
+                                <p className="arc-entity-impact">{arcClickedInfo.toImpact || 'N/A'}</p>
                             </div>
                         </div>
                         {arcClickedInfo.fromFull && (

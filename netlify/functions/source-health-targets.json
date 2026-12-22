@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "caseStudyCount": 40,
   "staticPageCount": 1,
-  "targetCount": 481,
+  "targetCount": 550,
   "targets": [
     {
       "id": "sudan-displacement-regional-spillover:core:0",
@@ -268,6 +268,50 @@
       "url": "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code"
     },
     {
+      "id": "myanmar-fragmented-sovereignty:supplemental:1",
+      "caseStudyId": "myanmar-fragmented-sovereignty",
+      "caseStudyTitle": "Myanmar: Fragmented Sovereignty and Humanitarian Access",
+      "sourceTitle": "ASEAN: Increase Pressure on Myanmar Junta to End Abuses",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2026/11/11/asean-increase-pressure-on-myanmar-junta-to-end-abuses"
+    },
+    {
+      "id": "myanmar-fragmented-sovereignty:supplemental:2",
+      "caseStudyId": "myanmar-fragmented-sovereignty",
+      "caseStudyTitle": "Myanmar: Fragmented Sovereignty and Humanitarian Access",
+      "sourceTitle": "9 Years On: Accountability Needed for Myanmar Military Junta's Atrocities Against the Rohingya",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2026/08/25/9-years-on-accountability-needed-for-myanmar-military-juntas-atrocities-against-the"
+    },
+    {
+      "id": "myanmar-fragmented-sovereignty:supplemental:3",
+      "caseStudyId": "myanmar-fragmented-sovereignty",
+      "caseStudyTitle": "Myanmar: Fragmented Sovereignty and Humanitarian Access",
+      "sourceTitle": "Myanmar: Humanitarian Needs and Response Plan 2026, Quarter 3 Dashboard (Jan-Sep 2026)",
+      "publisher": "OCHA via ReliefWeb",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-needs-and-response-plan-2026-quarter-3-dashboard-jan-sep-2026"
+    },
+    {
+      "id": "myanmar-fragmented-sovereignty:supplemental:4",
+      "caseStudyId": "myanmar-fragmented-sovereignty",
+      "caseStudyTitle": "Myanmar: Fragmented Sovereignty and Humanitarian Access",
+      "sourceTitle": "Myanmar Country Report: The State of the Humanitarian System 2026",
+      "publisher": "ReliefWeb / ALNAP",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://reliefweb.int/report/myanmar/myanmar-country-report-state-humanitarian-system-2026"
+    },
+    {
       "id": "south-china-sea-arbitral-award-ten-years:core:0",
       "caseStudyId": "south-china-sea-arbitral-award-ten-years",
       "caseStudyTitle": "South China Sea: Ten Years After the Arbitral Award",
@@ -350,17 +394,6 @@
       "id": "south-china-sea-arbitral-award-ten-years:supplemental:3",
       "caseStudyId": "south-china-sea-arbitral-award-ten-years",
       "caseStudyTitle": "South China Sea: Ten Years After the Arbitral Award",
-      "sourceTitle": "Delhi Roundtable Accentuates Abiding Relevance of South China Sea Arbitral Award on Decennial",
-      "publisher": "Department of Foreign Affairs of the Philippines",
-      "group": "supplemental",
-      "kind": "primary",
-      "lifecycle": "active",
-      "url": "https://newdelhipe.dfa.gov.ph/index.php/newsroom/embassy-news/1230-delhi-roundtable-accentuates-abiding-relevance-of-south-china-sea-arbitral-award-on-decennial"
-    },
-    {
-      "id": "south-china-sea-arbitral-award-ten-years:supplemental:4",
-      "caseStudyId": "south-china-sea-arbitral-award-ten-years",
-      "caseStudyTitle": "South China Sea: Ten Years After the Arbitral Award",
       "sourceTitle": "Territorial Disputes in the South China Sea",
       "publisher": "Council on Foreign Relations (Global Conflict Tracker)",
       "group": "supplemental",
@@ -369,7 +402,7 @@
       "url": "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea"
     },
     {
-      "id": "south-china-sea-arbitral-award-ten-years:supplemental:5",
+      "id": "south-china-sea-arbitral-award-ten-years:supplemental:4",
       "caseStudyId": "south-china-sea-arbitral-award-ten-years",
       "caseStudyTitle": "South China Sea: Ten Years After the Arbitral Award",
       "sourceTitle": "Maritime Zones and Boundaries",
@@ -380,7 +413,7 @@
       "url": "https://www.noaa.gov/maritime-zones-and-boundaries"
     },
     {
-      "id": "south-china-sea-arbitral-award-ten-years:supplemental:6",
+      "id": "south-china-sea-arbitral-award-ten-years:supplemental:5",
       "caseStudyId": "south-china-sea-arbitral-award-ten-years",
       "caseStudyTitle": "South China Sea: Ten Years After the Arbitral Award",
       "sourceTitle": "PH officials lead National Peace Walk to reaffirm 2016 South China Sea arbitral award",
@@ -446,11 +479,44 @@
       "url": "https://www.unocha.org/news/syrians-cannot-afford-more-instability-un-deputy-relief-chief-tells-security-council"
     },
     {
+      "id": "syria-transition-return-sanctions:supplemental:2",
+      "caseStudyId": "syria-transition-return-sanctions",
+      "caseStudyTitle": "Syria: Political Transition, Return, and Sanctions Relief",
+      "sourceTitle": "Nearly 4 million Syrians return home two years after political transition",
+      "publisher": "UN News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2026/12/1168961"
+    },
+    {
+      "id": "syria-transition-return-sanctions:supplemental:3",
+      "caseStudyId": "syria-transition-return-sanctions",
+      "caseStudyTitle": "Syria: Political Transition, Return, and Sanctions Relief",
+      "sourceTitle": "Syria: Reconstruction Deals Lack Critical Rights Framework",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2026/09/27/syria-reconstruction-deals-lack-critical-rights-framework"
+    },
+    {
+      "id": "syria-transition-return-sanctions:supplemental:4",
+      "caseStudyId": "syria-transition-return-sanctions",
+      "caseStudyTitle": "Syria: Political Transition, Return, and Sanctions Relief",
+      "sourceTitle": "Syria's Post-Conflict Reconstruction Costs Estimated at $216 billion",
+      "publisher": "World Bank",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion"
+    },
+    {
       "id": "guyana-venezuela-essequibo-icj:core:0",
       "caseStudyId": "guyana-venezuela-essequibo-icj",
       "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
       "sourceTitle": "Communiqué: Fifty-First Regular Meeting of the Conference of Heads of Government of CARICOM",
-      "publisher": "Caribbean Community",
+      "publisher": "Caribbean Community (CARICOM)",
       "group": "core",
       "kind": "primary",
       "lifecycle": "active",
@@ -495,12 +561,100 @@
       "id": "guyana-venezuela-essequibo-icj:supplemental:0",
       "caseStudyId": "guyana-venezuela-essequibo-icj",
       "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
-      "sourceTitle": "Verbatim Record CR 2026/28 — Public sitting held on Friday 8 May 2026 (Arbitral Award of 3 October 1899, Guyana v. Venezuela)",
+      "sourceTitle": "Verbatim Record CR 2026/28: Public sitting held on Friday 8 May 2026 (Guyana v. Venezuela)",
       "publisher": "International Court of Justice",
       "group": "supplemental",
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://www.icj-cij.org/sites/default/files/case-related/171/171-20260508-ora-01-00-bi.pdf"
+    },
+    {
+      "id": "guyana-venezuela-essequibo-icj:supplemental:1",
+      "caseStudyId": "guyana-venezuela-essequibo-icj",
+      "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
+      "sourceTitle": "Press Release: Oral Hearings on the Merits of the Case Concerning the Arbitral Award of 3 October 1899",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation, Guyana",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.minfor.gov.gy/press-release-oral-hearings-merits-case-concerning-arbitral-award-3-october-1899-guyana-vs"
+    },
+    {
+      "id": "guyana-venezuela-essequibo-icj:supplemental:2",
+      "caseStudyId": "guyana-venezuela-essequibo-icj",
+      "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
+      "sourceTitle": "Venezuela says ICJ should not rubber-stamp colonial-era Essequibo award",
+      "publisher": "Courthouse News Service",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.courthousenews.com/venezuela-says-icj-should-not-rubber-stamp-colonial-era-essequibo-award/"
+    },
+    {
+      "id": "guyana-venezuela-essequibo-icj:supplemental:3",
+      "caseStudyId": "guyana-venezuela-essequibo-icj",
+      "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
+      "sourceTitle": "Venezuela rejects UN ruling to refrain from holding election in disputed region",
+      "publisher": "The Guardian",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.theguardian.com/world/2025/may/02/venezuela-election-un-ruling-essequibo-guyana"
+    },
+    {
+      "id": "guyana-venezuela-essequibo-icj:supplemental:4",
+      "caseStudyId": "guyana-venezuela-essequibo-icj",
+      "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
+      "sourceTitle": "Borders and ballots: Why Essequibo is controversial in Venezuela's election",
+      "publisher": "Al Jazeera",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.aljazeera.com/news/longform/2025/5/23/borders-and-ballots-why-essequibo-is-controversial-in-venezuelas-election"
+    },
+    {
+      "id": "guyana-venezuela-essequibo-icj:supplemental:5",
+      "caseStudyId": "guyana-venezuela-essequibo-icj",
+      "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
+      "sourceTitle": "Guyana Amerindian communities fear Venezuela's move to annex oil-rich region",
+      "publisher": "Mongabay",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.mongabay.com/2024/01/guyana-amerindian-communities-fear-venezuelas-move-to-annex-oil-rich-region/"
+    },
+    {
+      "id": "guyana-venezuela-essequibo-icj:supplemental:6",
+      "caseStudyId": "guyana-venezuela-essequibo-icj",
+      "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
+      "sourceTitle": "One billion barrels: Guyana's remarkable journey continues",
+      "publisher": "ExxonMobil Guyana",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://corporate.exxonmobil.com/locations/guyana/guyana-newsroom/2026/one-billion-barrels-guyanas-remarkable-journey-continues"
+    },
+    {
+      "id": "guyana-venezuela-essequibo-icj:supplemental:7",
+      "caseStudyId": "guyana-venezuela-essequibo-icj",
+      "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
+      "sourceTitle": "Guyana to Reach 1.1 MMbpd of Oil Production as Uaru Starts Up",
+      "publisher": "Rigzone",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.rigzone.com/news/guyana_to_reach_11_mmbpd_of_oil_production_as_uaru_starts_up-17-nov-2026-185098-article/"
+    },
+    {
+      "id": "guyana-venezuela-essequibo-icj:supplemental:8",
+      "caseStudyId": "guyana-venezuela-essequibo-icj",
+      "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
+      "sourceTitle": "Guyana says 'no bilateral talks with Venezuela over Essequibo' as the ICJ ruling could come in early 2027",
+      "publisher": "Canada-Caribbean Institute",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://canadacaribbeaninstitute.org/2026/11/23/guyana-says-no-bilateral-talks-with-venezuela-over-essequibo-as-the-icj-ruling-could-come-in-early-2027/"
     },
     {
       "id": "usmca-2026-joint-review:core:0",
@@ -1325,6 +1479,28 @@
       "url": "https://mofa.gov.qa/en/latest-articles/statements/joint-statement-on-the-fifth-joint-oversight-committee-for-the-peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda"
     },
     {
+      "id": "eastern-drc-peace-civilian-protection:supplemental:4",
+      "caseStudyId": "eastern-drc-peace-civilian-protection",
+      "caseStudyTitle": "Eastern DRC: Peace Agreements, Armed Authority, and Civilian Protection",
+      "sourceTitle": "Peace Agreement Between the Democratic Republic of the Congo and the Republic of Rwanda",
+      "publisher": "U.S. Department of State",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.state.gov/peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda"
+    },
+    {
+      "id": "eastern-drc-peace-civilian-protection:supplemental:5",
+      "caseStudyId": "eastern-drc-peace-civilian-protection",
+      "caseStudyTitle": "Eastern DRC: Peace Agreements, Armed Authority, and Civilian Protection",
+      "sourceTitle": "UN hails DR Congo-Rwanda peace deal amid ongoing hostilities in the east",
+      "publisher": "UN News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2025/12/1166527"
+    },
+    {
       "id": "sahel-after-ecowas-regional-order:core:0",
       "caseStudyId": "sahel-after-ecowas-regional-order",
       "caseStudyTitle": "The Sahel After ECOWAS: Competing Regional Orders",
@@ -1367,6 +1543,50 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf"
+    },
+    {
+      "id": "sahel-after-ecowas-regional-order:supplemental:1",
+      "caseStudyId": "sahel-after-ecowas-regional-order",
+      "caseStudyTitle": "The Sahel After ECOWAS: Competing Regional Orders",
+      "sourceTitle": "Sahel States' Withdrawal from ECOWAS Undermines Accountability",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2025/02/04/sahel-states-withdrawal-ecowas-undermines-accountability"
+    },
+    {
+      "id": "sahel-after-ecowas-regional-order:supplemental:2",
+      "caseStudyId": "sahel-after-ecowas-regional-order",
+      "caseStudyTitle": "The Sahel After ECOWAS: Competing Regional Orders",
+      "sourceTitle": "Sahel Countries: ICC Withdrawal Endangers Civilians",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2025/09/24/sahel-countries-icc-withdrawal-endangers-civilians"
+    },
+    {
+      "id": "sahel-after-ecowas-regional-order:supplemental:3",
+      "caseStudyId": "sahel-after-ecowas-regional-order",
+      "caseStudyTitle": "The Sahel After ECOWAS: Competing Regional Orders",
+      "sourceTitle": "Handling JNIM's Threat to the Sahel's Urban Heartlands",
+      "publisher": "International Crisis Group",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.crisisgroup.org/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands"
+    },
+    {
+      "id": "sahel-after-ecowas-regional-order:supplemental:4",
+      "caseStudyId": "sahel-after-ecowas-regional-order",
+      "caseStudyTitle": "The Sahel After ECOWAS: Competing Regional Orders",
+      "sourceTitle": "Militarising the Sahel will not defeat terrorism",
+      "publisher": "Al Jazeera",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.aljazeera.com/opinions/2026/1/23/militarising-the-sahel-will-not-defeat-terrorism"
     },
     {
       "id": "somaliland-recognition-red-sea-order:core:0",
@@ -1550,7 +1770,7 @@
       "id": "somaliland-recognition-red-sea-order:supplemental:12",
       "caseStudyId": "somaliland-recognition-red-sea-order",
       "caseStudyTitle": "Somaliland Recognition and the Red Sea Order",
-      "sourceTitle": "2.7. Sool, Sanaag, Cayn and North-Eastern State (NES) — Somalia: Security situation",
+      "sourceTitle": "2.7. Sool, Sanaag, Cayn and North-Eastern State (NES) (Somalia: Security situation)",
       "publisher": "European Union Agency for Asylum (EUAA)",
       "group": "supplemental",
       "kind": "primary",
@@ -1899,6 +2119,50 @@
       "url": "https://unsmil.unmissions.org/en/news/security-council-renews-mandate-of-united-nations-support-mission-in-libya-for-one-year"
     },
     {
+      "id": "libya-roadmap-elections-oil-assets:supplemental:1",
+      "caseStudyId": "libya-roadmap-elections-oil-assets",
+      "caseStudyTitle": "Libya's 2026 Roadmap: Elections, Oil Assets, and Competing Authority",
+      "sourceTitle": "UN hails Libya election deal as Security Council urges Libyans to seize the moment",
+      "publisher": "UN News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2026/09/1168302"
+    },
+    {
+      "id": "libya-roadmap-elections-oil-assets:supplemental:2",
+      "caseStudyId": "libya-roadmap-elections-oil-assets",
+      "caseStudyTitle": "Libya's 2026 Roadmap: Elections, Oil Assets, and Competing Authority",
+      "sourceTitle": "World Report 2026: Libya",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/world-report/2026/country-chapters/libya"
+    },
+    {
+      "id": "libya-roadmap-elections-oil-assets:supplemental:3",
+      "caseStudyId": "libya-roadmap-elections-oil-assets",
+      "caseStudyTitle": "Libya's 2026 Roadmap: Elections, Oil Assets, and Competing Authority",
+      "sourceTitle": "Libya Crisis Monitoring",
+      "publisher": "International Crisis Group",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.crisisgroup.org/middle-east-north-africa/north-africa/libya"
+    },
+    {
+      "id": "libya-roadmap-elections-oil-assets:supplemental:4",
+      "caseStudyId": "libya-roadmap-elections-oil-assets",
+      "caseStudyTitle": "Libya's 2026 Roadmap: Elections, Oil Assets, and Competing Authority",
+      "sourceTitle": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "publisher": "Al Jazeera",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces"
+    },
+    {
       "id": "red-sea-yemen-humanitarian-economy:core:0",
       "caseStudyId": "red-sea-yemen-humanitarian-economy",
       "caseStudyTitle": "Red Sea Security Through Yemen's Humanitarian Economy",
@@ -2181,7 +2445,7 @@
       "id": "indus-water-regime-under-strain:supplemental:6",
       "caseStudyId": "indus-water-regime-under-strain",
       "caseStudyTitle": "Indus Waters Treaty: Security, Law, and Basin Livelihoods",
-      "sourceTitle": "Can India stop Pakistan's river water — and will it spark a new war?",
+      "sourceTitle": "Can India stop Pakistan's river water, and will it spark a new war?",
       "publisher": "Al Jazeera",
       "group": "supplemental",
       "kind": "primary",
@@ -2310,6 +2574,83 @@
       "url": "https://cpd.org.bd/deferring-bangladeshs-ldc-graduation-and-the-road-ahead/"
     },
     {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:0",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "General Assembly resolution on the graduation of Bangladesh and Nepal from the LDC category",
+      "publisher": "UN DESA Economic Analysis and Policy Division",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://policy.desa.un.org/themes/cdp-news-and-events/news/general-assembly-resolution-on-the-graduation-of-bangladesh-and?language_content_entity=en"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:1",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "UN approves 3-year extension for Bangladesh's LDC graduation",
+      "publisher": "Prothom Alo",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://en.prothomalo.com/bangladesh/addcsizr3s"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:2",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "Bangladesh–EU FTA talks begin in Brussels as Dhaka braces for post-LDC trade realities",
+      "publisher": "Prothom Alo",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://en.prothomalo.com/business/local/21zjbf1i2n"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:3",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "EU's GSP+ lifeline: What Bangladesh must win before 2029",
+      "publisher": "The Daily Star",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.thedailystar.net/business/news/eus-gsp-lifeline-bangladesh-must-win-2029-4051411"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:4",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "Bangladesh gets 3 more years before LDC graduation",
+      "publisher": "The Business Standard",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.tbsnews.net/bangladesh/bangladesh-gets-3-more-years-ldc-graduation-1587421"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:5",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "Intellectual property (TRIPS): Responding to least developed countries' special needs",
+      "publisher": "World Trade Organization",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.wto.org/english/tratop_e/trips_e/ldc_e.htm"
+    },
+    {
+      "id": "bangladesh-ldc-graduation-decision:supplemental:6",
+      "caseStudyId": "bangladesh-ldc-graduation-decision",
+      "caseStudyTitle": "Bangladesh at the Graduation Gate",
+      "sourceTitle": "LDC graduation: Bangladesh cannot graduate on low-cost labour alone",
+      "publisher": "The Business Standard",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.tbsnews.net/thoughts/ldc-graduation-bangladesh-cannot-graduate-low-cost-labour-alone-1608981"
+    },
+    {
       "id": "kyrgyzstan-tajikistan-border-peace:core:0",
       "caseStudyId": "kyrgyzstan-tajikistan-border-peace",
       "caseStudyTitle": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
@@ -2376,10 +2717,54 @@
       "url": "https://en.kabar.kg/news/kyrgyzstan-and-tajikistan-installing-first-pillars-on-state-borders/"
     },
     {
+      "id": "kyrgyzstan-tajikistan-border-peace:supplemental:3",
+      "caseStudyId": "kyrgyzstan-tajikistan-border-peace",
+      "caseStudyTitle": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
+      "sourceTitle": "Kyrgyzstan, Tajikistan: Put Rights at Center of Border Deal",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2025/03/28/kyrgyzstan-tajikistan-put-rights-center-border-deal"
+    },
+    {
+      "id": "kyrgyzstan-tajikistan-border-peace:supplemental:4",
+      "caseStudyId": "kyrgyzstan-tajikistan-border-peace",
+      "caseStudyTitle": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
+      "sourceTitle": "A New Chapter of Peace and Cooperation in Central Asia: The Kyrgyz-Tajik Border Agreement",
+      "publisher": "The Times of Central Asia",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://timesca.com/a-new-chapter-of-peace-and-cooperation-in-central-asia-the-kyrgyz-tajik-border-agreement/"
+    },
+    {
+      "id": "kyrgyzstan-tajikistan-border-peace:supplemental:5",
+      "caseStudyId": "kyrgyzstan-tajikistan-border-peace",
+      "caseStudyTitle": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
+      "sourceTitle": "OSCE Permanent Council No. 1514: EU Statement on the Kyrgyz–Tajik State Border Agreement",
+      "publisher": "European External Action Service",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/osce-permanent-council-no-1514-vienna-27-march-2025-1_en"
+    },
+    {
+      "id": "kyrgyzstan-tajikistan-border-peace:supplemental:6",
+      "caseStudyId": "kyrgyzstan-tajikistan-border-peace",
+      "caseStudyTitle": "Kyrgyzstan–Tajikistan: From Border Treaty to Everyday Peace",
+      "sourceTitle": "The UK commends the historic border agreement between Kyrgyzstan and Tajikistan: UK statement to the OSCE",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.gov.uk/government/speeches/the-uk-commends-the-historic-border-agreement-between-kyrgyzstan-and-tajikistan-uk-statement-to-the-osce"
+    },
+    {
       "id": "mongolia-coal-critical-minerals-transition:core:0",
       "caseStudyId": "mongolia-coal-critical-minerals-transition",
       "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
-      "sourceTitle": "Strategic-deposit reforms create an opportunity to increase benefits for citizens",
+      "sourceTitle": "Strategic-deposit reforms create an opportunity to deliver at least 60% of benefits to citizens",
       "publisher": "Government of Mongolia",
       "group": "core",
       "kind": "primary",
@@ -2409,6 +2794,83 @@
       "url": "https://thinkmongol.mn/en/post/policybrief-7"
     },
     {
+      "id": "mongolia-coal-critical-minerals-transition:supplemental:0",
+      "caseStudyId": "mongolia-coal-critical-minerals-transition",
+      "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
+      "sourceTitle": "Water, weather and a way of life: Herders adapt to a changing climate in Mongolia's Gobi",
+      "publisher": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.ifrc.org/article/water-weather-and-way-life-herders-adapt-changing-climate-mongolias-gobi"
+    },
+    {
+      "id": "mongolia-coal-critical-minerals-transition:supplemental:1",
+      "caseStudyId": "mongolia-coal-critical-minerals-transition",
+      "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
+      "sourceTitle": "Rio Tinto-linked mine still not fulfilling promises to Mongolian herders",
+      "publisher": "Mongabay",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.mongabay.com/2024/08/rio-tinto-linked-mine-still-not-fulfilling-promises-to-mongolian-herders/"
+    },
+    {
+      "id": "mongolia-coal-critical-minerals-transition:supplemental:2",
+      "caseStudyId": "mongolia-coal-critical-minerals-transition",
+      "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
+      "sourceTitle": "IMF Executive Board Concludes 2026 Article IV Consultation with Mongolia (Press Release No. 26/274)",
+      "publisher": "International Monetary Fund",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.imf.org/en/news/articles/2026/08/06/pr26274-mongolia-imf-executive-board-concludes-2026-article-iv-consultation"
+    },
+    {
+      "id": "mongolia-coal-critical-minerals-transition:supplemental:3",
+      "caseStudyId": "mongolia-coal-critical-minerals-transition",
+      "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
+      "sourceTitle": "Mongolia's Coal: Record Volumes, Tough Prices (2025 Review & 2026 Outlook)",
+      "publisher": "Capital Markets Mongolia",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://capitalmarkets.mn/insights/mongolia-s-coal-record-volumes-tough-prices-2025-review-2026-outlook"
+    },
+    {
+      "id": "mongolia-coal-critical-minerals-transition:supplemental:4",
+      "caseStudyId": "mongolia-coal-critical-minerals-transition",
+      "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
+      "sourceTitle": "Track laying completed on 2nd China–Mongolia cross-border railway",
+      "publisher": "Global Times (Xinhua)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.globaltimes.cn/page/202612/1375908.shtml"
+    },
+    {
+      "id": "mongolia-coal-critical-minerals-transition:supplemental:5",
+      "caseStudyId": "mongolia-coal-critical-minerals-transition",
+      "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
+      "sourceTitle": "Chinggis Khaan Sovereign Wealth Fund: Our Funds",
+      "publisher": "Chinggis Khaan Sovereign Wealth Fund LLC",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://swf.gov.mn/en/funds"
+    },
+    {
+      "id": "mongolia-coal-critical-minerals-transition:supplemental:6",
+      "caseStudyId": "mongolia-coal-critical-minerals-transition",
+      "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
+      "sourceTitle": "Global Critical Minerals Outlook 2026: Executive Summary",
+      "publisher": "International Energy Agency",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
+    },
+    {
       "id": "indonesia-nickel-development-bargain:core:0",
       "caseStudyId": "indonesia-nickel-development-bargain",
       "caseStudyTitle": "Indonesia's Nickel Bargain",
@@ -2423,7 +2885,7 @@
       "id": "indonesia-nickel-development-bargain:core:1",
       "caseStudyId": "indonesia-nickel-development-bargain",
       "caseStudyTitle": "Indonesia's Nickel Bargain",
-      "sourceTitle": "DS592: Indonesia — Measures Relating to Raw Materials",
+      "sourceTitle": "DS592: Indonesia (Measures Relating to Raw Materials)",
       "publisher": "World Trade Organization",
       "group": "core",
       "kind": "primary",
@@ -2464,6 +2926,61 @@
       "url": "https://en.antaranews.com/news/439683/indonesia-urges-nickel-producers-to-curb-output-amid-falling-prices"
     },
     {
+      "id": "indonesia-nickel-development-bargain:supplemental:2",
+      "caseStudyId": "indonesia-nickel-development-bargain",
+      "caseStudyTitle": "Indonesia's Nickel Bargain",
+      "sourceTitle": "Indonesia's nickel boom linked to rising illness and worker harm, reports find",
+      "publisher": "Mongabay",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.mongabay.com/2026/05/indonesias-nickel-boom-linked-to-rising-illness-and-worker-harm-reports-find/"
+    },
+    {
+      "id": "indonesia-nickel-development-bargain:supplemental:3",
+      "caseStudyId": "indonesia-nickel-development-bargain",
+      "caseStudyTitle": "Indonesia's Nickel Bargain",
+      "sourceTitle": "Mining threat persists in Raja Ampat, Indonesia's 'Amazon of the Seas'",
+      "publisher": "Mongabay",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.mongabay.com/2026/08/mining-threat-persists-in-raja-ampat-indonesias-amazon-of-the-seas/"
+    },
+    {
+      "id": "indonesia-nickel-development-bargain:supplemental:4",
+      "caseStudyId": "indonesia-nickel-development-bargain",
+      "caseStudyTitle": "Indonesia's Nickel Bargain",
+      "sourceTitle": "Indonesian coastal villages in the dark over nickel pollution",
+      "publisher": "Dialogue Earth",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://dialogue.earth/en/pollution/indonesian-coastal-villages-in-the-dark-over-nickel-pollution/"
+    },
+    {
+      "id": "indonesia-nickel-development-bargain:supplemental:5",
+      "caseStudyId": "indonesia-nickel-development-bargain",
+      "caseStudyTitle": "Indonesia's Nickel Bargain",
+      "sourceTitle": "Indonesia leads global tally of abuses linked to Chinese transition-mineral investments",
+      "publisher": "Mongabay",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.mongabay.com/2026/08/indonesia-leads-global-tally-of-abuses-linked-to-chinese-transition-mineral-investments/"
+    },
+    {
+      "id": "indonesia-nickel-development-bargain:supplemental:6",
+      "caseStudyId": "indonesia-nickel-development-bargain",
+      "caseStudyTitle": "Indonesia's Nickel Bargain",
+      "sourceTitle": "Global Critical Minerals Outlook 2026: Executive Summary",
+      "publisher": "International Energy Agency",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
+    },
+    {
       "id": "mekong-energy-food-bargain:core:0",
       "caseStudyId": "mekong-energy-food-bargain",
       "caseStudyTitle": "The Mekong Energy–Food Bargain",
@@ -2495,6 +3012,94 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://www.stimson.org/2025/balancing-energy-and-ecology-floating-solar-in-the-3s-river-basin/"
+    },
+    {
+      "id": "mekong-energy-food-bargain:supplemental:0",
+      "caseStudyId": "mekong-energy-food-bargain",
+      "caseStudyTitle": "The Mekong Energy–Food Bargain",
+      "sourceTitle": "In the Mekong Delta, a push to grow food with saltwater",
+      "publisher": "United Nations News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2026/10/1168545"
+    },
+    {
+      "id": "mekong-energy-food-bargain:supplemental:1",
+      "caseStudyId": "mekong-energy-food-bargain",
+      "caseStudyTitle": "The Mekong Energy–Food Bargain",
+      "sourceTitle": "The Mekong Delta's climate defenses are failing",
+      "publisher": "Mekong Eye",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.mekongeye.com/2025/05/19/the-mekong-deltas-climate-defenses-are-failing"
+    },
+    {
+      "id": "mekong-energy-food-bargain:supplemental:2",
+      "caseStudyId": "mekong-energy-food-bargain",
+      "caseStudyTitle": "The Mekong Energy–Food Bargain",
+      "sourceTitle": "Mekong sand mining risks collapse of SE Asia's largest freshwater lake, study finds",
+      "publisher": "Mongabay",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.mongabay.com/2025/12/mekong-sand-mining-risks-collapse-of-se-asias-largest-freshwater-lake-study-finds/"
+    },
+    {
+      "id": "mekong-energy-food-bargain:supplemental:3",
+      "caseStudyId": "mekong-energy-food-bargain",
+      "caseStudyTitle": "The Mekong Energy–Food Bargain",
+      "sourceTitle": "Engineering the Mekong: How Upstream Dams are Reshaping Cambodia's Flooded Forests",
+      "publisher": "Stimson Center",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.stimson.org/2026/engineering-the-mekong-how-upstream-dams-are-reshaping-cambodias-flooded-forests/"
+    },
+    {
+      "id": "mekong-energy-food-bargain:supplemental:4",
+      "caseStudyId": "mekong-energy-food-bargain",
+      "caseStudyTitle": "The Mekong Energy–Food Bargain",
+      "sourceTitle": "Explainer: How Laos' role as Southeast Asia's 'battery' is changing",
+      "publisher": "Dialogue Earth",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://dialogue.earth/en/energy/explainer-how-laos-role-as-southeast-asias-battery-is-changing/"
+    },
+    {
+      "id": "mekong-energy-food-bargain:supplemental:5",
+      "caseStudyId": "mekong-energy-food-bargain",
+      "caseStudyTitle": "The Mekong Energy–Food Bargain",
+      "sourceTitle": "Strengthening salinity intrusion data sharing and forecasting for adaptation to climate change impacts in the Mekong Delta of Viet Nam",
+      "publisher": "UNEP-DHI Centre on Water and Environment",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://unepdhi.org/strengthening-salinity-intrusion-data-sharing-and-forecasting-for-adaptation-to-climate-change-impacts-in-the-mekong-delta-of-viet-nam/"
+    },
+    {
+      "id": "mekong-energy-food-bargain:supplemental:6",
+      "caseStudyId": "mekong-energy-food-bargain",
+      "caseStudyTitle": "The Mekong Energy–Food Bargain",
+      "sourceTitle": "Laos Signs Development Agreement for 1,275 MW Vilatsaphone Wind Power Project in Savannakhet",
+      "publisher": "Lao News Agency (KPL)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://kpl.gov.la/En/detail.aspx?id=111836"
+    },
+    {
+      "id": "mekong-energy-food-bargain:supplemental:7",
+      "caseStudyId": "mekong-energy-food-bargain",
+      "caseStudyTitle": "The Mekong Energy–Food Bargain",
+      "sourceTitle": "Hydrological data sharing portal for Lancang-Mekong countries launched",
+      "publisher": "State Council of the People's Republic of China (Xinhua)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://english.www.gov.cn/statecouncil/ministries/202011/30/content_WS5fc502bfc6d0f72576940ec8.html"
     },
     {
       "id": "pacific-seabed-governance:core:0",
@@ -2750,6 +3355,39 @@
       "url": "https://binuh.unmissions.org/sites/default/files/2026-07/SG%20Report%20on%20the%20situation%20in%20Haiti%20%2814%20July%202026%29.pdf"
     },
     {
+      "id": "haiti-security-legitimacy-haitian-ownership:supplemental:2",
+      "caseStudyId": "haiti-security-legitimacy-haitian-ownership",
+      "caseStudyTitle": "Haiti: Security, Legitimacy, and Haitian Ownership",
+      "sourceTitle": "Haitians can't wait to return home and vote in elections says Prime Minister",
+      "publisher": "UN News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2026/09/1168429"
+    },
+    {
+      "id": "haiti-security-legitimacy-haitian-ownership:supplemental:3",
+      "caseStudyId": "haiti-security-legitimacy-haitian-ownership",
+      "caseStudyTitle": "Haiti: Security, Legitimacy, and Haitian Ownership",
+      "sourceTitle": "Haiti: 'Atrocious abuses' continue as UN warns anti-gang operations must protect civilians",
+      "publisher": "UN News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2026/11/1168823"
+    },
+    {
+      "id": "haiti-security-legitimacy-haitian-ownership:supplemental:4",
+      "caseStudyId": "haiti-security-legitimacy-haitian-ownership",
+      "caseStudyTitle": "Haiti: Security, Legitimacy, and Haitian Ownership",
+      "sourceTitle": "A Force in Pieces: The Security Complex Fighting Haiti's Gangs",
+      "publisher": "International Crisis Group",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.crisisgroup.org/rpt/latin-america-caribbean/haiti/113-force-pieces-security-complex-fighting-haitis-gangs"
+    },
+    {
       "id": "amazon-indigenous-co-governance:core:0",
       "caseStudyId": "amazon-indigenous-co-governance",
       "caseStudyTitle": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
@@ -2765,7 +3403,7 @@
       "caseStudyId": "amazon-indigenous-co-governance",
       "caseStudyTitle": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
       "sourceTitle": "Bogotá Declaration: V Meeting of Presidents of the States Parties of the Amazon Cooperation Treaty",
-      "publisher": "Amazon Cooperation Treaty Organization",
+      "publisher": "Amazon Cooperation Treaty Organization (ACTO / OTCA)",
       "group": "core",
       "kind": "primary",
       "lifecycle": "active",
@@ -2781,6 +3419,94 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://www.wribrasil.org.br/cop30/principais-temas"
+    },
+    {
+      "id": "amazon-indigenous-co-governance:supplemental:0",
+      "caseStudyId": "amazon-indigenous-co-governance",
+      "caseStudyTitle": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
+      "sourceTitle": "OTCA Gives Historic Green Light to Indigenous Rights in the Amazon",
+      "publisher": "Amazon Cooperation Treaty Organization (OTCA)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://otca.org/en/otca-gives-historic-green-light-to-indigenous-rights-in-the-amazon/"
+    },
+    {
+      "id": "amazon-indigenous-co-governance:supplemental:1",
+      "caseStudyId": "amazon-indigenous-co-governance",
+      "caseStudyTitle": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
+      "sourceTitle": "Amazonian Presidents Approve the Bogotá Declaration, with Initiatives to Strengthen Forest Preservation",
+      "publisher": "Amazon Cooperation Treaty Organization (OTCA)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://otca.org/en/amazonian-presidents-approve-the-bogota-declaration-with-initiatives-to-strengthen-forest-preservation/"
+    },
+    {
+      "id": "amazon-indigenous-co-governance:supplemental:2",
+      "caseStudyId": "amazon-indigenous-co-governance",
+      "caseStudyTitle": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
+      "sourceTitle": "Indigenous people gain formal role in Amazon Cooperation Treaty Organization",
+      "publisher": "Mongabay",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.mongabay.com/short-article/2025/08/indigenous-people-gain-formal-role-in-amazon-cooperation-treaty-organization/"
+    },
+    {
+      "id": "amazon-indigenous-co-governance:supplemental:3",
+      "caseStudyId": "amazon-indigenous-co-governance",
+      "caseStudyTitle": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
+      "sourceTitle": "Over USD 5.5 billion Announced for Tropical Forest Forever Facility as 53 Countries Endorse the Historic TFFF Launch Declaration",
+      "publisher": "COP30 Brasil Presidency",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://cop30.br/en/news-about-cop30/2025/nov25/over-usd-5-5-billion-announced-for-tropical-forest-forever-facility-as-53-countries-endorse-the-historic-tfff-launch-declaration"
+    },
+    {
+      "id": "amazon-indigenous-co-governance:supplemental:4",
+      "caseStudyId": "amazon-indigenous-co-governance",
+      "caseStudyTitle": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
+      "sourceTitle": "COP30 ends with over US$ 6.7 billion for the TFFF",
+      "publisher": "Tropical Forest Forever Facility (TFFF)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/"
+    },
+    {
+      "id": "amazon-indigenous-co-governance:supplemental:5",
+      "caseStudyId": "amazon-indigenous-co-governance",
+      "caseStudyTitle": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
+      "sourceTitle": "The Amazon Spoke. Did World Leaders at COP30 Listen?",
+      "publisher": "Rainforest Foundation US",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://rainforestfoundation.org/the-amazon-spoke-did-world-leaders-at-cop30-listen/"
+    },
+    {
+      "id": "amazon-indigenous-co-governance:supplemental:6",
+      "caseStudyId": "amazon-indigenous-co-governance",
+      "caseStudyTitle": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
+      "sourceTitle": "The Amazonian Community That Beat Big Oil Is Sharing Its Secrets",
+      "publisher": "Inside Climate News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/"
+    },
+    {
+      "id": "amazon-indigenous-co-governance:supplemental:7",
+      "caseStudyId": "amazon-indigenous-co-governance",
+      "caseStudyTitle": "Amazon: Indigenous Co-Governance After the Bogotá Declaration",
+      "sourceTitle": "Southeast Round threatens more than 2.12 million hectares of Indigenous territories in the Amazon",
+      "publisher": "Amazon Frontlines",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/"
     },
     {
       "id": "rio-bravo-rio-grande-water-treaty:core:0",
@@ -2847,6 +3573,39 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://www.texastribune.org/2025/05/15/texas-water-rio-grande-valley-drought/"
+    },
+    {
+      "id": "rio-bravo-rio-grande-water-treaty:supplemental:3",
+      "caseStudyId": "rio-bravo-rio-grande-water-treaty",
+      "caseStudyTitle": "Rio Bravo / Rio Grande: Sharing Water Under Extreme Drought",
+      "sourceTitle": "'Both sides are running out of water': U.S. and Mexico's deal amid historic drought",
+      "publisher": "Texas Public Radio",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.tpr.org/news/2026-02-22/both-sides-are-running-out-of-water-us-and-mexicos-deal-amid-historic-drought"
+    },
+    {
+      "id": "rio-bravo-rio-grande-water-treaty:supplemental:4",
+      "caseStudyId": "rio-bravo-rio-grande-water-treaty",
+      "caseStudyTitle": "Rio Bravo / Rio Grande: Sharing Water Under Extreme Drought",
+      "sourceTitle": "Mexico Agrees to Meet Water Treaty Obligations for Farmers in the American Southwest",
+      "publisher": "U.S. Department of Agriculture",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.usda.gov/about-usda/news/press-releases/2025/12/12/mexico-agrees-meet-water-treaty-obligations-farmers-american-southwest"
+    },
+    {
+      "id": "rio-bravo-rio-grande-water-treaty:supplemental:5",
+      "caseStudyId": "rio-bravo-rio-grande-water-treaty",
+      "caseStudyTitle": "Rio Bravo / Rio Grande: Sharing Water Under Extreme Drought",
+      "sourceTitle": "The Other Border Dispute Is Over an 80-Year-Old Water Treaty",
+      "publisher": "Circle of Blue",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.circleofblue.org/2024/supply/the-other-border-dispute-is-over-an-80-year-old-water-treaty/"
     },
     {
       "id": "moldova-transnistria-energy-eu-accession:core:0",
@@ -3919,7 +4678,7 @@
       "id": "ottawa-mine-ban-treaty-exits:supplemental:12",
       "caseStudyId": "ottawa-mine-ban-treaty-exits",
       "caseStudyTitle": "Ottawa Mine Ban: Humanitarian Norms vs. Border Defense",
-      "sourceTitle": "Anti-Personnel Mine Ban Convention — Procedural History",
+      "sourceTitle": "Anti-Personnel Mine Ban Convention: Procedural History",
       "publisher": "United Nations Audiovisual Library of International Law",
       "group": "supplemental",
       "kind": "primary",
@@ -5271,7 +6030,7 @@
     {
       "id": "context-cards:citation:0",
       "caseStudyId": "context-cards",
-      "caseStudyTitle": "Context Cards: Field Agents — Republican China",
+      "caseStudyTitle": "Context Cards: Field Agents in Republican China",
       "sourceTitle": "afe.easia.columbia.edu",
       "publisher": "afe.easia.columbia.edu",
       "group": "static-page",
@@ -5283,7 +6042,7 @@
     {
       "id": "context-cards:citation:1",
       "caseStudyId": "context-cards",
-      "caseStudyTitle": "Context Cards: Field Agents — Republican China",
+      "caseStudyTitle": "Context Cards: Field Agents in Republican China",
       "sourceTitle": "britannica.com/biography/Ding-Ling",
       "publisher": "britannica.com",
       "group": "static-page",
@@ -5295,7 +6054,7 @@
     {
       "id": "context-cards:citation:2",
       "caseStudyId": "context-cards",
-      "caseStudyTitle": "Context Cards: Field Agents — Republican China",
+      "caseStudyTitle": "Context Cards: Field Agents in Republican China",
       "sourceTitle": "chinadaily.com.cn",
       "publisher": "chinadaily.com.cn",
       "group": "static-page",
@@ -5307,7 +6066,7 @@
     {
       "id": "context-cards:citation:3",
       "caseStudyId": "context-cards",
-      "caseStudyTitle": "Context Cards: Field Agents — Republican China",
+      "caseStudyTitle": "Context Cards: Field Agents in Republican China",
       "sourceTitle": "blogs.library.duke.edu",
       "publisher": "blogs.library.duke.edu",
       "group": "static-page",
@@ -5319,7 +6078,7 @@
     {
       "id": "context-cards:citation:4",
       "caseStudyId": "context-cards",
-      "caseStudyTitle": "Context Cards: Field Agents — Republican China",
+      "caseStudyTitle": "Context Cards: Field Agents in Republican China",
       "sourceTitle": "unesdoc.unesco.org",
       "publisher": "unesdoc.unesco.org",
       "group": "static-page",

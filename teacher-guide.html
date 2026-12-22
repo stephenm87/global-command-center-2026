@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI-Powered Project Building — A Teacher's Guide</title>
+    <title>AI-Powered Project Building: A Teacher's Guide</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="stylesheet" href="/assets/fonts/fonts.css">
     <style>
@@ -570,10 +570,10 @@
             <p><strong>Subject:</strong> Educational Technology · Project-Based Learning</p>
             <p><strong>Date:</strong> February 2026</p>
             <p><strong>Case Study:</strong> <a href="https://globalcommandcenter2026.netlify.app/">The Global Command
-                    Center</a> — a cyberpunk 3D politics dashboard</p>
+                    Center</a>, a cyberpunk 3D politics dashboard</p>
             <br>
             <p class="text-small">This guide teaches the general process for building, deploying, and maintaining<br>
-                any interactive web project from scratch — no prior coding experience required.<br>
+                any interactive web project from scratch, with no prior coding experience required.<br>
                 The Global Command Center is used as a worked example throughout.</p>
         </div>
     </div>
@@ -589,31 +589,31 @@
                 <span>Why this matters and what's possible</span>
             </li>
             <li>
-                <a href="#inspiration">What's Really Possible — A Creativity Showcase</a>
+                <a href="#inspiration">What's Really Possible: A Creativity Showcase</a>
                 <span>Project ideas across every subject, with real examples</span>
             </li>
             <li>
-                <a href="#antigravity">Phase 1 — Setting Up Antigravity</a>
+                <a href="#antigravity">Phase 1: Setting Up Antigravity</a>
                 <span>Your AI coding environment, MCP servers, and API keys</span>
             </li>
             <li>
-                <a href="#scaffold">Phase 2 — Scaffolding Your Project</a>
+                <a href="#scaffold">Phase 2: Scaffolding Your Project</a>
                 <span>Creating the project skeleton</span>
             </li>
             <li>
-                <a href="#prompting">Phase 3 — Building with AI Prompts</a>
+                <a href="#prompting">Phase 3: Building with AI Prompts</a>
                 <span>How to describe what you want and iterate toward it</span>
             </li>
             <li>
-                <a href="#data">Phase 4 — Connecting Your Data &amp; APIs</a>
+                <a href="#data">Phase 4: Connecting Your Data &amp; APIs</a>
                 <span>CSV files, JSON feeds, news search protocols</span>
             </li>
             <li>
-                <a href="#deploy">Phase 5 — GitHub + Netlify: Go Live for Free</a>
+                <a href="#deploy">Phase 5: GitHub + Netlify (Go Live for Free)</a>
                 <span>Version control, deployment, and the education plan</span>
             </li>
             <li>
-                <a href="#iterate">Phase 6 — The Iteration Cycle</a>
+                <a href="#iterate">Phase 6: The Iteration Cycle</a>
                 <span>How a project evolves through feedback and refinement</span>
             </li>
             <li>
@@ -640,7 +640,7 @@
 
     <p>Modern AI coding assistants can write, debug, and deploy entire web applications from natural-language
         descriptions. Your role as a teacher is the most important one: you provide the <strong>pedagogical
-            vision</strong> — what students should see, explore, analyze, and create. The AI handles the syntax, the
+            vision</strong>: what students should see, explore, analyze, and create. The AI handles the syntax, the
         libraries, and the build pipeline.</p>
 
     <p>This guide walks you through the complete process of turning an idea into a live, interactive web tool that your
@@ -648,17 +648,17 @@
 
     <div class="callout callout-info">
         <strong>ℹ️ What You'll End Up With</strong>
-        A live website, hosted for free, that auto-updates every time you push new code — accessible to every student
+        A live website, hosted for free, that auto-updates every time you push new code, accessible to every student
         and parent via a simple URL.
     </div>
 
     <!-- ============================== -->
     <!-- INSPIRATION / CREATIVITY       -->
     <!-- ============================== -->
-    <h1 id="inspiration" class="page-break">What's Really Possible — A Creativity Showcase</h1>
+    <h1 id="inspiration" class="page-break">What's Really Possible: A Creativity Showcase</h1>
 
     <p>The workflow in this guide isn't limited to one type of project. Here's a taste of what teachers across
-        <strong>every subject area</strong> can build — all from natural-language descriptions, all hosted for free:</p>
+        <strong>every subject area</strong> can build, all from natural-language descriptions and hosted for free:</p>
 
     <div class="idea-grid">
         <div class="idea-card">
@@ -666,7 +666,7 @@
             <h4>Global Politics Dashboard</h4>
             <p>A 3D interactive globe with 85+ geo-coded forecasts, live verified news from Serper API, 7 theoretical
                 lenses (Realist, Feminist, Marxist…), and a crisis escalation simulator with animated threat arcs.
-                <em>(Our case study — see below)</em></p>
+                <em>(Our case study, see below)</em></p>
         </div>
         <div class="idea-card">
             <span class="emoji">🧬</span>
@@ -687,7 +687,7 @@
             <h4>Historical Map Explorer</h4>
             <p>Interactive maps showing territory changes across centuries with primary source quotes per province.
                 Click a region and see who controlled it, their army size, and a contemporary account. <strong>Already
-                    built — see below.</strong></p>
+                    built (see below).</strong></p>
         </div>
         <div class="idea-card">
             <span class="emoji">📊</span>
@@ -708,12 +708,12 @@
             <h4>Math Visualizer</h4>
             <p>An animated graphing calculator where students drag sliders to transform parabolas, sine waves, and
                 exponential functions. Split-screen shows the math equation updating alongside a real-world application
-                — projectile motion, population growth, or compound interest.</p>
+                such as projectile motion, population growth, or compound interest.</p>
         </div>
         <div class="idea-card">
             <span class="emoji">🌡️</span>
             <h4>Climate Data Explorer</h4>
-            <p>A 3D globe with environmental heat map overlays — temperature anomalies, sea level rise, deforestation. A
+            <p>A 3D globe with environmental heat map overlays for temperature anomalies, sea level rise, and deforestation. A
                 time slider scrubs from 1900 to 2100 showing projected changes. Side panels show CO₂ levels, ice sheet
                 area, and species displacement data.</p>
         </div>
@@ -721,7 +721,7 @@
 
     <!-- REAL EXAMPLE: Warlord Map -->
     <div class="showcase">
-        <h3>🗺️ Real Example — China's Warlord Era Map</h3>
+        <h3>🗺️ Real Example: China's Warlord Era Map</h3>
         <p>This interactive history project was built in a single conversation using the same workflow described in this
             guide.
             Students click on provinces of 1920s China to explore which warlord clique controlled each region, their
@@ -741,26 +741,26 @@
     <div class="callout callout-info">
         <strong>ℹ️ Imagine Your Subject</strong>
         Think about what your students struggle with most. What concept would come alive if they could <em>interact</em>
-        with it instead of just read about it? That's your project idea. You don't need to know how to build it — you
+        with it instead of just read about it? That's your project idea. You don't need to know how to build it; you
         just need to describe it clearly.
     </div>
 
     <!-- ============================== -->
     <!-- PHASE 1: ANTIGRAVITY           -->
     <!-- ============================== -->
-    <h1 id="antigravity" class="page-break">Phase 1 — Setting Up Antigravity</h1>
+    <h1 id="antigravity" class="page-break">Phase 1: Setting Up Antigravity</h1>
 
     <p><strong>Antigravity</strong> is the AI-powered coding environment where all the magic happens. Think of it as a
-        "mission control" for building software — you type what you want in natural language; the AI writes and runs the
+        "mission control" for building software: you type what you want in natural language, and the AI writes and runs the
         code.</p>
 
     <h2>What's Inside Antigravity</h2>
 
     <ul>
-        <li><strong>A code editor</strong> — where your project files live</li>
-        <li><strong>A terminal</strong> — for running build commands, installing packages, and deploying</li>
-        <li><strong>A browser</strong> — so the AI can visually verify what it built</li>
-        <li><strong>MCP servers</strong> — plug-in connections to external services (see below)</li>
+        <li><strong>A code editor:</strong> where your project files live</li>
+        <li><strong>A terminal:</strong> for running build commands, installing packages, and deploying</li>
+        <li><strong>A browser:</strong> so the AI can visually verify what it built</li>
+        <li><strong>MCP servers:</strong> plug-in connections to external services (see below)</li>
     </ul>
 
     <h2>MCP Servers: Extending AI's Reach</h2>
@@ -780,22 +780,22 @@
         <tbody>
             <tr>
                 <td><strong>GitHub</strong></td>
-                <td>Version control — push code, create repos, manage files</td>
-                <td>Yes — Personal Access Token</td>
+                <td>Version control: push code, create repos, manage files</td>
+                <td>Yes (Personal Access Token)</td>
             </tr>
             <tr>
                 <td><strong>Serper</strong></td>
-                <td>Google search API — fetches real-time news headlines and links</td>
-                <td>Yes — <a href="https://serper.dev">serper.dev</a> (2,500 free searches)</td>
+                <td>Google search API: fetches real-time news headlines and links</td>
+                <td>Yes: <a href="https://serper.dev">serper.dev</a> (2,500 free searches)</td>
             </tr>
             <tr>
                 <td><strong>Firecrawl</strong></td>
-                <td>Web scraping — verifies links and extracts content</td>
-                <td>Yes — <a href="https://firecrawl.dev">firecrawl.dev</a> (500 free pages)</td>
+                <td>Web scraping: verifies links and extracts content</td>
+                <td>Yes: <a href="https://firecrawl.dev">firecrawl.dev</a> (500 free pages)</td>
             </tr>
             <tr>
                 <td><strong>NotebookLM</strong></td>
-                <td>Google's research tool — query your uploaded sources for citation-backed answers</td>
+                <td>Google's research tool: query your uploaded sources for citation-backed answers</td>
                 <td>Google account authentication</td>
             </tr>
         </tbody>
@@ -841,7 +841,7 @@
                 <div class="step-number">4</div>
                 <div class="step-content">
                     <h4>Display in Your App</h4>
-                    <p>The app fetches the JSON and renders it — as sidebar cards, map pins, or news tickers.</p>
+                    <p>The app fetches the JSON and renders it as sidebar cards, map pins, or news tickers.</p>
                 </div>
             </div>
         </div>
@@ -856,7 +856,7 @@
     <!-- ============================== -->
     <!-- PHASE 2: SCAFFOLD              -->
     <!-- ============================== -->
-    <h1 id="scaffold" class="page-break">Phase 2 — Scaffolding Your Project</h1>
+    <h1 id="scaffold" class="page-break">Phase 2: Scaffolding Your Project</h1>
 
     <p>Every project starts the same way: create a folder, install tools, start a local server.</p>
 
@@ -864,11 +864,11 @@
         <div class="phase-header">Install Once (Before Your First Project)</div>
         <div class="phase-body">
             <ul>
-                <li><strong>Node.js</strong> (v18+) — <a href="https://nodejs.org">nodejs.org</a></li>
-                <li><strong>Git</strong> — <a href="https://git-scm.com/downloads">git-scm.com</a> <span
+                <li><strong>Node.js</strong> (v18+): <a href="https://nodejs.org">nodejs.org</a></li>
+                <li><strong>Git:</strong> <a href="https://git-scm.com/downloads">git-scm.com</a> <span
                         class="text-muted text-small">(may already be installed on macOS)</span></li>
-                <li><strong>GitHub Account</strong> — <a href="https://github.com/signup">github.com/signup</a></li>
-                <li><strong>Netlify Account</strong> — <a href="https://app.netlify.com/signup">app.netlify.com</a>
+                <li><strong>GitHub Account:</strong> <a href="https://github.com/signup">github.com/signup</a></li>
+                <li><strong>Netlify Account:</strong> <a href="https://app.netlify.com/signup">app.netlify.com</a>
                     <span class="text-muted text-small">(sign up with GitHub)</span>
                 </li>
             </ul>
@@ -886,11 +886,11 @@ npx -y create-vite@latest ./ -- --template react
 # 3. Install dependencies & start dev server
 npm install && npm run dev</code></pre>
 
-    <p>Open <code>http://localhost:5173</code> — you'll see a blank React page ready to customize.</p>
+    <p>Open <code>http://localhost:5173</code> to see a blank React page ready to customize.</p>
 
     <div class="case-study">
         <strong>📌 Command Center Example</strong>
-        We also installed <code>npm install globe.gl papaparse</code> — <code>globe.gl</code> for the 3D Earth and
+        We also installed <code>npm install globe.gl papaparse</code>: <code>globe.gl</code> for the 3D Earth and
         <code>papaparse</code>
         for reading CSV data. Every project will have its own special libraries.
     </div>
@@ -898,7 +898,7 @@ npm install && npm run dev</code></pre>
     <!-- ============================== -->
     <!-- PHASE 3: PROMPTING             -->
     <!-- ============================== -->
-    <h1 id="prompting" class="page-break">Phase 3 — Building with AI Prompts</h1>
+    <h1 id="prompting" class="page-break">Phase 3: Building with AI Prompts</h1>
 
     <p>This is the creative core. You describe what you want; the AI writes the code. The quality of your prompts
         determines the quality of the result.</p>
@@ -918,13 +918,13 @@ npm install && npm run dev</code></pre>
 
     <h2>Initial vs. Iteration Prompts</h2>
 
-    <p><strong>Initial prompt</strong> — Long and detailed. Sets the vision for the entire project.</p>
+    <p><strong>Initial prompt:</strong> Long and detailed. Sets the vision for the entire project.</p>
 
-    <p><strong>Iteration prompts</strong> — Short and targeted. Change one thing at a time:</p>
+    <p><strong>Iteration prompts:</strong> Short and targeted. Change one thing at a time:</p>
 
     <ul>
         <li><em>"Add a filter dropdown for the categories"</em></li>
-        <li><em>"Make that animation slower — 1 second to 4 seconds"</em></li>
+        <li><em>"Make that animation slower: 1 second to 4 seconds"</em></li>
         <li><em>"When I click an event, show it through 7 different theoretical perspectives"</em></li>
         <li><em>"Remove the student pin feature entirely"</em></li>
     </ul>
@@ -938,7 +938,7 @@ npm install && npm run dev</code></pre>
     <!-- ============================== -->
     <!-- PHASE 4: DATA                  -->
     <!-- ============================== -->
-    <h1 id="data" class="page-break">Phase 4 — Connecting Your Data &amp; APIs</h1>
+    <h1 id="data" class="page-break">Phase 4: Connecting Your Data &amp; APIs</h1>
 
     <p>Every educational project needs data. Two options:</p>
 
@@ -954,7 +954,7 @@ npm install && npm run dev</code></pre>
             <tr>
                 <td><strong>Static files</strong> (CSV / JSON)</td>
                 <td>Historical data, teacher-curated content, quiz questions</td>
-                <td>Place files in <code>public/</code> folder — Vite copies them to build output automatically</td>
+                <td>Place files in <code>public/</code> folder; Vite copies them to build output automatically</td>
             </tr>
             <tr>
                 <td><strong>Live APIs</strong> (Serper + Firecrawl)</td>
@@ -975,15 +975,15 @@ npm install && npm run dev</code></pre>
 
     <ul class="checklist">
         <li>Test every URL in an incognito browser window</li>
-        <li>Reject paywalled sources — students can't access them</li>
+        <li>Reject paywalled sources, since students can't access them</li>
         <li>Prefer official sources (UN, WHO, government sites, .org/.edu)</li>
-        <li>Re-verify periodically — news links go stale</li>
+        <li>Re-verify periodically, as news links go stale</li>
     </ul>
 
     <!-- ============================== -->
     <!-- PHASE 5: GITHUB + NETLIFY      -->
     <!-- ============================== -->
-    <h1 id="deploy" class="page-break">Phase 5 — GitHub + Netlify: Go Live for Free</h1>
+    <h1 id="deploy" class="page-break">Phase 5: GitHub + Netlify (Go Live for Free)</h1>
 
     <p>GitHub stores your code online. Netlify hosts it as a live website. Together, they give you a <strong>one-command
             deployment pipeline</strong>: push code → site auto-updates.</p>
@@ -1029,7 +1029,7 @@ git push origin main                         # Push → auto-deploys</code></pre
             <tr>
                 <td>Build minutes</td>
                 <td>300 min / month</td>
-                <td><strong>Extended</strong> — frequent deploys OK</td>
+                <td><strong>Extended:</strong> frequent deploys OK</td>
             </tr>
             <tr>
                 <td>Serverless Functions</td>
@@ -1048,20 +1048,20 @@ git push origin main                         # Push → auto-deploys</code></pre
         Starter limit within a month. The education plan prevents surprise shutdowns or overage charges mid-semester.
     </p>
 
-    <h3>How to Qualify — Compliance Checklist</h3>
+    <h3>How to Qualify: Compliance Checklist</h3>
 
     <div class="phase">
         <div class="phase-header">Add These to Your Repository</div>
         <div class="phase-body">
             <ul class="checklist">
-                <li><strong>OSI-Approved License</strong> — Create a <code>LICENSE</code> file with the MIT License text
+                <li><strong>OSI-Approved License:</strong> Create a <code>LICENSE</code> file with the MIT License text
                 </li>
-                <li><strong>Code of Conduct</strong> — Create a <code>CODE_OF_CONDUCT.md</code> (use the <a
+                <li><strong>Code of Conduct:</strong> Create a <code>CODE_OF_CONDUCT.md</code> (use the <a
                         href="https://www.contributor-covenant.org/version/2/1/code_of_conduct/">Contributor
                         Covenant</a> template)</li>
-                <li><strong>Public Repository</strong> — GitHub repo must be Public</li>
-                <li><strong>"Powered by Netlify" Badge</strong> — Visible attribution in your site's footer</li>
-                <li><strong>Non-Commercial declaration</strong> — Note that the project is educational</li>
+                <li><strong>Public Repository:</strong> GitHub repo must be Public</li>
+                <li><strong>"Powered by Netlify" Badge:</strong> Visible attribution in your site's footer</li>
+                <li><strong>Non-Commercial declaration:</strong> Note that the project is educational</li>
             </ul>
         </div>
     </div>
@@ -1069,7 +1069,7 @@ git push origin main                         # Push → auto-deploys</code></pre
     <!-- ============================== -->
     <!-- PHASE 6: ITERATION             -->
     <!-- ============================== -->
-    <h1 id="iterate" class="page-break">Phase 6 — The Iteration Cycle</h1>
+    <h1 id="iterate" class="page-break">Phase 6: The Iteration Cycle</h1>
 
     <p>No project is finished after the first build. Real development is a loop:</p>
 
@@ -1091,11 +1091,11 @@ git push origin main                         # Push → auto-deploys</code></pre
             <tr>
                 <td><strong>Describe</strong></td>
                 <td>Tell the AI what you want to change</td>
-                <td>—</td>
+                <td>N/A</td>
             </tr>
             <tr>
                 <td><strong>Build</strong></td>
-                <td>—</td>
+                <td>N/A</td>
                 <td>Writes/modifies code</td>
             </tr>
             <tr>
@@ -1130,7 +1130,7 @@ git push origin main                         # Push → auto-deploys</code></pre
     <!-- ============================== -->
     <h1 id="casestudy" class="page-break">Case Study: Building the Global Command Center</h1>
 
-    <p>Here's the complete timeline — from blank folder to live deployment — using the exact process above. Every step
+    <p>Here's the complete timeline, from blank folder to live deployment, using the exact process above. Every step
         was done inside Antigravity.</p>
 
     <h2>The Vision</h2>
@@ -1144,14 +1144,14 @@ git push origin main                         # Push → auto-deploys</code></pre
 
     <div class="screenshot-gallery">
         <div class="screenshot-item">
-            <span class="stage-label">Stage 1 — Day 1: Initial Build</span>
+            <span class="stage-label">Stage 1 (Day 1): Initial Build</span>
             <img src="guide-images/evolution-1-early.png"
                 alt="Early build showing globe with basic pink dots and no sidebar">
             <p class="caption">First working version: 3D globe with basic dots, metrics bar at bottom, but no Intel Feed
                 sidebar yet. The globe rotates and shows geo-coded events, but the UI is minimal.</p>
         </div>
         <div class="screenshot-item">
-            <span class="stage-label">Stage 2 — Day 1: Intel Feed Added</span>
+            <span class="stage-label">Stage 2 (Day 1): Intel Feed Added</span>
             <img src="guide-images/evolution-2-intel-feed.png"
                 alt="Dashboard with Intel Feed sidebar showing categorized event cards">
             <p class="caption">After one iteration prompt, the Intel Feed sidebar appears with category filtering.
@@ -1159,7 +1159,7 @@ git push origin main                         # Push → auto-deploys</code></pre
                 still evolving.</p>
         </div>
         <div class="screenshot-item">
-            <span class="stage-label">Stage 3 — Day 4: Final Version</span>
+            <span class="stage-label">Stage 3 (Day 4): Final Version</span>
             <img src="guide-images/evolution-3-final.png"
                 alt="Complete dashboard with all features, colored globe dots, stress test, and full Intel Feed">
             <p class="caption">Final build: Color-coded threat dots on the globe, live intel feed with "VIEW LIVE
@@ -1189,59 +1189,59 @@ git push origin main                         # Push → auto-deploys</code></pre
         <img src="guide-images/feature-compliance.png"
             alt="Netlify compliance footer with badge, Code of Conduct, and Back to Command Center button">
         <p class="caption"><strong>Compliance Footer:</strong> Non-commercial disclaimer, Netlify badge, Code of Conduct
-            link, and "Back to Command Center" return button — all required for the free education hosting plan.</p>
+            link, and "Back to Command Center" return button, all required for the free education hosting plan.</p>
     </div>
 
     <h2>Build Timeline</h2>
 
     <div class="timeline">
         <div class="timeline-item">
-            <h4>Day 1 — Initial Build</h4>
+            <h4>Day 1: Initial Build</h4>
             <p>Scaffolded React + Vite. Installed <code>globe.gl</code> and <code>papaparse</code>. Gave a detailed
                 prompt describing the full dashboard: 3D globe, Intel Feed, metrics bar, cyberpunk aesthetic. AI
                 generated <code>App.jsx</code> (~530 lines) and <code>App.css</code> (~980 lines).</p>
         </div>
         <div class="timeline-item">
-            <h4>Day 1 — Dependency Fix</h4>
+            <h4>Day 1: Dependency Fix</h4>
             <p><code>react-globe.gl</code> had Three.js conflicts. Switched to vanilla <code>globe.gl</code> with
                 React's <code>useRef</code>. The AI pivoted approaches within minutes.</p>
         </div>
         <div class="timeline-item">
-            <h4>Day 1 — First Deployment</h4>
+            <h4>Day 1: First Deployment</h4>
             <p>Created GitHub repo, pushed code, connected Netlify. Site live at
                 <code>globalcommandcenter2026.netlify.app</code>.</p>
         </div>
         <div class="timeline-item">
-            <h4>Day 2 — CSV 404 Fix</h4>
+            <h4>Day 2: CSV 404 Fix</h4>
             <p>Dashboard loaded but showed 0 events. CSV was in root, not <code>public/</code>. Moved it → rebuilt →
                 redeployed. <strong>Lesson:</strong> Vite only serves files from <code>public/</code>.</p>
         </div>
         <div class="timeline-item">
-            <h4>Day 2 — Live Intel Integration</h4>
+            <h4>Day 2: Live Intel Integration</h4>
             <p>Used Serper API → browser verification → <code>live_intel.json</code> with 5 verified stories from Sudan,
                 arms control, climate policy, and human rights.</p>
         </div>
         <div class="timeline-item">
-            <h4>Day 3 — Netlify Compliance</h4>
+            <h4>Day 3: Netlify Compliance</h4>
             <p>Added MIT License, Code of Conduct, Netlify badge, and "NON-COMMERCIAL ACADEMIC TOOL" disclaimer.</p>
         </div>
         <div class="timeline-item">
-            <h4>Day 3 — Layout Fixes</h4>
+            <h4>Day 3: Layout Fixes</h4>
             <p>Compliance elements were covering the globe. Moved to a scrollable section below. Added "CREDITS &
                 LICENSE" header link and "BACK TO COMMAND CENTER" button.</p>
         </div>
         <div class="timeline-item">
-            <h4>Day 4 — Theoretical Lenses</h4>
+            <h4>Day 4: Theoretical Lenses</h4>
             <p>Added 7 IR perspectives (Realist, Liberal, Marxist, Structuralist, Constructivist, Feminist,
                 Postcolonial) to the detail modal. Each generates event-specific analysis.</p>
         </div>
         <div class="timeline-item">
-            <h4>Day 4 — Crisis Simulation</h4>
+            <h4>Day 4: Crisis Simulation</h4>
             <p>Added "Scenario Simulator" slider: atmosphere shifts blue→orange→red, conflict arcs connect nodes at high
                 tension. Labels: BASELINE / LOW TENSION / ELEVATED / CRITICAL.</p>
         </div>
         <div class="timeline-item">
-            <h4>Day 4 — Feature Cleanup &amp; Final Push</h4>
+            <h4>Day 4: Feature Cleanup &amp; Final Push</h4>
             <p>Removed analyst pin feature to keep the globe focused on verified data. Committed all changes → GitHub →
                 Netlify auto-deployed. Live site updated within 2 minutes.</p>
         </div>
@@ -1322,7 +1322,7 @@ git push origin main                         # Push → auto-deploys</code></pre
 
     <h3>Do I need to learn to code?</h3>
     <p>No. The AI writes the code. You need to describe what you want clearly. Over time, you'll naturally start to
-        understand patterns — but it's not required.</p>
+        understand patterns, but it's not required.</p>
 
     <h3>Is this really free?</h3>
     <p>The core stack is free: GitHub, Netlify (education plan), Node.js, React, Vite. The AI assistant (e.g., Claude
@@ -1330,7 +1330,7 @@ git push origin main                         # Push → auto-deploys</code></pre
     </p>
 
     <h3>Can students contribute?</h3>
-    <p>Yes! Add them as GitHub collaborators. They can fork, modify, and submit pull requests — a real-world skill.</p>
+    <p>Yes! Add them as GitHub collaborators. They can fork, modify, and submit pull requests, which is a real-world skill.</p>
 
     <h3>How do I update content after launch?</h3>
     <p>Edit your data files (CSV/JSON), commit, and push. For bigger changes, open a new Antigravity conversation.</p>
@@ -1360,7 +1360,7 @@ git push origin main                         # Push → auto-deploys</code></pre
             </tr>
             <tr>
                 <td><strong>React</strong></td>
-                <td>UI framework — component-based</td>
+                <td>UI framework (component-based)</td>
             </tr>
             <tr>
                 <td><strong>Git + GitHub</strong></td>
@@ -1459,7 +1459,7 @@ git push origin main                         # Push → auto-deploys</code></pre
     <hr>
 
     <div class="footer">
-        <p><strong>Build Anything with AI — A Teacher's Guide</strong></p>
+        <p><strong>Build Anything with AI: A Teacher's Guide</strong></p>
         <p>Created by Stephen Martinez · February 2026</p>
         <p>Built with Antigravity · Hosted free on Netlify · Open source on GitHub</p>
         <p class="text-small" style="margin-top:8px;">This guide is open-source. Adapt it for your department, share it

@@ -80,8 +80,8 @@ test('navigationState.mjs distinguishes raw safeHttpUrl (for JSX & API calls) fr
             { updatedAt: '2026-08-09', reviewBy: '2026-09-08', status: 'active' },
             '2026-11-17',
         ),
-        'Last reviewed 2026-08-09 · review overdue since 2026-09-08',
-        'Overdue case without explicit reviewStatus must not falsely claim update in progress',
+        'Dated snapshot (2026-08-09) · scheduled review pending',
+        'Overdue case without explicit reviewStatus must use calm snapshot framing and not falsely claim update in progress',
     );
     assert.equal(
         nav.getCaseReviewNotice({ updatedAt: '2026-11-17', reviewBy: '2026-12-17', status: 'active' }, '2026-11-17'),
@@ -253,7 +253,7 @@ test('extracted App components preserve unescaped & query URLs, guard invalid th
         onSearchChange: () => {},
         visibleSelectedCategory: 'All',
         onCategoryChange: () => {},
-        currentFeedLabel: 'CURRENT UPDATES — PROVIDER ERROR',
+        currentFeedLabel: 'CURRENT UPDATES: PROVIDER ERROR',
         feedEmptyState: null,
         feedItems: [sampleCaseForecast],
         feedPage: 1,
@@ -278,7 +278,7 @@ test('extracted App components preserve unescaped & query URLs, guard invalid th
         'Entity/Subject': 'Romania energy security talks advance in parliament',
         'Expected Impact/Value': 'Lawmakers debated regional grid resilience and Black Sea pipeline capacity.',
         Broad_Category: 'Geopolitics & Conflict',
-        Timeline: 'CURRENT — 2026-11-19',
+        Timeline: 'CURRENT: 2026-11-19',
         publishedAt: '2026-11-19',
         Source: 'BBC News',
         url: 'https://www.bbc.com/news/articles/romania-2026',
@@ -302,7 +302,7 @@ test('extracted App components preserve unescaped & query URLs, guard invalid th
         'Entity/Subject': 'COP31 climate talks focus on global mitigation pledge',
         'Expected Impact/Value': 'Negotiators debated multilateral adaptation finance mechanisms.',
         Broad_Category: 'Environment & Energy',
-        Timeline: 'CURRENT — 2026-11-18',
+        Timeline: 'CURRENT: 2026-11-18',
         publishedAt: '2026-11-18',
         Source: 'UN News',
         url: 'https://news.un.org/en/story/2026/11/1200555',
@@ -326,7 +326,7 @@ test('extracted App components preserve unescaped & query URLs, guard invalid th
         'Entity/Subject': 'Gardens in distress: drought, pollution and deep-sea mining in New Ireland',
         'Expected Impact/Value': 'Communities warn deep-sea mining threatens local marine livelihoods.',
         Broad_Category: 'Environment & Energy',
-        Timeline: 'CURRENT — 2026-11-19',
+        Timeline: 'CURRENT: 2026-11-19',
         publishedAt: '2026-11-19',
         Source: 'Devpolicy Blog',
         author: 'Philippa Louey and Godfrey Jordan Abage',
@@ -668,8 +668,34 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
     }));
     assert.equal(
         generate5W1H(unflaggedOverdueForecast, '2026-11-17').when,
-        'Last reviewed 2026-08-09 · review overdue since 2026-09-08 (scheduled review 2026-09-08).',
+        'Dated snapshot (2026-08-09) · scheduled review pending (scheduled review 2026-09-08).',
     );
+
+    // Live-news publisher must not be interpolated as a geopolitical actor
+    const { getGlobalChallenges } = await vite.ssrLoadModule('/src/eventAnalysis.js');
+    const { getTheoryInterpretation } = await vite.ssrLoadModule('/src/theories.js');
+    const livePublisherEvent = {
+        isLive: true,
+        'Entity/Subject': 'Congo-Kinshasa: Ceasefire Talks Resume',
+        'Topic/Sector': 'Congo-Kinshasa: Ceasefire Talks Resume',
+        'Key Player/Organization': 'allAfrica.com',
+        Source: 'allAfrica.com',
+        'Expected Impact/Value': 'Headline via allAfrica.com: open link to read full report at source.',
+        Broad_Category: 'Geopolitics & Conflict',
+        Timeline: 'CURRENT: 2026-12-21',
+        Latitude: -4.3,
+        Longitude: 15.3,
+        coverage: { region: 'Africa', matchedPlace: 'Kinshasa' },
+    };
+    const live5w1h = generate5W1H(livePublisherEvent);
+    assert.match(live5w1h.who, /Reported by allAfrica\.com/);
+    assert.ok(!live5w1h.how.includes('allAfrica.com'), '5W1H how must not treat publisher as geopolitical actor');
+    assert.ok(!live5w1h.what.includes('open link to read full report'), '5W1H what must strip link boilerplate');
+    const liveChallenges = getGlobalChallenges(livePublisherEvent);
+    assert.ok(!Object.values(liveChallenges).join(' ').includes('allAfrica.com'), 'Global Challenges must not treat publisher as geopolitical actor');
+    const liveRealism = getTheoryInterpretation('Realism', livePublisherEvent);
+    assert.ok(!liveRealism.includes('allAfrica.com'), 'Theory interpretation must not treat publisher as geopolitical actor');
+    assert.ok(!liveRealism.includes('open link to read full report'), 'Theory interpretation must strip link boilerplate');
 
     const overdueBriefingHtml = renderToStaticMarkup(React.createElement(GuidedBriefings, {
         initialTourId: 'synthetic-update-in-progress',
@@ -682,6 +708,11 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
     assert.match(overdueBriefingHtml, /briefing-update-banner/);
     assert.match(overdueBriefingHtml, /Update in progress/);
     assert.ok(!overdueBriefingHtml.includes('AS OF 2026-06-30'), 'Overdue briefings must not display AS OF wording');
+    const firstWaypointTitle = syntheticTour.waypoints[0].title;
+    assert.ok(
+        !overdueBriefingHtml.includes(`· ${firstWaypointTitle}</span>`),
+        'GuidedBriefings step eyebrow must not duplicate waypoint title directly above h2',
+    );
 
     const overdueSidebarHtml = renderToStaticMarkup(React.createElement(IntelSidebar, {
         visible: true,
@@ -711,8 +742,14 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
     assert.match(overdueSidebarHtml, /Last reviewed 2026-06-30, update in progress/);
     assert.match(overdueSidebarHtml, /case-study-tag--overdue/);
 
+    const syntheticSupportsForecast = {
+        ...syntheticForecast,
+        sources: syntheticForecast.sources.map((src, idx) => (
+            idx === 0 ? { ...src, supports: 'Supports the primary claim without doubling.' } : src
+        )),
+    };
     const overdueModalHtml = renderToStaticMarkup(React.createElement(DetailModal, {
-        selectedForecast: syntheticForecast,
+        selectedForecast: syntheticSupportsForecast,
         modalRef: { current: null },
         selectedTheory: 'Realism',
         onSelectTheory: () => {},
@@ -727,6 +764,8 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
     }));
     assert.match(overdueModalHtml, /Last reviewed 2026-06-30, update in progress/);
     assert.match(overdueModalHtml, /case-study-update-notice/);
+    assert.ok(!overdueModalHtml.includes('Supports: Supports'), 'DetailModal must not double Supports prefix');
+    assert.match(overdueModalHtml, /Supports the primary claim without doubling\./);
 
     const conflictCaseForecast = toForecastRecord(normalizeCaseStudy({
         ...syntheticUpdateInProgressCase,
@@ -816,7 +855,8 @@ test('GuidedBriefings and decomposed UI components preserve archived banners and
                 assert.match(pilotHtml, /Quick \d+ min · Full \d+ min/, `${pilotId} must render quick & full reading times`);
                 assert.match(pilotHtml, /class="cite-marker"/, `${pilotId} must render numbered source markers in step prose`);
                 assert.match(pilotHtml, /id="briefing-source-1"/, `${pilotId} must assign numbered source anchor IDs`);
-                assert.match(pilotHtml, /Read more: what this shows/, `${pilotId} must collapse second step paragraph behind Read more`);
+                assert.ok(!pilotHtml.includes('Read more: what this shows'), `${pilotId} must show both step paragraphs open by default`);
+                assert.match(pilotHtml, /class="briefing-narration"><p>[\s\S]*?<\/p><p>/, `${pilotId} must render both step narration paragraphs visibly`);
                 assert.match(pilotHtml, /Influence check/, `${pilotId} must render 3-stage Influence check`);
                 assert.match(pilotHtml, /Editorial assessment/, `${pilotId} must label Influence check as editorial assessment`);
                 assert.match(pilotHtml, /Concept lens/, `${pilotId} must render Concept lens cards`);

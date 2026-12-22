@@ -188,10 +188,26 @@ test('CaseBriefingPrintContent omits sections a case lacks, aligns source number
     const { CaseBriefingPrintContent } = await vite.ssrLoadModule('/src/components/PrintBriefingDocument.jsx');
     const { GUIDED_TOURS } = await vite.ssrLoadModule('/src/nexusTours.js');
 
-    const mongolia = GUIDED_TOURS.find(item => item.id === 'mongolia-coal-critical-minerals-transition');
-    assert.ok(mongolia, 'Expected Mongolia v1 tour');
+    const baseTour = GUIDED_TOURS[0];
+    assert.ok(baseTour, 'Expected at least one active tour');
+    const v1Tour = {
+        ...baseTour,
+        briefingVersion: 1,
+        background: undefined,
+        backgroundSources: undefined,
+        timeline: undefined,
+        keyFigures: undefined,
+        influenceCheck: undefined,
+        debate: undefined,
+        watchFor: undefined,
+        examPrompts: undefined,
+        essayBuilder: undefined,
+        keyTerms: undefined,
+        conceptLens: undefined,
+        relatedCases: undefined,
+    };
     const v1Markup = renderToStaticMarkup(React.createElement(CaseBriefingPrintContent, {
-        tour: mongolia,
+        tour: v1Tour,
         exportedAt: '22 November 2026',
     }));
 
@@ -199,8 +215,8 @@ test('CaseBriefingPrintContent omits sections a case lacks, aligns source number
     assert.match(v1Markup, />Where<\/h2>/);
     assert.match(v1Markup, />The briefing<\/h2>/);
     assert.match(v1Markup, />Sources<\/h2>/);
-    mongolia.waypoints.forEach((_, idx) => {
-        assert.match(v1Markup, new RegExp(`Step ${idx + 1} of ${mongolia.waypoints.length}`));
+    v1Tour.waypoints.forEach((_, idx) => {
+        assert.match(v1Markup, new RegExp(`Step ${idx + 1} of ${v1Tour.waypoints.length}`));
     });
     for (const absent of [
         '>Background, timeline and key figures</h2>',

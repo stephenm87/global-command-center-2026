@@ -1,4 +1,4 @@
-// ── Supabase Client — Global Command Center ────────────────────────
+// Supabase Client: Global Command Center
 // Shared singleton. Import { supabase } from anywhere in the app.
 import { createClient } from '@supabase/supabase-js';
 

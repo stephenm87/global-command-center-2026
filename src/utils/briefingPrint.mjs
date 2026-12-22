@@ -110,9 +110,9 @@ export function sanitizeListItems(items, limit = null) {
         index: index + 1,
         category: item?.Broad_Category || item?.['Topic/Sector'] || 'GLOBAL',
         subject: item?.['Entity/Subject'] || '',
-        players: item?.['Key Player/Organization'] || '—',
-        impact: item?.['Expected Impact/Value'] || '—',
-        timeline: item?.Timeline || '—',
+        players: item?.['Key Player/Organization'] || 'N/A',
+        impact: item?.['Expected Impact/Value'] || 'N/A',
+        timeline: item?.Timeline || 'N/A',
         sourceLabel: item?.Source || '',
         safeUrl: safeHttpUrl(item?.url),
     }));

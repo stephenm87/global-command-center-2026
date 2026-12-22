@@ -141,7 +141,7 @@ export default function IntelSidebar({
                     const overdueNotice = forecast.isCaseStudy ? getCaseReviewNotice(forecast) : null;
                     const itemAuthor = forecast.author || forecast.coverage?.author || '';
                     const isAnalysisItem = forecast.isLive && forecast.coverage?.contentType === 'analysis';
-                    const liveDateLabel = forecast.publishedAt || String(forecast.Timeline || '').replace(/^CURRENT\s*—\s*/i, '');
+                    const liveDateLabel = forecast.publishedAt || String(forecast.Timeline || '').replace(/^CURRENT\s*(?:[:|-]|\u2014)\s*/i, '');
                     return (
                     <article
                         key={`${forecast.caseStudyId || forecast.url || forecast['Entity/Subject'] || forecast['Topic/Sector'] || 'forecast'}-${idx}`}
@@ -215,7 +215,7 @@ export default function IntelSidebar({
                             </span>
                             <span className="card-timeline">
                                 ⏱ {forecast.isCaseStudy
-                                    ? `${forecast.regionTags?.join(' · ')} · ${overdueNotice || forecast.Timeline}`
+                                    ? [forecast.regionTags?.join(' · '), forecast.updatedAt ? `Reviewed ${forecast.updatedAt}` : ''].filter(Boolean).join(' · ')
                                     : forecast.isLive && (forecast.Source || itemAuthor)
                                         ? [itemAuthor ? `By ${itemAuthor}` : '', forecast.Source, liveDateLabel].filter(Boolean).join(' · ')
                                         : forecast.Timeline}
