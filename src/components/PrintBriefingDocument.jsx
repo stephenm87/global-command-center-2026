@@ -119,7 +119,7 @@ function ListPrintItem({ item }) {
 function CasePrintFooter({ hasLocations, usesNasaImagery }) {
     return (
         <footer className="gcc-print-footer">
-            <p><strong>2026 Global Command Center — IB Global Politics</strong></p>
+            <p><strong>2026 Global Command Center | IB Global Politics</strong></p>
             <p>
                 This briefing is an educational summary compiled from the cited sources for classroom study and exam preparation.
             </p>
@@ -303,7 +303,7 @@ export function CaseBriefingPrintContent({
                             {locations.map((loc, idx) => (
                                 <li key={`${loc.label}-${idx}`}>
                                     <strong>{loc.label}</strong>
-                                    {loc.role ? ` — ${loc.role}` : ''}
+                                    {loc.role ? `: ${loc.role}` : ''}
                                 </li>
                             ))}
                         </ol>
@@ -447,7 +447,7 @@ export function CaseBriefingPrintContent({
                                             <td>
                                                 {event.sourceUrl
                                                     ? <PrintSourceRefs urls={event.sourceUrl} sourceByRawUrl={sourceByRawUrl} label="Ref" />
-                                                    : '—'}
+                                                    : 'N/A'}
                                             </td>
                                         </tr>
                                     ))}
@@ -757,7 +757,7 @@ export function ListBriefingPrintContent({
                             <ListPrintItem item={tailItem} />
                         </ol>
                         <footer className="gcc-print-footer">
-                            <p><strong>2026 Global Command Center — IB Global Politics</strong></p>
+                            <p><strong>2026 Global Command Center | IB Global Politics</strong></p>
                             <p>Educational intelligence summary generated {exportedAt}.</p>
                         </footer>
                     </div>
@@ -766,7 +766,7 @@ export function ListBriefingPrintContent({
                 <>
                     <p>No items match the current view.</p>
                     <footer className="gcc-print-footer">
-                        <p><strong>2026 Global Command Center — IB Global Politics</strong></p>
+                        <p><strong>2026 Global Command Center | IB Global Politics</strong></p>
                         <p>Educational intelligence summary generated {exportedAt}.</p>
                     </footer>
                 </>

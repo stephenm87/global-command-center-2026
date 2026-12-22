@@ -82,3 +82,44 @@ test('GuidedBriefings C4 depth panels preserve [hidden] display:none and constra
     assert.ok(desktopKeyFiguresIdx > -1 && mobileKeyFiguresIdx > desktopKeyFiguresIdx,
         '.key-figures-grid mobile single-column @media rule must appear after the 3-column desktop rule so cards stack on phones');
 });
+
+test('user-facing UI, active briefings, HTML pages, public datasets, and Netlify functions contain zero U+2014 em dashes', () => {
+    const collectFiles = (relDir, { ignoreDirs = [] } = {}) => {
+        const absDir = path.join(REPO_ROOT, relDir);
+        const results = [];
+        for (const entry of fs.readdirSync(absDir, { withFileTypes: true })) {
+            const relPath = path.join(relDir, entry.name);
+            if (entry.isDirectory()) {
+                if (ignoreDirs.includes(entry.name)) continue;
+                results.push(...collectFiles(relPath, { ignoreDirs }));
+            } else if (/\.(?:js|jsx|mjs|css|html|json|csv)$/.test(entry.name)) {
+                results.push(relPath);
+            }
+        }
+        return results;
+    };
+
+    const filesToCheck = [
+        'index.html',
+        'teacher-guide.html',
+        'public/context-cards/index.html',
+        'public/live_intel.json',
+        'public/historical_2023.json',
+        'public/historical_2024.json',
+        'public/historical_2025.json',
+        'public/Global_Forecasts_2026_Enriched.csv',
+        ...collectFiles('src', { ignoreDirs: ['__tests__'] }),
+        ...collectFiles('netlify/functions', { ignoreDirs: ['__tests__'] }),
+    ];
+
+    const offenders = [];
+    for (const relPath of filesToCheck) {
+        const content = fs.readFileSync(path.join(REPO_ROOT, relPath), 'utf8');
+        if (content.includes('\u2014')) {
+            const count = (content.match(/\u2014/g) || []).length;
+            offenders.push(`${relPath} (${count})`);
+        }
+    }
+
+    assert.deepEqual(offenders, [], `Found forbidden U+2014 em dashes in user-facing files: ${offenders.join(', ')}`);
+});

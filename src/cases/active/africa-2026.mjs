@@ -228,7 +228,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2023-04-15",
-                "narration": "On 15 April 2023, explosions and heavy gunfire shook Khartoum, Sudan's capital [8]. Since that month, young volunteers have run communal kitchens for displaced neighbours [1, 13]. They call their groups Emergency Response Rooms (ERRs): local teams that cook, run clinics, and evacuate civilians [1, 12]. More than three years later, fighting concentrates in Darfur, Kordofan, and Blue Nile [3]. Drone strikes caused most of the 300-plus child casualties counted in six months, UNICEF said in July 2026 [3].\n\nThe army holds the north, east, and centre, including the Red Sea ports [6]. The Rapid Support Forces hold Darfur and parts of Kordofan, where many oil fields and gold mines lie [6]. Sudanese researcher Shamel Elnoor argues that neither side can win a decisive victory [6]. Outside powers have failed to secure a ceasefire [6]. Power here sustains fighting, but cannot impose a settlement.",
+                "narration": "On 15 April 2023, explosions and heavy gunfire shook Khartoum, Sudan's capital [8]. Since that month, young volunteers have run communal kitchens for displaced neighbours [1, 4, 13]. They call their groups Emergency Response Rooms (ERRs): local teams that cook, run clinics, and evacuate civilians [1, 12]. More than three years later, fighting concentrates in Darfur, Kordofan, and Blue Nile [3]. Drone strikes caused most of the 300-plus child casualties counted in six months, UNICEF said in July 2026 [3].\n\nThe army holds the north, east, and centre, including the Red Sea ports, while the Rapid Support Forces hold Darfur and parts of Kordofan, where many oil fields and gold mines lie. Sudanese researcher Shamel Elnoor argues that neither side can win a decisive victory, and outside powers have failed to secure a ceasefire [6]. Power here sustains fighting, but cannot impose a settlement.",
                 "focusQuestion": "What prevents military pressure from becoming a durable political settlement?"
             },
             {
@@ -248,7 +248,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2025-10-27",
-                "narration": "An internally displaced person (IDP) has fled home but remains inside their own country. A refugee has crossed an international border to seek safety. In data cut off between 19 October and 9 November 2026, the UN counted 6,412,058 people displaced inside Sudan by this war [2]. Another 4,665,518 had crossed borders, including refugees and nationals of neighbouring states returning home [2]. Chad, Egypt, and South Sudan host most of those who left [5].\n\nNo government can contain this crisis alone. UNHCR, the UN refugee agency, said in April 2026 that host states were \"at breaking point\" [5]. The regional refugee appeal had then received 8 percent of the $1.6 billion requested [5]. More than 58,000 children had reached neighbouring countries alone [5]. Nearly four million people have returned home, mostly to Khartoum and Al Jazirah, often to wrecked houses and services [9]. A domestic war becomes a regional crisis when neighbours' services and budgets carry its costs.",
+                "narration": "An internally displaced person (IDP) has fled home but remains inside their own country. A refugee has crossed an international border to seek safety. In data cut off between 19 October and 9 November 2026, the UN counted 6,412,058 people displaced inside Sudan by this war [2]. Another 4,665,518 had crossed borders, including refugees and nationals of neighbouring states returning home [2]. Chad, Egypt, and South Sudan host most of those who left [5].\n\nNo government can contain this crisis alone. UNHCR, the UN refugee agency, said in April 2026 that host states were \"at breaking point.\" By then, the regional refugee appeal had received just 8 percent of the $1.6 billion requested, and more than 58,000 children had reached neighbouring countries alone [5]. Nearly four million people have returned home, mostly to Khartoum and Al Jazirah, often to wrecked houses and services [9]. A domestic war becomes a regional crisis when neighbours' services and budgets carry its costs.",
                 "focusQuestion": "When does a domestic conflict become a regional security and development crisis?"
             },
             {
@@ -511,7 +511,7 @@ export const AFRICA_CASES_2026 = [
             "MilitantPMC",
             "UN_OPEC"
         ],
-        "statusSummary": "The Congolese presidency reported that the DRC and Rwanda signed a peace agreement at the US State Department on 27 June 2025. A fifth Joint Oversight Committee statement (23 April 2026) recorded ongoing implementation reviews alongside Qatar-mediated talks with AFC/M23. On 13 October 2026, UN envoy Huang Xia told the Security Council that US- and Qatar-led tracks showed progress. Yet AFP via Al Jazeera (14 October 2026) cited his warning that eastern DRC's security and humanitarian situation kept worsening. On 14 July 2026, the UN published its reasons for listing Alliance Fleuve Congo (AFC), and MONUSCO logged joint October patrols. The New Times reported the Kabila-led FRN warned Doha mediators and MONUSCO over constitutional changes. Separately, ISS (August 2025) argued overlapping tracks lacked deterrence.",
+        "statusSummary": "The Congolese presidency reported that the DRC and Rwanda signed a peace agreement at the US State Department on 27 June 2025. By 23 April 2026, the Joint Oversight Committee had held 5 implementation reviews alongside Qatar-mediated talks with AFC/M23, where 2 of 8 planned Doha protocols had been signed by November 2026. On 13 October 2026, UN envoy Huang Xia told the Security Council that US- and Qatar-led tracks showed progress. Yet AFP via Al Jazeera (14 October 2026) cited his warning that eastern DRC's security and humanitarian situation kept worsening. On 14 July 2026, the UN published its reasons for listing Alliance Fleuve Congo (AFC), and MONUSCO logged joint October patrols. The New Times reported the Kabila-led FRN warned Doha mediators and MONUSCO over constitutional changes. Separately, ISS (August 2025) argued overlapping tracks lacked deterrence.",
         "whyItMatters": "The case tests whether agreements among states and armed actors can improve civilian protection when authority, security guarantees, and accountability remain fragmented across borders.",
         "updatedAt": "2026-11-17",
         "confidence": "medium",
@@ -623,6 +623,20 @@ export const AFRICA_CASES_2026 = [
                     }
                 ],
                 "perspective": "Dated multilateral Joint Oversight Committee statement (24 April 2026) tracking implementation sessions under the DRC–Rwanda peace agreement"
+            },
+            {
+                "title": "Peace Agreement Between the Democratic Republic of the Congo and the Republic of Rwanda",
+                "publisher": "U.S. Department of State",
+                "publishedAt": "2025-06-27",
+                "url": "https://www.state.gov/peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda",
+                "perspective": "Official bilateral treaty text incorporating the October 2024 operational concept (CONOPS), support for the Doha M23 track, and MONUSCO protection provisions"
+            },
+            {
+                "title": "UN hails DR Congo-Rwanda peace deal amid ongoing hostilities in the east",
+                "publisher": "UN News",
+                "publishedAt": "2025-12-05",
+                "url": "https://news.un.org/en/story/2025/12/1166527",
+                "perspective": "Official United Nations news coverage noting UN welcome of the Washington Accords alongside continuing hostilities in eastern DRC"
             }
         ],
         "waypoints": [
@@ -633,7 +647,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-10-13",
-                "narration": "On 19 October 2026, United Nations (UN) peacekeepers and Congolese soldiers patrolled through Sengi 1 in Ituri province so farmers could reach fields safely [5]. That month, the UN Stabilization Mission in the DRC (MONUSCO) and local partners sheltered four children separated while fleeing violence [5]. Six days earlier, UN envoy Huang Xia told the Security Council conditions kept worsening [6].\n\nHuang still noted progress in US- and Qatar-led mediation [6]. Yet agreements have not brought security: the Institute for Security Studies (ISS) reported fighting in August 2025, and The New Times reported November 2026 clashes [3, 4]. Huang urged parties to show commitment \"through deeds rather than through declarations\" [6]. Diplomacy gains legitimacy only when residents see safe roads, reunited families, and protected harvests.",
+                "narration": "On 19 October 2026, United Nations (UN) peacekeepers and Congolese soldiers patrolled through Sengi 1 in Ituri province so farmers could reach fields safely [5]. That month, the UN Stabilization Mission in the DRC (MONUSCO) and local partners sheltered four children separated while fleeing violence [5]. Six days earlier, UN envoy Huang Xia told the Security Council conditions kept worsening [6].\n\nHuang still noted progress in US- and Qatar-led mediation [6]. Yet agreements have not brought security. After the UN welcomed the Washington Accords in December 2025 amid continuing eastern hostilities, clashes persisted through November 2026 [3, 4, 9]. Huang urged parties to show commitment \"through deeds rather than through declarations\" [6]. Diplomacy gains legitimacy only when residents see safe roads, reunited families, and protected harvests.",
                 "focusQuestion": "Which civilian indicators would show that diplomacy is changing daily life rather than only state-to-state relations?"
             },
             {
@@ -643,7 +657,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2025-06-27",
-                "narration": "At midday on 27 June 2025, foreign ministers from the Democratic Republic of the Congo (DRC) and Rwanda signed a peace deal at the US State Department [1]. After signing, the two ministers shook hands [1]. Congolese minister Thérèse Kayikwamba said Kinshasa sought a lasting peace for citizens [1].\n\nKinshasa frames the conflict as external aggression, a view ISS notes won broad diplomatic backing [3]. On 23 April 2026, the Joint Oversight Committee pairing both states with the US, Qatar, Togo, and the African Union (AU) Commission held its fifth review [7]. Yet ISS wrote in August 2025 that Kinshasa lacked oversight over key Rwanda border areas [3]. Treaties confirm legal standing on paper (de jure sovereignty), whereas verified compliance is needed to restore control on the ground (de facto sovereignty).",
+                "narration": "At midday on 27 June 2025, foreign ministers from the Democratic Republic of the Congo (DRC) and Rwanda signed a peace deal at the US State Department, shaking hands afterward [1]. Congolese minister Thérèse Kayikwamba said Kinshasa sought a lasting peace for citizens [1]. The treaty text incorporates the October 2024 operational concept, backs the Doha track with M23, and includes MONUSCO support [8].\n\nKinshasa frames the conflict as external aggression, a view ISS notes won broad diplomatic backing [3]. On 23 April 2026, the Joint Oversight Committee pairing both states with the US, Qatar, Togo, and the African Union (AU) Commission held its fifth review [7]. Yet ISS wrote in August 2025 that Kinshasa lacked oversight over key Rwanda border areas [3]. Treaties confirm legal standing on paper (de jure sovereignty), whereas verified compliance is needed to restore control on the ground (de facto sovereignty).",
                 "focusQuestion": "What institutions and verification mechanisms are needed to turn a bilateral framework into security on the ground?"
             },
             {
@@ -653,7 +667,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-07-14",
-                "narration": "The March 23 Movement (M23) and its political ally Alliance Fleuve Congo (AFC) captured Goma and Bukavu in early 2025, fighting alongside Rwandan troops according to ISS analysis [3]. On 14 July 2026, a UN Security Council committee listed AFC for supporting M23 and seeking the government's overthrow [2].\n\nIn October 2026, The New Times reported AFC/M23 regrouped under former president Joseph Kabila as the Front for the Refoundation of the Nation (FRN) [4]. The Kigali daily said FRN took its Doha negotiating seat [4]. On 1 November, FRN warned mediators that proposed constitutional changes could derail talks [4]. As ISS argues, armed groups with battlefield leverage rarely concede at the table unless credible military deterrence raises the cost of fighting [3].",
+                "narration": "The March 23 Movement (M23) and its political ally Alliance Fleuve Congo (AFC) captured Goma and Bukavu in early 2025, fighting alongside Rwandan troops according to ISS analysis [3]. On 14 July 2026, a UN Security Council committee listed AFC for supporting M23 and seeking the government's overthrow [2].\n\nIn October 2026, The New Times reported that AFC/M23 regrouped under former president Joseph Kabila as the Front for the Refoundation of the Nation (FRN) and took its Doha negotiating seat. On 1 November, FRN warned mediators that proposed constitutional changes could derail talks [4]. As ISS argues, armed groups with battlefield leverage rarely concede at the table unless credible military deterrence raises the cost of fighting [3].",
                 "focusQuestion": "How should a peace process engage an armed actor without normalizing coercive territorial control?"
             },
             {
@@ -848,6 +862,29 @@ export const AFRICA_CASES_2026 = [
                 "label": "UN envoy Huang Xia tells the Security Council that diplomacy has progressed while security and humanitarian conditions have worsened.",
                 "sourceUrl": "https://www.aljazeera.com/news/2026/10/14/un-official-says-window-of-opportunity-for-peace-in-dr-congo"
             }
+        ],
+        "keyFigures": [
+            {
+                "value": "27 June 2025",
+                "unit": "accord signed",
+                "label": "DRC–Rwanda Peace Agreement signed at the US State Department in Washington",
+                "asOf": "27 June 2025",
+                "sourceUrl": "https://www.state.gov/peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda"
+            },
+            {
+                "value": "5",
+                "unit": "oversight reviews",
+                "label": "Joint Oversight Committee implementation sessions held by 23 April 2026",
+                "asOf": "23 April 2026",
+                "sourceUrl": "https://www.peaceau.org/en/article/joint-statement-on-the-fifth-joint-oversight-committee-for-the-peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda"
+            },
+            {
+                "value": "2 of 8",
+                "unit": "Doha protocols",
+                "label": "Planned Doha protocols signed between Kinshasa and AFC/M23 (ceasefire and prisoner exchange)",
+                "asOf": "10 November 2026",
+                "sourceUrl": "https://allafrica.com/stories/202611100538.html"
+            }
         ]
     },
     {
@@ -883,7 +920,7 @@ export const AFRICA_CASES_2026 = [
             "UN_OPEC",
             "Jihadist"
         ],
-        "statusSummary": "Burkina Faso, Mali, and Niger formally withdrew from ECOWAS in January 2025 under temporary movement and trade arrangements. Earlier consultations took place in Bamako on 22 May 2025. On 17 October 2026 in Dakar, ECOWAS and the Alliance of Sahel States held their inaugural ministerial dialogue. Both sides agreed to establish joint thematic working groups toward a cooperation framework agreement. A July 2026 UNOWAS briefing called for sustained regional cooperation amid continuing insecurity. Meanwhile, Institute for Security Studies analysis of ECOWAS's planned 1,650-soldier counter-terrorism brigade warns that fragmentation continues to weaken collective security initiatives.",
+        "statusSummary": "In January 2025, 3 states (Burkina Faso, Mali, and Niger) formally withdrew from ECOWAS under temporary movement and trade arrangements. Earlier consultations took place in Bamako on 22 May 2025. On 17 October 2026 in Dakar, ECOWAS and the Alliance of Sahel States held their inaugural ministerial dialogue and agreed to establish joint thematic working groups toward a cooperation framework agreement. A July 2026 UNOWAS briefing called for sustained regional cooperation amid continuing insecurity. Meanwhile, the AES commissioned a 5,000-strong joint force alongside ECOWAS's planned 1,650-soldier counter-terrorism brigade, as Institute for Security Studies and International Crisis Group assessments warn that fragmentation weakens collective security.",
         "whyItMatters": "The split forces governments and citizens to renegotiate how security cooperation, cross-border movement, trade, and political legitimacy work. Across the region, threats and livelihoods do not stop at institutional borders.",
         "updatedAt": "2026-11-17",
         "confidence": "medium",
@@ -968,6 +1005,34 @@ export const AFRICA_CASES_2026 = [
                 "publishedAt": "2026-10-17",
                 "url": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
                 "perspective": "Official joint communiqué establishing joint thematic working groups toward a post-withdrawal ECOWAS–AES cooperation framework agreement"
+            },
+            {
+                "title": "Sahel States' Withdrawal from ECOWAS Undermines Accountability",
+                "publisher": "Human Rights Watch",
+                "publishedAt": "2025-02-04",
+                "url": "https://www.hrw.org/news/2025/02/04/sahel-states-withdrawal-ecowas-undermines-accountability",
+                "perspective": "Human-rights legal analysis noting that withdrawal cuts citizens of Mali, Burkina Faso, and Niger off from the ECOWAS Court of Justice"
+            },
+            {
+                "title": "Sahel Countries: ICC Withdrawal Endangers Civilians",
+                "publisher": "Human Rights Watch",
+                "publishedAt": "2025-09-24",
+                "url": "https://www.hrw.org/news/2025/09/24/sahel-countries-icc-withdrawal-endangers-civilians",
+                "perspective": "Rights-group assessment documenting the announced withdrawal from the International Criminal Court by Mali, Burkina Faso, and Niger"
+            },
+            {
+                "title": "Handling JNIM's Threat to the Sahel's Urban Heartlands",
+                "publisher": "International Crisis Group",
+                "publishedAt": "2026-11-20",
+                "url": "https://www.crisisgroup.org/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands",
+                "perspective": "Independent conflict analysis assessing escalating insurgent pressure on urban centres amid stalled AES–ECOWAS security coordination"
+            },
+            {
+                "title": "Militarising the Sahel will not defeat terrorism",
+                "publisher": "Al Jazeera",
+                "publishedAt": "2026-01-23",
+                "url": "https://www.aljazeera.com/opinions/2026/1/23/militarising-the-sahel-will-not-defeat-terrorism",
+                "perspective": "Regional commentary reporting that the AES commissioned a 5,000-strong joint force alongside ECOWAS counterterrorism plans"
             }
         ],
         "waypoints": [
@@ -978,7 +1043,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-10-17",
-                "narration": "On 17 October 2026, Senegal's Foreign Minister Cheikh Niang and Burkina Faso's Foreign Minister Karamoko Jean-Marie Traoré co-chaired talks inside Dakar's ministerial conference hall [4]. Niang led the Economic Community of West African States (ECOWAS), founded in 1975, while Traoré spoke for the Alliance of Sahel States (AES) [1, 4]. The Institute for Security Studies (ISS) reports that Burkina Faso, Mali, and Niger formed the AES after coup sanctions [3]. All three withdrew from ECOWAS in January 2025 [1, 3].\n\nSitting as two equal delegations signaled sovereignty, a government's legal authority over its territory and alliances. Future ties must rest on \"respect for sovereignty\", both sides declared [4]. Yet recognition between governments does not by itself show whether citizens accept the new arrangement.",
+                "narration": "On 17 October 2026, Senegal's Foreign Minister Cheikh Niang and Burkina Faso's Foreign Minister Karamoko Jean-Marie Traoré co-chaired talks inside Dakar's ministerial conference hall [4]. Niang led the Economic Community of West African States (ECOWAS), founded in 1975, while Traoré spoke for the Alliance of Sahel States (AES) [1, 4]. The Institute for Security Studies (ISS) reports that Burkina Faso, Mali, and Niger formed the AES after coup sanctions [3]. All three withdrew from ECOWAS in January 2025 [1, 3].\n\nSitting as two equal delegations signaled sovereignty, a government's legal authority over its territory and alliances. Future ties must rest on \"respect for sovereignty\", both sides declared [4]. Yet rights monitors warn that leaving ECOWAS cuts citizens off from the ECOWAS Court of Justice, and the three states also announced withdrawal from the International Criminal Court [5, 6]. Recognition between governments does not by itself show whether citizens accept the new arrangement.",
                 "focusQuestion": "What would make a new regional institution legitimate to both governments and the populations it affects?"
             },
             {
@@ -988,7 +1053,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2025-01-29",
-                "narration": "The withdrawal took legal effect on 29 January 2025, yet ECOWAS instructed member authorities to change little for ordinary travelers [1]. Officials were \"requested and required\" to keep recognizing passports and identity cards bearing the ECOWAS logo [1]. Goods from the three states remain under ECOWAS freer-trade rules, while citizens retain visa-free movement and residence rights \"until further notice\" [1].\n\nECOWAS said it acted to avoid \"confusion and disruption in the lives and businesses of our people\" [1]. That phrasing concedes a practical limit on political separation, since both blocs acknowledge deep cross-border economic and social ties [4]. Because those protections last only until ECOWAS leaders settle future terms, everyday border rights depend on intergovernmental talks [1].",
+                "narration": "The withdrawal took legal effect on 29 January 2025, yet ECOWAS instructed member authorities to change little for ordinary travelers. Officials were \"requested and required\" to keep recognizing passports and identity cards bearing the ECOWAS logo. Goods from the three states remain under ECOWAS freer-trade rules, while citizens retain visa-free movement and residence rights \"until further notice\" [1].\n\nECOWAS said it acted to avoid \"confusion and disruption in the lives and businesses of our people\" [1]. That phrasing concedes a practical limit on political separation, since both blocs acknowledge deep cross-border economic and social ties [4]. Because those protections last only until ECOWAS leaders settle future terms, everyday border rights depend on intergovernmental talks [1].",
                 "focusQuestion": "Which cross-border rights and services must be protected regardless of institutional membership?"
             },
             {
@@ -998,7 +1063,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-02",
-                "narration": "Armed groups that move fast and cross borders do not stop where one bloc ends and another begins [3]. In July 2026 the United Nations (UN) regional envoy warned the Security Council that the armed-group threat \"remains acute\" in the central Sahel and is spreading toward coastal states [2]. In February 2026, ECOWAS military chiefs endorsed a counter-terrorism brigade of 1,650 soldiers [3].\n\nThe brigade's contingents will stay in their home countries until deployed, while the three central Sahel states field a separate AES Unified Force [3]. Institute for Security Studies researcher Hassane Koné argues no campaign can succeed without those three states, urging direct links between both general staffs [3]. With the brigade's operational rules still unpublished as of March 2026, overlapping regional security threats outpace divided institutions [3].",
+                "narration": "Armed groups that move fast and cross borders do not stop where one bloc ends and another begins [3]. In July 2026 the United Nations (UN) regional envoy warned the Security Council that the armed-group threat \"remains acute\" in the central Sahel and is spreading toward coastal states [2]. In February 2026, ECOWAS military chiefs endorsed a counter-terrorism brigade of 1,650 soldiers [3].\n\nThe brigade's contingents stay in their home countries until deployed, while the AES commissioned a separate 5,000-strong joint force [3, 8]. Institute for Security Studies researcher Hassane Koné argues no campaign can succeed without those three states, urging direct links between both general staffs [3]. As International Crisis Group warns of escalating insurgent pressure amid stalled AES–ECOWAS coordination, overlapping security threats outpace divided institutions [7].",
                 "focusQuestion": "Can competing security coalitions cooperate without erasing civilian oversight?"
             },
             {
@@ -1021,7 +1086,7 @@ export const AFRICA_CASES_2026 = [
         "ibThemes": [
             "peace-and-conflict"
         ],
-        "background": "The Economic Community of West African States (ECOWAS) has worked for regional integration since 1975 [1]. Its rules let citizens travel without visas, reside and establish businesses across member states, and trade under a shared liberalization scheme [1]. Its Monitoring Group also intervened in Liberia, Sierra Leone, and Guinea-Bissau in the 1990s [3].\n\nThat model fractured over military rule. After coups in Burkina Faso, Mali, and Niger, ECOWAS imposed sanctions—penalties meant to push new rulers to change course [3]. According to the Institute for Security Studies (ISS), the three military authorities—angered by those sanctions—formed the Alliance of Sahel States (AES) and left ECOWAS on 29 January 2025 [1, 3].\n\nTwo organizations now confront one regional crisis. ISS analysis describes the central Sahel as an epicenter of violence spreading toward coastal states, while earlier joint forces depended heavily on outside partners [3]. ECOWAS and the AES consulted in Bamako on 22 May 2025 and opened ministerial dialogue in Dakar on 17 October 2026 [4].",
+        "background": "The Economic Community of West African States (ECOWAS) has worked for regional integration since 1975 [1]. Its rules let citizens travel without visas, reside and establish businesses across member states, and trade under a shared liberalization scheme [1]. Its Monitoring Group also intervened in Liberia, Sierra Leone, and Guinea-Bissau in the 1990s [3].\n\nThat model fractured over military rule. After coups in Burkina Faso, Mali, and Niger, ECOWAS imposed sanctions, penalties meant to push new rulers to change course [3]. According to the Institute for Security Studies (ISS), the three military authorities, angered by those sanctions, formed the Alliance of Sahel States (AES) and left ECOWAS on 29 January 2025 [1, 3].\n\nTwo organizations now confront one regional crisis. ISS analysis describes the central Sahel as an epicenter of violence spreading toward coastal states, while earlier joint forces depended heavily on outside partners [3]. ECOWAS and the AES consulted in Bamako on 22 May 2025 and opened ministerial dialogue in Dakar on 17 October 2026 [4].",
         "backgroundSources": [
             "https://www.ecowas.int/press-statement-2/",
             "https://issafrica.org/iss-today/how-ecowas-can-make-its-new-counter-terrorism-force-effective",
@@ -1128,7 +1193,7 @@ export const AFRICA_CASES_2026 = [
         "conceptLens": {
             "power": "ECOWAS used sanctions to raise the cost of military rule, and the three governments answered by leaving the bloc. Geography gives the AES a lever of its own: ISS analysis holds that no fight against armed groups can be effective without the three central Sahel states.",
             "sovereignty": "The three governments withdrew from a regional body, and the Dakar communiqué lists respect for sovereignty among its guiding principles. Control on the ground is a separate matter: the UN envoy says armed groups aim to consolidate territorial control and erode trust in state authority.",
-            "legitimacy": "ECOWAS answered the coups with sanctions, and the military authorities—which ISS says were angered by those sanctions—left the bloc. In Dakar both sides tied a future framework to the interests of their peoples, a test that reaches beyond acceptance between governments.",
+            "legitimacy": "ECOWAS answered the coups with sanctions, and the military authorities, which ISS says were angered by those sanctions, left the bloc. In Dakar both sides tied a future framework to the interests of their peoples, a test that reaches beyond acceptance between governments.",
             "interdependence": "ECOWAS kept movement and trade rules in place for the three states to avoid disrupting lives and businesses. Meanwhile, the UN envoy reports the armed-group threat expanding toward Gulf of Guinea coastal states. Neither bloc can protect trade or territory by acting alone."
         },
         "essayBuilder": {
@@ -1183,6 +1248,20 @@ export const AFRICA_CASES_2026 = [
                 "label": "Planned core of the ECOWAS counter-terrorism brigade endorsed in February 2026",
                 "asOf": "25 March 2026",
                 "sourceUrl": "https://issafrica.org/iss-today/how-ecowas-can-make-its-new-counter-terrorism-force-effective"
+            },
+            {
+                "value": "5,000-strong",
+                "unit": "joint force",
+                "label": "Separate Alliance of Sahel States joint force commissioned alongside ECOWAS counterterrorism plans",
+                "asOf": "23 January 2026",
+                "sourceUrl": "https://www.aljazeera.com/opinions/2026/1/23/militarising-the-sahel-will-not-defeat-terrorism"
+            },
+            {
+                "value": "3",
+                "unit": "withdrawing states",
+                "label": "Burkina Faso, Mali, and Niger formally exited ECOWAS on 29 January 2025",
+                "asOf": "29 January 2025",
+                "sourceUrl": "https://www.ecowas.int/press-statement-2/"
             }
         ]
     },
@@ -1223,7 +1302,7 @@ export const AFRICA_CASES_2026 = [
         "whyItMatters": "The case links a long-running claim to statehood with African norms on inherited borders, Somalia's territorial-integrity claim, Middle Eastern diplomacy, and competition around Red Sea ports and security routes.",
         "updatedAt": "2026-11-16",
         "confidence": "medium",
-        "uncertainty": "Recognition policy can change, terminology is politically contested, and views within Somaliland and the disputed eastern territories are not uniform. Claims about security arrangements or future recognitions require direct confirmation.",
+        "uncertainty": "Recognition policy can change, terminology is politically contested, and views within Somaliland and the disputed eastern territories (where local hospital data put Las Anod displacement above 200,000 by May 2023) are not uniform. Claims about security arrangements or future recognitions require direct confirmation.",
         "sensitivity": "high",
         "editorialCaution": "Recognition policy can change, terminology is politically contested, and views within Somaliland and the disputed eastern territories are not uniform. Claims about security arrangements or future recognitions require direct confirmation.",
         "featured": true,
@@ -1402,7 +1481,7 @@ export const AFRICA_CASES_2026 = [
                 "supports": "Supports the late-October 2026 credentials and Israeli embassy cornerstone ceremonies in Hargeisa (announced 1 November 2026), Somaliland's June 2026 embassy opening in Israel, Somaliland officials' signalled openness to a base alongside President Cirro's statement that no base talks had been held, and that no other UN member state had recognized Somaliland."
             },
             {
-                "title": "2.7. Sool, Sanaag, Cayn and North-Eastern State (NES) — Somalia: Security situation",
+                "title": "2.7. Sool, Sanaag, Cayn and North-Eastern State (NES) (Somalia: Security situation)",
                 "publisher": "European Union Agency for Asylum (EUAA)",
                 "publishedAt": "2026-06-01",
                 "url": "https://www.euaa.europa.eu/somalia-security-situation/27-sool-sanaag-cayn-and-north-eastern-state-nes",
@@ -1418,7 +1497,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2025-12-26",
-                "narration": "On 6 January 2026, Israeli Foreign Minister Gideon Sa'ar landed in Hargeisa, was received at the airport by Somaliland officials, and went on to the presidential palace [12]. Eleven days earlier, Israel had become the first United Nations (UN) member state to recognize Somaliland, which declared independence in May 1991 [9, 10]. Recognition is one government's formal decision to treat another political entity as a sovereign state. President Abdirahman Mohamed Abdillahi Cirro welcomed the declaration as a historic step [1].\n\nSomaliland's government argues it already functions as a state: voters approved a constitution in 2001 and have cast ballots in democratic elections since 2003 [9]. Officials administer a separate currency, security forces, and passports [9]. Hargeisa claims the colonial-era borders of the former British Somaliland protectorate [9, 13]. Yet practical control on the ground (de facto sovereignty) brought no legal standing abroad (de jure sovereignty) for over three decades [9]. One external partner now tests how much recognition changes that gap.",
+                "narration": "On 6 January 2026, Israeli Foreign Minister Gideon Sa'ar landed in Hargeisa, was received at the airport by Somaliland officials, and went on to the presidential palace [3, 12]. Eleven days earlier, Israel had become the first United Nations (UN) member state to recognize Somaliland, which declared independence in May 1991 [9, 10]. Recognition is one government's formal decision to treat another political entity as a sovereign state. President Abdirahman Mohamed Abdillahi Cirro welcomed the declaration as a historic step [1].\n\nSomaliland's government argues it already functions as a state: voters approved a constitution in 2001 and have cast ballots in democratic elections since 2003 [9]. Officials administer a separate currency, security forces, and passports [9]. Hargeisa claims the colonial-era borders of the former British Somaliland protectorate [9, 13]. Yet practical control on the ground (de facto sovereignty) brought no legal standing abroad (de jure sovereignty) for over three decades [9]. One external partner now tests how much recognition changes that gap.",
                 "focusQuestion": "Which legal and political criteria should determine whether a long-standing de facto state receives recognition?"
             },
             {
@@ -1428,7 +1507,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2023-02-06",
-                "narration": "Somalia rejected Israel's 26 December 2025 declaration as unlawful [10], calling Sa'ar's trip an \"unauthorized incursion\" [12] and urging Security Council condemnation of an \"act of aggression\" [11]. Mogadishu and regional blocs invoke territorial integrity—the principle that a state's borders should not be divided without consent [6].\n\nSomaliland's self-determination claim is also contested inside the eastern territory it claims [4, 13]. On 6 February 2023, fighting erupted in Las Anod / Laascaanood between Somaliland forces and Dhulbahante militia; local hospital data put displacement above 200,000 by May 2023 [13]. Dhulbahante leaders claimed the city as capital of SSC-Khaatumo, which opposed recognition [4, 13]; in late July 2025, delegates established the North Eastern State of Somalia, recognized by Mogadishu [16]. Evaluating recognition means asking whose consent counts when local communities disagree.",
+                "narration": "Somalia rejected Israel's 26 December 2025 declaration as unlawful [10], calling Sa'ar's trip an \"unauthorized incursion\" [12] and urging Security Council condemnation of an \"act of aggression\" [11]. Mogadishu and regional blocs invoke territorial integrity, the principle that a state's borders should not be divided without consent [6].\n\nSomaliland's self-determination claim is also contested inside the eastern territory it claims [4, 13]. On 6 February 2023, fighting erupted in Las Anod / Laascaanood between Somaliland forces and Dhulbahante militia; local hospital data put displacement above 200,000 by May 2023 [13]. Dhulbahante leaders claimed the city as capital of SSC-Khaatumo, which opposed recognition [4, 13]; in late July 2025, delegates established the North Eastern State of Somalia, recognized by Mogadishu [16]. Evaluating recognition means asking whose consent counts when local communities disagree.",
                 "focusQuestion": "How should recognition policy account for both territorial integrity and non-uniform local preferences?"
             },
             {
@@ -1438,7 +1517,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-10",
-                "narration": "Prime Minister Benjamin Netanyahu's office issued the 26 December 2025 declaration \"in the spirit of the Abraham Accords\", the US-backed normalization deals between Israel and several Arab states [1]. Israel also announced plans to cooperate in agriculture, health, technology, and economic development [1]. Somaliland opened an embassy in Israel in June 2026 [15]. In late October, Israeli Ambassador Michael Lotem presented credentials—formal letters accrediting an envoy—in Hargeisa alongside an embassy cornerstone ceremony [15].\n\nGeography gives those diplomatic ties wider strategic reach because Somaliland sits on the Gulf of Aden near the entrance to the Bab el-Mandeb strait, a major sea lane [9]. Somalia's President Hassan Sheikh Mohamud alleged Israel wanted Red Sea naval access [12, 15]. Somaliland officials signalled openness to hosting an Israeli base, though President Cirro stated no base talks had been held [15]. By November 2026, recognition had produced ambassadorial credentials, a Somaliland embassy in Israel, and an Israeli embassy cornerstone rather than a military base or a second recognizing state [15].",
+                "narration": "Prime Minister Benjamin Netanyahu's office issued the 26 December 2025 declaration \"in the spirit of the Abraham Accords\", the US-backed normalization deals between Israel and several Arab states [1]. Israel also announced plans to cooperate in agriculture, health, technology, and economic development [1]. Somaliland opened an embassy in Israel in June 2026 [15]. In late October, Israeli Ambassador Michael Lotem presented credentials (formal letters accrediting an envoy) in Hargeisa alongside an embassy cornerstone ceremony [15].\n\nGeography gives those diplomatic ties wider strategic reach because Somaliland sits on the Gulf of Aden near the entrance to the Bab el-Mandeb strait, a major sea lane [9]. Somalia's President Hassan Sheikh Mohamud alleged Israel wanted Red Sea naval access [12, 15]. Somaliland officials signalled openness to hosting an Israeli base, though President Cirro stated no base talks had been held [15]. By November 2026, recognition had produced ambassadorial credentials, a Somaliland embassy in Israel, and an Israeli embassy cornerstone rather than a military base or a second recognizing state [15].",
                 "focusQuestion": "When does bilateral recognition alter a regional order rather than merely signal a political preference?"
             },
             {
@@ -1448,7 +1527,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-01-06",
-                "narration": "Regional institutions backed Somalia within days. On 26 December 2025, African Union (AU) Commission Chairperson Mahmoud Ali Youssouf rejected any recognition of Somaliland and warned of a \"dangerous precedent\" for peace across Africa [5]. The next day, the Intergovernmental Authority on Development (IGAD), the Horn of Africa's regional bloc, said unilateral recognition ran counter to the UN Charter [6]. At the UN Security Council, 14 of 15 members condemned Israel's move, while the United States said it had no announcement to make on recognizing Somaliland [11].\n\nOn 6 January 2026, the AU Peace and Security Council, the AU's conflict-prevention body, declared the recognition null and void—without legal force—and demanded its immediate revocation [7]. Citing the AU principle of respecting borders inherited at independence, it urged dialogue inside Somalia instead [7]. That response shows diplomatic interdependence: neighboring states treat one contested border on the Red Sea as a test for stability across the continent [5, 7].",
+                "narration": "Regional institutions backed Somalia within days. On 26 December 2025, African Union (AU) Commission Chairperson Mahmoud Ali Youssouf rejected any recognition of Somaliland and warned of a \"dangerous precedent\" for peace across Africa [5]. The next day, the Intergovernmental Authority on Development (IGAD), the Horn of Africa's regional bloc, said unilateral recognition ran counter to the UN Charter [6]. At the UN Security Council, 14 of 15 members condemned Israel's move, while the United States said it had no announcement to make on recognizing Somaliland [2, 11].\n\nOn 6 January 2026, the AU Peace and Security Council, the AU's conflict-prevention body, declared the recognition null and void (without legal force) and demanded its immediate revocation [7]. Citing the AU principle of respecting borders inherited at independence, it urged dialogue inside Somalia instead [7, 8]. That response shows diplomatic interdependence: neighboring states treat one contested border on the Red Sea as a test for stability across the continent [5, 7].",
                 "focusQuestion": "What process could evaluate recognition claims without turning every disputed border into a security crisis?"
             }
         ],
@@ -1633,6 +1712,29 @@ export const AFRICA_CASES_2026 = [
                 "date": "2026-10",
                 "label": "After Somaliland's June embassy opening in Israel, Israel's first ambassador presents credentials in Hargeisa alongside an embassy cornerstone ceremony (announced 1 November 2026).",
                 "sourceUrl": "https://www.aljazeera.com/news/2026/11/1/israels-first-ambassador-to-somaliland-presents-credentials-in-hargeisa"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "26 December 2025",
+                "unit": "first recognition",
+                "label": "Joint declaration formalizing Israel's recognition of Somaliland as the first UN member state to do so",
+                "asOf": "26 December 2025",
+                "sourceUrl": "https://www.horndiplomat.com/israel-officially-recognizes-somaliland-as-sovereign-state/"
+            },
+            {
+                "value": "14 of 15",
+                "unit": "UNSC members",
+                "label": "UN Security Council members condemning unilateral recognition at the emergency session",
+                "asOf": "29 December 2025",
+                "sourceUrl": "https://www.aljazeera.com/news/2025/12/30/un-security-council-members-condemn-israels-recognition-of-somaliland"
+            },
+            {
+                "value": "above 200,000",
+                "unit": "people displaced",
+                "label": "Estimated displacement from fighting in contested Las Anod / Laascaanood according to local hospital data",
+                "asOf": "May 2023",
+                "sourceUrl": "https://www.aljazeera.com/features/2023/5/10/conflict-in-disputed-las-anod-dims-somalilands-diplomatic-dreams"
             }
         ],
         "actorMap": {
@@ -2384,7 +2486,7 @@ export const AFRICA_CASES_2026 = [
             {
                 "stage": "The formal decision",
                 "rating": "STRONG",
-                "evidence": "On 31 October 2025, regulators approved ending six-tier emergency tariffs from 1 November—cutting the top residential rate by 46%—and on 14 October 2026 river managers cut Kariba's 2027 water allocation to 23 billion cubic metres.",
+                "evidence": "On 31 October 2025, regulators approved ending six-tier emergency tariffs from 1 November, cutting the top residential rate by 46%, and on 14 October 2026 river managers cut Kariba's 2027 water allocation to 23 billion cubic metres.",
                 "sourceUrls": [
                     "https://www.erb.org.zm/wp-content/uploads/PressStatements/Press-Statement_ZESCO_2025-10-31.pdf",
                     "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/"
@@ -2779,7 +2881,7 @@ export const AFRICA_CASES_2026 = [
                     "type": "pressure",
                     "side": -0.24,
                     "noShadow": true,
-                    "text": "The Zambezi River Authority set the combined 2027 Kariba water allocation at 23 billion cubic metres—giving ZESCO 11.5 billion cubic metres—down from 36 billion combined in 2026.",
+                    "text": "The Zambezi River Authority set the combined 2027 Kariba water allocation at 23 billion cubic metres (giving ZESCO 11.5 billion cubic metres), down from 36 billion combined in 2026.",
                     "sourceUrl": "https://www.newzimbabwe.com/kariba-power-water-allocation-slashed-to-23-billion-cubic-metres-for-2027/",
                     "steps": [
                         4,
@@ -3074,7 +3176,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2025-10-31",
-                "narration": "On 16 September 2024 in Lusaka, Tindor Sikunyongana, a small welding-business owner, ran a diesel generator during drought blackouts [9]. Generator fuel was costly, and he could not always afford it [9]. \"Only God knows when this crisis will end,\" he said, as his generator ran out of diesel and spluttered to a halt [9]. Across Zambia, daily power cuts reached 21 hours [10, 12].\n\nNationwide load-shedding lasted from 8 March 2024 until November 2025 [1]. On 31 October 2025, the Energy Regulation Board approved ending emergency tariffs effective the next day [6]. Its order cut the highest residential rate by 46% [6]. It kept a lifeline tariff—a cheaper rate on basic monthly power for low-use homes [6]. It also rejected ZESCO's plan to tie lifeline eligibility to neighbourhood location as unfair [6]. Yet in December 2025, Lukwesa Musonda, a programme officer at the Jesuit Centre for Theological Reflection, reported continuing urban outages [15]. Legitimacy—public acceptance that authority and rules are rightful—depends on dependable power reaching homes and workshops.",
+                "narration": "On 16 September 2024 in Lusaka, Tindor Sikunyongana, a small welding-business owner, ran a diesel generator during drought blackouts. Generator fuel was costly, and he could not always afford it. \"Only God knows when this crisis will end,\" he said, as his generator ran out of diesel and spluttered to a halt [9]. Across Zambia, daily power cuts reached 21 hours [10, 12].\n\nNationwide load-shedding lasted from 8 March 2024 until November 2025 [1]. On 31 October 2025, the Energy Regulation Board approved ending emergency tariffs effective the next day, cutting the highest residential rate by 46%. It kept a lifeline tariff, a cheaper rate on basic monthly power for low-use homes, and rejected ZESCO's plan to tie lifeline eligibility to neighbourhood location as unfair [6]. Yet in December 2025, Lukwesa Musonda, a programme officer at the Jesuit Centre for Theological Reflection, reported continuing urban outages [15]. Public legitimacy, meaning acceptance that authority and rules are rightful, depends on dependable power reaching homes and workshops.",
                 "focusQuestion": "Why did ending official load-shedding and emergency tariffs still leave urban families and small workshops questioning electricity reliability?"
             },
             {
@@ -3084,7 +3186,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2024-10-10",
-                "narration": "On 10 October 2024 in Lusaka, ZESCO, Zambia's state utility, signed an approximately US$50 million deal backed by GreenCo and First Quantum Minerals to import emergency electricity from South Africa [13]. Under the deal, 40 megawatts of an initial 125 megawatts would go to First Quantum's mining operations [13]. The remaining supply would enter the national grid [13]. Earlier in 2024, a solar plant had opened in Kitwe serving nearby copper mines [10].\n\nIn May 2026, a World Bank economic update reported that mining consumes half of Zambia's electricity [3]. Grid priority and backup supplies shielded mines while small firms and public services suffered [3]. In September 2025, Antonio Mwanza, leader of the Democratic Progressive Party, criticised Zambia's 2024 open access rules, which let private traders move power across the state grid for a fee [14]. He argued those deals supplied mines while leaving ZESCO with thin transmission fees [14]. Power—the ability to shape outcomes through control over key resources—kept export mines supplied ahead of small workshops.",
+                "narration": "On 10 October 2024 in Lusaka, ZESCO, Zambia's state utility, signed an approximately US$50 million deal backed by GreenCo and First Quantum Minerals to import emergency electricity from South Africa. Under the deal, 40 megawatts of an initial 125 megawatts would go to First Quantum's mining operations, while the remaining supply entered the national grid [13]. Earlier in 2024, a solar plant had opened in Kitwe serving nearby copper mines [10].\n\nIn May 2026, a World Bank economic update reported that mining consumes half of Zambia's electricity [3]. Grid priority and backup supplies shielded mines while small firms and public services suffered [3]. In September 2025, Antonio Mwanza, leader of the Democratic Progressive Party, criticised Zambia's 2024 open access rules, which let private traders move power across the state grid for a fee [14]. He argued those deals supplied mines while leaving ZESCO with thin transmission fees [14]. Control over capital and grid priority gave export mines the power to stay supplied ahead of small workshops.",
                 "focusQuestion": "What gave copper mines better access to scarce electricity during the drought than small businesses and households?"
             },
             {
@@ -3094,7 +3196,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-10-27",
-                "narration": "On 27 October 2026 in Lusaka, Arnold Simwaba, a senior official at the Ministry of Energy, addressed a consultative meeting organised by the Centre for Trade Policy and Development [5]. He reported that reforms had lifted installed capacity to 4,722 megawatts [5]. Zambia had also met its 1,000-megawatt solar target [5]. Net metering, which lets homes and businesses sell excess solar electricity into the national grid, expanded as well [1, 5].\n\nDespite subsidized rural connections, the World Bank reported in May 2026 that over 10 million Zambians lacked electricity [1, 3]. In an interview published on 23 November 2026, Matanda Mwewa, president of the Solar Industry Association of Zambia, opposed a 6 November budget proposal [17]. The proposal would remove customs-duty exemptions and value-added-tax relief on solar equipment [17]. Mwewa warned higher costs would hurt families and rural farmers [17]. Sovereignty—a state's legal authority to govern and tax within its borders—faces trade-offs when proposed tax changes risk raising household solar costs.",
+                "narration": "On 27 October 2026 in Lusaka, Arnold Simwaba, a senior official at the Ministry of Energy, addressed a consultative meeting organised by the Centre for Trade Policy and Development. He reported that reforms had lifted installed capacity to 4,722 megawatts and met Zambia's 1,000-megawatt solar target [5]. Net metering, which lets homes and businesses sell excess solar electricity into the national grid, expanded as well [1, 5].\n\nDespite subsidized rural connections, the World Bank reported in May 2026 that over 10 million Zambians lacked electricity [1, 3]. In an interview published on 23 November 2026, Matanda Mwewa, president of the Solar Industry Association of Zambia, opposed a 6 November budget proposal. It would remove customs-duty exemptions and value-added-tax relief on solar equipment, which Mwewa warned would hurt families and rural farmers [17]. Fiscal sovereignty faces sharp trade-offs when exercising the legal authority to tax risks raising household solar costs.",
                 "focusQuestion": "Why did Zambia's solar association warn that removing equipment tax incentives could slow rural electrification?"
             },
             {
@@ -3104,7 +3206,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-11-24",
-                "narration": "On 24 November 2026 at the Zambezi River Authority headquarters in Lusaka, Peter Kapala, Zambia's electricity minister, told officials, \"As was forecasted in July and August, Zambia is experiencing another El Nino drought\" [18]. A day earlier, usable water storage in Lake Kariba had receded to 29.05% [2]. The bilateral river authority regulates that shared reservoir [7].\n\nOn 14 October 2026, acting after an August regional climate forecast, the bilateral authority cut Kariba's combined 2027 power water allocation [11]. It lowered the cap from 36 billion cubic metres to 23 billion cubic metres [11]. That 2027 volume will be shared equally between both countries' utilities [11]. Meanwhile, on 5 November 2026, Kapala told lawmakers that a grant-backed transmission line to Tanzania and Kenya will enable Zambia to trade up to 500 megawatts once completed [16]. Interdependence—mutual reliance among states across borders—ties Zambia's electricity recovery to shared river water and neighbours' grids.",
+                "narration": "On 24 November 2026 at the Zambezi River Authority headquarters in Lusaka, Peter Kapala, Zambia's electricity minister, told officials, \"As was forecasted in July and August, Zambia is experiencing another El Nino drought\" [18]. A day earlier, usable water storage in Lake Kariba had receded to 29.05% [2]. The bilateral river authority regulates that shared reservoir [7].\n\nOn 14 October 2026, acting after an August regional climate forecast, the bilateral authority lowered Kariba's combined 2027 power water allocation from 36 billion to 23 billion cubic metres. That 2027 volume will be shared equally between both countries' utilities [11]. Meanwhile, on 5 November 2026, Kapala told lawmakers that a grant-backed transmission line to Tanzania and Kenya will enable Zambia to trade up to 500 megawatts once completed [16]. Cross-border interdependence ties Zambia's electricity recovery directly to shared river water and neighbours' grids.",
                 "focusQuestion": "How do shared Kariba water caps and regional transmission lines make Zambia's electricity recovery a cross-border test?"
             }
         ],
@@ -3171,7 +3273,7 @@ export const AFRICA_CASES_2026 = [
         "confidence": "high",
         "uncertainty": "Cumulative casualty and prosecution totals stay disputed across overlapping monitors: KNCHR recorded at least 60 deaths in the 2024 unrest and IPOA registered 60 killings with only two cases placed before court by April 2025, alongside 65 IPOA-recorded deaths in June–July 2025 and four in May 2026. Whether Nairobi secures a new IMF deal before the August 2027 elections remains open.",
         "sensitivity": "high",
-        "editorialCaution": "Distinguish constitutional stages—President Ruto withheld assent and referred reservations under Article 115(1)(b) on 26 June 2024 before the National Assembly voted to delete all clauses under Article 115(2) on 25 July 2024—from later selective taxes under the December 2024 Tax Laws (Amendment) Act, and keep monitor counts disaggregated.",
+        "editorialCaution": "Distinguish constitutional stages (President Ruto withheld assent and referred reservations under Article 115(1)(b) on 26 June 2024 before the National Assembly voted to delete all clauses under Article 115(2) on 25 July 2024) from later selective taxes under the December 2024 Tax Laws (Amendment) Act, and keep monitor counts disaggregated.",
         "featured": true,
         "reviewCadenceDays": 90,
         "reviewBy": "2027-02-22",
@@ -3435,7 +3537,7 @@ export const AFRICA_CASES_2026 = [
                     "id": "gen-z-protesters",
                     "name": "Kenyan protesters",
                     "level": "local",
-                    "role": "Demonstrators across Nairobi, Eldoret, Mombasa, and other towns—including December 2024 anti-abduction marches in which KNCHR logged 53 arrests nationwide, with 16 in Eldoret.",
+                    "role": "Demonstrators across Nairobi, Eldoret, Mombasa, and other towns, including December 2024 anti-abduction marches in which KNCHR logged 53 arrests nationwide, with 16 in Eldoret.",
                     "sourceUrl": "https://www.knchr.org/Articles/ArtMID/2432/ArticleID/1214/Statement-on-the-Protests-against-Abductions-and-Enforced-Disappearances-in-Kenya",
                     "location": {
                         "kind": "area",
@@ -3513,7 +3615,7 @@ export const AFRICA_CASES_2026 = [
                     "type": "pressure",
                     "side": -0.24,
                     "noShadow": true,
-                    "text": "After demonstrators protested US$2.7 billion in proposed taxes—including bread, cooking oil, and 2.5% car levies—and breached Parliament on 25 June 2024, President William Ruto declined to sign the bill.",
+                    "text": "After demonstrators protested US$2.7 billion in proposed taxes (including bread, cooking oil, and 2.5% car levies) and breached Parliament on 25 June 2024, President William Ruto declined to sign the bill.",
                     "sourceUrl": "https://www.reuters.com/world/africa/kenyas-finance-bill-why-has-it-triggered-protests-2024-06-25/",
                     "steps": [
                         1,
@@ -3661,7 +3763,7 @@ export const AFRICA_CASES_2026 = [
                 {
                     "key": "2",
                     "shortLabel": "Cabinet bargain",
-                    "note": "Not drawn: On 24 July 2024, Ruto nominated four Raila Odinga ODM allies—including John Mbadi for finance—which activist Boniface Mwangi dismissed as co-optation (Reuters). The Court of Appeal voided the 2023 Finance Act over procedural flaws (BBC).",
+                    "note": "Not drawn: On 24 July 2024, Ruto nominated four Raila Odinga ODM allies (including John Mbadi for finance), which activist Boniface Mwangi dismissed as co-optation (Reuters). The Court of Appeal voided the 2023 Finance Act over procedural flaws (BBC).",
                     "levels": [
                         "local",
                         "state"
@@ -3876,7 +3978,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2024-07-25",
-                "narration": "On 25 June 2024, young demonstrators breached Parliament's gates in Nairobi moments after lawmakers approved Kenya's annual finance bill. The package sought US$2.7 billion in new taxes while news reports placed public debt at 68% of GDP—total national economic output. Dropping proposed bread and car levies on 18 June failed to quiet street anger [3]. Police and security forces killed at least 60 people during June and July according to the Kenya National Commission on Human Rights (KNCHR) [15].\n\nForced onto the defensive, President William Ruto declined to sign the bill [3]. Under Kenya's constitutional veto procedure, returning legislation with written reservations lets a simple parliamentary majority delete every clause. Lawmakers accepted Ruto's reservation on 25 July, turning street pressure into formal rejection [2]. The reversal showed that legitimacy—public acceptance of rightful authority—cannot rest on a parliamentary majority alone when citizens reject new taxes.",
+                "narration": "On 25 June 2024, young demonstrators breached Parliament's gates in Nairobi moments after lawmakers approved Kenya's annual finance bill. The package sought US$2.7 billion in new taxes while news reports placed public debt at 68% of GDP (total national economic output). Dropping proposed bread and car levies on 18 June failed to quiet street anger [3]. Police and security forces killed at least 60 people during June and July according to the Kenya National Commission on Human Rights (KNCHR) [15].\n\nForced onto the defensive, President William Ruto declined to sign the bill [3]. Under Kenya's constitutional veto procedure, returning legislation with written reservations lets a simple parliamentary majority delete every clause. Lawmakers accepted Ruto's reservation on 25 July, turning street pressure into formal rejection [2]. The reversal showed that legitimacy, public acceptance of rightful authority, cannot rest on a parliamentary majority alone when citizens reject new taxes.",
                 "focusQuestion": "When voters view a tax package as regressive and unaccountable, does legislative approval still equal political legitimacy?"
             },
             {
@@ -3886,7 +3988,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2024-07-24",
-                "narration": "On 11 July 2024, President Ruto dismissed nearly his entire cabinet on television after weeks of deadly street protests. Even though Ruto had rejected the finance bill, demonstrators kept demanding resignations and accountability [7]. Unlike older Kenyan campaigns led by party elders, Gen Z activists mobilized online across ethnic divides. Because protesters organized without party brokers, the presidency could not end unrest through quiet backroom deals [8].\n\nRuto turned to coalition politics to steady his administration. On 24 July, he nominated four allies of opposition leader Raila Odinga from the Orange Democratic Movement (ODM), tapping John Mbadi for finance. Activist Boniface Mwangi dismissed the pact as co-optation—pulling rivals into office without reform [8]. Appellate judges soon voided the 2023 finance law over procedural flaws, and budget officials warned losing both measures threatened a US$3.8 billion shortfall [8, 9]. Street mobilization and court rulings thus constrained executive power—a president's capacity to enact fiscal policy.",
+                "narration": "On 11 July 2024, President Ruto dismissed nearly his entire cabinet on television after weeks of deadly street protests. Even though Ruto had rejected the finance bill, demonstrators kept demanding resignations and accountability [7]. Unlike older Kenyan campaigns led by party elders, Gen Z activists mobilized online across ethnic divides. Because protesters organized without party brokers, the presidency could not end unrest through quiet backroom deals [8].\n\nRuto turned to coalition politics to steady his administration. On 24 July, he nominated four allies of opposition leader Raila Odinga from the Orange Democratic Movement (ODM), tapping John Mbadi for finance. Activist Boniface Mwangi dismissed the pact as co-optation, pulling rivals into office without reform [8]. Appellate judges soon voided the 2023 finance law over procedural flaws, and budget officials warned losing both measures threatened a US$3.8 billion shortfall [8, 9]. Street mobilization and court rulings thus constrained executive power, a president's capacity to enact fiscal policy.",
                 "focusQuestion": "How do leaderless digital movements maintain leverage when presidents respond with cross-party cabinet bargains?"
             },
             {
@@ -3896,7 +3998,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2025-03-17",
-                "narration": "In March 2025, Kenyan Treasury and International Monetary Fund (IMF) negotiators agreed to drop an expiring program's final review, forgoing a potential disbursement of roughly US$480 million. Earlier Treasury data had placed mid-2024 public debt at 65.7% of GDP, just below news estimates [11]. To replace the vetoed bill after canceling bread and car levies, Ruto signed a revised tax statute in December 2024 [3, 10]. That law imposed a top-up when large multinationals pay below a 15% effective tax rate, replaced earlier digital rules, and made health and housing levies tax-deductible.\n\nDropping that review ended work on the outgoing program ahead of its April close, even as Nairobi pursued a new IMF facility. Looking toward 2026 financing, officials also sought around US$400 million from the World Bank alongside African Development Bank (AfDB) talks [11, 17]. External debt conditions sharply narrowed Kenya's domestic tax choices, illustrating interdependence—reliance on global creditors whose terms bind sovereign budgets.",
+                "narration": "In March 2025, Kenyan Treasury and International Monetary Fund (IMF) negotiators agreed to drop an expiring program's final review, forgoing a potential disbursement of roughly US$480 million. Earlier Treasury data had placed mid-2024 public debt at 65.7% of GDP, just below news estimates [11]. To replace the vetoed bill after canceling bread and car levies, Ruto signed a revised tax statute in December 2024 [3, 10]. That law imposed a top-up when large multinationals pay below a 15% effective tax rate, replaced earlier digital rules, and made health and housing levies tax-deductible.\n\nDropping that review ended work on the outgoing program ahead of its April close, even as Nairobi pursued a new IMF facility. Looking toward 2026 financing, officials also sought around US$400 million from the World Bank alongside African Development Bank (AfDB) talks [11, 17]. External debt conditions sharply narrowed Kenya's domestic tax choices, illustrating interdependence, as global creditors' terms bind sovereign budgets.",
                 "focusQuestion": "How tightly do sovereign bond markets and IMF targets constrain a democratic government's domestic tax choices?"
             },
             {
@@ -3906,7 +4008,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2025-06-25",
-                "narration": "In June 2025, citizens rallied nationwide after teacher and blogger Albert Ojwang died from alleged torture in custody following a 7 June arrest. Protesters were already angry over stalled justice for earlier police killings. An April 2025 update from the Independent Policing Oversight Authority (IPOA) listed 60 earlier protest killings. Just two cases had reached court, while rights groups counted at least 26 missing [4]. Anti-abduction marches in December 2024 also brought 53 arbitrary arrests logged by KNCHR [5].\n\nLethal policing continued outpacing state remedies. June and July 2025 marches brought 65 more IPOA-logged deaths alongside broadcast blackouts cutting live television coverage [1, 4]. United Nations human-rights monitors pressed for independent investigations [6]. When Ruto appointed a victim compensation panel, the Kerugoya High Court quashed it and assigned compensation administration to KNCHR [4]. Compensation alone cannot rebuild legitimacy—public belief that state authority is rightful—while fatal police shootings seldom reach trial.",
+                "narration": "In June 2025, citizens rallied nationwide after teacher and blogger Albert Ojwang died from alleged torture in custody following a 7 June arrest. Protesters were already angry over stalled justice for earlier police killings. An April 2025 update from the Independent Policing Oversight Authority (IPOA) listed 60 earlier protest killings. Just two cases had reached court, while rights groups counted at least 26 missing [4]. Anti-abduction marches in December 2024 also brought 53 arbitrary arrests logged by KNCHR [5].\n\nLethal policing continued outpacing state remedies. June and July 2025 marches brought 65 more IPOA-logged deaths alongside broadcast blackouts cutting live television coverage [1, 4]. United Nations human-rights monitors pressed for independent investigations [6]. When Ruto appointed a victim compensation panel, the Kerugoya High Court quashed it and assigned compensation administration to KNCHR [4]. Compensation alone cannot rebuild legitimacy (public belief that state authority is rightful) while fatal police shootings seldom reach trial.",
                 "focusQuestion": "Can monetary compensation funds restore state legitimacy if independent oversight bodies rarely prosecute lethal policing?"
             },
             {
@@ -3916,11 +4018,11 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-08-10",
-                "narration": "In May 2026, nationwide fuel-price rallies killed four people across Kenya while transport strikes gridlocked Nairobi commuter corridors [13]. Days later, transport operators called off a planned strike resumption after securing a diesel cut above 4% [14]. From January 2025 onward, continuous tracking captured widespread unrest beyond youth demonstrations. Through June 2026, Amnesty International Kenya and Odipo Dev documented 1,292 protests nationwide. First-half rallies jumped 29% year-on-year, with live ammunition trailing only tear gas in recorded police weapons use [1].\n\nForce and budget rules clashed again on June's second protest anniversary. Police arrested 355 people nationwide during anniversary events [15]. Ahead of late-2026 talks, IMF staff recommended cutting tax exemptions instead of raising tax rates [16, 17]. Analysts at the Institute of Economic Affairs (IEA Kenya) urged multi-year tax laws following constitutional consultation duties [12]. Standoffs over tax policy keep testing sovereignty—a state's legal taxing authority constrained by street resistance.",
+                "narration": "In May 2026, nationwide fuel-price rallies killed four people across Kenya while transport strikes gridlocked Nairobi commuter corridors [13]. Days later, transport operators called off a planned strike resumption after securing a diesel cut above 4% [14]. From January 2025 onward, continuous tracking captured widespread unrest beyond youth demonstrations. Through June 2026, Amnesty International Kenya and Odipo Dev documented 1,292 protests nationwide. First-half rallies jumped 29% year-on-year, with live ammunition trailing only tear gas in recorded police weapons use [1].\n\nForce and budget rules clashed again on June's second protest anniversary. Police arrested 355 people nationwide during anniversary events [15]. Ahead of late-2026 talks, IMF staff recommended cutting tax exemptions instead of raising tax rates [16, 17]. Analysts at the Institute of Economic Affairs (IEA Kenya) urged multi-year tax laws following constitutional consultation duties [12]. Standoffs over tax policy keep testing sovereignty, as street resistance constrains the state's legal taxing authority.",
                 "focusQuestion": "What institutional reforms could align Kenya's constitutional rules on open, participatory budgets with its post-2024 fiscal reality?"
             }
         ],
-        "background": "Kenya's 2010 constitution guarantees peaceful assembly and requires public budgets to uphold openness, accountability, and genuine citizen consultation [5, 12]. Heavy domestic and foreign borrowing lifted total public debt past 65% of GDP—total national economic output—alongside lenders' 55% present-value sustainability benchmark measuring long-term debt in today's money [3, 11]. Successive administrations still relied on yearly tax hikes rather than deep spending cuts.\n\nPublic anger erupted in June 2024 after tax proposals targeted bread, cooking oil, and cars without cutting high-profile spending [3]. A multi-ethnic Gen Z movement organized online, breached Parliament, and pressured President William Ruto into withholding assent before lawmakers deleted every clause [2, 8]. Ruto then enacted revised taxes in December 2024 without the bread and car levies [10].\n\nCitizens carry lasting fiscal and human burdens. Unresolved protest killings, unmarked abductions, and stalled International Monetary Fund (IMF) talks left debt and accountability disputes open [4, 11, 17]. Surging fuel prices and deadly May 2026 marches kept Kenyans challenging state authority in the streets [1, 13].",
+        "background": "Kenya's 2010 constitution guarantees peaceful assembly and requires public budgets to uphold openness, accountability, and genuine citizen consultation [5, 12]. Heavy domestic and foreign borrowing lifted total public debt past 65% of GDP (total national economic output) alongside lenders' 55% present-value sustainability benchmark measuring long-term debt in today's money [3, 11]. Successive administrations still relied on yearly tax hikes rather than deep spending cuts.\n\nPublic anger erupted in June 2024 after tax proposals targeted bread, cooking oil, and cars without cutting high-profile spending [3]. A multi-ethnic Gen Z movement organized online, breached Parliament, and pressured President William Ruto into withholding assent before lawmakers deleted every clause [2, 8]. Ruto then enacted revised taxes in December 2024 without the bread and car levies [10].\n\nCitizens carry lasting fiscal and human burdens. Unresolved protest killings, unmarked abductions, and stalled International Monetary Fund (IMF) talks left debt and accountability disputes open [4, 11, 17]. Surging fuel prices and deadly May 2026 marches kept Kenyans challenging state authority in the streets [1, 13].",
         "backgroundSources": [
             "https://www.parliament.go.ke/index.php/node/22244",
             "https://www.reuters.com/world/africa/kenyas-finance-bill-why-has-it-triggered-protests-2024-06-25/",
@@ -3941,7 +4043,7 @@ export const AFRICA_CASES_2026 = [
             },
             {
                 "term": "Broad-based cabinet bargain",
-                "definition": "Executive strategy of bringing senior Raila Odinga ODM opposition figures into government—such as Finance Minister John Mbadi—to calm protest pressure.",
+                "definition": "Executive strategy of bringing senior Raila Odinga ODM opposition figures into government, such as Finance Minister John Mbadi, to calm protest pressure.",
                 "sourceUrl": "https://www.reuters.com/world/africa/kenyas-president-ruto-make-address-nation-later-wednesday-2024-07-24/"
             },
             {
@@ -3953,7 +4055,7 @@ export const AFRICA_CASES_2026 = [
         "debate": [
             {
                 "claimBy": "International Monetary Fund spokesperson Julie Kozack (29 October 2026) and Reuters debt reporting (27 June 2024)",
-                "claim": "With public debt estimated near 68% of GDP against a 55% present-value benchmark—measuring long-term debt in today's money—fiscal consolidation is unavoidable. The lender urged broadening the tax base rather than raising rates.",
+                "claim": "With public debt estimated near 68% of GDP against a 55% present-value benchmark (measuring long-term debt in today's money), fiscal consolidation is unavoidable. The lender urged broadening the tax base rather than raising rates.",
                 "counterBy": "Institute of Economic Affairs Kenya (13 May 2026) and street tax protesters (June 2024)",
                 "counterClaim": "Taxing everyday staples and repeatedly reversing finance rules breaks public trust. Economists urged three-year rate stability and adherence to constitutional open-budget consultation rules.",
                 "sourceUrls": [
@@ -3964,7 +4066,7 @@ export const AFRICA_CASES_2026 = [
             },
             {
                 "claimBy": "President William Ruto and Kenyan police (reported by Reuters, 25 June 2026)",
-                "claim": "Ruto acknowledged excessive police actions and cited 2 billion Kenyan shillings—worth US$15.5 million—allocated for protest victims. Police deployed razor-wire roadblocks outside Parliament on the second anniversary.",
+                "claim": "Ruto acknowledged excessive police actions and cited 2 billion Kenyan shillings (worth US$15.5 million) allocated for protest victims. Police deployed razor-wire roadblocks outside Parliament on the second anniversary.",
                 "counterBy": "Human Rights Watch (4 February 2026) and Kenya National Commission on Human Rights (KNCHR, 30 December 2024)",
                 "counterClaim": "Human Rights Watch cited just two cases reaching court out of 60 earlier protest killings. Monitors also logged 53 anti-abduction arrests in late 2024, while judges moved compensation under rights commissioners.",
                 "sourceUrls": [
@@ -3976,7 +4078,7 @@ export const AFRICA_CASES_2026 = [
             },
             {
                 "claimBy": "President William Ruto (11 and 24 July 2024 announcements)",
-                "claim": "Dismissing most cabinet ministers and nominating four opposition allies from the Orange Democratic Movement (ODM)—including John Mbadi to head the finance ministry—aimed to build a broad-based government.",
+                "claim": "Dismissing most cabinet ministers and nominating four opposition allies from the Orange Democratic Movement (ODM), including John Mbadi to head the finance ministry, aimed to build a broad-based government.",
                 "counterBy": "Activist Boniface Mwangi and July protesters (reported by Reuters, 24 July 2024)",
                 "counterClaim": "Protesters kept demanding resignations and deeper accountability rather than power-sharing. Boniface Mwangi condemned the coalition bargain as a betrayal creating what he called a government of national looting.",
                 "sourceUrls": [
@@ -4052,7 +4154,7 @@ export const AFRICA_CASES_2026 = [
         "essayBuilder": {
             "prompt": "Evaluate the extent to which grassroots youth movements in sovereign states can alter fiscal policy and executive accountability when opposed by external debt pressures and security forces.",
             "claim": "Leaderless youth movements can veto highly visible fiscal policies and compel cabinet or judicial checks, yet structural debt dependence and coercive security impunity constrain lasting transformation.",
-            "evidence": "Kenya's Gen Z movement forced President Ruto to pull the $2.7 billion 2024 Finance Bill—formally rejected by Parliament on 25 July 2024—and triggered cabinet dismissals, before transport strikes later extracted a >4% diesel cut in May 2026.",
+            "evidence": "Kenya's Gen Z movement forced President Ruto to pull the $2.7 billion 2024 Finance Bill (formally rejected by Parliament on 25 July 2024) and triggered cabinet dismissals, before transport strikes later extracted a >4% diesel cut in May 2026.",
             "counterClaim": "Nevertheless, Treasury revived multinational top-up and digital taxes in December 2024, IMF program talks stalled over debt pressures, and IPOA reported just two out of 60 registered 2024 killings in court by April 2025.",
             "judgment": "Overall, street mobilization effectively sets agendas and blocks overtly regressive bills, while institutional change in budgeting and policing depends on sustained judicial rulings, electoral pressure, and oversight enforcement.",
             "sourceUrls": [
@@ -4065,7 +4167,7 @@ export const AFRICA_CASES_2026 = [
         "timeline": [
             {
                 "date": "2024-07-24",
-                "label": "After firing nearly his entire cabinet, President Ruto nominates four ODM opposition allies—including Finance Minister John Mbadi—in a broad-based cabinet.",
+                "label": "After firing nearly his entire cabinet, President Ruto nominates four ODM opposition allies, including Finance Minister John Mbadi, in a broad-based cabinet.",
                 "sourceUrl": "https://www.reuters.com/world/africa/kenyas-president-ruto-make-address-nation-later-wednesday-2024-07-24/"
             },
             {
@@ -4142,10 +4244,10 @@ export const AFRICA_CASES_2026 = [
             "BiotechHub"
         ],
         "statusSummary": "Home to roughly eight million people living with HIV, South Africa relies on domestic budgets to supply 6.3 million residents with antiretroviral therapy [1, 7, 12]. United States cuts removed grants worth 17% of the HIV program excluding domestic drug purchases [10, 14]. Twelve specialized clinics closed, leaving more than 60,000 patients needing to register at state facilities [14]. Following a June 2026 lenacapavir rollout and Washington's exit announcement, American staff funding ends in March 2027 [1, 2, 13, 14].",
-        "whyItMatters": "South Africa demonstrates both the strength of constitutional accountability—courts forced leaders in 2002 to turn medicine access into an enforceable duty—and the fragility of relying on a single foreign donor for clinic counselors, testing, and marginalized-group outreach even when domestic taxpayers buy the pills [4, 10, 14].",
+        "whyItMatters": "South Africa demonstrates both the strength of constitutional accountability (courts forced leaders in 2002 to turn medicine access into an enforceable duty) and the fragility of relying on a single foreign donor for clinic counselors, testing, and marginalized-group outreach even when domestic taxpayers buy the pills [4, 10, 14].",
         "updatedAt": "2026-11-25",
         "confidence": "high",
-        "uncertainty": "Whether domestic budget reallocations can register 60,000+ former specialized clinic patients and absorb ~US$400 million in annual HIV prevention, data, and clinical staffing losses by 31 March 2027—and prevent modeled 2025–2028 mortality surges—remains uncertain.",
+        "uncertainty": "Whether domestic budget reallocations can register 60,000+ former specialized clinic patients and absorb ~US$400 million in annual HIV prevention, data, and clinical staffing losses by 31 March 2027, and prevent modeled 2025–2028 mortality surges, remains uncertain.",
         "sensitivity": "high",
         "editorialCaution": "Distinguish South Africa's domestically funded antiretroviral supply (roughly 6.3 million people on treatment out of ~7.9–8.15 million living with HIV) from PEPFAR-supported prevention, testing, research, and key-population clinics heavily disrupted in 2025–2026.",
         "featured": true,
@@ -4322,7 +4424,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2002-07-05",
-                "narration": "On 5 July 2002, the Treatment Action Campaign—backed by deputy chair Siphokazi Mthathi's affidavit—joined pediatrician Haroon Saloojee and the Children's Rights Centre to win a Johannesburg Constitutional Court order expanding HIV medicine for mothers [4, 5]. Under President Thabo Mbeki's administration, the health ministry had restricted free nevirapine to pilot clinics despite manufacturer offers [4, 10]. Supporting doctors and mothers filed hospital evidence demanding wider public access [4, 5]. The judges ruled unanimously that barring a safe, free medicine breached constitutional duties to realize public health rights [4].\n\nThe court ordered national ministers to widen hospital access without writing health budgets themselves [4]. Legitimacy—citizens' belief that state authority acts rightfully and accountably—grew because open constitutional courts checked harmful official denial [5]. Activists paired street marches with medical evidence to turn legal victories into working hospital care.",
+                "narration": "On 5 July 2002, the Treatment Action Campaign, backed by Siphokazi Mthathi's affidavit, joined pediatrician Haroon Saloojee and the Children's Rights Centre to win a Johannesburg Constitutional Court order expanding HIV medicine for mothers [4, 5]. Under President Thabo Mbeki's administration, the health ministry had restricted free nevirapine to pilot clinics despite manufacturer offers [4, 10]. Supporting doctors and mothers filed hospital evidence demanding wider public access [4, 5]. The judges ruled unanimously that barring a safe, free medicine breached constitutional duties to realize public health rights [4].\n\nThe court ordered national ministers to widen hospital access without writing health budgets themselves [4]. Public legitimacy grew because open constitutional courts checked harmful official denial, reinforcing citizens' belief that state authority acts rightfully and accountably [5]. Activists paired street marches with medical evidence to turn legal victories into working hospital care.",
                 "focusQuestion": "How did civil society litigation in 2002 turn constitutional health rights into concrete medicine access across public hospitals?"
             },
             {
@@ -4332,7 +4434,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2016",
-                "narration": "In KwaNobuhle in the Eastern Cape, activist Anele Yawa joined the Treatment Action Campaign in 2002, years before branches later built structured clinic monitoring [5]. Expanded maternal HIV care lowered early infant transmission nationwide to approximately 1.4% by 2016 [6]. Across South Africa, daily antiretroviral therapy eventually reached 6.3 million patients while local taxpayers paid for nearly every tablet [7, 12]. By 2024, annual AIDS-related deaths had fallen 81% from their crisis peak [7].\n\nBuilding the world's largest public HIV treatment system anchored real sovereign capability inside ordinary neighborhood hospitals and rural clinics [2, 10]. Sovereignty—supreme governing authority inside state territory—expanded beyond passing parliamentary statutes to funding and delivering medicine directly [10]. Even so, leaving community counselors, testing staff, and data systems to external donors created a hidden vulnerability [3, 14].",
+                "narration": "In KwaNobuhle in the Eastern Cape, activist Anele Yawa joined the Treatment Action Campaign in 2002, years before branches later built structured clinic monitoring [5]. Expanded maternal HIV care lowered early infant transmission nationwide to approximately 1.4% by 2016 [6]. Across South Africa, daily antiretroviral therapy eventually reached 6.3 million patients while local taxpayers paid for nearly every tablet [7, 12]. By 2024, annual AIDS-related deaths had fallen 81% from their crisis peak [7].\n\nBuilding the world's largest public HIV treatment system anchored real sovereign capability inside ordinary neighborhood hospitals and rural clinics [2, 10]. State sovereignty expanded beyond passing parliamentary statutes to funding and delivering medicine directly across the country [10]. Even so, leaving community counselors, testing staff, and data systems to external donors created a hidden vulnerability [3, 14].",
                 "focusQuestion": "If South Africa buys nearly all of its HIV tablets domestically, why did losing outside grants still shake clinics?"
             },
             {
@@ -4342,8 +4444,8 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2025-02-07",
-                "narration": "Early in 2025, an HIV educator using the pseudonym Melokuhle walked into her busy clinic for prevention pills and found counseling stations gone [13]. An overworked nurse explained that clinic staff now gave rapid HIV tests only when patients explicitly asked [13]. Soon after freezing global aid in January, United States President Donald Trump cut South African grants in February 2025 [8, 12]. Limited waivers preserved preventive pills mainly for pregnant and breastfeeding women while cutting wider outreach, pushing the Anova Health Institute to lay off 3,000 staff [8, 10].\n\nWashington funded 17% of South Africa's HIV response excluding drug purchases yet paid for clinics, data teams, and educators [3, 14]. Power—the ability to reshape other actors' choices through financial leverage—allowed foreign officials to disrupt community outreach overnight [8]. Domestic court orders could not compel a foreign government to keep signing grant checks.",
-                "focusQuestion": "How can losing just 17% of program funding—excluded from antiretroviral drug purchases—cripple prevention and key-population services?"
+                "narration": "Early in 2025, an HIV educator using the pseudonym Melokuhle walked into her busy clinic for prevention pills and found counseling stations gone [13]. An overworked nurse explained that clinic staff now gave rapid HIV tests only when patients explicitly asked [13]. Soon after freezing global aid in January, United States President Donald Trump cut South African grants in February 2025 [8, 12]. Limited waivers preserved preventive pills mainly for pregnant and breastfeeding women while cutting wider outreach, pushing the Anova Health Institute to lay off 3,000 staff [8, 10].\n\nWashington funded 17% of South Africa's HIV response excluding drug purchases yet paid for clinics, data teams, and educators [3, 14]. Financial leverage gave foreign officials the power to reshape local choices and disrupt community outreach overnight [8]. Domestic court orders could not compel a foreign government to keep signing grant checks.",
+                "focusQuestion": "How can losing just 17% of program funding (excluding antiretroviral drug purchases) cripple prevention and key-population services?"
             },
             {
                 "nodeId": "BiotechHub",
@@ -4352,7 +4454,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-06-05",
-                "narration": "On 5 June 2026, Jane Mndebele stepped onto a stage in Secunda as Health Minister Aaron Motsoaledi gave her South Africa's first lenacapavir injection under its new national prevention programme [2]. Health officials stocked the free twice-yearly prevention medicine across 360 public clinics in six high-burden provinces [1, 2]. Health planners aim to reach one million high-risk users during the initial rollout phase [1, 2]. When Washington withheld bilateral doses, South Africa co-financed starter supplies with the Global Fund and philanthropic donors ahead of expected US$40 annual generics in 2027 [2, 11].\n\nModern HIV prevention binds neighborhood public clinics tightly to international patents, pooled grants, and trials [2, 3]. Interdependence—mutual cross-border reliance on shared capacity—linked United States laboratory research, local trial volunteers, and multilateral funds [1, 2]. Abrupt United States cuts halted university clinical studies even as twice-yearly injections launched [3, 10].",
+                "narration": "On 5 June 2026, Jane Mndebele stepped onto a stage in Secunda as Health Minister Aaron Motsoaledi gave her South Africa's first lenacapavir injection under its new national prevention programme [2]. Health officials stocked the free twice-yearly prevention medicine across 360 public clinics in six high-burden provinces [1, 2]. Health planners aim to reach one million high-risk users during the initial rollout phase [1, 2]. When Washington withheld bilateral doses, South Africa co-financed starter supplies with the Global Fund and philanthropic donors ahead of expected US$40 annual generics in 2027 [2, 11].\n\nModern HIV prevention binds neighborhood public clinics tightly to international patents, pooled grants, and trials [2, 3]. Cross-border interdependence linked United States laboratory research, local trial volunteers, and multilateral funds in a shared prevention network [1, 2]. Abrupt United States cuts halted university clinical studies even as twice-yearly injections launched [3, 10].",
                 "focusQuestion": "What does South Africa's Secunda lenacapavir launch reveal about global health interdependence when bilateral aid breaks down?"
             },
             {
@@ -4362,7 +4464,7 @@ export const AFRICA_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2027-03-31",
-                "narration": "On 18 June 2026, the United States State Department announced a permanent exit from HIV aid in South Africa after ending bilateral talks [12, 13]. While Washington signed health agreements elsewhere, disputes over land reform and foreign policy left South Africa excluded [12, 13]. Twelve specialized clinics for marginalized groups closed, leaving more than 60,000 displaced patients needing care at already strained state facilities [14]. Final United States support for critical health staff ends on 31 March 2027, leaving Pretoria to replace lost clinics [12, 14]. Total donor losses once programs close could near US$400 million yearly [14].\n\nGovernment modeling warns that unreplaced aid cuts could cause up to 65,000 additional deaths by 2028 [14]. Legitimacy—public trust that leaders protect vulnerable citizens fairly—weakens when stigma drives marginalized residents away from care [10]. Constitutional health promises hold only if state clinics keep community counselors staffed.",
+                "narration": "On 18 June 2026, the United States State Department announced a permanent exit from HIV aid in South Africa after ending bilateral talks [12, 13]. While Washington signed health agreements elsewhere, disputes over land reform and foreign policy left South Africa excluded [12, 13]. Twelve specialized clinics for marginalized groups closed, leaving more than 60,000 displaced patients needing care at already strained state facilities [9, 14]. Final United States support for critical health staff ends on 31 March 2027, leaving Pretoria to replace lost clinics [12, 14]. Total donor losses once programs close could near US$400 million yearly [14].\n\nGovernment modeling warns that unreplaced aid cuts could cause up to 65,000 additional deaths by 2028 [14]. Public legitimacy weakens when stigma drives marginalized residents away from care and erodes trust that leaders protect vulnerable citizens fairly [10]. Constitutional health promises hold only if state clinics keep community counselors staffed.",
                 "focusQuestion": "Can Pretoria absorb the ~US$400 million PEPFAR gap by March 2027 without losing high-risk groups to clinic stigma and congestion?"
             }
         ],
@@ -4393,7 +4495,7 @@ export const AFRICA_CASES_2026 = [
         "keyTerms": [
             {
                 "term": "Justiciable socio-economic right",
-                "definition": "A constitutional right—such as access to healthcare services under South Africa's Bill of Rights—that courts can enforce against the executive by ordering reasonable policy action.",
+                "definition": "A constitutional right, such as access to healthcare services under South Africa's Bill of Rights, that courts can enforce against the executive by ordering reasonable policy action.",
                 "sourceUrl": "https://www.saflii.org/za/cases/ZACC/2002/15.html"
             },
             {
@@ -4413,7 +4515,7 @@ export const AFRICA_CASES_2026 = [
             },
             {
                 "term": "Key populations",
-                "definition": "Marginalized groups at elevated HIV risk—including sex workers, LGBTQ+ communities, and people who inject drugs—frequently reliant on donor-funded drop-in clinics.",
+                "definition": "Marginalized groups at elevated HIV risk, including sex workers, LGBTQ+ communities, and people who inject drugs, frequently reliant on donor-funded drop-in clinics.",
                 "sourceUrl": "https://hsph.harvard.edu/news/what-the-end-of-pepfar-funding-could-mean-for-south-africas-hiv-response/"
             }
         ],
@@ -4517,7 +4619,7 @@ export const AFRICA_CASES_2026 = [
             "prompt": "To what extent can constitutional courts and civil society movements secure socio-economic rights when implementation also depends on external donors?",
             "claim": "Constitutional courts and mobilized activists can compel domestic policy change and budget prioritization, but they cannot shield public health systems from abrupt foreign aid withdrawals.",
             "evidence": "After the Constitutional Court lifted pilot restrictions on maternal nevirapine in July 2002, domestic care expanded steadily. Treatment reached 6.3 million patients by 2024, early transmission fell to ~1.4% by 2016, and Secunda launched lenacapavir shots in June 2026.",
-            "counterClaim": "However, 2025–2026 US executive cuts stripped 17% of HIV budgets excluding drug purchases—closing twelve clinics and requiring over 60,000 patients to register at state facilities—while remaining US personnel support ends on 31 March 2027.",
+            "counterClaim": "However, 2025–2026 US executive cuts stripped 17% of HIV budgets excluding drug purchases, closing twelve clinics and requiring over 60,000 patients to register at state facilities, while remaining US personnel support ends on 31 March 2027.",
             "judgment": "Overall, domestic constitutional accountability secures core drug supply and institutional legitimacy, while durable health rights still require resilient local staffing and diversified multilateral partnerships.",
             "sourceUrls": [
                 "https://www.sanews.gov.za/south-africa/lenacapavir-marks-new-era-south-africas-hiv-prevention-efforts",

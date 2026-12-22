@@ -31,7 +31,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             "UN_OPEC",
             "USA"
         ],
-        "statusSummary": "As reviewed on 21 December 2026, the International Court of Justice had concluded public merits hearings (4–11 May 2026) over the 159,500 square kilometres of the Essequibo region—roughly two-thirds of Guyana's territory—with its final judgment still pending. At the Hague hearings, Guyana asked judges to confirm the 1899 Arbitral Award as binding, while Venezuelan acting President Delcy Rodríguez maintained Caracas does not accept compulsory ICJ jurisdiction and favors bilateral talks under the 1966 Geneva Agreement. Offshore stakes kept climbing in late 2026 as Stabroek block production crossed 1 billion barrels in September and November's Uaru startup set installed capacity on track for 1.1 million barrels per day, while Guyana's foreign minister ruled out bilateral territorial talks in November after CARICOM reaffirmed support for the judicial process.",
+        "statusSummary": "As reviewed on 21 December 2026, the International Court of Justice had concluded public merits hearings (4–11 May 2026) over the 159,500 square kilometres of the Essequibo region (roughly two-thirds of Guyana's territory), with its final judgment still pending. At the Hague hearings, Guyana asked judges to confirm the 1899 Arbitral Award as binding, while Venezuelan acting President Delcy Rodríguez maintained Caracas does not accept compulsory ICJ jurisdiction and favors bilateral talks under the 1966 Geneva Agreement. Offshore stakes kept climbing in late 2026 as Stabroek block production crossed 1 billion barrels in September and November's Uaru startup set installed capacity on track for 1.1 million barrels per day, while Guyana's foreign minister ruled out bilateral territorial talks in November after CARICOM reaffirmed support for the judicial process.",
         "whyItMatters": "The dispute tests whether international adjudication and regional solidarity can settle a resource-rich border conflict when one party rejects the court's authority and domestic politics reward nationalist claims.",
         "updatedAt": "2026-12-21",
         "confidence": "high",
@@ -121,7 +121,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         ],
         "supplementalSources": [
             {
-                "title": "Verbatim Record CR 2026/28 — Public sitting held on Friday 8 May 2026 (Guyana v. Venezuela)",
+                "title": "Verbatim Record CR 2026/28: Public sitting held on Friday 8 May 2026 (Guyana v. Venezuela)",
                 "publisher": "International Court of Justice",
                 "publishedAt": "2026-05-08",
                 "url": "https://www.icj-cij.org/sites/default/files/case-related/171/171-20260508-ora-01-00-bi.pdf",
@@ -192,7 +192,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2025-05",
-                "narration": "In Upper Mazaruni's Kako village, Amerindian leaders hold collective Guyanese land titles inside a territory that Venezuelan schoolbooks shade as their own [8, 9]. Covering 159,500 square kilometres—roughly two-thirds of Guyana—Essequibo is home to about 125,000 of Guyana's 800,000 people and most of the country's 100-plus Indigenous land titles [7, 9, 12]. When Caracas moved to create a \"Guayana Esequiba\" state and hold May 2025 regional elections for it, Kako residents feared decades-long land-titling struggles would vanish overnight [7, 9].\n\nAcross the border, Essequibo holds deep symbolic weight—represented since 2006 by an eighth star on Venezuela's flag—yet Venezuelans divide over method [8]. Government candidates called the 2025 vote an honor, while Venezuelan opposition rights advocate Orlando Moreno argued the claim should be pursued by jurists at the world court without armed conflict [8]. Competing historical narratives collide with the lived citizenship of Essequibo residents, leaving any unilateral annexation short of local legitimacy.",
+                "narration": "In Upper Mazaruni's Kako village, Amerindian leaders hold collective Guyanese land titles inside a territory that Venezuelan schoolbooks shade as their own [8, 9]. Covering 159,500 square kilometres (roughly two-thirds of Guyana), Essequibo is home to about 125,000 of Guyana's 800,000 people and most of the country's 100-plus Indigenous land titles [7, 9, 12]. When Caracas moved to create a \"Guayana Esequiba\" state and hold May 2025 regional elections for it, Kako residents feared decades-long land-titling struggles would vanish overnight [7, 9].\n\nAcross the border, Essequibo holds deep symbolic weight, represented since 2006 by an eighth star on Venezuela's flag, yet Venezuelans divide over method [8]. Government candidates called the 2025 vote an honor, while Venezuelan opposition rights advocate Orlando Moreno argued the claim should be pursued by jurists at the world court without armed conflict [8]. Competing historical narratives collide with the lived citizenship of Essequibo residents, leaving any unilateral annexation short of local legitimacy.",
                 "focusQuestion": "How should the rights and citizenship of Essequibo's 125,000 residents weigh against competing nineteenth- and twentieth-century territorial claims?"
             },
             {
@@ -236,7 +236,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             "peace-and-conflict",
             "rights-and-justice"
         ],
-        "background": "In 1899, an international arbitration tribunal in Paris drew the boundary between Venezuela and British Guiana, placing roughly 159,500 square kilometres west of the Essequibo River inside what became Guyana [5, 6, 12]. Venezuela later challenged the ruling as the product of imperial pressure, leading Britain, Venezuela, and soon-to-be-independent Guyana to sign the 1966 Geneva Agreement seeking a peaceful settlement [5, 6].\n\nAfter decades of deadlocked mediation—and major offshore oil discoveries in 2015—the United Nations Secretary-General referred the controversy to the International Court of Justice in 2018 [2, 6, 9]. Judges upheld jurisdiction in 2020 and 2023 and issued provisional orders in 2023 and May 2025 barring unilateral changes [2, 6]. Even so, Caracas held a 2023 referendum and May 2025 regional elections for a claimed \"Guayana Esequiba\" state [6, 7].\n\nLocal communities live with the tension. About 125,000 Guyanese citizens—including Amerindian villages holding most of Guyana's 100-plus collective land titles—face annexation rhetoric and border security incidents even as offshore oil booms [1, 7, 9].",
+        "background": "In 1899, an international arbitration tribunal in Paris drew the boundary between Venezuela and British Guiana, placing roughly 159,500 square kilometres west of the Essequibo River inside what became Guyana [5, 6, 12]. Venezuela later challenged the ruling as the product of imperial pressure, leading Britain, Venezuela, and soon-to-be-independent Guyana to sign the 1966 Geneva Agreement seeking a peaceful settlement [5, 6].\n\nAfter decades of deadlocked mediation and major offshore oil discoveries in 2015, the United Nations Secretary-General referred the controversy to the International Court of Justice in 2018 [2, 6, 9]. Judges upheld jurisdiction in 2020 and 2023 and issued provisional orders in 2023 and May 2025 barring unilateral changes [2, 6]. Even so, Caracas held a 2023 referendum and May 2025 regional elections for a claimed \"Guayana Esequiba\" state [6, 7].\n\nLocal communities live with the tension. About 125,000 Guyanese citizens, including Amerindian villages holding most of Guyana's 100-plus collective land titles, face annexation rhetoric and border security incidents even as offshore oil booms [1, 7, 9].",
         "backgroundSources": [
             "https://www.icj-cij.org/case/171",
             "https://www.minfor.gov.gy/press-release-oral-hearings-merits-case-concerning-arbitral-award-3-october-1899-guyana-vs",
@@ -259,7 +259,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             },
             {
                 "term": "Provisional measures (ICJ)",
-                "definition": "Binding interim orders issued by the World Court—in December 2023 and May 2025—directing Venezuela to refrain from actions altering Guyana's administration of Essequibo pending final judgment.",
+                "definition": "Binding interim orders issued by the World Court in December 2023 and May 2025 directing Venezuela to refrain from actions altering Guyana's administration of Essequibo pending final judgment.",
                 "sourceUrl": "https://www.theguardian.com/world/2025/may/02/venezuela-election-un-ruling-essequibo-guyana"
             },
             {
@@ -269,7 +269,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             },
             {
                 "term": "Amerindian collective land title",
-                "definition": "Legal land tenure held by more than 100 Indigenous villages across Guyana—most inside Essequibo—which local leaders fear annexation could erase even as they press Georgetown on demarcation delays.",
+                "definition": "Legal land tenure held by more than 100 Indigenous villages across Guyana, most inside Essequibo, which local leaders fear annexation could erase even as they press Georgetown on demarcation delays.",
                 "sourceUrl": "https://news.mongabay.com/2024/01/guyana-amerindian-communities-fear-venezuelas-move-to-annex-oil-rich-region/"
             }
         ],
@@ -310,7 +310,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "watchFor": [
             {
                 "date": "ICJ merits judgment (no date announced by the Court)",
-                "indicator": "Watch the official ICJ docket for the public reading of the final merits judgment—and monitor whether Venezuela complies with, contests, or ignores the ruling.",
+                "indicator": "Watch the official ICJ docket for the public reading of the final merits judgment, and monitor whether Venezuela complies with, contests, or ignores the ruling.",
                 "sourceUrl": "https://www.icj-cij.org/case/171"
             },
             {
@@ -362,7 +362,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "conceptLens": {
             "power": "Venezuela holds far greater conventional military size, yet Guyana offsets that asymmetry by mobilizing ICJ legal authority, CARICOM solidarity, and global energy interests invested in Stabroek.",
             "sovereignty": "Guyana equates sovereignty with legally settled post-colonial borders confirmed by the 1899 Award, whereas Venezuela frames compulsory adjudication itself as an infringement on sovereign consent.",
-            "legitimacy": "Domestic nationalist consensus in Venezuela clashes with the lived citizenship of 125,000 Guyanese residents in Essequibo—including Amerindian villages whose land titles rest on Guyanese law.",
+            "legitimacy": "Domestic nationalist consensus in Venezuela clashes with the lived citizenship of 125,000 Guyanese residents in Essequibo, including Amerindian villages whose land titles rest on Guyanese law.",
             "interdependence": "A multinational consortium uniting US (ExxonMobil, Chevron-Hess) and Chinese (CNOOC) partners has turned a bilateral border row into a global energy-security stake surpassing 1 billion barrels produced."
         },
         "essayBuilder": {
@@ -414,7 +414,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             {
                 "value": "159,500 square kilometres",
                 "unit": "disputed territory",
-                "label": "Area of the Essequibo region—roughly two-thirds of Guyana's landmass, home to about 125,000 of its 800,000 citizens",
+                "label": "Area of the Essequibo region, roughly two-thirds of Guyana's landmass, home to about 125,000 of its 800,000 citizens",
                 "asOf": "23 November 2026",
                 "sourceUrl": "https://canadacaribbeaninstitute.org/2026/11/23/guyana-says-no-bilateral-talks-with-venezuela-over-essequibo-as-the-icj-ruling-could-come-in-early-2027/"
             },
@@ -668,7 +668,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "supports": "Supports Washington targeting 14 trading partners on manufacturing excess capacity in November 2026 while withholding determinations on Mexico."
             }
         ],
-        "background": "In July 2020, the United States–Mexico–Canada Agreement (USMCA) replaced the older North American Free Trade Agreement (NAFTA) [7, 13]. The revised pact linked North America's economies under stricter rules on regional car content and factory pay, requiring at least 40% of passenger-car value—including permitted credits—to meet a US$16 hourly high-wage threshold [6, 11]. Unlike open-ended trade treaties, it added a 16-year sunset clause, so the pact expires in 2036 unless the member governments agree in writing to extend it [12, 14].\n\nDuty-free access deepened trade across both borders. By 2025, C$3.5 billion worth of goods and services crossed the US–Canada border every day [7]. More than 80% of Mexican exports also entered the US without tariffs [8]. Annual US farm exports to both neighbours had stood at US$8.9 billion in 1993 [12]. By 2024, those shipments reached nearly US$60 billion [12].\n\nYet workers and rural towns bear the cost of uneven gains and fresh tariff disputes [4, 13]. United Auto Workers (UAW) President Shawn Fain cited 5 million lost manufacturing jobs and 90,000 plant closures since NAFTA began [5]. Meanwhile, nearly 160 farm and food groups urged renewal to protect cross-border markets [13].",
+        "background": "In July 2020, the United States–Mexico–Canada Agreement (USMCA) replaced the older North American Free Trade Agreement (NAFTA) [7, 13]. The revised pact tightened regional car-content and factory-pay rules, requiring at least 40% of passenger-car value (including permitted credits) to meet a US$16 hourly high-wage threshold [6, 11]. Unlike open-ended trade treaties, it added a 16-year sunset clause, so the pact expires in 2036 unless the member governments agree in writing to extend it [12, 14].\n\nDuty-free access deepened trade across both borders. By 2025, C$3.5 billion worth of goods and services crossed the US–Canada border every day [7]. More than 80% of Mexican exports also entered the US without tariffs [8]. Annual US farm exports to both neighbours had stood at US$8.9 billion in 1993 [12]. By 2024, those shipments reached nearly US$60 billion [12].\n\nYet workers and rural towns bear the cost of uneven gains and fresh tariff disputes [4, 13]. United Auto Workers (UAW) President Shawn Fain cited 5 million lost manufacturing jobs and 90,000 plant closures since NAFTA began [5]. Meanwhile, nearly 160 farm and food groups urged renewal to protect cross-border markets [13].",
         "backgroundSources": [
             "https://uaw.org/hundreds-of-uaw-members-speak-out-for-new-trade-deal-as-uaw-outlines-priorities-for-worker-centered-trade/",
             "https://delauro.house.gov/media-center/press-releases/officials-must-use-july-1-usmca-six-year-review-ministerial-meeting",
@@ -688,12 +688,12 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             },
             {
                 "term": "Rules of origin",
-                "definition": "Minimum regional content thresholds—such as 75% North American value for passenger vehicles and light trucks—required for goods to qualify for USMCA tariff preferences.",
+                "definition": "Minimum regional content thresholds (such as 75% North American value for passenger vehicles and light trucks) required for goods to qualify for USMCA tariff preferences.",
                 "sourceUrl": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/2026%20USMCA%20Autos%20Report%20to%20Congress_070126.pdf"
             },
             {
                 "term": "Labor value content rule",
-                "definition": "A rule requiring at least 40% of passenger-car value and 45% of light- and heavy-truck value—including permitted credits—to meet a high-wage standard averaging at least US$16 an hour.",
+                "definition": "A rule requiring at least 40% of passenger-car value and 45% of light- and heavy-truck value (including permitted credits) to meet a high-wage standard averaging at least US$16 an hour.",
                 "sourceUrl": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/2026%20USMCA%20Autos%20Report%20to%20Congress_070126.pdf"
             },
             {
@@ -862,7 +862,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-07-01",
-                "narration": "On 9 November 2026 in Brampton, Ontario, autoworkers learned that Stellantis had sold their assembly plant to the defence contractor Roshel [4]. Local union president Vito Beato said steady auto jobs were traded for uncertain defence roles, and Unifor National President Lana Payne said the sale broke Ottawa's promise to protect autoworkers in the US trade war [4]. Four months earlier, on 1 July 2026, US Trade Representative Jamieson Greer had told his Mexican and Canadian counterparts that Washington would not extend USMCA as written [2, 7].\n\nBecause the US declined to extend it, the agreement stays in force until 2036, and the three governments must now review it every year [14]. Canada and Mexico had backed renewal, and US–Canada trade reached C$3.5 billion a day in 2025 [7, 8]. Jed Bower, an Ohio farmer and president of the National Corn Growers Association, said growers needed \"long-term certainty\" [1]. Sovereignty—a state's legal authority over its trade rules—let Washington withhold renewal without leaving the pact.",
+                "narration": "On 9 November 2026 in Brampton, Ontario, autoworkers learned that Stellantis had sold their assembly plant to the defence contractor Roshel [4]. Local union president Vito Beato said steady auto jobs were traded for uncertain defence roles, and Unifor National President Lana Payne said the sale broke Ottawa's promise to protect autoworkers in the US trade war [4]. Four months earlier, on 1 July 2026, US Trade Representative Jamieson Greer had told his Mexican and Canadian counterparts that Washington would not extend USMCA as written [2, 7].\n\nBecause the US declined to extend it, the agreement stays in force until 2036, and the three governments must now review it every year [14]. Canada and Mexico had backed renewal, and US–Canada trade reached C$3.5 billion a day in 2025 [7, 8]. Jed Bower, an Ohio farmer and president of the National Corn Growers Association, said growers needed \"long-term certainty\" [1]. Legal sovereignty over trade rules let Washington withhold renewal without leaving the pact.",
                 "focusQuestion": "How can one member withhold a long-term treaty extension while keeping duty-free trade rules in force?"
             },
             {
@@ -872,7 +872,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-07-01",
-                "narration": "On 30 June 2026 in Washington, Congresswoman Rosa DeLauro joined the presidents of the auto, steel, machinist, and carpenter unions to urge ministers not to extend the pact unchanged [6]. Although its rapid-response labor tool had helped workers at Mexican factories, the coalition said companies still used threats of moving production south to hold down pay [6]. According to the coalition, manufacturing wages in Mexico remained 88% lower than in the US [6].\n\nWashington paired labor demands with tariff pressure, keeping the 25% duties imposed on imported cars in April 2025 and on certain auto parts in May [11]. Under the treaty, passenger vehicles must already reach 75% North American value to qualify for USMCA tariff preferences [11]. Even so, the US auto trade deficit with Mexico hit US$138.2 billion in 2024, while Canadian Minister Dominic LeBlanc sought talks on steel, auto, and lumber duties [7, 11]. Power—using access to the US market and tariffs to narrow partners' choices—drove Washington's demands.",
+                "narration": "On 30 June 2026 in Washington, Congresswoman Rosa DeLauro joined the presidents of the auto, steel, machinist, and carpenter unions to urge ministers not to extend the pact unchanged. Although its rapid-response labor tool had helped workers at Mexican factories, the coalition said companies still used threats of moving production south to hold down pay. According to the coalition, manufacturing wages in Mexico remained 88% lower than in the US [6].\n\nWashington paired labor demands with tariff pressure, keeping the 25% duties imposed on imported cars in April 2025 and on certain auto parts in May [11]. Under the treaty, passenger vehicles must already reach 75% North American value to qualify for USMCA tariff preferences [11]. Even so, the US auto trade deficit with Mexico hit US$138.2 billion in 2024, while Canadian Minister Dominic LeBlanc sought talks on steel, auto, and lumber duties [7, 11]. Using US market access and tariffs to narrow partners' choices gave Washington real bargaining power.",
                 "focusQuestion": "How do import duties turn US consumer market size into bargaining power over factory location?"
             },
             {
@@ -882,7 +882,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-07-23",
-                "narration": "On 23 July 2026 in Mexico City, Ambassador Jamieson Greer met Mexican President Claudia Sheinbaum during the third bilateral round, while Greer and Economy Secretary Marcelo Ebrard directed their teams to continue talks [10]. Earlier that month, Ebrard had shared Sheinbaum's letter backing extension, noting that over 80% of Mexican exports enter the US duty-free [8]. They reviewed cars, steel, aluminum, farming, labor, and digital payments, and agreed to address free-riding from non-parties [10].\n\nIn November 2026, Washington announced findings against fourteen economies in an excess-capacity investigation but made no finding on Mexico for now [16]. Tighter borders also raise domestic costs because production crosses them repeatedly [12, 13]. Canadian farmers ship live hogs to the US for finishing and processing before pork returns north, and dairy executive Shawna Morris noted neighbours buy over 40% of US dairy exports by value [9, 12]. Interdependence—mutual reliance across shared supply chains—limits how sharply neighbours can split apart.",
+                "narration": "On 23 July 2026 in Mexico City, Ambassador Jamieson Greer met Mexican President Claudia Sheinbaum during the third bilateral round, while Greer and Economy Secretary Marcelo Ebrard directed their teams to continue talks [10]. Earlier that month, Ebrard had shared Sheinbaum's letter backing extension, noting that over 80% of Mexican exports enter the US duty-free [8]. They reviewed cars, steel, aluminum, farming, labor, and digital payments, and agreed to address free-riding from non-parties [10].\n\nIn November 2026, Washington announced findings against fourteen economies in an excess-capacity investigation but made no finding on Mexico for now [16]. Tighter borders also raise domestic costs because production crosses them repeatedly [12, 13]. Canadian farmers ship live hogs to the US for finishing and processing before pork returns north, and dairy executive Shawna Morris noted neighbours buy over 40% of US dairy exports by value [9, 12]. Mutual interdependence across shared supply chains limits how sharply neighbours can split apart.",
                 "focusQuestion": "Why do cross-border livestock and factory chains constrain governments seeking rapid decoupling?"
             },
             {
@@ -892,7 +892,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-10-02",
-                "narration": "Ahead of the July 2026 review, at the World Pork Expo in Des Moines, Iowa, Farmers for Free Trade board chairman Bob Hemesath moderated a producer roundtable warning that growers rely on stable North American markets [13]. Nearly 160 farm and food organizations across the three countries urged leaders to renew and strengthen the agreement [13]. Purdue University economist Joseph Balagtas said a study funded by the Corn Refiners Association found that NAFTA and USMCA tariff cuts save US households about US$700 a year [13].\n\nTrade tensions with Ottawa escalated instead. After the US placed a 50% tariff on US$20 billion of Canadian imports in August, Prime Minister Mark Carney recalled negotiators and imposed retaliatory duties in September [3]. In October 2026, US officials opened public comments running into January 2027 ahead of the next review that July [3, 15]. Legitimacy—public trust that shared rules treat workers, farmers, and shoppers fairly—shapes whether annual reviews steady commerce or deepen conflict.",
+                "narration": "At the World Pork Expo in Des Moines, Iowa, Farmers for Free Trade chair Bob Hemesath moderated a producer roundtable warning that growers rely on stable North American markets. Nearly 160 farm and food organizations across the three countries urged leaders to renew and strengthen the agreement. Purdue University economist Joseph Balagtas said a study funded by the Corn Refiners Association found that NAFTA and USMCA tariff cuts save US households about US$700 a year [13].\n\nTrade tensions with Ottawa escalated instead. After the US placed a 50% tariff on US$20 billion of Canadian imports in August, Prime Minister Mark Carney recalled negotiators and imposed retaliatory duties in September [3]. In October 2026, US officials opened public comments running into January 2027 ahead of the next review that July [3, 15]. Public legitimacy, built on trust that shared rules treat workers, farmers, and shoppers fairly, shapes whether annual reviews steady commerce or deepen conflict.",
                 "focusQuestion": "Can rolling annual trade reviews build public trust when tariff wars and plant sales hit local communities?"
             }
         ],
@@ -1034,6 +1034,27 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "publishedAt": "2026-07-14",
                 "url": "https://binuh.unmissions.org/sites/default/files/2026-07/SG%20Report%20on%20the%20situation%20in%20Haiti%20%2814%20July%202026%29.pdf",
                 "perspective": "Official UN Secretary-General reporting on 2026 electoral preparations, June–July decree revisions, and gang violence"
+            },
+            {
+                "title": "Haitians can't wait to return home and vote in elections says Prime Minister",
+                "publisher": "UN News",
+                "publishedAt": "2026-09-24",
+                "url": "https://news.un.org/en/story/2026/09/1168429",
+                "perspective": "United Nations reporting noting that only 1,083 of 5,500 UN-authorized Gang Suppression Force personnel had deployed by September 2026"
+            },
+            {
+                "title": "Haiti: 'Atrocious abuses' continue as UN warns anti-gang operations must protect civilians",
+                "publisher": "UN News",
+                "publishedAt": "2026-11-17",
+                "url": "https://news.un.org/en/story/2026/11/1168823",
+                "perspective": "United Nations human-rights reporting citing OHCHR figures of at least 514 killed and 235 injured during July–September 2026 security operations"
+            },
+            {
+                "title": "A Force in Pieces: The Security Complex Fighting Haiti's Gangs",
+                "publisher": "International Crisis Group",
+                "publishedAt": "2026-11-17",
+                "url": "https://www.crisisgroup.org/rpt/latin-america-caribbean/haiti/113-force-pieces-security-complex-fighting-haitis-gangs",
+                "perspective": "Independent security analysis examining fragmented Haitian police combat units and foreign donor training guidelines"
             }
         ],
         "waypoints": [
@@ -1044,7 +1065,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2026-06-12",
-                "narration": "In Jérémie, Haitian police officers work out of an old house cracked in places since Hurricane Matthew, with no dormitory, electricity, or vehicle [1]. Monitors from the National Human Rights Defense Network (RNDDH) recorded those conditions during 107 visits to 50 police posts [1]. Between June 2025 and June 2026, RNDDH counted 35 officers assassinated, including three kidnapped and missing [1]. Twenty-one died in clashes [1].\n\nUnder the P4000 police recruitment program, two classes totalling 2,069 new officers graduated [1]. Meanwhile, international partners including the United States, Canada, and South Korea supplied armored vehicles and facilities [1]. RNDDH still judged gains insufficient because a promised wartime budget never materialized and officer pay trails living costs [1]. Assistance strengthens sovereignty only when Haitian institutions can sustain their own posts once donated gear arrives.",
+                "narration": "In Jérémie, Haitian police officers work out of an old house cracked in places since Hurricane Matthew, with no dormitory, electricity, or vehicle. Monitors from the National Human Rights Defense Network (RNDDH) recorded those conditions during 107 visits to 50 police posts. Between June 2025 and June 2026, RNDDH counted 35 officers assassinated, including three kidnapped and missing, while twenty-one died in clashes [1].\n\nUnder the P4000 police recruitment program, two classes totalling 2,069 new officers graduated while international partners including the United States, Canada, and South Korea supplied armored vehicles and facilities. RNDDH still judged gains insufficient because a promised wartime budget never materialized and officer pay trails living costs [1]. Meanwhile, International Crisis Group highlights fragmented police combat units and uneven foreign donor training guidelines [8]. Assistance strengthens sovereignty only when Haitian institutions can sustain their own posts once donated gear arrives.",
                 "focusQuestion": "Which Haitian-defined capacity and accountability indicators should determine whether security assistance is working?"
             },
             {
@@ -1054,7 +1075,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-09-29",
-                "narration": "The United Nations Support Office in Haiti (UNSOH) does not fight armed groups itself. The UN Security Council created it in September 2025 to supply the Gang Suppression Force (GSF), a multinational force authorized to operate with or without the Haitian National Police [3, 4]. On 1 April 2026, UNSOH said it had met its timeline to provide housing, medical care, and helicopter links to Santo Domingo [2]. When Resolution 2829 extended the force on 29 September 2026 to 31 March 2027, UNSOH supported over 1,500 personnel [4].\n\nEach milestone tracks logistics rather than safer neighborhoods. UNSOH's head said its role is to give the GSF \"what they need to undertake operations\" and help Haitian forces \"stabilize the security situation in the country\" [4]. Resolution 2829 underscored that Haiti's own authorities hold primary responsibility for protecting civilians [4]. External logistics support can meet operational deadlines cleanly, yet neighborhood safety still turns on domestic policing capacity.",
+                "narration": "The United Nations Support Office in Haiti (UNSOH) does not fight armed groups itself. The UN Security Council created it in September 2025 to supply the Gang Suppression Force (GSF), a multinational force authorized to operate with or without the Haitian National Police [3, 4]. On 1 April 2026, UNSOH said it had met its timeline to provide housing, medical care, and helicopter links to Santo Domingo [2]. By September 2026, only 1,083 of 5,500 authorized GSF personnel had deployed, though UNSOH supported over 1,500 personnel overall when Resolution 2829 extended the mandate to 31 March 2027 [4, 6].\n\nEach milestone tracks logistics rather than safer neighborhoods. UNSOH's head said its role is to give the GSF \"what they need to undertake operations\" and help Haitian forces \"stabilize the security situation in the country\" [4]. Resolution 2829 underscored that Haiti's own authorities hold primary responsibility for protecting civilians [4]. External logistics support can meet operational deadlines cleanly, yet neighborhood safety still turns on domestic policing capacity.",
                 "focusQuestion": "How can international support be measured without confusing operational readiness with political success?"
             },
             {
@@ -1064,7 +1085,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2025-09",
-                "narration": "During 2025, criminal groups allied in the Viv Ansanm coalition controlled around 90 percent of Port-au-Prince and its metropolitan area, plus major roads [3]. By September, violence had displaced 1.4 million Haitians [3]. Human Rights Watch cites UN monitoring showing at least 4,384 people killed between January and September, while noting over half of all killings occurred during security operations [3]. Territorial power decides what reaches a clinic or market.\n\nState force has produced its own victims. Citing UN figures, Human Rights Watch reports at least 3,199 people allegedly killed during police operations through August 2025, 17 percent uninvolved [3]. By September, police internal affairs had opened 90 excessive-force investigations without completing one [3]. Retaking territory builds trust only when residents can distinguish state policing from armed groups, making accountability essential.",
+                "narration": "During 2025, criminal groups allied in the Viv Ansanm coalition controlled around 90 percent of Port-au-Prince and its metropolitan area, plus major roads. By September, violence had displaced 1.4 million Haitians. Human Rights Watch cited UN monitoring showing at least 4,384 people killed between January and September, over half during security operations [3]. Territorial power decides what reaches a clinic or market.\n\nState force has produced its own victims. Citing UN figures, Human Rights Watch reported at least 3,199 people allegedly killed during police operations through August 2025, 17 percent uninvolved. Police internal affairs had not completed any of 90 excessive-force inquiries [3]. In November 2026, UN rights monitors reported at least 514 killed and 235 injured in July–September security operations [7]. Retaking territory builds trust only when residents can distinguish state policing from armed groups, making accountability essential.",
                 "focusQuestion": "What safeguards can reduce armed-group power without normalizing abuses by state or externally supported forces?"
             },
             {
@@ -1297,7 +1318,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             "LatinAmerica",
             "UN_OPEC"
         ],
-        "statusSummary": "In August 2025, the eight Amazon Cooperation Treaty Organization (ACTO) states approved the Amazonian Indigenous Peoples Mechanism (MAPI) with a co-presidency pairing government and Indigenous delegates, one day before adopting the Bogotá Declaration. At COP30 in Belém in November 2025, 66 countries endorsed the Tropical Forest Forever Facility (TFFF) with over US$6.7 billion in announced pledges and a mandatory 20 per cent direct allocation for Indigenous peoples and local communities—still far below Brazil's initial US$25 billion sovereign target. On the ground in late 2026, extractive pressure persisted as Ecuador prepared bidding for Southeast Oil Round blocks overlapping 2.12 million hectares of Indigenous territory and Brazilian Indigenous nations challenged Petrobras offshore exploration.",
+        "statusSummary": "In August 2025, the eight Amazon Cooperation Treaty Organization (ACTO) states approved the Amazonian Indigenous Peoples Mechanism (MAPI) with a co-presidency pairing government and Indigenous delegates, one day before adopting the Bogotá Declaration. At COP30 in Belém in November 2025, 66 countries endorsed the Tropical Forest Forever Facility (TFFF) with over US$6.7 billion in announced pledges and a mandatory 20 per cent direct allocation for Indigenous peoples and local communities, still far below Brazil's initial US$25 billion sovereign target. On the ground in late 2026, extractive pressure persisted as Ecuador prepared bidding for Southeast Oil Round blocks overlapping 2.12 million hectares of Indigenous territory and Brazilian Indigenous nations challenged Petrobras offshore exploration.",
         "whyItMatters": "The Amazon tests whether historic seats at regional and climate tables translate into direct funding, enforceable consent, and real authority over territories facing new oil and mining concessions.",
         "updatedAt": "2026-12-21",
         "confidence": "high",
@@ -1437,7 +1458,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2025-08-21",
-                "narration": "In Bogotá on 21 August 2025, foreign ministers of all eight Amazon Cooperation Treaty Organization (ACTO) states approved by consensus the Amazonian Indigenous Peoples Mechanism (MAPI) [1, 4]. After 18 negotiating sessions, governments created a co-presidency pairing one state delegate and one Indigenous delegate from each member country to advise on deforestation, wildlife trafficking, languages, and ancestral knowledge [1, 4]. A coalition of basin Indigenous peoples declared at the summit: \"We are not only guardians: We are climate and environmental authorities\" [6].\n\nOne day later, presidents adopted the Bogotá Declaration as ACTO Secretary-General Martín von Hildebran warned that 17 per cent of the Amazon is already deforested—close to a 25 per cent collapse threshold [2, 5]. Formal seats mark a break from decades of state-only diplomacy, yet MAPI issues recommendations rather than binding orders [1, 6]. Co-governance earns lasting legitimacy only when Indigenous representatives shape policy before states issue permits.",
+                "narration": "In Bogotá on 21 August 2025, foreign ministers of all eight Amazon Cooperation Treaty Organization (ACTO) states approved by consensus the Amazonian Indigenous Peoples Mechanism (MAPI) [1, 4]. After 18 negotiating sessions, governments created a co-presidency pairing one state delegate and one Indigenous delegate from each member country to advise on deforestation, wildlife trafficking, languages, and ancestral knowledge [1, 4]. A coalition of basin Indigenous peoples declared at the summit: \"We are not only guardians: We are climate and environmental authorities\" [6].\n\nOne day later, presidents adopted the Bogotá Declaration as ACTO Secretary-General Martín von Hildebran warned that 17 per cent of the Amazon is already deforested, close to a 25 per cent collapse threshold [2, 5]. Formal seats mark a break from decades of state-only diplomacy, yet MAPI issues recommendations rather than binding orders [1, 6]. Co-governance earns lasting legitimacy only when Indigenous representatives shape policy before states issue permits.",
                 "focusQuestion": "What distinguishes an advisory seat inside a treaty organization from genuine shared governing authority?"
             },
             {
@@ -1467,7 +1488,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2026-08",
-                "narration": "Confronted with state oil backing, Indigenous nations are pooling legal strategies across borders. In August 2026, Brazilian chiefs Guisel Marworno and Wagner Karipuna traveled up Ecuador's Bobonaza River to visit the Kichwa community of Sarayaku. Sarayaku expelled an oil company in 2003 and won a landmark 2012 Inter-American Court ruling on free, prior, and informed consultation [10]. Having sued over Brazil's offshore drilling plans in 2025, the visitors studied Sarayaku's \"Kawsak Sacha\" (Living Forest) framework and joined its August 2026 court follow-up [10].\n\nGrassroots networks cannot match state treasuries or oil majors dollar for dollar, and defenders face rising intimidation—Brazil ranked second-deadliest globally for environmental defenders the prior year [10]. Yet by linking regional human-rights courts, national ombudsmen, and transnational alliances, Indigenous communities turn legal precedent and moral authority into durable countervailing power [10, 11].",
+                "narration": "Confronted with state oil backing, Indigenous nations are pooling legal strategies across borders. In August 2026, Brazilian chiefs Guisel Marworno and Wagner Karipuna traveled up Ecuador's Bobonaza River to visit the Kichwa community of Sarayaku. Sarayaku expelled an oil company in 2003 and won a landmark 2012 Inter-American Court ruling on free, prior, and informed consultation [10]. Having sued over Brazil's offshore drilling plans in 2025, the visitors studied Sarayaku's \"Kawsak Sacha\" (Living Forest) framework and joined its August 2026 court follow-up [10].\n\nGrassroots networks cannot match state treasuries or oil majors dollar for dollar, and defenders face rising intimidation, as Brazil ranked second-deadliest globally for environmental defenders the prior year [10]. Yet by linking regional human-rights courts, national ombudsmen, and transnational alliances, Indigenous communities turn legal precedent and moral authority into durable countervailing power [10, 11].",
                 "focusQuestion": "When can regional human-rights courts and cross-border Indigenous alliances effectively check state-backed extraction?"
             }
         ],
@@ -1506,17 +1527,17 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             },
             {
                 "term": "Free, prior, and informed consent (FPIC)",
-                "definition": "International standard requiring states to consult Indigenous peoples before planning or approving projects affecting their lands—cited by Ecuador's Ombudsman in finding Block 22 planning violated Waorani rights.",
+                "definition": "International standard requiring states to consult Indigenous peoples before planning or approving projects affecting their lands, cited by Ecuador's Ombudsman in finding Block 22 planning violated Waorani rights.",
                 "sourceUrl": "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/"
             },
             {
                 "term": "Kawsak Sacha (Living Forest)",
-                "definition": "Sarayaku Kichwa declaration treating the entire rainforest—rivers, animals, plants, and spiritual beings—as a living subject with rights rather than exploitable resources.",
+                "definition": "Sarayaku Kichwa declaration treating the entire rainforest (rivers, animals, plants, and spiritual beings) as a living subject with rights rather than exploitable resources.",
                 "sourceUrl": "https://insideclimatenews.org/news/01112026/how-sarayaku-people-beat-big-oil/"
             },
             {
                 "term": "Amazon tipping point",
-                "definition": "Ecological threshold around 25 per cent deforestation—compared with roughly 17 per cent already cleared—beyond which large swaths of rainforest risk irreversible shift toward drier savanna.",
+                "definition": "Ecological threshold around 25 per cent deforestation (compared with roughly 17 per cent already cleared) beyond which large swaths of rainforest risk irreversible shift toward drier savanna.",
                 "sourceUrl": "https://otca.org/en/amazonian-presidents-approve-the-bogota-declaration-with-initiatives-to-strengthen-forest-preservation/"
             }
         ],
@@ -1588,7 +1609,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             {
                 "stage": "The formal decision",
                 "rating": "MIXED",
-                "evidence": "Eight ACTO states created MAPI's co-presidency, 66 countries endorsed the TFFF with a 20 per cent Indigenous allocation, and Brazil expanded land tenure across 17 million acres—yet COP30 dropped binding fossil-fuel and deforestation roadmaps.",
+                "evidence": "Eight ACTO states created MAPI's co-presidency, 66 countries endorsed the TFFF with a 20 per cent Indigenous allocation, and Brazil expanded land tenure across 17 million acres, yet COP30 dropped binding fossil-fuel and deforestation roadmaps.",
                 "sourceUrls": [
                     "https://otca.org/en/otca-gives-historic-green-light-to-indigenous-rights-in-the-amazon/",
                     "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/",
@@ -1598,7 +1619,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             {
                 "stage": "What changed in practice",
                 "rating": "WEAK",
-                "evidence": "TFFF pledges reached US$6.7 billion—far below the initial US$25 billion sovereign target—while Ecuador moved toward late-2026 bidding on oil blocks overlapping 2.12 million hectares of Indigenous land and Petrobras advanced exploration near Oiapoque.",
+                "evidence": "TFFF pledges reached US$6.7 billion (far below the initial US$25 billion sovereign target), while Ecuador moved toward late-2026 bidding on oil blocks overlapping 2.12 million hectares of Indigenous land and Petrobras advanced exploration near Oiapoque.",
                 "sourceUrls": [
                     "https://tfff.earth/cop30-ends-with-over-us-6-7-billion-for-the-tfff/",
                     "https://amazonfrontlines.org/chronicles/southeast-round-threatens-more-than-2-12-million-hectares-of-indigenous-territories-in-the-amazon/",
@@ -1609,7 +1630,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "conceptLens": {
             "power": "National governments and oil majors wield licensing, budget, and security power over subsurface resources, while Indigenous nations counter through regional human-rights rulings, domestic ombudsmen, and global climate visibility.",
             "sovereignty": "Amazonian states invoke territorial sovereignty over oil and forests in the Bogotá Declaration, colliding with Indigenous demands for territorial autonomy and free, prior, and informed consent.",
-            "legitimacy": "ACTO's creation of MAPI and Brazil's 20 per cent TFFF rule recognize that forest governance lacks legitimacy without Indigenous authority—yet proceeding with oil rounds without consultation undercuts that claim.",
+            "legitimacy": "ACTO's creation of MAPI and Brazil's 20 per cent TFFF rule recognize that forest governance lacks legitimacy without Indigenous authority, yet proceeding with oil rounds without consultation undercuts that claim.",
             "interdependence": "With 17 per cent of the Amazon deforested near a 25 per cent collapse threshold, global climate stability depends on local Indigenous stewardship, while local conservation depends on reliable international finance."
         },
         "essayBuilder": {
@@ -1880,7 +1901,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "sourceUrl": "https://www.tpr.org/news/2026-02-22/both-sides-are-running-out-of-water-us-and-mexicos-deal-amid-historic-drought"
             }
         ],
-        "background": "Signed in 1944, the United States–Mexico Water Treaty divides two major border rivers under one reciprocal bargain [7][9]. The United States delivers 1.5 million acre-feet annually from the Colorado River to Mexico, while Mexico owes 1.75 million acre-feet every five years—averaging 350,000 acre-feet annually—from six Rio Bravo tributaries [2][7]. Both governments administer accounting through the binational International Boundary and Water Commission (IBWC/CILA) [2][9].\n\nEight decades later, hotter temperatures, multi-year drought, and rapid border growth have outrun the treaty's historical flow assumptions [6][7]. During the 2020–2025 cycle, Mexico delivered 884,861 acre-feet, leaving an 865,139 acre-feet deficit carried into Cycle 37 [2]. After Washington warned of 5% tariffs in December 2025, both governments negotiated a February 2026 technical schedule setting guaranteed annual minimums [4][8].\n\nScarcity hits livelihoods on both sides of the river. In Chihuahua, drought forced ranchers and walnut growers to shrink production after a deadly 2020 clash over La Boquilla Dam [7][9]. Downstream in South Texas, reservoirs hovered near 20%, closing the state's last sugar mill in 2024 with roughly 8,400 jobs lost and forcing cities to price scarce water rights [6][7].",
+        "background": "Signed in 1944, the United States–Mexico Water Treaty divides two major border rivers under one reciprocal bargain [7][9]. The United States delivers 1.5 million acre-feet annually from the Colorado River to Mexico, while Mexico owes 1.75 million acre-feet every five years (averaging 350,000 acre-feet annually) from six Rio Bravo tributaries [2][7]. Both governments administer accounting through the binational International Boundary and Water Commission (IBWC/CILA) [2][9].\n\nEight decades later, hotter temperatures, multi-year drought, and rapid border growth have outrun the treaty's historical flow assumptions [6][7]. During the 2020–2025 cycle, Mexico delivered 884,861 acre-feet, leaving an 865,139 acre-feet deficit carried into Cycle 37 [2]. After Washington warned of 5% tariffs in December 2025, both governments negotiated a February 2026 technical schedule setting guaranteed annual minimums [4][8].\n\nScarcity hits livelihoods on both sides of the river. In Chihuahua, drought forced ranchers and walnut growers to shrink production after a deadly 2020 clash over La Boquilla Dam [7][9]. Downstream in South Texas, reservoirs hovered near 20%, closing the state's last sugar mill in 2024 with roughly 8,400 jobs lost and forcing cities to price scarce water rights [6][7].",
         "backgroundSources": [
             "https://www.ibwc.gov/water-data/mexico-deliveries/",
             "https://www.gob.mx/conagua/prensa/mexico-y-estados-unidos-acuerdan-un-plan-tecnico-para-la-gestion-del-agua-en-la-cuenca-del-rio-bravo-conforme-al-tratado-de-1944-418614?idiom=es",
@@ -1994,7 +2015,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "claimBy": "Fast-growing lower-basin municipalities",
                 "claim": "Population growth of over 100,000 residents in a decade requires developer water-rights fees, brackish groundwater treatment, and recycling so city taps stay reliable.",
                 "counterBy": "Rio Grande Valley agricultural districts",
-                "counterClaim": "South Texas's US$1 billion farming economy anchors rural jobs—and border cities still rely on irrigation canals to physically move municipal drinking water.",
+                "counterClaim": "South Texas's US$1 billion farming economy anchors rural jobs, and border cities still rely on irrigation canals to physically move municipal drinking water.",
                 "sourceUrls": [
                     "https://www.texastribune.org/2025/05/15/texas-water-rio-grande-valley-drought/",
                     "https://www.rgvbusinessjournal.com/news/31/10/2026/mexico-water-treaty-deliveries-rgv-farmers-losses-article/",
@@ -2152,7 +2173,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "whyItMatters": "El Salvador separates two sources of state legitimacy: tangible gains in daily safety won strong presidential approval even as independent courts, due process limits, civic watchdogs, and term limits were dismantled.",
         "updatedAt": "2026-11-24",
         "confidence": "high",
-        "uncertainty": "Independent researchers warn that official homicide drops omit prison deaths and some police killings, while fear of reprisals may shape polling answers even in well-sampled surveys. Meanwhile, Human Rights Watch estimated 118,000 prisoners in 2025—a detention surge straining budgets—while the February 2027 vote will test how voters weigh security against rising economic strain.",
+        "uncertainty": "Independent researchers warn that official homicide drops omit prison deaths and some police killings, while fear of reprisals may shape polling answers even in well-sampled surveys. Meanwhile, Human Rights Watch estimated 118,000 prisoners in 2025, a detention surge straining budgets, while the February 2027 vote will test how voters weigh security against rising economic strain.",
         "sensitivity": "high",
         "editorialCaution": "Keep three political levels separate: majority approval for a leader or safety policy does not verify legal due process, and high arrest counts show state capacity rather than individualized guilt. Attribute competing claims about crime figures, detentions, and motives.",
         "featured": true,
@@ -2341,7 +2362,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-06-24",
-                "narration": "On 19 November 2026, President Nayib Bukele registered for a third consecutive term in San Salvador alongside Vice President Félix Ulloa [3]. His bid leaned on sharp drops in gang extortion and street violence under emergency rules enacted in 2022 [3, 4]. Police recorded 2,398 homicides nationwide in 2019. By 2024, official tallies fell to 114 murders [12], though independent researchers warn counts omit prison deaths and some police killings [16].\n\nEveryday safety gains built broad public support across the country. In a May 2026 nationwide Central American University (UCA) survey, 87.8% rated Bukele's seventh year good or very good, and a clear majority favored keeping emergency rule [1]. Most respondents still named combined economic concerns—the economy generally, living costs, jobs, or poverty—as the main national problem. That gap tests whether legitimacy—acceptance as a rightful ruler—endures if financial strain grows.",
+                "narration": "On 19 November 2026, President Nayib Bukele registered for a third consecutive term in San Salvador alongside Vice President Félix Ulloa [3]. His bid leaned on sharp drops in gang extortion and street violence under emergency rules enacted in 2022 [3, 4]. Police recorded 2,398 homicides nationwide in 2019. By 2024, official tallies fell to 114 murders [12], though independent researchers warn counts omit prison deaths and some police killings [16].\n\nEveryday safety gains built broad public support across the country. In a May 2026 nationwide Central American University (UCA) survey, 87.8% rated Bukele's seventh year good or very good, and a clear majority favored keeping emergency rule [1]. Most respondents still named combined economic concerns (the economy generally, living costs, jobs, or poverty) as the main national problem. That gap tests whether legitimacy, meaning acceptance as a rightful ruler, endures if financial strain grows.",
                 "focusQuestion": "How durable is citizen support that rests on physical safety if jobs and living costs worsen?"
             },
             {
@@ -2351,7 +2372,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2022-03-27",
-                "narration": "After deadly gang killings, police and soldiers raided neighborhoods under a 27 March 2022 state of exception—an emergency decree pausing detention and defense safeguards [4, 16]. Lawmakers kept renewing that decree into November 2026 through 56 extensions [11]. By 2025, Human Rights Watch estimated prisons held roughly 118,000 detainees overall, exceeding double official capacity [4].\n\nPausing judicial safeguards expanded coercive reach. Decrees suspended pre-charge detention limits, curbed defense guarantees, and lifted communications privacy [4, 5]. Active and retired officers told Amnesty International about detention quotas, and one officer described suspects waiting fifteen days before judges confirmed lists. Amnesty International also logged at least 470 custody deaths [5], while authorities had not reported charging or convicting officers for abuses [4]. Sovereignty—combining legal authority (de jure) with territorial control (de facto)—grew on streets while detainees waited uncharged.",
+                "narration": "After deadly gang killings, police and soldiers raided neighborhoods under a 27 March 2022 state of exception, an emergency decree pausing detention and defense safeguards [4, 16]. Lawmakers kept renewing that decree into November 2026 through 56 extensions [11]. By 2025, Human Rights Watch estimated prisons held roughly 118,000 detainees overall, exceeding double official capacity [4].\n\nPausing judicial safeguards expanded coercive reach. Decrees suspended pre-charge detention limits, curbed defense guarantees, and lifted communications privacy [4, 5]. Active and retired officers told Amnesty International about detention quotas, and one officer described suspects waiting fifteen days before judges confirmed lists. Amnesty International also logged at least 470 custody deaths [5], while authorities had not reported charging or convicting officers for abuses [4]. State sovereignty, combining legal authority (de jure) with territorial control (de facto), grew on streets while detainees waited uncharged.",
                 "focusQuestion": "Where does restoring practical sovereignty over gang neighborhoods cross into unchecked coercive power over ordinary citizens?"
             },
             {
@@ -2361,7 +2382,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2025-07-31",
-                "narration": "In May 2021, newly seated lawmakers from Bukele's party entered the Legislative Assembly and dismissed the Attorney General and all five constitutional judges. Judicial replacements on the constitutional panel later cleared presidential re-election [2, 4]. In early 2025, lawmakers revised amendment rules so a single legislature could alter constitutional text immediately, later abolishing term limits and moving the next presidential vote to 2027 [2, 9].\n\nHolding 54 of 60 seats in the Legislative Assembly, the ruling party reshaped accountability and civic space [3]. Civil courts ordered a former presidency official and spouse to repay US$3.87 million, though Bukele's asset filings stayed classified [4, 14]. Authorities also jailed anti-corruption lawyer Ruth López with restricted case access [4, 7]. After lawmakers taxed overseas funding 30%, human-rights group Cristosal halted local work and at least 140 defenders and journalists fled [4, 6, 8]. Concentrating power—ability to narrow opponents' options—shrank oversight.",
+                "narration": "In May 2021, newly seated lawmakers from Bukele's party entered the Legislative Assembly and dismissed the Attorney General and all five constitutional judges. Judicial replacements on the constitutional panel later cleared presidential re-election [2, 4]. In early 2025, lawmakers revised amendment rules so a single legislature could alter constitutional text immediately, later abolishing term limits and moving the next presidential vote to 2027 [2, 9, 10].\n\nHolding 54 of 60 seats in the Legislative Assembly, the ruling party reshaped accountability and civic space [3]. Civil courts ordered a former presidency official and spouse to repay US$3.87 million, though Bukele's asset filings stayed classified [4, 14]. Authorities also jailed anti-corruption lawyer Ruth López with restricted case access [4, 7]. After lawmakers taxed overseas funding 30%, human-rights group Cristosal halted local work and at least 140 defenders and journalists fled [4, 6, 8]. Concentrating power, the ability to narrow opponents' options, shrank oversight.",
                 "focusQuestion": "If citizens voted for the ruling party's supermajority, why do constitutional checks on officials and watchdogs still matter?"
             },
             {
@@ -2371,7 +2392,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2025-05-20",
-                "narration": "Between March and April 2025, the US transferred 252 Venezuelans from American custody into El Salvador's Center for Terrorism Confinement (CECOT), a maximum-security prison. Authorities later sent those detainees to Venezuela in a July prisoner exchange [4]. Detention cooperation unfolded even though US funding rules required withholding 60% of specific aid accounts pending rights certifications, alongside military-financing curbs. Months earlier, Washington had lowered its travel warning in late 2024 amid reduced gang crime [4, 16].\n\nForeign policing expanded further in October 2026, when San Salvador sent more than 2,000 troops to fight gangs in Haiti [3]. Earlier, in August 2025, the Inter-American Commission on Human Rights (IACHR) warned indefinite re-election could weaken democratic checks. San Salvador called that assessment premature and defended its reforms as sovereign self-determination—legal authority to govern its constitutional order [2].",
+                "narration": "Between March and April 2025, the US transferred 252 Venezuelans from American custody into El Salvador's Center for Terrorism Confinement (CECOT), a maximum-security prison. Authorities later sent those detainees to Venezuela in a July prisoner exchange [4]. Detention cooperation unfolded even though US funding rules required withholding 60% of specific aid accounts pending rights certifications, alongside military-financing curbs. Months earlier, Washington had lowered its travel warning in late 2024 amid reduced gang crime [4, 16].\n\nForeign policing expanded further in October 2026, when San Salvador sent more than 2,000 troops to fight gangs in Haiti [3]. Earlier, in August 2025, the Inter-American Commission on Human Rights (IACHR) warned indefinite re-election could weaken democratic checks. San Salvador called that assessment premature and defended its reforms as sovereign self-determination, its legal authority to govern its constitutional order [2].",
                 "focusQuestion": "How do strategic migration and security bargains change the cost for a government of ignoring human-rights criticism?"
             },
             {
@@ -2381,7 +2402,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-10-01",
-                "narration": "In October 2026, executive directors at the International Monetary Fund (IMF) cleared about US$138 million for El Salvador after granting waivers—formal exemptions for missed targets. That payout fell under a US$1.4 billion loan package approved by the fund's board in February 2025 [15]. Under an IMF loan program, multilateral reviewers inspect economic and governance benchmarks before clearing scheduled installments.\n\nExternal borrowing created clear economic interdependence—reliance on international lenders and shared credit across borders. Under program commitments, San Salvador curbed public Bitcoin activity and transferred majority control of its Chivo digital wallet to a private operator. Still, fund reviewers urged stronger anti-corruption enforcement and public asset disclosures by high officials [15]. Dependence on multilateral credit limits executive discretion even when domestic courts impose few checks.",
+                "narration": "In October 2026, executive directors at the International Monetary Fund (IMF) cleared about US$138 million for El Salvador after granting waivers, formal exemptions for missed targets. That payout fell under a US$1.4 billion loan package approved by the fund's board in February 2025 [15]. Under an IMF loan program, multilateral reviewers inspect economic and governance benchmarks before clearing scheduled installments.\n\nExternal borrowing created clear economic interdependence, tying domestic budgets to international lenders and shared credit across borders. Under program commitments, San Salvador curbed public Bitcoin activity and transferred majority control of its Chivo digital wallet to a private operator. Still, fund reviewers urged stronger anti-corruption enforcement and public asset disclosures by high officials [15]. Dependence on multilateral credit limits executive discretion even when domestic courts impose few checks.",
                 "focusQuestion": "Can external lenders force transparency reforms when domestic voters and courts impose few limits on the executive?"
             }
         ],
@@ -2400,7 +2421,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             },
             {
                 "term": "Procedural legitimacy",
-                "definition": "Acceptance grounded in following transparent, lawful rules—such as independent courts, due process rights, public asset disclosures, and constitutional limits on holding power.",
+                "definition": "Acceptance grounded in following transparent, lawful rules, such as independent courts, due process rights, public asset disclosures, and constitutional limits on holding power.",
                 "sourceUrl": "https://www.oas.org/en/iachr/media_center/PReleases/2025/156.asp"
             },
             {
@@ -2465,7 +2486,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             },
             {
                 "date": "2027-02-28",
-                "indicator": "Unified general elections—bringing forward the presidential race by two years to coincide with legislative and municipal polls under Decree 371.",
+                "indicator": "Unified general elections, bringing forward the presidential race by two years to coincide with legislative and municipal polls under Decree 371.",
                 "sourceUrl": "https://www.reuters.com/world/americas/el-salvadors-bukele-expected-seek-unprecedented-third-term-leader-2026-11-19/"
             },
             {
@@ -2626,7 +2647,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "confidence": "high",
         "uncertainty": "Public federal court records had not logged a final judgment following the 3 November 2026 La Plata hearing date by late November, and the Health Ministry stopped publishing annual Law 27.610 implementation reports after 2023. Stockouts and wait times must therefore be reconstructed from provincial health records, open budget tables, and helpline logs.",
         "sensitivity": "high",
-        "editorialCaution": "Keep patient identities generalized and separate legal categories clear: Law 27.610 permits voluntary termination (IVE) up to 14 weeks and causal termination (ILE) thereafter, while Article 10 grants conscientious objection solely to individual clinicians—not entire municipal hospitals.",
+        "editorialCaution": "Keep patient identities generalized and separate legal categories clear: Law 27.610 permits voluntary termination (IVE) up to 14 weeks and causal termination (ILE) thereafter, while Article 10 grants conscientious objection solely to individual clinicians, not entire municipal hospitals.",
         "featured": false,
         "reviewCadenceDays": 90,
         "reviewBy": "2027-02-22",
@@ -2817,7 +2838,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-05-28",
-                "narration": "On 28 May 2026, Amnesty International documented a Tucumán patient who sought a legal abortion at a public clinic and was told free pills had run out. With clinic shelves empty, she learned pharmacy tablets cost 170,000 pesos, while other cases reported borrowing money or waiting weeks without central supplies. During 2025, Argentina's national sexual-health helpline logged 191 helpline records on medication shortages led by Salta [1].\n\nStockouts broke the connection between written legal rights and everyday patient care. National law still guarantees free voluntary abortions across every province [2], yet missing supplies pushed public healthcare duties onto private household wallets while online access complaints surged [1]. Legitimacy—public acceptance that state rules work fairly in practice—erodes when equal statutory rights depend on clinic stock and household cash.",
+                "narration": "On 28 May 2026, Amnesty International documented a Tucumán patient who sought a legal abortion at a public clinic and was told free pills had run out. With clinic shelves empty, she learned pharmacy tablets cost 170,000 pesos, while other cases reported borrowing money or waiting weeks without central supplies. During 2025, Argentina's national sexual-health helpline logged 191 helpline records on medication shortages led by Salta [1].\n\nStockouts broke the connection between written legal rights and everyday patient care. National law still guarantees free voluntary abortions across every province [2], yet missing supplies pushed public healthcare duties onto private household wallets while online access complaints surged [1]. Public legitimacy, acceptance that state rules work fairly in practice, erodes when equal statutory rights depend on clinic stock and household cash.",
                 "focusQuestion": "When a citizen holds a legal right on paper but must borrow money to use it, what breaks down: lawmaking or state delivery?"
             },
             {
@@ -2827,7 +2848,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2020-12-30",
-                "narration": "On 30 December 2020, Argentine senators ended an all-night debate in Buenos Aires to pass nationwide abortion legalization [14]. Following a narrow defeat in 2018, lawmakers acted after years of green-kerchief mobilization—a grassroots abortion-rights movement launched in 2005 [15, 16]. Senators approved the reform by 38 votes to 29 [14], placing active duties on public, social-security, and private providers.\n\nWritten timelines backed those statutory obligations. Patients gained rights to free voluntary care up to 14 weeks of pregnancy within 10 calendar days, with criminal penalties for unjustified delays [2]. Through 2023, public clinics delivered 283,000 safe abortions, and abortion-related maternal deaths roughly halved compared with pre-law years [1, 3]. Passing binding national rules exercised state sovereignty—legal authority to set uniform mandates across territory—yet equal delivery still depended on steady supplies.",
+                "narration": "On 30 December 2020, Argentine senators ended an all-night debate in Buenos Aires to pass nationwide abortion legalization [14]. Following a narrow defeat in 2018, lawmakers acted after years of green-kerchief mobilization, a grassroots abortion-rights movement launched in 2005 [15, 16]. Senators approved the reform by 38 votes to 29 [14], placing active duties on public, social-security, and private providers.\n\nWritten timelines backed those statutory obligations. Patients gained rights to free voluntary care up to 14 weeks of pregnancy within 10 calendar days, with criminal penalties for unjustified delays [2]. Through 2023, public clinics delivered 283,000 safe abortions, and abortion-related maternal deaths roughly halved compared with pre-law years [1, 3]. Passing binding national rules exercised state sovereignty (legal authority to set uniform mandates across territory), yet equal delivery still depended on steady supplies.",
                 "focusQuestion": "Why does writing positive funding and timeline duties into statute create stricter state obligations than decriminalization alone?"
             },
             {
@@ -2837,7 +2858,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2024-10-21",
-                "narration": "On 21 October 2024, national health officials told provincial ministers at Argentina's federal health council that provinces would assume greater autonomy and responsibility over medicine purchases and health programs [4]. President Javier Milei took office in December 2023. His allies later withdrew a repeal bill in Congress, leaving the law in force [3]. Open budget records show national abortion-pill deliveries reached 106,737 treatments in 2023 [7]. Shipments then stopped across 2024 and through September 2025.\n\nExecutive power—controlling outcomes through budgets and tenders—altered clinic care without congressional repeal. Amnesty International disclosures showed officials canceled an existing competitive tender—a government bidding process—for 499,200 misoprostol tablets in early 2025. By that year, federal contraceptive procurement and distribution had dropped 83% compared with 2023 [1]. Halting tenders starved clinics while written law stayed untouched.",
+                "narration": "On 21 October 2024, national health officials told provincial ministers at Argentina's federal health council that provinces would assume greater autonomy and responsibility over medicine purchases and health programs [4]. President Javier Milei took office in December 2023. His allies later withdrew a repeal bill in Congress, leaving the law in force [3]. Open budget records show national abortion-pill deliveries reached 106,737 treatments in 2023 [7]. Shipments then stopped across 2024 and through September 2025.\n\nExecutive power over budgets and tenders altered clinic care without congressional repeal. Amnesty International disclosures showed officials canceled an existing competitive tender (a government bidding process) for 499,200 misoprostol tablets in early 2025. By that year, federal contraceptive procurement and distribution had dropped 83% compared with 2023 [1]. Halting tenders starved clinics while written law stayed untouched.",
                 "focusQuestion": "Can executive spending and procurement choices alter how a democratic law operates when lawmakers leave the statute untouched?"
             },
             {
@@ -2847,7 +2868,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2025-12-30",
-                "narration": "In May 2024, researchers at the Guttmacher Institute reported a clinic survey across three provinces exposing earlier regional gaps. Services reached 88% among sampled known providers in Buenos Aires province. Across sampled public clinics in La Rioja and Chaco, however, availability stood at 40% and 9% [8]. Conscientious objection—doctors opting out on moral grounds while owing prompt referrals—was widespread across municipal hospitals [2, 8].\n\nEnding central pill shipments strained weaker provincial budgets under fiscal federalism, which splits tax revenues and spending duties. Provinces fund over 75% of public health investment while relying on central transfers [1, 4]. By 2025, clinic coverage—the share of public facilities offering abortions—stood as low as 2% in some provinces [9]. Meanwhile, Corrientes providers fell from 28 to 19 [11]. Fiscal power thus deepened unequal local access.",
+                "narration": "In May 2024, researchers at the Guttmacher Institute reported a clinic survey across three provinces exposing earlier regional gaps. Services reached 88% among sampled known providers in Buenos Aires province. Across sampled public clinics in La Rioja and Chaco, however, availability stood at 40% and 9% [8]. Conscientious objection (doctors opting out on moral grounds while owing prompt referrals) was widespread across municipal hospitals [2, 8].\n\nEnding central pill shipments strained weaker provincial budgets under fiscal federalism, which splits tax revenues and spending duties. Provinces fund over 75% of public health investment while relying on central transfers [1, 4]. By 2025, clinic coverage, the share of public facilities offering abortions, stood as low as 2% in some provinces [9]. Meanwhile, Corrientes providers fell from 28 to 19 [11]. Fiscal power thus deepened unequal local access.",
                 "focusQuestion": "Does delegating drug purchases in an unequal federation protect local autonomy or undermine equal national citizenship?"
             },
             {
@@ -2857,7 +2878,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "synthesis",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-11-02",
-                "narration": "On 2 November 2026, Centro de Estudios Legales y Sociales (CELS) lawyers pressed La Plata federal judges before a next-day hearing to restart national pill purchases. Women's group Asociación Civil La Ciega launched that collective amparo—an urgent constitutional lawsuit—with CELS acting as counsel. Amnesty International and Equipo Latinoamericano de Justicia y Género (ELA) joined as third parties [6, 10].\n\nInternational treaty obligations also pulled domestic austerity into global scrutiny during 2026. In February 2026, the United Nations (UN) Committee on the Elimination of Discrimination against Women (CEDAW) criticized health cuts after national officials closed 81 legal-aid centers [12]. Months later, Argentina joined US health officials to sign the non-binding Geneva Consensus Declaration rejecting any international abortion right [13]. Interdependence—operating inside overlapping global treaties and coalitions—brought outside scrutiny, though treaties cannot stock local clinics.",
+                "narration": "On 2 November 2026, Centro de Estudios Legales y Sociales (CELS) lawyers pressed La Plata federal judges before a next-day hearing to restart national pill purchases. Women's group Asociación Civil La Ciega launched that collective amparo, an urgent constitutional lawsuit, with CELS acting as counsel. Amnesty International and Equipo Latinoamericano de Justicia y Género (ELA) joined as third parties [6, 10].\n\nInternational treaty obligations also pulled domestic austerity into global scrutiny during 2026. In February 2026, the United Nations (UN) Committee on the Elimination of Discrimination against Women (CEDAW) criticized health cuts after national officials closed 81 legal-aid centers [12]. Months later, Argentina joined US health officials to sign the non-binding Geneva Consensus Declaration rejecting any international abortion right [13]. Operating inside overlapping global treaties and coalitions reflected real interdependence, bringing outside scrutiny even though treaties cannot stock local clinics.",
                 "focusQuestion": "How effectively can judges and international human-rights treaties compel spending when an elected executive resists a statutory mandate?"
             }
         ],
@@ -3343,7 +3364,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                     "id": "farc-signatories",
                     "name": "Disarmed FARC & signatories",
                     "level": "local",
-                    "role": "The dissolved FARC organization and more than 13,600 fighters—including Osvaldo Mendoza, who organized disarmament in a village in Cauca department—who laid down weapons after the 24 November 2016 accord.",
+                    "role": "The dissolved FARC organization and more than 13,600 fighters (including Osvaldo Mendoza, who organized disarmament in a village in Cauca department) who laid down weapons after the 24 November 2016 accord.",
                     "sourceUrl": "https://en.mercopress.com/2026/11/24/colombia-s-peace-deal-turns-ten-with-36-of-its-commitments-fulfilled",
                     "location": {
                         "kind": "area",
@@ -3642,7 +3663,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 {
                     "key": "3",
                     "shortLabel": "Lost seats & cuts",
-                    "note": "Not drawn: After its transitional quota expired, Comunes won roughly 114,000 Senate votes in March 2026—below the 3% threshold—losing all seats in Congress before electoral regulators canceled its legal party status under Resolution 4006 in October (City Paper Bogotá, ABColombia).",
+                    "note": "Not drawn: After its transitional quota expired, Comunes won roughly 114,000 Senate votes in March 2026 (below the 3% threshold), losing all seats in Congress before electoral regulators canceled its legal party status under Resolution 4006 in October (City Paper Bogotá, ABColombia).",
                     "levels": [
                         "local",
                         "state"
@@ -3796,7 +3817,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Power",
                 "relatedTimelineDate": "2016-11-24",
-                "narration": "Jorge Suarez was born inside a rebel camp and began fighting in guerrilla ranks at age fifteen [1]. In October 2016, voters narrowly rejected an initial peace agreement. President Juan Manuel Santos and guerrilla commander Rodrigo Londoño then revised the accord and signed it on 24 November 2016 at Teatro Colón. Following that ceremony, Suarez and over 13,000 fellow fighters disarmed under United Nations monitoring while Bogotá promised sweeping rural land reform and temporary congressional seats [1, 3, 4].\n\nNeither Colombia's army nor the Revolutionary Armed Forces of Colombia (FARC-EP) could defeat the other across five decades of jungle and mountain war. Once former fighters surrendered their guns, however, they relied completely on Bogotá's budgets and rural protection [1, 9]. Power—the ability to compel rivals into material concessions—had let an undefeated insurgency trade rifles for parliamentary seats and agrarian pledges, yet left ex-rebels exposed after disarming.",
+                "narration": "Jorge Suarez was born inside a rebel camp and began fighting in guerrilla ranks at age fifteen [1]. In October 2016, voters narrowly rejected an initial peace agreement. President Juan Manuel Santos and guerrilla commander Rodrigo Londoño then revised the accord and signed it on 24 November 2016 at Teatro Colón. Following that ceremony, Suarez and over 13,000 fellow fighters disarmed under United Nations monitoring while Bogotá promised sweeping rural land reform and temporary congressional seats [1, 3, 4].\n\nNeither Colombia's army nor the Revolutionary Armed Forces of Colombia (FARC-EP) could defeat the other across five decades of jungle and mountain war. Once former fighters surrendered their guns, however, they relied completely on Bogotá's budgets and rural protection [1, 9]. Armed leverage had given an undefeated insurgency the power to win parliamentary seats and agrarian pledges, yet left ex-rebels exposed after disarming.",
                 "focusQuestion": "Why could an undefeated rebel movement win sweeping rural pledges in 2016 yet struggle to enforce them after disarming?"
             },
             {
@@ -3806,7 +3827,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "local",
                 "conceptInFocus": "Sovereignty",
                 "relatedTimelineDate": "2024-08-20",
-                "narration": "On 20 August 2024, peace signatories like Carlos Zamudio packed their belongings into trucks and evacuated Caquetá's Miravalle settlement after receiving death threats from armed dissidents. Forty-two households abandoned years of local community work after militias broke away and rebuilt rural extortion rackets [1, 6]. Across Colombia, the outgoing administration delivered nearly 370,000 hectares of the promised 3 million [5]. Through November 2026, Colombia's Ombudsman recorded 521 murdered peace signatories [4, 7].\n\nDisarming a guerrilla army proved far faster than building rural roads, land registries, civil courts, and permanent police posts across mountain corridors. Armed factions now field around 28,000 fighters across contested hinterlands, widening civilian insecurity and humanitarian needs [1, 9, 12]. Sovereignty—supreme legal authority inside recognized borders—remained Colombia's under formal law while breakaway groups held practical control across isolated valleys.",
+                "narration": "On 20 August 2024, peace signatories like Carlos Zamudio packed their belongings into trucks and evacuated Caquetá's Miravalle settlement after receiving death threats from armed dissidents. Forty-two households abandoned years of local community work after militias broke away and rebuilt rural extortion rackets [1, 6]. Across Colombia, the outgoing administration delivered nearly 370,000 hectares of the promised 3 million [5]. Through November 2026, Colombia's Ombudsman recorded 521 murdered peace signatories [4, 7].\n\nDisarming a guerrilla army proved far faster than building rural roads, land registries, civil courts, and permanent police posts across mountain corridors. Armed factions now field around 28,000 fighters across contested hinterlands, widening civilian insecurity and humanitarian needs [1, 9, 12]. Formal sovereignty remained Colombia's under international law while breakaway groups held practical control across isolated valleys.",
                 "focusQuestion": "How can Colombia hold legal sovereignty everywhere on paper while still failing to protect signatories and deliver land in remote valleys?"
             },
             {
@@ -3816,7 +3837,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "independent",
                 "conceptInFocus": "Legitimacy",
                 "relatedTimelineDate": "2026-03-08",
-                "narration": "On 8 March 2026, Colombia's Comunes party ran in congressional elections after its guaranteed transitional seat quota expired. The former rebels won roughly 114,000 Senate votes, falling well below the 3% threshold and losing every seat in Congress [3, 8]. Outspoken accord critic Abelardo de la Espriella then captured June's national presidential runoff election [9, 13].\n\nTemporary constitutional quotas had placed former guerrilla commanders inside Congress without winning wider public backing for ex-rebel political leadership [3, 4]. After taking office in August, President de la Espriella closed dedicated peace offices, cut reintegration funding, and halted rural land transfers [5, 9]. Electoral regulators canceled Comunes's legal party status in October, and in November the president dismissed the accord as a \"false peace\" [3, 4]. Legitimacy—public acceptance that political authority is rightfully exercised—could not be built through temporary seats alone.",
+                "narration": "On 8 March 2026, Colombia's Comunes party ran in congressional elections after its guaranteed transitional seat quota expired. The former rebels won roughly 114,000 Senate votes, falling well below the 3% threshold and losing every seat in Congress [3, 8]. Outspoken accord critic Abelardo de la Espriella then captured June's national presidential runoff election [9, 13].\n\nTemporary constitutional quotas had placed former guerrilla commanders inside Congress without winning wider public backing for ex-rebel political leadership [3, 4]. After taking office in August, President de la Espriella closed dedicated peace offices, cut reintegration funding, and halted rural land transfers [5, 9]. Electoral regulators canceled Comunes's legal party status in October, and in November the president dismissed the accord as a \"false peace\" [3, 4]. Democratic legitimacy, meaning public acceptance of rightful political authority, could not be built through temporary seats alone.",
                 "focusQuestion": "Why did eight years of guaranteed parliamentary seats fail to earn Comunes lasting voter trust when quotas ended?"
             },
             {
@@ -3826,7 +3847,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "perspectiveType": "institutional",
                 "conceptInFocus": "Interdependence",
                 "relatedTimelineDate": "2026-10-30",
-                "narration": "On 30 October 2026, the United Nations Security Council unanimously extended its United Nations Verification Mission in Colombia. Running through 31 October 2027, that renewed mission dropped rural-reform monitoring at Bogotá's formal request to focus solely on ex-fighter reintegration and physical security guarantees [2, 5]. In November 2021, Washington had lifted formal terrorism sanctions on the disarmed movement while still blacklisting active breakaway armed factions [10].\n\nInternational observers had verified weapons destruction and confirmed 501 signatory killings through late September, furnishing credible evidence amid sharp domestic divisions [1, 7]. With only 36% of commitments fulfilled, United Nations Secretary-General António Guterres warned that just five years remained for implementation [4, 11]. Interdependence—mutual ties linking national peace outcomes with international monitoring, diplomacy, and external sanctions—kept outside scrutiny intact without replacing domestic policing.",
+                "narration": "On 30 October 2026, the United Nations Security Council unanimously extended its United Nations Verification Mission in Colombia. Running through 31 October 2027, that renewed mission dropped rural-reform monitoring at Bogotá's formal request to focus solely on ex-fighter reintegration and physical security guarantees [2, 5]. In November 2021, Washington had lifted formal terrorism sanctions on the disarmed movement while still blacklisting active breakaway armed factions [10].\n\nInternational observers had verified weapons destruction and confirmed 501 signatory killings through late September, furnishing credible evidence amid sharp domestic divisions [1, 7]. With only 36% of commitments fulfilled, United Nations Secretary-General António Guterres warned that just five years remained for implementation [4, 11]. International interdependence, linking national peace outcomes with UN monitoring and external sanctions, kept outside scrutiny intact without replacing domestic policing.",
                 "focusQuestion": "What can outside UN monitors and US sanctions realistically accomplish when domestic ministries scale back implementation?"
             }
         ],
@@ -3852,7 +3873,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
         "keyTerms": [
             {
                 "term": "Comunes (versus FARC dissidents)",
-                "definition": "The peaceful political party formed by disarmed former FARC-EP combatants—strictly distinct from armed dissident factions (such as Segunda Marquetalia, which abandoned the accord in 2019 and was newly sanctioned by the US in November 2021 alongside continuing FARC-EP dissidents).",
+                "definition": "The peaceful political party formed by disarmed former FARC-EP combatants, strictly distinct from armed dissident factions (such as Segunda Marquetalia, which abandoned the accord in 2019 and was newly sanctioned by the US in November 2021 alongside continuing FARC-EP dissidents).",
                 "sourceUrl": "https://2021-2025.state.gov/revocation-of-the-terrorist-designations-of-the-revolutionary-armed-forces-of-colombia-farc-and-additional-terrorist-designations/"
             },
             {
@@ -3867,7 +3888,7 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
             },
             {
                 "term": "Comprehensive Rural Reform",
-                "definition": "The peace accord pillar promising 3 million hectares of land distribution and formalizing existing land tenure on 7 million hectares—excluded from UN verification in October 2026 at Bogotá's request.",
+                "definition": "The peace accord pillar promising 3 million hectares of land distribution and formalizing existing land tenure on 7 million hectares, excluded from UN verification in October 2026 at Bogotá's request.",
                 "sourceUrl": "https://www.securitycouncilreport.org/whatsinblue/2026/10/colombia-vote-on-verification-mission-mandate-renewal-5.php"
             }
         ],

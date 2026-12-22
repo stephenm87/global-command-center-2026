@@ -76,14 +76,14 @@ test('auditCaseVoice flags repeated same-source citations, staccato runs, formul
                 ...base.waypoints[0],
                 narration: [
                     'Talks began in May [1]. Officials met in Rome [1]. Envoys left early [1]. Talks failed fast [2].',
-                    'Tariffs rose sharply across towns this winter while rival agencies argued over billing rights [2]. Power—the ability to shape choices—drove the standoff.',
+                    'Tariffs rose sharply across towns this winter while rival agencies argued over billing rights [2]. Power\u2014the ability to shape choices\u2014drove the standoff.',
                 ].join('\n\n'),
             },
             {
                 ...base.waypoints[1],
                 narration: [
                     base.waypoints[1].narration.split('\n\n')[0],
-                    'Rival ministries disputed customs checkpoints across the border corridor [3]. Sovereignty—legal authority over territory—remained contested across the province.',
+                    'Rival ministries disputed customs checkpoints across the border corridor [3]. Sovereignty\u2014legal authority over territory\u2014remained contested across the province.',
                 ].join('\n\n'),
             },
         ],
@@ -93,13 +93,14 @@ test('auditCaseVoice flags repeated same-source citations, staccato runs, formul
     const rules = new Set(result.issues.map(i => i.rule));
     assert.ok(rules.has('repeated-citation-run'), 'should flag 3+ consecutive sentences repeating [1]');
     assert.ok(rules.has('staccato-paragraph'), 'should flag paragraph with 4+ short sentences all <=12w');
-    assert.ok(rules.has('formulaic-concept-closings'), 'should flag consecutive Concept—definition— closings');
+    assert.ok(rules.has('formulaic-concept-closings'), 'should flag consecutive Concept-definition closings');
+    assert.ok(rules.has('no-em-dash'), 'should flag any U+2014 em dash anywhere in a case study');
     assert.ok(rules.has('source-count-floor'), 'should flag <8 total sources');
     assert.ok(rules.has('key-figures-floor'), 'should flag <2 keyFigures');
     assert.ok(rules.has('uncited-source'), 'should flag listed source never cited in prose or depth modules');
 });
 
-test('parseCliArgs and auditBriefingPortfolio run cleanly across the live 40-case catalog', () => {
+test('parseCliArgs and auditBriefingPortfolio enforce zero issues across all 40 active v2 briefings', () => {
     assert.deepEqual(parseCliArgs(['--strict', '--case=a,b']), { strict: true, caseIds: ['a', 'b'] });
     assert.deepEqual(parseCliArgs(['--case', 'moldova-transnistria-energy-eu-accession']), {
         strict: false,
@@ -107,8 +108,13 @@ test('parseCliArgs and auditBriefingPortfolio run cleanly across the live 40-cas
     });
 
     const report = auditBriefingPortfolio(CASE_STUDIES_2026);
-    assert.equal(report.checkedCount, 40, 'advisory audit should inspect all 40 active v2 briefings');
+    assert.equal(report.checkedCount, 40, 'audit should inspect all 40 active v2 briefings');
     assert.equal(report.cleanCount + report.flaggedCount, report.checkedCount);
+    assert.equal(
+        report.totalIssues,
+        0,
+        `All 40 active v2 briefings must pass voice and zero-em-dash audit with 0 issues (found ${report.totalIssues})`,
+    );
 
     const batch3And4Report = auditBriefingPortfolio(CASE_STUDIES_2026, {
         caseIds: [

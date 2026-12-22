@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "caseStudyCount": 40,
   "staticPageCount": 1,
-  "targetCount": 531,
+  "targetCount": 550,
   "targets": [
     {
       "id": "sudan-displacement-regional-spillover:core:0",
@@ -268,6 +268,50 @@
       "url": "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code"
     },
     {
+      "id": "myanmar-fragmented-sovereignty:supplemental:1",
+      "caseStudyId": "myanmar-fragmented-sovereignty",
+      "caseStudyTitle": "Myanmar: Fragmented Sovereignty and Humanitarian Access",
+      "sourceTitle": "ASEAN: Increase Pressure on Myanmar Junta to End Abuses",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2026/11/11/asean-increase-pressure-on-myanmar-junta-to-end-abuses"
+    },
+    {
+      "id": "myanmar-fragmented-sovereignty:supplemental:2",
+      "caseStudyId": "myanmar-fragmented-sovereignty",
+      "caseStudyTitle": "Myanmar: Fragmented Sovereignty and Humanitarian Access",
+      "sourceTitle": "9 Years On: Accountability Needed for Myanmar Military Junta's Atrocities Against the Rohingya",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2026/08/25/9-years-on-accountability-needed-for-myanmar-military-juntas-atrocities-against-the"
+    },
+    {
+      "id": "myanmar-fragmented-sovereignty:supplemental:3",
+      "caseStudyId": "myanmar-fragmented-sovereignty",
+      "caseStudyTitle": "Myanmar: Fragmented Sovereignty and Humanitarian Access",
+      "sourceTitle": "Myanmar: Humanitarian Needs and Response Plan 2026, Quarter 3 Dashboard (Jan-Sep 2026)",
+      "publisher": "OCHA via ReliefWeb",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-needs-and-response-plan-2026-quarter-3-dashboard-jan-sep-2026"
+    },
+    {
+      "id": "myanmar-fragmented-sovereignty:supplemental:4",
+      "caseStudyId": "myanmar-fragmented-sovereignty",
+      "caseStudyTitle": "Myanmar: Fragmented Sovereignty and Humanitarian Access",
+      "sourceTitle": "Myanmar Country Report: The State of the Humanitarian System 2026",
+      "publisher": "ReliefWeb / ALNAP",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://reliefweb.int/report/myanmar/myanmar-country-report-state-humanitarian-system-2026"
+    },
+    {
       "id": "south-china-sea-arbitral-award-ten-years:core:0",
       "caseStudyId": "south-china-sea-arbitral-award-ten-years",
       "caseStudyTitle": "South China Sea: Ten Years After the Arbitral Award",
@@ -350,17 +394,6 @@
       "id": "south-china-sea-arbitral-award-ten-years:supplemental:3",
       "caseStudyId": "south-china-sea-arbitral-award-ten-years",
       "caseStudyTitle": "South China Sea: Ten Years After the Arbitral Award",
-      "sourceTitle": "Delhi Roundtable Accentuates Abiding Relevance of South China Sea Arbitral Award on Decennial",
-      "publisher": "Department of Foreign Affairs of the Philippines",
-      "group": "supplemental",
-      "kind": "primary",
-      "lifecycle": "active",
-      "url": "https://newdelhipe.dfa.gov.ph/index.php/newsroom/embassy-news/1230-delhi-roundtable-accentuates-abiding-relevance-of-south-china-sea-arbitral-award-on-decennial"
-    },
-    {
-      "id": "south-china-sea-arbitral-award-ten-years:supplemental:4",
-      "caseStudyId": "south-china-sea-arbitral-award-ten-years",
-      "caseStudyTitle": "South China Sea: Ten Years After the Arbitral Award",
       "sourceTitle": "Territorial Disputes in the South China Sea",
       "publisher": "Council on Foreign Relations (Global Conflict Tracker)",
       "group": "supplemental",
@@ -369,7 +402,7 @@
       "url": "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea"
     },
     {
-      "id": "south-china-sea-arbitral-award-ten-years:supplemental:5",
+      "id": "south-china-sea-arbitral-award-ten-years:supplemental:4",
       "caseStudyId": "south-china-sea-arbitral-award-ten-years",
       "caseStudyTitle": "South China Sea: Ten Years After the Arbitral Award",
       "sourceTitle": "Maritime Zones and Boundaries",
@@ -380,7 +413,7 @@
       "url": "https://www.noaa.gov/maritime-zones-and-boundaries"
     },
     {
-      "id": "south-china-sea-arbitral-award-ten-years:supplemental:6",
+      "id": "south-china-sea-arbitral-award-ten-years:supplemental:5",
       "caseStudyId": "south-china-sea-arbitral-award-ten-years",
       "caseStudyTitle": "South China Sea: Ten Years After the Arbitral Award",
       "sourceTitle": "PH officials lead National Peace Walk to reaffirm 2016 South China Sea arbitral award",
@@ -446,6 +479,39 @@
       "url": "https://www.unocha.org/news/syrians-cannot-afford-more-instability-un-deputy-relief-chief-tells-security-council"
     },
     {
+      "id": "syria-transition-return-sanctions:supplemental:2",
+      "caseStudyId": "syria-transition-return-sanctions",
+      "caseStudyTitle": "Syria: Political Transition, Return, and Sanctions Relief",
+      "sourceTitle": "Nearly 4 million Syrians return home two years after political transition",
+      "publisher": "UN News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2026/12/1168961"
+    },
+    {
+      "id": "syria-transition-return-sanctions:supplemental:3",
+      "caseStudyId": "syria-transition-return-sanctions",
+      "caseStudyTitle": "Syria: Political Transition, Return, and Sanctions Relief",
+      "sourceTitle": "Syria: Reconstruction Deals Lack Critical Rights Framework",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2026/09/27/syria-reconstruction-deals-lack-critical-rights-framework"
+    },
+    {
+      "id": "syria-transition-return-sanctions:supplemental:4",
+      "caseStudyId": "syria-transition-return-sanctions",
+      "caseStudyTitle": "Syria: Political Transition, Return, and Sanctions Relief",
+      "sourceTitle": "Syria's Post-Conflict Reconstruction Costs Estimated at $216 billion",
+      "publisher": "World Bank",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion"
+    },
+    {
       "id": "guyana-venezuela-essequibo-icj:core:0",
       "caseStudyId": "guyana-venezuela-essequibo-icj",
       "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
@@ -495,7 +561,7 @@
       "id": "guyana-venezuela-essequibo-icj:supplemental:0",
       "caseStudyId": "guyana-venezuela-essequibo-icj",
       "caseStudyTitle": "Guyana–Venezuela: Essequibo Before the ICJ",
-      "sourceTitle": "Verbatim Record CR 2026/28 — Public sitting held on Friday 8 May 2026 (Guyana v. Venezuela)",
+      "sourceTitle": "Verbatim Record CR 2026/28: Public sitting held on Friday 8 May 2026 (Guyana v. Venezuela)",
       "publisher": "International Court of Justice",
       "group": "supplemental",
       "kind": "primary",
@@ -1413,6 +1479,28 @@
       "url": "https://mofa.gov.qa/en/latest-articles/statements/joint-statement-on-the-fifth-joint-oversight-committee-for-the-peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda"
     },
     {
+      "id": "eastern-drc-peace-civilian-protection:supplemental:4",
+      "caseStudyId": "eastern-drc-peace-civilian-protection",
+      "caseStudyTitle": "Eastern DRC: Peace Agreements, Armed Authority, and Civilian Protection",
+      "sourceTitle": "Peace Agreement Between the Democratic Republic of the Congo and the Republic of Rwanda",
+      "publisher": "U.S. Department of State",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.state.gov/peace-agreement-between-the-democratic-republic-of-the-congo-and-the-republic-of-rwanda"
+    },
+    {
+      "id": "eastern-drc-peace-civilian-protection:supplemental:5",
+      "caseStudyId": "eastern-drc-peace-civilian-protection",
+      "caseStudyTitle": "Eastern DRC: Peace Agreements, Armed Authority, and Civilian Protection",
+      "sourceTitle": "UN hails DR Congo-Rwanda peace deal amid ongoing hostilities in the east",
+      "publisher": "UN News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2025/12/1166527"
+    },
+    {
       "id": "sahel-after-ecowas-regional-order:core:0",
       "caseStudyId": "sahel-after-ecowas-regional-order",
       "caseStudyTitle": "The Sahel After ECOWAS: Competing Regional Orders",
@@ -1455,6 +1543,50 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf"
+    },
+    {
+      "id": "sahel-after-ecowas-regional-order:supplemental:1",
+      "caseStudyId": "sahel-after-ecowas-regional-order",
+      "caseStudyTitle": "The Sahel After ECOWAS: Competing Regional Orders",
+      "sourceTitle": "Sahel States' Withdrawal from ECOWAS Undermines Accountability",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2025/02/04/sahel-states-withdrawal-ecowas-undermines-accountability"
+    },
+    {
+      "id": "sahel-after-ecowas-regional-order:supplemental:2",
+      "caseStudyId": "sahel-after-ecowas-regional-order",
+      "caseStudyTitle": "The Sahel After ECOWAS: Competing Regional Orders",
+      "sourceTitle": "Sahel Countries: ICC Withdrawal Endangers Civilians",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/news/2025/09/24/sahel-countries-icc-withdrawal-endangers-civilians"
+    },
+    {
+      "id": "sahel-after-ecowas-regional-order:supplemental:3",
+      "caseStudyId": "sahel-after-ecowas-regional-order",
+      "caseStudyTitle": "The Sahel After ECOWAS: Competing Regional Orders",
+      "sourceTitle": "Handling JNIM's Threat to the Sahel's Urban Heartlands",
+      "publisher": "International Crisis Group",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.crisisgroup.org/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands"
+    },
+    {
+      "id": "sahel-after-ecowas-regional-order:supplemental:4",
+      "caseStudyId": "sahel-after-ecowas-regional-order",
+      "caseStudyTitle": "The Sahel After ECOWAS: Competing Regional Orders",
+      "sourceTitle": "Militarising the Sahel will not defeat terrorism",
+      "publisher": "Al Jazeera",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.aljazeera.com/opinions/2026/1/23/militarising-the-sahel-will-not-defeat-terrorism"
     },
     {
       "id": "somaliland-recognition-red-sea-order:core:0",
@@ -1638,7 +1770,7 @@
       "id": "somaliland-recognition-red-sea-order:supplemental:12",
       "caseStudyId": "somaliland-recognition-red-sea-order",
       "caseStudyTitle": "Somaliland Recognition and the Red Sea Order",
-      "sourceTitle": "2.7. Sool, Sanaag, Cayn and North-Eastern State (NES) — Somalia: Security situation",
+      "sourceTitle": "2.7. Sool, Sanaag, Cayn and North-Eastern State (NES) (Somalia: Security situation)",
       "publisher": "European Union Agency for Asylum (EUAA)",
       "group": "supplemental",
       "kind": "primary",
@@ -1987,6 +2119,50 @@
       "url": "https://unsmil.unmissions.org/en/news/security-council-renews-mandate-of-united-nations-support-mission-in-libya-for-one-year"
     },
     {
+      "id": "libya-roadmap-elections-oil-assets:supplemental:1",
+      "caseStudyId": "libya-roadmap-elections-oil-assets",
+      "caseStudyTitle": "Libya's 2026 Roadmap: Elections, Oil Assets, and Competing Authority",
+      "sourceTitle": "UN hails Libya election deal as Security Council urges Libyans to seize the moment",
+      "publisher": "UN News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2026/09/1168302"
+    },
+    {
+      "id": "libya-roadmap-elections-oil-assets:supplemental:2",
+      "caseStudyId": "libya-roadmap-elections-oil-assets",
+      "caseStudyTitle": "Libya's 2026 Roadmap: Elections, Oil Assets, and Competing Authority",
+      "sourceTitle": "World Report 2026: Libya",
+      "publisher": "Human Rights Watch",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.hrw.org/world-report/2026/country-chapters/libya"
+    },
+    {
+      "id": "libya-roadmap-elections-oil-assets:supplemental:3",
+      "caseStudyId": "libya-roadmap-elections-oil-assets",
+      "caseStudyTitle": "Libya's 2026 Roadmap: Elections, Oil Assets, and Competing Authority",
+      "sourceTitle": "Libya Crisis Monitoring",
+      "publisher": "International Crisis Group",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.crisisgroup.org/middle-east-north-africa/north-africa/libya"
+    },
+    {
+      "id": "libya-roadmap-elections-oil-assets:supplemental:4",
+      "caseStudyId": "libya-roadmap-elections-oil-assets",
+      "caseStudyTitle": "Libya's 2026 Roadmap: Elections, Oil Assets, and Competing Authority",
+      "sourceTitle": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "publisher": "Al Jazeera",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces"
+    },
+    {
       "id": "red-sea-yemen-humanitarian-economy:core:0",
       "caseStudyId": "red-sea-yemen-humanitarian-economy",
       "caseStudyTitle": "Red Sea Security Through Yemen's Humanitarian Economy",
@@ -2269,7 +2445,7 @@
       "id": "indus-water-regime-under-strain:supplemental:6",
       "caseStudyId": "indus-water-regime-under-strain",
       "caseStudyTitle": "Indus Waters Treaty: Security, Law, and Basin Livelihoods",
-      "sourceTitle": "Can India stop Pakistan's river water — and will it spark a new war?",
+      "sourceTitle": "Can India stop Pakistan's river water, and will it spark a new war?",
       "publisher": "Al Jazeera",
       "group": "supplemental",
       "kind": "primary",
@@ -2654,7 +2830,7 @@
       "id": "mongolia-coal-critical-minerals-transition:supplemental:3",
       "caseStudyId": "mongolia-coal-critical-minerals-transition",
       "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
-      "sourceTitle": "Mongolia's Coal: Record Volumes, Tough Prices — 2025 Review & 2026 Outlook",
+      "sourceTitle": "Mongolia's Coal: Record Volumes, Tough Prices (2025 Review & 2026 Outlook)",
       "publisher": "Capital Markets Mongolia",
       "group": "supplemental",
       "kind": "primary",
@@ -2676,7 +2852,7 @@
       "id": "mongolia-coal-critical-minerals-transition:supplemental:5",
       "caseStudyId": "mongolia-coal-critical-minerals-transition",
       "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
-      "sourceTitle": "Chinggis Khaan Sovereign Wealth Fund — Our Funds",
+      "sourceTitle": "Chinggis Khaan Sovereign Wealth Fund: Our Funds",
       "publisher": "Chinggis Khaan Sovereign Wealth Fund LLC",
       "group": "supplemental",
       "kind": "primary",
@@ -2687,7 +2863,7 @@
       "id": "mongolia-coal-critical-minerals-transition:supplemental:6",
       "caseStudyId": "mongolia-coal-critical-minerals-transition",
       "caseStudyTitle": "Mongolia Between Coal and Critical Minerals",
-      "sourceTitle": "Global Critical Minerals Outlook 2026 — Executive Summary",
+      "sourceTitle": "Global Critical Minerals Outlook 2026: Executive Summary",
       "publisher": "International Energy Agency",
       "group": "supplemental",
       "kind": "primary",
@@ -2709,7 +2885,7 @@
       "id": "indonesia-nickel-development-bargain:core:1",
       "caseStudyId": "indonesia-nickel-development-bargain",
       "caseStudyTitle": "Indonesia's Nickel Bargain",
-      "sourceTitle": "DS592: Indonesia — Measures Relating to Raw Materials",
+      "sourceTitle": "DS592: Indonesia (Measures Relating to Raw Materials)",
       "publisher": "World Trade Organization",
       "group": "core",
       "kind": "primary",
@@ -3177,6 +3353,39 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://binuh.unmissions.org/sites/default/files/2026-07/SG%20Report%20on%20the%20situation%20in%20Haiti%20%2814%20July%202026%29.pdf"
+    },
+    {
+      "id": "haiti-security-legitimacy-haitian-ownership:supplemental:2",
+      "caseStudyId": "haiti-security-legitimacy-haitian-ownership",
+      "caseStudyTitle": "Haiti: Security, Legitimacy, and Haitian Ownership",
+      "sourceTitle": "Haitians can't wait to return home and vote in elections says Prime Minister",
+      "publisher": "UN News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2026/09/1168429"
+    },
+    {
+      "id": "haiti-security-legitimacy-haitian-ownership:supplemental:3",
+      "caseStudyId": "haiti-security-legitimacy-haitian-ownership",
+      "caseStudyTitle": "Haiti: Security, Legitimacy, and Haitian Ownership",
+      "sourceTitle": "Haiti: 'Atrocious abuses' continue as UN warns anti-gang operations must protect civilians",
+      "publisher": "UN News",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://news.un.org/en/story/2026/11/1168823"
+    },
+    {
+      "id": "haiti-security-legitimacy-haitian-ownership:supplemental:4",
+      "caseStudyId": "haiti-security-legitimacy-haitian-ownership",
+      "caseStudyTitle": "Haiti: Security, Legitimacy, and Haitian Ownership",
+      "sourceTitle": "A Force in Pieces: The Security Complex Fighting Haiti's Gangs",
+      "publisher": "International Crisis Group",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.crisisgroup.org/rpt/latin-america-caribbean/haiti/113-force-pieces-security-complex-fighting-haitis-gangs"
     },
     {
       "id": "amazon-indigenous-co-governance:core:0",
@@ -4469,7 +4678,7 @@
       "id": "ottawa-mine-ban-treaty-exits:supplemental:12",
       "caseStudyId": "ottawa-mine-ban-treaty-exits",
       "caseStudyTitle": "Ottawa Mine Ban: Humanitarian Norms vs. Border Defense",
-      "sourceTitle": "Anti-Personnel Mine Ban Convention — Procedural History",
+      "sourceTitle": "Anti-Personnel Mine Ban Convention: Procedural History",
       "publisher": "United Nations Audiovisual Library of International Law",
       "group": "supplemental",
       "kind": "primary",
@@ -5821,7 +6030,7 @@
     {
       "id": "context-cards:citation:0",
       "caseStudyId": "context-cards",
-      "caseStudyTitle": "Context Cards: Field Agents — Republican China",
+      "caseStudyTitle": "Context Cards: Field Agents in Republican China",
       "sourceTitle": "afe.easia.columbia.edu",
       "publisher": "afe.easia.columbia.edu",
       "group": "static-page",
@@ -5833,7 +6042,7 @@
     {
       "id": "context-cards:citation:1",
       "caseStudyId": "context-cards",
-      "caseStudyTitle": "Context Cards: Field Agents — Republican China",
+      "caseStudyTitle": "Context Cards: Field Agents in Republican China",
       "sourceTitle": "britannica.com/biography/Ding-Ling",
       "publisher": "britannica.com",
       "group": "static-page",
@@ -5845,7 +6054,7 @@
     {
       "id": "context-cards:citation:2",
       "caseStudyId": "context-cards",
-      "caseStudyTitle": "Context Cards: Field Agents — Republican China",
+      "caseStudyTitle": "Context Cards: Field Agents in Republican China",
       "sourceTitle": "chinadaily.com.cn",
       "publisher": "chinadaily.com.cn",
       "group": "static-page",
@@ -5857,7 +6066,7 @@
     {
       "id": "context-cards:citation:3",
       "caseStudyId": "context-cards",
-      "caseStudyTitle": "Context Cards: Field Agents — Republican China",
+      "caseStudyTitle": "Context Cards: Field Agents in Republican China",
       "sourceTitle": "blogs.library.duke.edu",
       "publisher": "blogs.library.duke.edu",
       "group": "static-page",
@@ -5869,7 +6078,7 @@
     {
       "id": "context-cards:citation:4",
       "caseStudyId": "context-cards",
-      "caseStudyTitle": "Context Cards: Field Agents — Republican China",
+      "caseStudyTitle": "Context Cards: Field Agents in Republican China",
       "sourceTitle": "unesdoc.unesco.org",
       "publisher": "unesdoc.unesco.org",
       "group": "static-page",

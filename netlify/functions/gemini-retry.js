@@ -1,5 +1,5 @@
 /**
- * gemini-retry.js — Shared retry wrapper for Gemini API calls.
+ * gemini-retry.js: Shared retry wrapper for Gemini API calls.
  * Retries on 429 (rate limit) and 503 (overloaded) within Netlify's synchronous gateway budget (<22s).
  */
 

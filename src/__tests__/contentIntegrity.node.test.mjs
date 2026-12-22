@@ -363,7 +363,7 @@ test('curated case studies remain balanced across 7 regions x 6 lenses, auditabl
     assert.equal(fiveWOneH.where, 'Pacific · Oceania · Small Island States');
     assert.match(fiveWOneH.why, /climate adaptation/i);
     assert.deepEqual(Object.keys(eventAnalysis.getGlobalChallenges(syntheticFixture)), ['Security', 'Borders', 'Environment', 'Equality']);
-    assert.match(theoryData.getTheoryInterpretation('Realism', syntheticFixture), /^Interpretive lens—not an established factual conclusion\./);
+    assert.match(theoryData.getTheoryInterpretation('Realism', syntheticFixture), /^Interpretive lens, not an established factual conclusion\./);
 
     // Non-case-study Governance & Rights event challenge mapping
     const nonCaseGovChallenges = eventAnalysis.getGlobalChallenges({

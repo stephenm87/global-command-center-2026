@@ -1,4 +1,4 @@
-// fetch-news.js — Global Command Center
+// fetch-news.js: Global Command Center
 // Fetches latest geopolitical news via Serper, extracts entities+locations via Cloud NL API,
 // returns globe-ready node objects for display as LIVE INTEL nodes
 const { protectEndpoint } = require('./security');
@@ -83,7 +83,7 @@ const COUNTRY_COORDS = {
     'yemen': [15.4, 44.2], 'libya': [32.9, 13.2], 'mali': [12.7, -8.0],
 };
 
-// Fast text-based coordinate inference — no API call needed
+// Fast text-based coordinate inference (no API call needed)
 // This is the PRIMARY coord resolver so every article gets a chance
 function inferCoordsFromText(text) {
     const lower = text.toLowerCase();
@@ -100,7 +100,7 @@ function inferCoordsFromText(text) {
     return null;
 }
 
-// NL API coord extraction — only used as an enhancement when a GCP project key is available
+// NL API coord extraction (only used as an enhancement when a GCP project key is available)
 function extractCoordsFromEntities(entities) {
     if (!entities || !Array.isArray(entities)) return null;
     const locations = entities
@@ -193,7 +193,7 @@ exports.handler = async (event) => {
         await Promise.all(articles.slice(0, 10).map(async (article) => {
             const text = `${article.title}. ${article.snippet || ''}`;
 
-            // PRIMARY: fast text-based lookup — no external API needed
+            // PRIMARY: fast text-based lookup (no external API needed)
             let coords = inferCoordsFromText(text);
 
             // ENHANCEMENT: try NL API for better entity extraction (only if GCP key available)
@@ -204,7 +204,7 @@ exports.handler = async (event) => {
                 if (nlCoords) coords = nlCoords; // prefer NL precision when available
             }
 
-            if (!coords) return; // No location found at all — skip
+            if (!coords) return; // No location found at all; skip
 
             const keyOrgs = entities
                 ? entities.filter(e => ['PERSON', 'ORGANIZATION'].includes(e.type)).slice(0, 3).map(e => e.name).join(', ')
