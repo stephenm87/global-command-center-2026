@@ -276,6 +276,62 @@ const TEXTURES = [
         height: 1920,
         quality: 76,
     },
+    {
+        file: 'drc-region.jpg',
+        bbox: [8, -14, 42, 10],
+        width: 2210,
+        height: 1560,
+        quality: 76,
+    },
+    {
+        file: 'drc-local.jpg',
+        bbox: [24, -6, 34, 4],
+        width: 2000,
+        height: 2000,
+        quality: 76,
+    },
+    {
+        file: 'syria-region.jpg',
+        bbox: [26, 28, 48, 42],
+        width: 2200,
+        height: 1400,
+        quality: 76,
+    },
+    {
+        file: 'syria-local.jpg',
+        bbox: [34, 32, 42, 38],
+        width: 2240,
+        height: 1680,
+        quality: 76,
+    },
+    {
+        file: 'guyana-region.jpg',
+        bbox: [-76, -4, -48, 18],
+        width: 2240,
+        height: 1760,
+        quality: 76,
+    },
+    {
+        file: 'guyana-local.jpg',
+        bbox: [-68, 1, -54, 12],
+        width: 2240,
+        height: 1760,
+        quality: 76,
+    },
+    {
+        file: 'greenland-region.jpg',
+        bbox: [-85, 32, 24, 82],
+        width: 2398,
+        height: 1100,
+        quality: 76,
+    },
+    {
+        file: 'greenland-local.jpg',
+        bbox: [-64, 58, -32, 74],
+        width: 2240,
+        height: 1120,
+        quality: 76,
+    },
 ];
 
 // Matches the mockup's Canvas 2D compositing pass byte-for-byte:

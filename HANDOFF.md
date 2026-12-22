@@ -2,6 +2,18 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-12-22 - Antigravity - PR #82 Batch 5 Actor Maps (`feat/actor-map-rollout-5`; DO NOT MERGE - awaiting owner sign-off)
+- **Prior Live Merges (`main` at `0c7346d`):** Squash-merged PR #80 (`fix/source-link-health-audit` as `3ff6042`, `557` source-health targets across `40` cases) and PR #81 (`feat/actor-map-rollout-4` as `0c7346d`, `18` of 40 actor maps), deleted both remote/local branches, and verified live production (`https://globalcommandcenter2026.netlify.app`) with `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
+- **Batch 5 (`feat/actor-map-rollout-5`, PR #82; data, terrain assets, and `expectedActorMaps.mjs` registry only - `0` component/test assertion edits, `KNOWN_MAIN_PLACE_GRAZES`, `countries-50m.json`, and `source-health-targets.json` untouched):**
+  - Added 4 interactive 3D/2D `actorMap` rollouts (`18 -> 22` of 40 active briefings) across 4 distinct regions, each grounded solely in existing briefing sources with GeoNames-verified coordinates, neutral disputed-border `boundaryNote`, `0` U+2014 em dashes, and `0` clusters in numbered steps:
+    - `eastern-drc-peace-civilian-protection` (`src/cases/active/africa-2026.mjs`): `7` actors, `9` connections, 4 steps + `all`, `great-lakes-front-cluster` in `step all`, `drc-{region,local}.{jpg,webp}` (`<= 334 KB` JPG / `120 KB` WebP).
+    - `syria-transition-return-sanctions` (`src/cases/active/mena-2026.mjs`): `7` actors, `9` connections, 4 steps + `all`, `syria-actors-cluster` in `step all`, `syria-{region,local}.{jpg,webp}` (`<= 416 KB` JPG / `261 KB` WebP).
+    - `guyana-venezuela-essequibo-icj` (`src/cases/active/americas-caribbean-2026.mjs`): `7` actors, `9` connections, CARICOM `bloc`, 4 steps + `all`, `guyana-essequibo-cluster` in `step all`, `guyana-{region,local}.{jpg,webp}` (`<= 264 KB` JPG / `78 KB` WebP).
+    - `greenland-autonomy-security-minerals` (`src/cases/active/europe-eurasia-2026.mjs`): `7` actors, `10` connections, 5 steps + `all`, `greenland-actors-cluster` in `step all`, `greenland-{region,local}.{jpg,webp}` (`<= 273 KB` JPG / `148 KB` WebP).
+  - Updated `scripts/fetch-actor-map-assets.mjs` (8 new NASA Blue Marble terrain specs) and `src/__tests__/_helpers/expectedActorMaps.mjs` (`18 -> 22`).
+- **Verified:** `npm run sources:manifest` (`557` targets / `40` cases), `npm run content:voice-check` (`40/40` clean, `0` issues), `npm test` (`108/108` passing, including strict 1440px/390px 3D & flat geometry, zero overlaps, zero U+2014 em dashes), `npm run build` (`✓ built in 10.25s`).
+- **Unfinished / Next:** Complete CI + Deploy Preview #82 browser QA across `1440x900` and `390x844`; hold PR #82 for explicit owner sign-off.
+
 ## 2026-12-21 - Antigravity - PR #81 Batch 4 Actor Maps (`feat/actor-map-rollout-4`; DO NOT MERGE - awaiting owner sign-off) & PR #80 Source-Link Audit (`fix/source-link-health-audit`; DO NOT MERGE)
 - **Track 2 (`feat/actor-map-rollout-4`, PR #81; data, terrain assets, and `expectedActorMaps.mjs` registry only - `0` component/test assertion edits, `KNOWN_MAIN_PLACE_GRAZES` and `countries-50m.json` untouched):**
   - Added 4 interactive 3D/2D `actorMap` rollouts (`14 -> 18` of 40 active briefings), each with 4 guided steps + `all`, GeoNames-verified coordinates, single-source `sourceUrl` per actor/connection, neutral disputed-border `boundaryNote`, and `0` clusters in numbered steps:

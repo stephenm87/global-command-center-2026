@@ -379,7 +379,367 @@ export const MENA_CASES_2026 = [
                 "caseId": "iraq-post-isil-sovereignty-reconstruction",
                 "note": "Compare Syria's early post-Assad return and reconstruction challenges with Iraq's longer post-ISIL sovereignty and displacement record."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Syria",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on sovereignty or control over contested areas, including the Golan Heights and northern border zones.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/syria-region.jpg",
+                    "bounds": [26, 28, 48, 42],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/syria-local.jpg",
+                    "bounds": [34, 32, 42, 38],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Syria",
+                    "latitude": 35.0,
+                    "longitude": 38.5,
+                    "gazetteer": "GeoNames 163843 (Syrian Arab Republic)"
+                },
+                {
+                    "name": "Türkiye",
+                    "latitude": 39.0,
+                    "longitude": 35.0,
+                    "gazetteer": "GeoNames 298795 (Republic of Turkey)"
+                },
+                {
+                    "name": "Lebanon",
+                    "latitude": 33.89,
+                    "longitude": 35.5,
+                    "gazetteer": "GeoNames 272103 (Lebanese Republic)"
+                },
+                {
+                    "name": "Jordan",
+                    "latitude": 31.2,
+                    "longitude": 36.8,
+                    "gazetteer": "GeoNames 248816 (Hashemite Kingdom of Jordan)"
+                },
+                {
+                    "name": "Iraq",
+                    "latitude": 33.0,
+                    "longitude": 44.0,
+                    "gazetteer": "GeoNames 99237 (Republic of Iraq)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "syria-gov",
+                    "name": "Syria gov",
+                    "level": "state",
+                    "role": "Transitional authorities in Damascus led by President Ahmed al-Sharaa after the December 2024 fall of the al-Assad regime, pledging unconditional return.",
+                    "sourceUrl": "https://stj-sy.org/en/syria-one-year-after-political-change-peace-spring-areas-block-displaced-persons-return/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Damascus",
+                        "latitude": 33.513,
+                        "longitude": 36.292,
+                        "gazetteer": "GeoNames 170654 (Damascus, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "syria-returnees",
+                    "name": "Syrian returnees",
+                    "level": "local",
+                    "role": "Nearly 4 million cumulative voluntary returns by November 2026 (including 1.56 million refugees by end-March), many returning to damaged homes while 15.6 million need aid.",
+                    "sourceUrl": "https://www.unocha.org/news/syrians-cannot-afford-more-instability-un-deputy-relief-chief-tells-security-council",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Homs (Joussieh)",
+                        "latitude": 34.4265,
+                        "longitude": 36.5067,
+                        "gazetteer": "GeoNames 169577 (Homs / Joussieh crossing, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "peace-spring-factions",
+                    "name": "Northern factions",
+                    "level": "local",
+                    "role": "Rebranded armed factions in Tell Abyad and Ras al-Ain where STJ documented blocked returns, closed roads, looted homes, and $500 to $3,000 demands to vacate.",
+                    "sourceUrl": "https://stj-sy.org/en/syria-one-year-after-political-change-peace-spring-areas-block-displaced-persons-return/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Tell Abyad",
+                        "latitude": 36.6975,
+                        "longitude": 38.9567,
+                        "gazetteer": "GeoNames 163602 (Tall Abyad, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "lebanon-host",
+                    "name": "Lebanon (host)",
+                    "level": "state",
+                    "role": "Neighbouring host state from which 221,912 people crossed into Syria during March 2026 alone while fleeing Israeli airstrikes (UNHCR).",
+                    "sourceUrl": "https://www.unhcr.org/sites/default/files/2026-04/unhcr-syria-operational-update-march.pdf",
+                    "location": {
+                        "kind": "area",
+                        "label": "Lebanon",
+                        "countries": ["Lebanon"],
+                        "anchor": {
+                            "latitude": 33.89,
+                            "longitude": 35.5,
+                            "gazetteer": "GeoNames 272103 (Lebanese Republic)"
+                        }
+                    }
+                },
+                {
+                    "id": "turkiye-state",
+                    "name": "Türkiye",
+                    "level": "state",
+                    "role": "Northern neighbour whose October 2019 'Peace Spring' operation displaced over 176,000 people from Ras al-Ain and Tell Abyad (OCHA / STJ).",
+                    "sourceUrl": "https://stj-sy.org/en/syria-one-year-after-political-change-peace-spring-areas-block-displaced-persons-return/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Türkiye",
+                        "countries": ["Turkey"],
+                        "anchor": {
+                            "latitude": 39.0,
+                            "longitude": 35.0,
+                            "gazetteer": "GeoNames 298795 (Republic of Turkey)"
+                        }
+                    }
+                },
+                {
+                    "id": "unhcr-ocha",
+                    "name": "UNHCR & OCHA",
+                    "level": "global",
+                    "role": "UN humanitarian agencies tracking nearly 4 million returns as Syria's appeal reached one-third funding and UNHCR funding dropped from $789M (2024) to $420M (2026).",
+                    "sourceUrl": "https://news.un.org/en/story/2026/12/1168961",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "eu-council",
+                    "name": "EU Council",
+                    "level": "global",
+                    "role": "Lifted broad economic sanctions in May 2025, delisted 7 entities including Defence and Interior Ministries in May 2026, and renewed former-regime listings to June 2027.",
+                    "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/05/18/syria-council-renews-restrictive-measures-targeting-the-former-al-assad-regime-for-one-year-and-de-lists-certain-entities/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "returnees-test-damascus",
+                    "from": "syria-returnees",
+                    "to": "syria-gov",
+                    "label": "Tests post-Assad legitimacy",
+                    "type": "pressure",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Following the December 2024 fall of the al-Assad regime, families returned even to demolished homes, testing whether transitional authorities can restore housing and services.",
+                    "sourceUrl": "https://www.compas.ox.ac.uk/article/beyond-safety-and-necessity-understanding-syrias-mass-return",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "unhcr-surveys-returns",
+                    "from": "unhcr-ocha",
+                    "to": "syria-returnees",
+                    "label": "Tracks surging return plans",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "UNHCR's September 2025 survey recorded surging return intentions and documented 1,563,898 refugee returns plus 1.8 million IDP returns by end-March 2026.",
+                    "sourceUrl": "https://www.unhcr.org/sites/default/files/2026-04/unhcr-syria-operational-update-march.pdf",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "lebanon-crossings-syria",
+                    "from": "lebanon-host",
+                    "to": "syria-returnees",
+                    "label": "221,912 cross in March",
+                    "type": "movement",
+                    "side": -0.28,
+                    "noShadow": true,
+                    "text": "In March 2026 alone, 221,912 people crossed from Lebanon into Syria fleeing Israeli airstrikes, pushing some Syrians home earlier than planned.",
+                    "sourceUrl": "https://www.unhcr.org/sites/default/files/2026-04/unhcr-syria-operational-update-march.pdf",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "donor-gap-hits-aid",
+                    "from": "unhcr-ocha",
+                    "to": "syria-gov",
+                    "label": "Appeal one-third funded",
+                    "type": "pressure",
+                    "side": -0.34,
+                    "noShadow": true,
+                    "text": "OCHA reported Syria's appeal stood one-third funded in November 2026, forcing WFP to halve food aid as UNHCR funding fell from $789 million to $420 million.",
+                    "sourceUrl": "https://www.unocha.org/news/syrians-cannot-afford-more-instability-un-deputy-relief-chief-tells-security-council",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "eu-delists-ministries",
+                    "from": "eu-council",
+                    "to": "syria-gov",
+                    "label": "Delists 7 state entities",
+                    "type": "support",
+                    "side": 0.52,
+                    "noShadow": true,
+                    "text": "On 18 May 2026, the EU Council delisted seven entities including the Defence and Interior Ministries after lifting broad economic sanctions in May 2025.",
+                    "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/05/18/syria-council-renews-restrictive-measures-targeting-the-former-al-assad-regime-for-one-year-and-de-lists-certain-entities/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "eu-renews-assad-listings",
+                    "from": "eu-council",
+                    "to": "syria-returnees",
+                    "label": "Renews former-regime curbs",
+                    "type": "pressure",
+                    "side": 0.08,
+                    "noShadow": true,
+                    "text": "The EU Council renewed targeted asset freezes and travel bans on former al-Assad regime figures until 1 June 2027 to curb networks that could undermine transition.",
+                    "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/05/18/syria-council-renews-restrictive-measures-targeting-the-former-al-assad-regime-for-one-year-and-de-lists-certain-entities/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "factions-block-returns",
+                    "from": "peace-spring-factions",
+                    "to": "syria-returnees",
+                    "label": "Blocks returns; demands fees",
+                    "type": "conflict",
+                    "side": 0.18,
+                    "noShadow": true,
+                    "text": "STJ documented closed roads, looted homes, and $500 to $3,000 demands to vacate in Tell Abyad and Ras al-Ain as of June 2026.",
+                    "sourceUrl": "https://stj-sy.org/en/syria-one-year-after-political-change-peace-spring-areas-block-displaced-persons-return/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "turkiye-peace-spring-zone",
+                    "from": "turkiye-state",
+                    "to": "peace-spring-factions",
+                    "label": "2019 operation zone",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Türkiye's October 2019 'Peace Spring' operation displaced over 176,000 people from Ras al-Ain and Tell Abyad, where rebranded factions kept local commanders.",
+                    "sourceUrl": "https://stj-sy.org/en/syria-one-year-after-political-change-peace-spring-areas-block-displaced-persons-return/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "damascus-lacks-north-control",
+                    "from": "syria-gov",
+                    "to": "peace-spring-factions",
+                    "label": "Limited reach in north",
+                    "type": "pressure",
+                    "side": -0.28,
+                    "noShadow": true,
+                    "text": "Despite President al-Sharaa's pledge of unconditional return, Raqqa's governor reportedly said the state lacked real control in Tell Abyad while HRW noted missing property remedies.",
+                    "sourceUrl": "https://stj-sy.org/en/syria-one-year-after-political-change-peace-spring-areas-block-displaced-persons-return/",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Political shift",
+                    "note": "Not drawn: Oxford COMPAS notes families cited freedom from detention and dignity alongside housing checklists after five decades of Assad family rule ended on 8 December 2024.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 34.0, "lng": 36.4, "dist": 0.16, "tilt": 24 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "unhcr-ocha" },
+                        { "id": "syria-returnees", "preferredSide": "r", "note": "Homs crossing" },
+                        { "id": "syria-gov", "preferredSide": "b", "note": "Post-Dec 2024 shift" }
+                    ],
+                    "connections": ["returnees-test-damascus", "unhcr-surveys-returns"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Return at scale",
+                    "note": "Not drawn: By November 2026, cumulative voluntary returns neared 4 million while 15.6 million people needed aid and UNHCR funding fell from $789M (2024) to $420M (2026).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 34.0, "lng": 36.1, "dist": 0.16, "tilt": 24 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "unhcr-ocha" },
+                        { "id": "lebanon-host", "preferredSide": "l", "note": "Mar 2026 flight" },
+                        { "id": "syria-returnees", "preferredSide": "r", "note": "~4M returns" },
+                        { "id": "syria-gov", "preferredSide": "b", "note": "Aid gap strain" }
+                    ],
+                    "connections": ["lebanon-crossings-syria", "donor-gap-hits-aid"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Sanctions shift",
+                    "note": "Not drawn: The World Bank estimated Syria's post-conflict reconstruction costs at $216 billion on average (October 2025).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 34.0, "lng": 36.4, "dist": 0.16, "tilt": 24 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "eu-council" },
+                        { "id": "syria-returnees", "preferredSide": "r", "note": "Recovery needs" },
+                        { "id": "syria-gov", "preferredSide": "b", "note": "7 entities delisted" }
+                    ],
+                    "connections": ["eu-delists-ministries", "eu-renews-assad-listings"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Reintegration gap",
+                    "note": "Not drawn: Human Rights Watch warned in September 2026 that rebuilding deals lacked property-dispute remedies and rights safeguards; Ras al-Ain also saw blocked returns (STJ).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 36.3, "lng": 37.0, "dist": 0.36, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "turkiye-state", "preferredSide": "t", "note": "2019 border operation" },
+                        { "id": "peace-spring-factions", "preferredSide": "r", "note": "Tell Abyad & Ras al-Ain" },
+                        { "id": "syria-returnees", "preferredSide": "l", "note": "176k+ displaced (2019)" },
+                        { "id": "syria-gov", "preferredSide": "b", "note": "Unconditional pledge" }
+                    ],
+                    "connections": ["factions-block-returns", "turkiye-peace-spring-zone", "damascus-lacks-north-control"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Damascus, Syrian returnees, northern factions, Lebanon, Türkiye, UN humanitarian agencies, and the EU Council.",
+                    "note": "Not drawn: Return rates and property security vary sharply across governorates and require local monitoring.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 35.6, "lng": 37.4, "dist": 0.46, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "syria-actors-cluster",
+                            "name": "Syria: 3 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 35.0,
+                            "lng": 38.0,
+                            "preferredSide": "r",
+                            "memberIds": ["syria-gov", "syria-returnees", "peace-spring-factions"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "unhcr-ocha" },
+                        { "id": "eu-council" },
+                        { "id": "syria-gov" },
+                        { "id": "syria-returnees" },
+                        { "id": "peace-spring-factions" },
+                        { "id": "lebanon-host", "preferredSide": "l" },
+                        { "id": "turkiye-state", "preferredSide": "t" }
+                    ],
+                    "connections": [
+                        "returnees-test-damascus",
+                        "unhcr-surveys-returns",
+                        "lebanon-crossings-syria",
+                        "donor-gap-hits-aid",
+                        "eu-delists-ministries",
+                        "eu-renews-assad-listings",
+                        "factions-block-returns",
+                        "turkiye-peace-spring-zone",
+                        "damascus-lacks-north-control"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "western-sahara-autonomy-self-determination",
