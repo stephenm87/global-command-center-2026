@@ -2,6 +2,18 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-12-22 - Antigravity - PR #85 Batch 8 Actor Maps (`feat/actor-map-rollout-8`; DO NOT MERGE - awaiting owner sign-off)
+- **Prior Live Merge (`main` at `f4ba487`):** Squash-merged PR #84 (`feat/actor-map-rollout-7`, Batch 7: USMCA, Mekong, Amazon, Rio Bravo -> `30` of 40 actor maps), deleted remote/local branch, passed `CI` and `Secret Scan` on `f4ba487`, and verified live production (`https://globalcommandcenter2026.netlify.app`) across `1440x900` and `390x844` with `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
+- **Batch 8 (`feat/actor-map-rollout-8`, PR #85; strictly data, terrain assets, and `expectedActorMaps.mjs` registry only - `0` component/test edits, `KNOWN_MAIN_PLACE_GRAZES`, `countries-50m.json`, and `source-health-targets.json` untouched):**
+  - Added 4 interactive 3D/2D `actorMap` rollouts (`30 -> 34` of 40 active briefings), each grounded solely in existing briefing sources with GeoNames-verified coordinates, neutral `boundaryNote`, `0` U+2014 em dashes, and `0` clusters in numbered steps:
+    - `mongolia-coal-critical-minerals-transition` (`src/cases/active/asia-pacific-2026.mjs`): `7` actors, `8` connections, 4 steps + `all`, `south-gobi-corridor-cluster` in `step all`, `mongolia-{region,local}.{jpg,webp}` (`<= 378 KB` JPG / `203 KB` WebP).
+    - `indonesia-nickel-development-bargain` (`src/cases/active/asia-pacific-2026.mjs`): `6` actors, `8` connections, 4 steps + `all`, `east-indonesia-nickel-cluster` in `step all`, `indonesia-nickel-{region,local}.{jpg,webp}` (`<= 173 KB` JPG / `73 KB` WebP).
+    - `australia-meta-news-bargaining-tax` (`src/cases/active/asia-pacific-2026.mjs`): `5` actors, `9` connections, 4 steps + `all`, `nsw-act-cluster` in `step all`, `australia-meta-{region,local}.{jpg,webp}` (`<= 222 KB` JPG / `97 KB` WebP).
+    - `eu-ai-act-transparency-implementation` (`src/cases/active/europe-eurasia-2026.mjs`): `6` actors, `8` connections, European Union (AI Act) `bloc`, 4 steps + `all`, `eu-continental-cluster` in `step all`, `eu-ai-{region,local}.{jpg,webp}` (`<= 283 KB` JPG / `154 KB` WebP).
+  - Updated `scripts/fetch-actor-map-assets.mjs` (8 new NASA Blue Marble terrain specs) and `src/__tests__/_helpers/expectedActorMaps.mjs` (`30 -> 34`).
+- **Verified:** `npm run sources:manifest` (`557` targets / `40` cases), `npm run content:voice-check` (`40/40` clean, `0` issues), `npm test` (`108/108` passing across 1440px/390px 3D & flat geometry, zero overlaps, zero U+2014 em dashes), `npm run build` (`✓ built in 11.66s`).
+- **Unfinished / Next:** Complete CI + Deploy Preview #85 browser QA across `1440x900` and `390x844`; hold PR #85 for explicit owner sign-off.
+
 ## 2026-12-22 - Antigravity - PR #84 Batch 7 Actor Maps (`feat/actor-map-rollout-7`; DO NOT MERGE - awaiting owner sign-off)
 - **Prior Live Merge (`main` at `cdf2af4`):** Squash-merged PR #83 (`feat/actor-map-rollout-6`, Batch 6: Libya, Western Sahara, Haiti, Kyrgyzstan-Tajikistan -> `26` of 40 actor maps), deleted remote/local branch, passed `CI` and `Secret Scan` on `cdf2af4`, and verified live production (`https://globalcommandcenter2026.netlify.app`) at `1440x900` with `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
 - **Batch 7 (`feat/actor-map-rollout-7`, PR #84; strictly data, terrain assets, and `expectedActorMaps.mjs` registry only - `0` component/test edits, `KNOWN_MAIN_PLACE_GRAZES`, `countries-50m.json`, and `source-health-targets.json` untouched):**

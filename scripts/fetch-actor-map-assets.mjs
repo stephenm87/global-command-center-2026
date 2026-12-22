@@ -444,6 +444,62 @@ const TEXTURES = [
         height: 1650,
         quality: 74,
     },
+    {
+        file: 'indonesia-nickel-region.jpg',
+        bbox: [98, -14, 138, 8],
+        width: 2200,
+        height: 1210,
+        quality: 75,
+    },
+    {
+        file: 'indonesia-nickel-local.jpg',
+        bbox: [104, -9, 134, 4],
+        width: 2250,
+        height: 975,
+        quality: 74,
+    },
+    {
+        file: 'mongolia-region.jpg',
+        bbox: [92, 36, 122, 56],
+        width: 2100,
+        height: 1400,
+        quality: 74,
+    },
+    {
+        file: 'mongolia-local.jpg',
+        bbox: [99, 39, 113, 51],
+        width: 1960,
+        height: 1680,
+        quality: 74,
+    },
+    {
+        file: 'eu-ai-region.jpg',
+        bbox: [-14, 40, 22, 60],
+        width: 2160,
+        height: 1200,
+        quality: 75,
+    },
+    {
+        file: 'eu-ai-local.jpg',
+        bbox: [-9, 45, 15, 56],
+        width: 2160,
+        height: 990,
+        quality: 74,
+    },
+    {
+        file: 'australia-meta-region.jpg',
+        bbox: [130, -46, 160, -24],
+        width: 1950,
+        height: 1430,
+        quality: 75,
+    },
+    {
+        file: 'australia-meta-local.jpg',
+        bbox: [142, -41, 154, -31],
+        width: 1920,
+        height: 1600,
+        quality: 74,
+    },
 ];
 
 // Matches the mockup's Canvas 2D compositing pass byte-for-byte:

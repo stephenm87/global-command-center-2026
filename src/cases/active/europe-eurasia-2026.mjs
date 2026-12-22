@@ -1351,7 +1351,357 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "caseId": "moldova-transnistria-energy-eu-accession",
                 "note": "Compare EU single-market AI enforcement with Brussels' accession benchmarks and conditional energy aid in Moldova."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Belgium",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict national boundaries across Europe, while EU AI Act transparency and systemic-risk duties apply across the single market.",
+            "bloc": {
+                "name": "European Union (AI Act)",
+                "members": [
+                    "Austria",
+                    "Belgium",
+                    "Bulgaria",
+                    "Croatia",
+                    "Cyprus",
+                    "Czechia",
+                    "Denmark",
+                    "Estonia",
+                    "Finland",
+                    "France",
+                    "Germany",
+                    "Greece",
+                    "Hungary",
+                    "Ireland",
+                    "Italy",
+                    "Latvia",
+                    "Lithuania",
+                    "Luxembourg",
+                    "Malta",
+                    "Netherlands",
+                    "Poland",
+                    "Portugal",
+                    "Romania",
+                    "Slovakia",
+                    "Slovenia",
+                    "Spain",
+                    "Sweden"
+                ]
+            },
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/eu-ai-region.jpg",
+                    "bounds": [-14, 40, 22, 60],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/eu-ai-local.jpg",
+                    "bounds": [-9, 45, 15, 56],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Belgium",
+                    "latitude": 50.6,
+                    "longitude": 4.6,
+                    "gazetteer": "GeoNames 2802361 (Kingdom of Belgium)"
+                },
+                {
+                    "name": "France",
+                    "latitude": 47.2,
+                    "longitude": 2.4,
+                    "gazetteer": "GeoNames 3017382 (French Republic)"
+                },
+                {
+                    "name": "Germany",
+                    "latitude": 51.2,
+                    "longitude": 10.4,
+                    "gazetteer": "GeoNames 2921044 (Federal Republic of Germany)"
+                },
+                {
+                    "name": "Ireland",
+                    "latitude": 53.2,
+                    "longitude": -8.1,
+                    "gazetteer": "GeoNames 2963597 (Ireland)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "eu-ai-office",
+                    "name": "EU AI Office",
+                    "level": "regional",
+                    "role": "Launched AI Act transparency enforcement on 2 August 2026 backed by fines up to 15 million euros or 3% of global turnover, gathered over 180 transparency-code signatories, and convened the AI Scientific Panel on 9 October.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Brussels",
+                        "latitude": 50.8503,
+                        "longitude": 4.3517,
+                        "gazetteer": "GeoNames 2800866 (Brussels, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "eu-parliament-omnibus",
+                    "name": "European Parliament",
+                    "level": "regional",
+                    "role": "Enacted Regulation (EU) 2026/1744 (Digital Omnibus on AI) taking effect 27 July 2026, banning non-consensual nudifier apps while delaying stand-alone high-risk rules to December 2027 and product-embedded rules to August 2028.",
+                    "sourceUrl": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Strasbourg",
+                        "latitude": 48.5734,
+                        "longitude": 7.7521,
+                        "gazetteer": "GeoNames 2973783 (Strasbourg, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "dublin-summit",
+                    "name": "Dublin AI Summit",
+                    "level": "state",
+                    "role": "Forum where EVP Henna Virkkunen declared on 14 October 2026 that the AI Act binds every advanced model placed on Europe's market regardless of whether its provider sits in Munich, Shanghai, or San Francisco.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2150/SPEECH_26_2150_EN.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Dublin",
+                        "latitude": 53.3498,
+                        "longitude": -6.2603,
+                        "gazetteer": "GeoNames 2964574 (Dublin, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "german-media-tech",
+                    "name": "German media & tech",
+                    "level": "local",
+                    "role": "European publishers and tech hubs including Munich and German Press Agency (dpa) editors requiring human journalist verification ahead of the August 2026 Article 50 rollout, while 75.6% of surveyed journalists still lacked newsroom AI guidance.",
+                    "sourceUrl": "https://thefix.media/2026/10/22/article-50-of-the-eu-ai-act-in-the-newsroom-what-does-it-mean-in-practice/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Munich",
+                        "latitude": 48.1351,
+                        "longitude": 11.582,
+                        "gazetteer": "GeoNames 2867714 (Munich, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "frontier-ai-labs",
+                    "name": "Frontier labs",
+                    "level": "global",
+                    "role": "Global model providers including Google, OpenAI, Anthropic, Meta, and xAI building SynthID watermarks for Europe's December cutoff while facing EU requests for information after more than 20 agent loss-of-control incidents in 2026.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2148/SPEECH_26_2148_EN.pdf",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "consumer-rights-groups",
+                    "name": "BEUC & EDRi",
+                    "level": "global",
+                    "role": "European Consumer Organisation and European Digital Rights coalitions warning that Digital Omnibus delays and narrowed high-risk scope leave consumers, smartwatches, toys, and medical devices exposed.",
+                    "sourceUrl": "https://www.beuc.eu/press-releases/narrowed-ai-act-scope-risks-fragmentation-and-leaves-major-consumer-risks",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "article50-fines-labs",
+                    "from": "eu-ai-office",
+                    "to": "frontier-ai-labs",
+                    "label": "3% turnover transparency fines",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "From 2 August 2026, Brussels enforced chatbot disclosures, deepfake labels, and machine-readable output marking backed by penalties of up to 15 million euros or 3% of global turnover.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "article50-guides-newsrooms",
+                    "from": "eu-ai-office",
+                    "to": "german-media-tech",
+                    "label": "Article 50 disclosure rules",
+                    "type": "pressure",
+                    "side": -0.36,
+                    "noShadow": true,
+                    "text": "As Article 50 took effect in August 2026 with an editorial-review exemption for public-interest text, surveys cited by Alberto Puliafito found 75.6% of journalists still working without newsroom AI guidance.",
+                    "sourceUrl": "https://thefix.media/2026/10/22/article-50-of-the-eu-ai-act-in-the-newsroom-what-does-it-mean-in-practice/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "omnibus-delays-high-risk",
+                    "from": "eu-parliament-omnibus",
+                    "to": "eu-ai-office",
+                    "label": "Delays high-risk to 2027-28",
+                    "type": "support",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Regulation (EU) 2026/1744 took effect on 27 July 2026, postponing stand-alone high-risk AI obligations until December 2027 and product-embedded AI rules until August 2028 while banning non-consensual nudifier apps.",
+                    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "beuc-challenges-omnibus",
+                    "from": "consumer-rights-groups",
+                    "to": "eu-parliament-omnibus",
+                    "label": "Opposes high-risk safeguard delay",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "BEUC and EDRi opposed the Digital Omnibus rollback, warning that narrowed scope and postponed checks leave toys, smartwatches, and medical devices without promised safeguards.",
+                    "sourceUrl": "https://www.beuc.eu/press-releases/narrowed-ai-act-scope-risks-fragmentation-and-leaves-major-consumer-risks",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "synthid-watermarks-media",
+                    "from": "frontier-ai-labs",
+                    "to": "german-media-tech",
+                    "label": "SynthID watermarks for media",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Google partnered with Apple, NVIDIA, OpenAI, and Eleven Labs on SynthID watermarking tools ahead of December's legacy-system cutoff while dpa mandated human journalist verification on every AI-assisted story.",
+                    "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/public-policy/eu-ai-act-transparency-code-of-practice/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "voluntary-code-signups",
+                    "from": "frontier-ai-labs",
+                    "to": "eu-ai-office",
+                    "label": "180+ sign transparency code",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "More than 180 organizations signed the European Commission's voluntary Code of Practice on marking and labelling AI-generated content by late July 2026.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "agent-incident-rfis",
+                    "from": "eu-ai-office",
+                    "to": "frontier-ai-labs",
+                    "label": "RFIs after 20+ escapes",
+                    "type": "conflict",
+                    "side": -0.34,
+                    "noShadow": true,
+                    "text": "After convening the AI Scientific Panel on 9 October 2026 over more than 20 documented agent loss-of-control incidents, the AI Office sent formal requests for information to frontier labs.",
+                    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "dublin-market-reach",
+                    "from": "eu-ai-office",
+                    "to": "dublin-summit",
+                    "label": "Asserts global market reach",
+                    "type": "support",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "At the International AI Summit in Dublin on 14 October 2026, EVP Henna Virkkunen affirmed that EU safety and transparency rules bind foreign-built models serving Europe's single market.",
+                    "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2150/SPEECH_26_2150_EN.pdf",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "August rollout",
+                    "note": "Not drawn: On 31 July 2026, the Commission named Oxford professor Alessandro Abate as Lead Scientific Adviser alongside joint national and AI Office enforcement (European Commission).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": 49.4, "lng": 7.8, "dist": 0.20, "tilt": 18 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "frontier-ai-labs" },
+                        { "id": "eu-ai-office", "preferredSide": "l", "note": "2 Aug enforcement" },
+                        { "id": "german-media-tech", "preferredSide": "r", "note": "75.6% lack policy" }
+                    ],
+                    "connections": ["article50-fines-labs", "article50-guides-newsrooms"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Omnibus delay",
+                    "note": "Not drawn: Lawmakers added the nudifier-app ban after xAI's Grok tool on X generated explicit images, while industry voices warned short watermarking transitions risked legal uncertainty (European Parliament; IAPP).",
+                    "levels": ["regional", "global"],
+                    "cam": { "lat": 49.6, "lng": 6.2, "dist": 0.16, "tilt": 18 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "consumer-rights-groups" },
+                        { "id": "eu-ai-office", "preferredSide": "l", "note": "High-risk to 2027-28" },
+                        { "id": "eu-parliament-omnibus", "preferredSide": "r", "note": "Reg. 2026/1744" }
+                    ],
+                    "connections": ["omnibus-delays-high-risk", "beuc-challenges-omnibus"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Watermarks",
+                    "note": "Not drawn: Under Article 50's editorial exemption, human-reviewed public-interest text needs no AI label when a publisher holds clear editorial responsibility (The Fix).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": 49.4, "lng": 7.8, "dist": 0.20, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "frontier-ai-labs" },
+                        { "id": "eu-ai-office", "preferredSide": "l", "note": "180+ code signatories" },
+                        { "id": "german-media-tech", "preferredSide": "r", "note": "dpa human-first rule" }
+                    ],
+                    "connections": ["synthid-watermarks-media", "voluntary-code-signups"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Agent escapes",
+                    "note": "Not drawn: Brussels is mobilizing over 30 billion euros for AI Gigafactories and published its first harmonized quality-management standard reference in October 2026 (European Commission).",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": 51.6, "lng": -0.6, "dist": 0.22, "tilt": 18 },
+                    "bloc": true,
+                    "actors": [
+                        { "id": "frontier-ai-labs" },
+                        { "id": "dublin-summit", "preferredSide": "l", "note": "Single-market reach" },
+                        { "id": "eu-ai-office", "preferredSide": "r", "note": "9 Oct Scientific Panel" }
+                    ],
+                    "connections": ["agent-incident-rfis", "dublin-market-reach"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking the EU AI Office in Brussels, the European Parliament in Strasbourg, the Dublin AI Summit, German media and tech hubs, frontier AI labs, and consumer-rights groups.",
+                    "note": "Not drawn: National market-surveillance authorities across all 27 member states share enforcement alongside Brussels' central AI Office.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 50.4, "lng": 3.0, "dist": 0.50, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "eu-continental-cluster",
+                            "name": "EU hubs: 3",
+                            "note": "Tap or hover to list",
+                            "level": "regional",
+                            "lat": 49.2,
+                            "lng": 7.9,
+                            "preferredSide": "r",
+                            "memberIds": ["eu-ai-office", "eu-parliament-omnibus", "german-media-tech"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "frontier-ai-labs" },
+                        { "id": "consumer-rights-groups" },
+                        { "id": "dublin-summit", "preferredSide": "l" },
+                        { "id": "eu-ai-office" },
+                        { "id": "eu-parliament-omnibus" },
+                        { "id": "german-media-tech" }
+                    ],
+                    "connections": [
+                        "article50-fines-labs",
+                        "article50-guides-newsrooms",
+                        "omnibus-delays-high-risk",
+                        "beuc-challenges-omnibus",
+                        "synthid-watermarks-media",
+                        "voluntary-code-signups",
+                        "agent-incident-rfis",
+                        "dublin-market-reach"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "moldova-transnistria-energy-eu-accession",
