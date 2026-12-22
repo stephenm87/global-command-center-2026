@@ -4667,14 +4667,17 @@ button.metric-item:focus-visible {
 @media (max-width: 30rem) {
     .logo {
         min-width: 0;
-        gap: 0.45rem;
+        flex: 1 1 auto;
+        gap: 0.35rem;
     }
 
     .logo-text {
         display: inline;
-        font-size: 0.74rem;
-        letter-spacing: 0.06em;
+        font-size: 0.68rem;
+        letter-spacing: 0.04em;
         line-height: 1.15;
+        white-space: normal;
+        overflow-wrap: break-word;
     }
 
     .header-actions,
