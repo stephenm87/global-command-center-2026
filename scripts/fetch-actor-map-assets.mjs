@@ -542,6 +542,48 @@ const TEXTURES = [
         height: 1800,
         quality: 74,
     },
+    {
+        file: 'high-seas-region.jpg',
+        bbox: [108, -42, 180, 32],
+        width: 1920,
+        height: 1974,
+        quality: 74,
+    },
+    {
+        file: 'high-seas-local.jpg',
+        bbox: [114, -38, 180, 28],
+        width: 1848,
+        height: 1848,
+        quality: 74,
+    },
+    {
+        file: 'vanuatu-region.jpg',
+        bbox: [152, -28, 180, 14],
+        width: 1400,
+        height: 2100,
+        quality: 75,
+    },
+    {
+        file: 'vanuatu-local.jpg',
+        bbox: [162, -22, 180, 10],
+        width: 1260,
+        height: 2240,
+        quality: 75,
+    },
+    {
+        file: 'ilo-seafarers-region.jpg',
+        bbox: [-22, 22, 42, 54],
+        width: 2240,
+        height: 1120,
+        quality: 74,
+    },
+    {
+        file: 'ilo-seafarers-local.jpg',
+        bbox: [-20, 25, 38, 50],
+        width: 2088,
+        height: 900,
+        quality: 74,
+    },
 ];
 
 // Matches the mockup's Canvas 2D compositing pass byte-for-byte:
