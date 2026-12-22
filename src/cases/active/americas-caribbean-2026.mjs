@@ -101,8 +101,8 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "url": "https://www.icj-cij.org/case/171",
                 "alternateUrls": [
                     {
-                        "label": "Open the current ICJ docket mirror",
-                        "url": "https://icj-web.leman.un-icc.cloud/case/171"
+                        "label": "Official ICJ Case 171 press releases and hearing notices",
+                        "url": "https://www.icj-cij.org/case/171/press-releases"
                     }
                 ],
                 "perspectiveType": "institutional",
@@ -114,6 +114,12 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "publisher": "Associated Press",
                 "publishedAt": "2026-05-04",
                 "url": "https://apnews.com/article/2c9d13b0dbcf7f92d6f53264003ce626",
+                "alternateUrls": [
+                    {
+                        "label": "Same Associated Press report as published by The Independent",
+                        "url": "https://www.independent.co.uk/news/venezuela-guyana-netherlands-united-states-international-court-of-justice-b2970061.html"
+                    }
+                ],
                 "perspectiveType": "independent",
                 "perspective": "Independent wire coverage opening the May 2026 ICJ merits proceedings",
                 "supports": "Historical, territorial, resource, and jurisdictional positions of both governments at The Hague"
@@ -2256,6 +2262,12 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "publisher": "Reuters",
                 "publishedAt": "2026-11-19",
                 "url": "https://www.reuters.com/world/americas/el-salvadors-bukele-expected-seek-unprecedented-third-term-leader-2026-11-19/",
+                "alternateUrls": [
+                    {
+                        "label": "Same Reuters report as published by Metro Plus",
+                        "url": "https://multimetro.hk/plus/2026/11/20/el-salvadors-bukele-expected-to-seek-unprecedented-third-term-as-leader/"
+                    }
+                ],
                 "perspectiveType": "independent",
                 "perspective": "Independent reporting from San Salvador covering Bukele's November 2026 candidate registration, Nuevas Ideas legislative dominance, opposition challenges, and regional troop deployments",
                 "supports": "Confirms Bukele's 19 November 2026 registration for the February 2027 race, Nuevas Ideas holding 54 of 60 Congress seats, and the October 2026 deployment of over 2,000 troops to Haiti."

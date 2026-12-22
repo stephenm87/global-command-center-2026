@@ -1361,7 +1361,13 @@ export const AFRICA_CASES_2026 = [
                 "title": "Assistant Secretary-General Khiari Briefs the Security Council on Somalia",
                 "publisher": "United Nations Department of Political and Peacebuilding Affairs",
                 "publishedAt": "2025-12-29",
-                "url": "https://dppa.dfs.un.org/en/mtg-sc-10084-asg-khiari-29-dec-2025",
+                "url": "https://dppa.un.org/en/speeches-and-statements/asg-khiari-warns-security-council-of-regional-risks-following-israels",
+                "alternateUrls": [
+                    {
+                        "label": "UN Security Council S/PV.10084 verbatim record (PDF)",
+                        "url": "https://digitallibrary.un.org/record/4100531/files/S_PV.10084-EN.pdf"
+                    }
+                ],
                 "perspectiveType": "institutional",
                 "perspective": "United Nations record of the recognition, Somalia's response, and regional institutional concerns",
                 "supports": "Supports the description of the competing recognition and territorial-integrity positions in a multilateral forum."
@@ -3354,6 +3360,12 @@ export const AFRICA_CASES_2026 = [
                 "publisher": "Reuters",
                 "publishedAt": "2024-06-27",
                 "url": "https://www.reuters.com/world/africa/kenyas-finance-bill-why-has-it-triggered-protests-2024-06-25/",
+                "alternateUrls": [
+                    {
+                        "label": "Same Reuters explainer as published by The Business Standard",
+                        "url": "https://www.tbsnews.net/worldbiz/africa/kenyas-finance-bill-why-has-it-triggered-protests-884406"
+                    }
+                ],
                 "perspectiveType": "independent",
                 "perspective": "Financial and political reporting weighing Kenya's 68% headline debt-to-GDP ratio and IMF lender demands against citizen living-cost pressure",
                 "supports": "Establishes the $2.7 billion tax target, contested bread, oil, sugar, and 2.5% vehicle proposals, 68% debt-to-GDP against a 55% present-value benchmark, and June 26 withdrawal."
