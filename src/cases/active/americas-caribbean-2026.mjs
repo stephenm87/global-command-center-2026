@@ -1657,7 +1657,339 @@ export const AMERICAS_CARIBBEAN_CASES_2026 = [
                 "caseId": "colombia-peace-accord-ten-year-test",
                 "note": "Contrast Haiti's struggle to build sovereign policing amid gang control with post-accord rural security vacuums in Colombia."
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Haiti",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and show international boundaries on Hispaniola, not territorial control by armed groups.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/haiti-region.jpg",
+                    "bounds": [-80, 14, -64, 24],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/haiti-local.jpg",
+                    "bounds": [-75.5, 17.5, -69, 20.5],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Haiti",
+                    "latitude": 19.0,
+                    "longitude": -72.7,
+                    "gazetteer": "GeoNames 3723988 (Republic of Haiti)"
+                },
+                {
+                    "name": "Dominican Rep.",
+                    "latitude": 18.9,
+                    "longitude": -70.4,
+                    "gazetteer": "GeoNames 3508796 (Dominican Republic)"
+                },
+                {
+                    "name": "Jamaica",
+                    "latitude": 18.1,
+                    "longitude": -77.3,
+                    "gazetteer": "GeoNames 3489940 (Jamaica)"
+                },
+                {
+                    "name": "Cuba",
+                    "latitude": 20.4,
+                    "longitude": -76.0,
+                    "gazetteer": "GeoNames 3562981 (Republic of Cuba)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "haiti-gov-pnh",
+                    "name": "Haiti gov & PNH",
+                    "level": "state",
+                    "role": "Prime Minister Alix Didier Fils-Aime's administration and the Haitian National Police (PNH), which graduated 2,069 P4000 recruits and agreed on a $120 million election budget while leaving 90 excessive-force inquiries unfinished.",
+                    "sourceUrl": "https://binuh.unmissions.org/sites/default/files/2026-07/SG%20Report%20on%20the%20situation%20in%20Haiti%20%2814%20July%202026%29.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Port-au-Prince",
+                        "latitude": 18.5944,
+                        "longitude": -72.3074,
+                        "gazetteer": "GeoNames 3718426 (Port-au-Prince, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "jeremie-posts-rnddh",
+                    "name": "Jeremie posts & RNDDH",
+                    "level": "local",
+                    "role": "Provincial police posts monitored across 107 visits by Haiti's National Human Rights Defense Network (RNDDH), documenting cracked facilities, missing gear, 35 officers assassinated, and unpaid wartime budgets.",
+                    "sourceUrl": "https://web.rnddh.org/wp-content/uploads/2026/06/5-Rap-PNH-12Juin2026.ENG_.pdf",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Jeremie",
+                        "latitude": 18.65,
+                        "longitude": -74.1167,
+                        "gazetteer": "GeoNames 3723593 (Jeremie, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "viv-ansanm-groups",
+                    "name": "Viv Ansanm groups",
+                    "level": "local",
+                    "role": "Criminal coalition controlling about 90 percent of metropolitan Port-au-Prince and major roads into Artibonite, driving displacement of 1.4 million Haitians by September 2025.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/haiti",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Artibonite",
+                        "latitude": 19.45,
+                        "longitude": -72.6833,
+                        "gazetteer": "GeoNames 3731055 (Artibonite Department, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "unsoh-dr-hub",
+                    "name": "UNSOH DR hub",
+                    "level": "regional",
+                    "role": "UN Support Office in Haiti logistics back-office in Santo Domingo providing helicopter links, medical care, and supply lines supporting over 1,500 mission personnel.",
+                    "sourceUrl": "https://www.un.org/sg/en/content/highlight/2026-04-01.html",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Santo Domingo",
+                        "latitude": 18.4861,
+                        "longitude": -69.9312,
+                        "gazetteer": "GeoNames 3492908 (Santo Domingo, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "foreign-donors",
+                    "name": "US, Canada & donors",
+                    "level": "global",
+                    "role": "External partners including the United States, Canada, and South Korea supplying armored vehicles, facilities, and uneven training guidelines to Haitian police units.",
+                    "sourceUrl": "https://web.rnddh.org/wp-content/uploads/2026/06/5-Rap-PNH-12Juin2026.ENG_.pdf",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "gsf-unsc",
+                    "name": "GSF & UNSC",
+                    "level": "global",
+                    "role": "Multinational Gang Suppression Force (1,083 of 5,500 authorized deployed by September 2026) and UN Security Council Resolution 2829 extending mandates through 31 March 2027 alongside UN rights monitors.",
+                    "sourceUrl": "https://www.unmissions.org/en/unsoh/news/security-council-extends-gang-suppression-force-and-unsoh-mandates",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "rnddh-monitors-pnh",
+                    "from": "jeremie-posts-rnddh",
+                    "to": "haiti-gov-pnh",
+                    "label": "107 visits; pay gaps",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "RNDDH inspected 50 police posts across 107 visits from June 2025 to June 2026, recording 35 officers assassinated, cracked stations, and an unfulfilled wartime budget.",
+                    "sourceUrl": "https://web.rnddh.org/wp-content/uploads/2026/06/5-Rap-PNH-12Juin2026.ENG_.pdf",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "donors-equip-pnh",
+                    "from": "foreign-donors",
+                    "to": "haiti-gov-pnh",
+                    "label": "Armored vehicles & training",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "The United States, Canada, and South Korea supplied armored vehicles and facilities as 2,069 new PNH officers graduated, though Crisis Group flagged fragmented units and uneven training.",
+                    "sourceUrl": "https://www.crisisgroup.org/rpt/latin-america-caribbean/haiti/113-force-pieces-security-complex-fighting-haitis-gangs",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "unsoh-supplies-haiti",
+                    "from": "unsoh-dr-hub",
+                    "to": "haiti-gov-pnh",
+                    "label": "Housing, medevac, air links",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "On 1 April 2026, UNSOH reported meeting its logistics timeline for Camp Vertieres housing, medical care, and helicopter links to Santo Domingo for over 1,500 personnel.",
+                    "sourceUrl": "https://www.un.org/sg/en/content/highlight/2026-04-01.html",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "gsf-deploys-artibonite",
+                    "from": "gsf-unsc",
+                    "to": "viv-ansanm-groups",
+                    "label": "1,083 of 5,500 deployed",
+                    "type": "pressure",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "The Gang Suppression Force deployed outside Port-au-Prince into Artibonite in August 2026, though only 1,083 of 5,500 authorized personnel were on the ground by September.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/09/1168429",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "unsc-extends-unsoh",
+                    "from": "gsf-unsc",
+                    "to": "unsoh-dr-hub",
+                    "label": "Extends mandate Mar 2027",
+                    "type": "support",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "UN Security Council Resolution 2829 extended UNSOH and GSF mandates through 31 March 2027 while underscoring Haiti's primary responsibility to protect civilians.",
+                    "sourceUrl": "https://www.unmissions.org/en/unsoh/news/security-council-extends-gang-suppression-force-and-unsoh-mandates",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "gangs-control-capital",
+                    "from": "viv-ansanm-groups",
+                    "to": "haiti-gov-pnh",
+                    "label": "~90% capital; 1.4M displaced",
+                    "type": "conflict",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Viv Ansanm criminal groups controlled around 90 percent of metro Port-au-Prince and major roads in 2025, displacing 1.4 million Haitians while 4,384 were killed between January and September.",
+                    "sourceUrl": "https://www.hrw.org/world-report/2026/country-chapters/haiti",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "un-flags-police-force",
+                    "from": "gsf-unsc",
+                    "to": "haiti-gov-pnh",
+                    "label": "90 inquiries unfinished",
+                    "type": "pressure",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "UN rights monitors reported 3,199 allegedly killed during police operations through August 2025 (17 percent uninvolved), 90 unfinished internal inquiries, and 514 killed in July-September 2026.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/11/1168823",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "election-decree-dispute",
+                    "from": "haiti-gov-pnh",
+                    "to": "jeremie-posts-rnddh",
+                    "label": "$120M budget; decree rift",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "After the Transitional Presidential Council's mandate ended in February 2026, officials agreed on a $120 million election budget in July while June decree changes divided oversight bodies.",
+                    "sourceUrl": "https://binuh.unmissions.org/sites/default/files/2026-07/SG%20Report%20on%20the%20situation%20in%20Haiti%20%2814%20July%202026%29.pdf",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "un-monitors-governance",
+                    "from": "gsf-unsc",
+                    "to": "jeremie-posts-rnddh",
+                    "label": "Stresses Haitian ownership",
+                    "type": "support",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "Resolution 2829 stresses Haitian primary responsibility while BINUH tracks the electoral timetable toward a February 2027 inauguration target alongside local rights monitors.",
+                    "sourceUrl": "https://www.unmissions.org/en/unsoh/news/security-council-extends-gang-suppression-force-and-unsoh-mandates",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Police capacity",
+                    "note": "Not drawn: RNDDH recorded 21 additional police officers killed in clashes alongside 35 assassinated; Crisis Group highlights fragmented combat units despite 2,069 new graduates.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 18.65, "lng": -73.2, "dist": 0.14, "tilt": 22 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "foreign-donors" },
+                        { "id": "jeremie-posts-rnddh", "preferredSide": "l", "note": "50 stations monitored" },
+                        { "id": "haiti-gov-pnh", "preferredSide": "r", "note": "2,069 P4000 recruits" }
+                    ],
+                    "connections": ["rnddh-monitors-pnh", "donors-equip-pnh"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "UNSOH & GSF",
+                    "note": "Not drawn: UNSOH itself does not fight armed groups; the UN Security Council created it in September 2025 to supply the multinational GSF (UN; Resolution 2829).",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 18.9, "lng": -71.6, "dist": 0.22, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "gsf-unsc" },
+                        { "id": "viv-ansanm-groups", "preferredSide": "l", "note": "Aug 2026 Artibonite push" },
+                        { "id": "haiti-gov-pnh", "preferredSide": "b", "note": "Camp Vertieres" },
+                        { "id": "unsoh-dr-hub", "preferredSide": "r", "note": "Santo Domingo hub" }
+                    ],
+                    "connections": ["unsoh-supplies-haiti", "gsf-deploys-artibonite", "unsc-extends-unsoh"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Civilian safety",
+                    "note": "Not drawn: Over half of the 4,384 killings recorded between January and September 2025 occurred during security operations, alongside 235 injured in July-September 2026 (HRW; UN News).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 19.0, "lng": -72.5, "dist": 0.14, "tilt": 22 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "gsf-unsc" },
+                        { "id": "viv-ansanm-groups", "preferredSide": "l", "note": "1.4M displaced" },
+                        { "id": "haiti-gov-pnh", "preferredSide": "r", "note": "Accountability test" }
+                    ],
+                    "connections": ["gangs-control-capital", "un-flags-police-force"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Legitimate rule",
+                    "note": "Not drawn: Haiti has held no election since 2016, its parliament has been inactive since 2019, and no elected national official has served since January 2023 (HRW; BINUH).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 18.65, "lng": -73.2, "dist": 0.14, "tilt": 22 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "gsf-unsc" },
+                        { "id": "jeremie-posts-rnddh", "preferredSide": "l", "note": "Civic oversight" },
+                        { "id": "haiti-gov-pnh", "preferredSide": "r", "note": "Feb 2027 poll target" }
+                    ],
+                    "connections": ["election-decree-dispute", "un-monitors-governance"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Haitian authorities and PNH, provincial posts and RNDDH monitors, Viv Ansanm groups, UNSOH in Santo Domingo, external donors, and GSF/UNSC.",
+                    "note": "Not drawn: Neighborhood control shifts rapidly across metropolitan Port-au-Prince and Artibonite beyond fixed municipal pins.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 18.9, "lng": -72.1, "dist": 0.28, "tilt": 18 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "haiti-domestic-cluster",
+                            "name": "Haiti: 3 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 18.75,
+                            "lng": -72.8,
+                            "preferredSide": "b",
+                            "memberIds": ["haiti-gov-pnh", "viv-ansanm-groups", "jeremie-posts-rnddh"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "foreign-donors" },
+                        { "id": "gsf-unsc" },
+                        { "id": "jeremie-posts-rnddh" },
+                        { "id": "haiti-gov-pnh" },
+                        { "id": "viv-ansanm-groups" },
+                        { "id": "unsoh-dr-hub", "preferredSide": "r" }
+                    ],
+                    "connections": [
+                        "rnddh-monitors-pnh",
+                        "donors-equip-pnh",
+                        "unsoh-supplies-haiti",
+                        "gsf-deploys-artibonite",
+                        "unsc-extends-unsoh",
+                        "gangs-control-capital",
+                        "un-flags-police-force",
+                        "election-decree-dispute",
+                        "un-monitors-governance"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "amazon-indigenous-co-governance",

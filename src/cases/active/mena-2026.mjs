@@ -1147,7 +1147,384 @@ export const MENA_CASES_2026 = [
                 "asOf": "25 March 2026",
                 "sourceUrl": "https://www.hrw.org/news/2026/03/25/un-western-sahara-peoples-self-determination-at-risk"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "W. Sahara",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on the legal status or sovereignty of Western Sahara.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/western-sahara-region.jpg",
+                    "bounds": [-22, 18, 12, 46],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/western-sahara-local.jpg",
+                    "bounds": [-18, 22, -2, 36],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Western Sahara",
+                    "latitude": 24.5,
+                    "longitude": -13.0,
+                    "gazetteer": "GeoNames 2461445 (Western Sahara)"
+                },
+                {
+                    "name": "Morocco",
+                    "latitude": 32.0,
+                    "longitude": -6.0,
+                    "gazetteer": "GeoNames 2542007 (Kingdom of Morocco)"
+                },
+                {
+                    "name": "Algeria",
+                    "latitude": 29.0,
+                    "longitude": 2.0,
+                    "gazetteer": "GeoNames 2589581 (People's Democratic Republic of Algeria)"
+                },
+                {
+                    "name": "Mauritania",
+                    "latitude": 20.5,
+                    "longitude": -11.0,
+                    "gazetteer": "GeoNames 2378080 (Islamic Republic of Mauritania)"
+                },
+                {
+                    "name": "Spain",
+                    "latitude": 40.0,
+                    "longitude": -4.0,
+                    "gazetteer": "GeoNames 2510769 (Kingdom of Spain)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "laayoune-sahrawis",
+                    "name": "Laayoune Sahrawis",
+                    "level": "local",
+                    "role": "Residents inside Moroccan-controlled Western Sahara where Human Rights Watch documents systematic obstruction of self-determination groups and MINURSO began winding down on 1 November 2026.",
+                    "sourceUrl": "https://www.hrw.org/news/2026/03/25/un-western-sahara-peoples-self-determination-at-risk",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Laayoune",
+                        "latitude": 27.1536,
+                        "longitude": -13.2033,
+                        "gazetteer": "GeoNames 2462881 (Laayoune / El Aaiun, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "polisario-tindouf",
+                    "name": "Polisario",
+                    "level": "local",
+                    "role": "Administers Tindouf camps holding at least 173,000 Sahrawi refugees, submitted an updated 2025 referendum proposal, and rejected talks that rule out an independence option.",
+                    "sourceUrl": "https://www.hrw.org/news/2026/03/25/un-western-sahara-peoples-self-determination-at-risk",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Tindouf camps",
+                        "latitude": 27.6742,
+                        "longitude": -8.1478,
+                        "gazetteer": "GeoNames 2476396 (Tindouf, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "morocco-gov",
+                    "name": "Morocco",
+                    "level": "state",
+                    "role": "Controls about 80 percent of Western Sahara and advances its 2007 Autonomy Proposal under Moroccan sovereignty while ruling out independence.",
+                    "sourceUrl": "https://press.un.org/en/2026/ga12807.doc.htm",
+                    "location": {
+                        "kind": "area",
+                        "label": "Morocco",
+                        "countries": ["Morocco"],
+                        "anchor": {
+                            "latitude": 34.0209,
+                            "longitude": -6.8416,
+                            "gazetteer": "GeoNames 2538475 (Rabat, matched to map.locations)"
+                        }
+                    }
+                },
+                {
+                    "id": "algeria-gov",
+                    "name": "Algeria",
+                    "level": "state",
+                    "role": "Hosts the Tindouf Sahrawi refugee camps and backs the Polisario Front's self-determination position; Morocco accused Algiers at the UN General Assembly of blocking refugee registration.",
+                    "sourceUrl": "https://press.un.org/en/2026/ga12807.doc.htm",
+                    "location": {
+                        "kind": "area",
+                        "label": "Algeria",
+                        "countries": ["Algeria"],
+                        "anchor": {
+                            "latitude": 36.7538,
+                            "longitude": 3.0588,
+                            "gazetteer": "GeoNames 2507480 (Algiers, matched to map.locations)"
+                        }
+                    }
+                },
+                {
+                    "id": "spain-europe-backers",
+                    "name": "Spain, France & EU",
+                    "level": "regional",
+                    "role": "Spain and France back Morocco's autonomy plan alongside the UK, while the European Union warned the General Assembly that ending MINURSO removed the only dedicated 1991 ceasefire monitor.",
+                    "sourceUrl": "https://diplomatie.ma/en/moroccan-sahara-spain-welcomes-adoption-resolution-2797-which-emphasizes-genuine-autonomy-under-moroccan-sovereignty-most-feasible-solution",
+                    "location": {
+                        "kind": "area",
+                        "label": "Spain & France",
+                        "countries": ["Spain", "France"],
+                        "anchor": {
+                            "latitude": 40.4168,
+                            "longitude": -3.7038,
+                            "gazetteer": "GeoNames 3117735 (Madrid, Spain)"
+                        }
+                    }
+                },
+                {
+                    "id": "un-minurso",
+                    "name": "UN & MINURSO",
+                    "level": "global",
+                    "role": "35-year UN peacekeeping mission expired at midnight on 31 October 2026 after 160 military observers monitored nine team sites without a human rights mandate; Personal Envoy Staffan de Mistura continues diplomacy.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/11/1168717",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "us-russia-unsc",
+                    "name": "US & Russia (UNSC)",
+                    "level": "global",
+                    "role": "The US recognized Moroccan sovereignty in December 2020 and backed an autonomy-based October 2026 renewal draft; Russia vetoed that draft and its rival rollover text also failed.",
+                    "sourceUrl": "https://carnegieendowment.org/emissary/2026/11/minurso-western-sahara-un-peacekeeping-security-council-conflict",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "minurso-winds-down",
+                    "from": "un-minurso",
+                    "to": "laayoune-sahrawis",
+                    "label": "Winds down 35-year mission",
+                    "type": "pressure",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "On 1 November 2026, UN staff in Laayoune began winding down MINURSO after its mandate expired, while the UN spokesperson stressed departure does not abrogate self-determination.",
+                    "sourceUrl": "https://news.un.org/en/story/2026/11/1168717",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "algeria-hosts-tindouf",
+                    "from": "algeria-gov",
+                    "to": "polisario-tindouf",
+                    "label": "Hosts 173,000+ camp refugees",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "At least 173,000 Sahrawi refugees live in Polisario-administered camps near Tindouf in Algeria, where the US cited food insecurity and Morocco accused Algiers of blocking registration.",
+                    "sourceUrl": "https://www.hrw.org/news/2026/03/25/un-western-sahara-peoples-self-determination-at-risk",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "morocco-restricts-advocacy",
+                    "from": "morocco-gov",
+                    "to": "laayoune-sahrawis",
+                    "label": "Controls 80%; restricts groups",
+                    "type": "pressure",
+                    "side": -0.16,
+                    "noShadow": true,
+                    "text": "Morocco controls roughly 80 percent of Western Sahara, and Human Rights Watch reports systematic obstruction of pro-self-determination groups inside Moroccan-controlled areas.",
+                    "sourceUrl": "https://www.hrw.org/news/2026/03/25/un-western-sahara-peoples-self-determination-at-risk",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "morocco-autonomy-plan",
+                    "from": "morocco-gov",
+                    "to": "polisario-tindouf",
+                    "label": "2007 autonomy plan basis",
+                    "type": "pressure",
+                    "side": -0.28,
+                    "noShadow": true,
+                    "text": "Under Morocco's 2007 Autonomy Proposal, Western Sahara would be self-governing under Moroccan sovereignty while Rabat retains defence, security, foreign affairs, and the judiciary.",
+                    "sourceUrl": "https://www.hrw.org/news/2026/03/25/un-western-sahara-peoples-self-determination-at-risk",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "europe-backs-autonomy",
+                    "from": "spain-europe-backers",
+                    "to": "morocco-gov",
+                    "label": "Backs Rabat autonomy plan",
+                    "type": "support",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "Spain, France, and the United Kingdom back Morocco's autonomy proposal, with Madrid welcoming Security Council Resolution 2797 as the most feasible basis for a settlement.",
+                    "sourceUrl": "https://diplomatie.ma/en/moroccan-sahara-spain-welcomes-adoption-resolution-2797-which-emphasizes-genuine-autonomy-under-moroccan-sovereignty-most-feasible-solution",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "us-recognizes-sovereignty",
+                    "from": "us-russia-unsc",
+                    "to": "morocco-gov",
+                    "label": "US backs autonomy plan",
+                    "type": "support",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "The United States recognized Moroccan sovereignty in December 2020 and sponsored the October 2026 UN Security Council renewal text anchored in Morocco's autonomy proposal.",
+                    "sourceUrl": "https://carnegieendowment.org/emissary/2026/11/minurso-western-sahara-un-peacekeeping-security-council-conflict",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "envoy-convenes-talks",
+                    "from": "un-minurso",
+                    "to": "polisario-tindouf",
+                    "label": "Res. 2797 talks stall",
+                    "type": "support",
+                    "side": -0.32,
+                    "noShadow": true,
+                    "text": "Resolution 2797 asked parties to negotiate using Morocco's autonomy plan as a basis, yet three rounds of talks in January and February 2026 ended in stalemate.",
+                    "sourceUrl": "https://passblue.com/2026/11/10/what-happens-next-with-western-sahara-no-one-knows/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "polisario-rejects-premise",
+                    "from": "polisario-tindouf",
+                    "to": "morocco-gov",
+                    "label": "Insists on independence option",
+                    "type": "conflict",
+                    "side": 0.20,
+                    "noShadow": true,
+                    "text": "Polisario issued an updated 2025 referendum proposal and refused to trade self-determination for MINURSO's presence after Namibia and others warned the US draft prejudged sovereignty.",
+                    "sourceUrl": "https://passblue.com/2026/11/10/what-happens-next-with-western-sahara-no-one-knows/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "unsc-veto-ends-minurso",
+                    "from": "us-russia-unsc",
+                    "to": "laayoune-sahrawis",
+                    "label": "Veto ends MINURSO mandate",
+                    "type": "pressure",
+                    "side": -0.34,
+                    "noShadow": true,
+                    "text": "On 30 October 2026, Russia vetoed a US draft backed by 11 of 15 Council members and Moscow's rollover draft failed, ending MINURSO at midnight on 31 October.",
+                    "sourceUrl": "https://press.un.org/en/2026/ga12807.doc.htm",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "eu-warns-ceasefire-gap",
+                    "from": "spain-europe-backers",
+                    "to": "laayoune-sahrawis",
+                    "label": "Warns over ceasefire gap",
+                    "type": "pressure",
+                    "side": -0.38,
+                    "noShadow": true,
+                    "text": "The European Union warned the UN General Assembly in November 2026 that MINURSO's expiry removed the only dedicated UN monitoring mechanism for the 1991 ceasefire.",
+                    "sourceUrl": "https://press.un.org/en/2026/ga12807.doc.htm",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Lives & claims",
+                    "note": "Not drawn: A 1988 UN-OAU settlement plan tied voter eligibility to a 1974 Spanish census, which Morocco later called impracticable; Resolution 2797 left the electorate undefined (HRW).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 31.2, "lng": -6.0, "dist": 0.44, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-minurso" },
+                        { "id": "laayoune-sahrawis", "preferredSide": "l", "note": "MINURSO HQ wind-down" },
+                        { "id": "polisario-tindouf", "preferredSide": "b" },
+                        { "id": "morocco-gov", "preferredSide": "t", "note": "Controls ~80%" },
+                        { "id": "algeria-gov", "preferredSide": "r", "note": "Hosts Tindouf camps" }
+                    ],
+                    "connections": ["minurso-winds-down", "algeria-hosts-tindouf", "morocco-restricts-advocacy"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Autonomy plan",
+                    "note": "Not drawn: Carnegie analyst Sarah Yerkes notes sparse detail on day-to-day governance under Morocco's 2007 plan, and Envoy Staffan de Mistura asked Rabat for an expanded update.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 34.0, "lng": -6.5, "dist": 0.42, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "us-russia-unsc" },
+                        { "id": "morocco-gov", "preferredSide": "l", "note": "2007 autonomy text" },
+                        { "id": "polisario-tindouf", "preferredSide": "b", "note": "Autonomy target" },
+                        { "id": "spain-europe-backers", "preferredSide": "r", "note": "Spain, France, UK" }
+                    ],
+                    "connections": ["morocco-autonomy-plan", "europe-backs-autonomy", "us-recognizes-sovereignty"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Self-determination",
+                    "note": "Not drawn: Three negotiation rounds in January and February 2026 stalled; at the November General Assembly, Namibia warned the US renewal draft would prejudge sovereignty.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 30.8, "lng": -7.8, "dist": 0.28, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-minurso" },
+                        { "id": "polisario-tindouf", "preferredSide": "b", "note": "2025 referendum plan" },
+                        { "id": "morocco-gov", "preferredSide": "t", "note": "Rabat sovereignty claim" }
+                    ],
+                    "connections": ["envoy-convenes-talks", "polisario-rejects-premise"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Mandate expiry",
+                    "note": "Not drawn: About 160 MINURSO military observers across nine team sites had no human rights mandate and began withdrawing after midnight on 31 October 2026 (Carnegie; PassBlue).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": 33.8, "lng": -8.8, "dist": 0.44, "tilt": 18 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "us-russia-unsc" },
+                        { "id": "laayoune-sahrawis", "preferredSide": "l", "note": "No UN ceasefire monitor" },
+                        { "id": "spain-europe-backers", "preferredSide": "r", "note": "EU GA warning" }
+                    ],
+                    "connections": ["unsc-veto-ends-minurso", "eu-warns-ceasefire-gap"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Sahrawi communities in Laayoune and Tindouf, Morocco, Algeria, Spain, France, the EU, UN/MINURSO, and the US-Russia Council deadlock.",
+                    "note": "Not drawn: The UN Secretary-General's spokesperson reaffirmed on 1 November 2026 that MINURSO's departure does not settle Western Sahara's status.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 33.5, "lng": -5.5, "dist": 0.56, "tilt": 16 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "sahara-parties-cluster",
+                            "name": "W. Sahara: 2 actors",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": 27.1536,
+                            "lng": -13.2033,
+                            "preferredSide": "b",
+                            "memberIds": ["laayoune-sahrawis", "polisario-tindouf"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "un-minurso" },
+                        { "id": "us-russia-unsc" },
+                        { "id": "laayoune-sahrawis" },
+                        { "id": "polisario-tindouf" },
+                        { "id": "morocco-gov", "preferredSide": "r" },
+                        { "id": "algeria-gov", "preferredSide": "r" },
+                        { "id": "spain-europe-backers", "preferredSide": "t" }
+                    ],
+                    "connections": [
+                        "minurso-winds-down",
+                        "algeria-hosts-tindouf",
+                        "morocco-restricts-advocacy",
+                        "morocco-autonomy-plan",
+                        "europe-backs-autonomy",
+                        "us-recognizes-sovereignty",
+                        "envoy-convenes-talks",
+                        "polisario-rejects-premise",
+                        "unsc-veto-ends-minurso",
+                        "eu-warns-ceasefire-gap"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "libya-roadmap-elections-oil-assets",
@@ -1525,7 +1902,363 @@ export const MENA_CASES_2026 = [
                 "asOf": "30 October 2026",
                 "sourceUrl": "https://unsmil.unmissions.org/en/news/security-council-renews-mandate-of-united-nations-support-mission-in-libya-for-one-year"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Libya",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on internal lines of control between Libya's rival authorities.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/libya-region.jpg",
+                    "bounds": [6, 16, 58, 40],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/libya-local.jpg",
+                    "bounds": [8, 22, 26, 36],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Libya",
+                    "latitude": 27.5,
+                    "longitude": 17.5,
+                    "gazetteer": "GeoNames 2215636 (State of Libya)"
+                },
+                {
+                    "name": "Egypt",
+                    "latitude": 27.0,
+                    "longitude": 30.0,
+                    "gazetteer": "GeoNames 357994 (Arab Republic of Egypt)"
+                },
+                {
+                    "name": "Tunisia",
+                    "latitude": 34.0,
+                    "longitude": 9.5,
+                    "gazetteer": "GeoNames 2464461 (Tunisian Republic)"
+                },
+                {
+                    "name": "Italy",
+                    "latitude": 42.5,
+                    "longitude": 12.5,
+                    "gazetteer": "GeoNames 3175395 (Italian Republic)"
+                },
+                {
+                    "name": "Saudi Arabia",
+                    "latitude": 24.5,
+                    "longitude": 45.0,
+                    "gazetteer": "GeoNames 102358 (Kingdom of Saudi Arabia)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "tripoli-gnu",
+                    "name": "Tripoli GNU",
+                    "level": "state",
+                    "role": "UN-recognized Government of National Unity in Tripoli, described by Chatham House as controlled by the Dabaiba family and overseeing state fuel import outlays.",
+                    "sourceUrl": "https://www.chathamhouse.org/2026/07/why-us-plans-power-sharing-libya-will-not-work",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Tripoli",
+                        "latitude": 32.8872,
+                        "longitude": 13.1913,
+                        "gazetteer": "GeoNames 2210247 (Tripoli, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "benghazi-gns",
+                    "name": "Benghazi GNS & LAAF",
+                    "level": "state",
+                    "role": "Rival eastern administration in Benghazi aligned with Khalifa Haftar's Libyan Arab Armed Forces, with external security ties complicating force unification.",
+                    "sourceUrl": "https://www.chathamhouse.org/2026/07/why-us-plans-power-sharing-libya-will-not-work",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Benghazi",
+                        "latitude": 32.1194,
+                        "longitude": 20.0868,
+                        "gazetteer": "GeoNames 88319 (Benghazi, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "libyan-citizens",
+                    "name": "Libyan public",
+                    "level": "local",
+                    "role": "Ordinary Libyans paying roughly two US cents per liter for subsidized fuel while lacking national elections; 120 Libyans (35 percent women) joined UN-backed Structured Dialogue consultations.",
+                    "sourceUrl": "https://libyaobserver.ly/news/un-led-talks-libya-seek-ways-break-electoral-deadlock",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Sabha",
+                        "latitude": 27.0377,
+                        "longitude": 14.4283,
+                        "gazetteer": "GeoNames 2212775 (Sabha, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "noc-oil-sector",
+                    "name": "NOC & oil hub",
+                    "level": "state",
+                    "role": "National Oil Corporation and central coastal oil infrastructure where refined fuel imports exceeded $9 billion by 2024 and armed-group diesel use surged 1,527 percent from 2021 to 2024.",
+                    "sourceUrl": "https://www.chathamhouse.org/2026/07/why-us-plans-power-sharing-libya-will-not-work",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Sirte",
+                        "latitude": 31.2089,
+                        "longitude": 16.5887,
+                        "gazetteer": "GeoNames 2210554 (Sirte, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "uae-broker",
+                    "name": "UAE",
+                    "level": "state",
+                    "role": "Brokered a 2022 leadership change at Libya's National Oil Corporation between the Haftar and Dabaiba families, after which fuel imports more than doubled while suppliers fell from 17 to six.",
+                    "sourceUrl": "https://www.chathamhouse.org/2026/07/why-us-plans-power-sharing-libya-will-not-work",
+                    "location": {
+                        "kind": "area",
+                        "label": "United Arab Emirates",
+                        "countries": ["United Arab Emirates"],
+                        "anchor": {
+                            "latitude": 24.4539,
+                            "longitude": 54.3773,
+                            "gazetteer": "GeoNames 292968 (Abu Dhabi, United Arab Emirates)"
+                        }
+                    }
+                },
+                {
+                    "id": "unsmil-unsc",
+                    "name": "UNSMIL & UNSC",
+                    "level": "global",
+                    "role": "UN mission renewed for one year by Resolution 2835 (13-0-2) on 30 October 2026 alongside Resolution 2819 adjusting exemptions on frozen Libyan Investment Authority reserves.",
+                    "sourceUrl": "https://unsmil.unmissions.org/en/news/security-council-renews-mandate-of-united-nations-support-mission-in-libya-for-one-year",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "us-external-powers",
+                    "name": "US & foreign forces",
+                    "level": "global",
+                    "role": "External actors pursuing power-sharing and security engagement, including US military aircraft discussions and unresolved 2021 plans for foreign forces and mercenaries to depart.",
+                    "sourceUrl": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "fuel-subsidy-drain",
+                    "from": "noc-oil-sector",
+                    "to": "libyan-citizens",
+                    "label": "$9B+ subsidized fuel bill",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Libya's Audit Bureau and National Anti-Corruption Commission found a fuel import bill above $9 billion by 2024, nearly $1,200 per person, behind two-cent subsidized petrol.",
+                    "sourceUrl": "https://www.chathamhouse.org/2026/07/why-us-plans-power-sharing-libya-will-not-work",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "tripoli-controls-budget",
+                    "from": "tripoli-gnu",
+                    "to": "noc-oil-sector",
+                    "label": "Controls state fuel outlays",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Chatham House notes Libya exports crude while importing subsidized refined fuel, and an April 2026 unified budget was not meaningfully implemented by July.",
+                    "sourceUrl": "https://www.chathamhouse.org/2026/07/why-us-plans-power-sharing-libya-will-not-work",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "unsc-calls-elections",
+                    "from": "unsmil-unsc",
+                    "to": "libyan-citizens",
+                    "label": "120-member dialogue; no vote",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "UN-backed Structured Dialogue talks in February 2026 consulted 120 Libyans (35 percent women) on electoral laws and the HNEC board, issuing non-binding recommendations.",
+                    "sourceUrl": "https://libyaobserver.ly/news/un-led-talks-libya-seek-ways-break-electoral-deadlock",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "unsmil-presses-tripoli",
+                    "from": "unsmil-unsc",
+                    "to": "tripoli-gnu",
+                    "label": "Urges election rules deal",
+                    "type": "support",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "Resolution 2835 renewed UNSMIL for one year on 30 October 2026 (13-0-2), urging Libyan institutions to agree on election rules without preconditions and expand UNSMIL to Benghazi, Sirte, and Sabha.",
+                    "sourceUrl": "https://unsmil.unmissions.org/en/news/security-council-renews-mandate-of-united-nations-support-mission-in-libya-for-one-year",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "east-west-split",
+                    "from": "tripoli-gnu",
+                    "to": "benghazi-gns",
+                    "label": "Rival seats since 2014",
+                    "type": "conflict",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Libya has remained split between rival Tripoli and Benghazi administrations since 2014, with a disputed November 2026 Central Bank governor appointment deepening rifts.",
+                    "sourceUrl": "https://www.crisisgroup.org/middle-east-north-africa/north-africa/libya",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "armed-diesel-surge",
+                    "from": "benghazi-gns",
+                    "to": "noc-oil-sector",
+                    "label": "Armed diesel up 1,527%",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Audit findings cited by Chatham House show diesel consumption by state-affiliated armed groups jumped 1,527 percent between 2021 and 2024 across Libya's divided security apparatus.",
+                    "sourceUrl": "https://www.chathamhouse.org/2026/07/why-us-plans-power-sharing-libya-will-not-work",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "external-security-ties",
+                    "from": "us-external-powers",
+                    "to": "benghazi-gns",
+                    "label": "External ties complicate unity",
+                    "type": "pressure",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "Six years after the October 2020 ceasefire and 2021 foreign-forces withdrawal plan, external security ties and arms engagement still complicate uniting rival forces.",
+                    "sourceUrl": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "uae-brokers-noc",
+                    "from": "uae-broker",
+                    "to": "noc-oil-sector",
+                    "label": "Brokered 2022 NOC deal",
+                    "type": "support",
+                    "side": -0.22,
+                    "noShadow": true,
+                    "text": "In 2022, the UAE brokered a National Oil Corporation leadership change between the Haftar and Dabaiba families, after which fuel imports more than doubled while suppliers fell from 17 to six.",
+                    "sourceUrl": "https://www.chathamhouse.org/2026/07/why-us-plans-power-sharing-libya-will-not-work",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "unsc-frozen-assets",
+                    "from": "unsmil-unsc",
+                    "to": "noc-oil-sector",
+                    "label": "Res. 2819 LIA exemptions",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "UN Security Council Resolution 2819 of 14 April 2026 adjusted asset-freeze exemptions governing the Libyan Investment Authority's internationally monitored reserves.",
+                    "sourceUrl": "https://main.un.org/securitycouncil/en/content/sres28192026",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Fuel & elections",
+                    "note": "Not drawn: Chatham House warns that dividing office between two ruling families without elections leaves citizens no mechanism to audit state spending.",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 30.2, "lng": 15.0, "dist": 0.28, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "tripoli-gnu", "preferredSide": "l", "note": "UN-recognized seat" },
+                        { "id": "noc-oil-sector", "preferredSide": "r", "note": "$9B+ fuel bill" },
+                        { "id": "libyan-citizens", "preferredSide": "b", "note": "2 cents/L petrol" }
+                    ],
+                    "connections": ["fuel-subsidy-drain", "tripoli-controls-budget"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Electoral rules",
+                    "note": "Not drawn: Talks reviewed 6+6 Committee draft laws and completing the High National Elections Commission (HNEC) board; UNSMIL stressed the dialogue builds vote conditions rather than picking a government.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 30.2, "lng": 14.4, "dist": 0.28, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "unsmil-unsc" },
+                        { "id": "tripoli-gnu", "preferredSide": "l", "note": "Electoral law deadlock" },
+                        { "id": "libyan-citizens", "preferredSide": "r", "note": "35% women in dialogue" }
+                    ],
+                    "connections": ["unsc-calls-elections", "unsmil-presses-tripoli"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Split security",
+                    "note": "Not drawn: Resolution 2835 renewed calls to implement the 23 October 2020 ceasefire and 2021 foreign-forces withdrawal plan; neither rival camp commands the entire country.",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 32.0, "lng": 16.6, "dist": 0.28, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "us-external-powers" },
+                        { "id": "tripoli-gnu", "preferredSide": "l", "note": "Western authority" },
+                        { "id": "noc-oil-sector", "preferredSide": "b", "note": "Oil crescent hub" },
+                        { "id": "benghazi-gns", "preferredSide": "r", "note": "Eastern GNS & LAAF" }
+                    ],
+                    "connections": ["east-west-split", "armed-diesel-surge", "external-security-ties"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Oil & oversight",
+                    "note": "Not drawn: A disputed November 2026 Central Bank governor appointment deepened institutional rifts alongside the unimplemented April 2026 unified budget (Chatham House; Crisis Group).",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 28.0, "lng": 34.0, "dist": 1.02, "tilt": 14 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "unsmil-unsc" },
+                        { "id": "noc-oil-sector", "preferredSide": "b", "note": "Suppliers: 17 to 6" },
+                        { "id": "uae-broker", "preferredSide": "r", "note": "2022 NOC mediation" }
+                    ],
+                    "connections": ["uae-brokers-noc", "unsc-frozen-assets"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Libya's rival Tripoli and Benghazi camps, the NOC oil sector, ordinary citizens, UAE brokerage, UNSMIL/UNSC, and external security actors.",
+                    "note": "Not drawn: Resolution 2835 called for expanding UNSMIL's presence beyond Tripoli to Benghazi, Sirte, and Sabha.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 28.5, "lng": 34.0, "dist": 1.04, "tilt": 14 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "libya-actors-cluster",
+                            "name": "Libya: 4 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": 31.2089,
+                            "lng": 16.5887,
+                            "preferredSide": "b",
+                            "memberIds": ["tripoli-gnu", "benghazi-gns", "noc-oil-sector", "libyan-citizens"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "unsmil-unsc" },
+                        { "id": "us-external-powers" },
+                        { "id": "tripoli-gnu" },
+                        { "id": "benghazi-gns" },
+                        { "id": "noc-oil-sector" },
+                        { "id": "libyan-citizens" },
+                        { "id": "uae-broker", "preferredSide": "r" }
+                    ],
+                    "connections": [
+                        "fuel-subsidy-drain",
+                        "tripoli-controls-budget",
+                        "unsc-calls-elections",
+                        "unsmil-presses-tripoli",
+                        "east-west-split",
+                        "armed-diesel-surge",
+                        "external-security-ties",
+                        "uae-brokers-noc",
+                        "unsc-frozen-assets"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "red-sea-yemen-humanitarian-economy",

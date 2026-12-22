@@ -332,6 +332,62 @@ const TEXTURES = [
         height: 1120,
         quality: 76,
     },
+    {
+        file: 'libya-region.jpg',
+        bbox: [6, 16, 58, 40],
+        width: 2288,
+        height: 1056,
+        quality: 76,
+    },
+    {
+        file: 'libya-local.jpg',
+        bbox: [8, 22, 26, 36],
+        width: 2160,
+        height: 1680,
+        quality: 76,
+    },
+    {
+        file: 'western-sahara-region.jpg',
+        bbox: [-22, 18, 12, 46],
+        width: 2040,
+        height: 1680,
+        quality: 76,
+    },
+    {
+        file: 'western-sahara-local.jpg',
+        bbox: [-18, 22, -2, 36],
+        width: 2080,
+        height: 1820,
+        quality: 76,
+    },
+    {
+        file: 'haiti-region.jpg',
+        bbox: [-80, 14, -64, 24],
+        width: 2240,
+        height: 1400,
+        quality: 76,
+    },
+    {
+        file: 'haiti-local.jpg',
+        bbox: [-75.5, 17.5, -69, 20.5],
+        width: 2340,
+        height: 1080,
+        quality: 76,
+    },
+    {
+        file: 'kyrgyz-tajik-region.jpg',
+        bbox: [60, 34, 82, 47],
+        width: 1760,
+        height: 1040,
+        quality: 74,
+    },
+    {
+        file: 'kyrgyz-tajik-local.jpg',
+        bbox: [67, 37.5, 76, 43.5],
+        width: 1728,
+        height: 1152,
+        quality: 74,
+    },
 ];
 
 // Matches the mockup's Canvas 2D compositing pass byte-for-byte:

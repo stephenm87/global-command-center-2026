@@ -3372,7 +3372,349 @@ export const ASIA_PACIFIC_CASES_2026 = [
                 "narration": "Why did Bishkek and Dushanbe finally compromise after three decades of stalemate [3]? Carnegie analysts highlight a shifting regional power balance: Russia's war in Ukraine narrowed Moscow's traditional mediator role while Central Asian capitals sought unified transit routes, investment, and security [3]. At the OSCE Permanent Council on 27 March 2025, the European Union and the United Kingdom commended both states for settling the frontier directly without outside mediators [9][10].\n\nThat regional alignment opened diplomatic room that earlier rivalries blocked. Settling every remaining Soviet-era border dispute among Kyrgyzstan, Tajikistan, and Uzbekistan lets capitals pitch integrated trade corridors and aim for US$500 million in Kyrgyz–Tajik trade by 2030 [3][5]. Yet peace negotiated by centralized governments remains vulnerable if authoritarian decision-making silences local grievances [3][7]. Shifting regional power enabled the treaty, while inclusive governance will decide whether it endures.",
                 "focusQuestion": "Did changing external relationships make compromise more valuable than continued territorial rivalry?"
             }
-        ]
+        ],
+        "actorMap": {
+            "focusCountry": "Kyrgyzstan",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not depict detailed post-2025 bilateral demarcation lines or land-swap parcels.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/kyrgyz-tajik-region.jpg",
+                    "bounds": [60, 34, 82, 47],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/kyrgyz-tajik-local.jpg",
+                    "bounds": [67, 37.5, 76, 43.5],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Kyrgyzstan",
+                    "latitude": 41.5,
+                    "longitude": 74.5,
+                    "gazetteer": "GeoNames 1527747 (Kyrgyz Republic)"
+                },
+                {
+                    "name": "Tajikistan",
+                    "latitude": 38.8,
+                    "longitude": 71.0,
+                    "gazetteer": "GeoNames 1220409 (Republic of Tajikistan)"
+                },
+                {
+                    "name": "Uzbekistan",
+                    "latitude": 41.5,
+                    "longitude": 64.5,
+                    "gazetteer": "GeoNames 1512440 (Republic of Uzbekistan)"
+                },
+                {
+                    "name": "Kazakhstan",
+                    "latitude": 44.5,
+                    "longitude": 71.0,
+                    "gazetteer": "GeoNames 1522867 (Republic of Kazakhstan)"
+                },
+                {
+                    "name": "China",
+                    "latitude": 40.5,
+                    "longitude": 78.5,
+                    "gazetteer": "GeoNames 1814991 (People's Republic of China)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "kyrgyz-gov",
+                    "name": "Kyrgyzstan",
+                    "level": "state",
+                    "role": "President Sadyr Japarov signed the March 2025 bilateral border treaty in Bishkek, ratified reciprocal land swaps, built 327.5 km of fencing and 338.5 km of patrol roads, and visited Batken in October 2026.",
+                    "sourceUrl": "https://president.kg/ru/news/21/38920",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Bishkek",
+                        "latitude": 42.8746,
+                        "longitude": 74.5698,
+                        "gazetteer": "GeoNames 1528675 (Bishkek, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "tajik-gov",
+                    "name": "Tajikistan",
+                    "level": "state",
+                    "role": "President Emomali Rahmon signed and ratified the March 2025 treaty, reopened Kairagach and Kyzyl-Bel checkpoints, and hosted the 31 March Khujand tri-junction pact while border bazaars remained shut into 2026.",
+                    "sourceUrl": "https://timesca.com/a-new-chapter-of-peace-and-cooperation-in-central-asia-the-kyrgyz-tajik-border-agreement/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Dushanbe",
+                        "latitude": 38.5598,
+                        "longitude": 68.787,
+                        "gazetteer": "GeoNames 1221874 (Dushanbe, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "batken-communities",
+                    "name": "Batken",
+                    "level": "local",
+                    "role": "Border residents including 73 relocated Zhany-Dostuk families pressing over housing and farmland compensation, plus 44 newly elected women councillors and mixed cooperatives in Sumbula.",
+                    "sourceUrl": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Batken",
+                        "latitude": 40.0626,
+                        "longitude": 70.8194,
+                        "gazetteer": "GeoNames 1528796 (Batken, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "uzbekistan-gov",
+                    "name": "Uzbekistan",
+                    "level": "state",
+                    "role": "Joined Kyrgyzstan and Tajikistan in the 31 March 2025 Khujand tri-junction pact and July 2026 boundary pillar installation, anchoring unified Central Asian transit corridors.",
+                    "sourceUrl": "https://en.kabar.kg/news/kyrgyzstan-and-tajikistan-installing-first-pillars-on-state-borders/",
+                    "location": {
+                        "kind": "area",
+                        "label": "Uzbekistan",
+                        "countries": ["Uzbekistan"],
+                        "anchor": {
+                            "latitude": 41.2995,
+                            "longitude": 69.2401,
+                            "gazetteer": "GeoNames 1512569 (Tashkent, Uzbekistan)"
+                        }
+                    }
+                },
+                {
+                    "id": "un-pbf-hrw",
+                    "name": "UN PBF & HRW",
+                    "level": "global",
+                    "role": "The UN Peacebuilding Fund backs 62 climate-smart border grants and women's cooperatives, while Human Rights Watch calls for accountability over 37 civilians killed in September 2022 clashes.",
+                    "sourceUrl": "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "osce-eu-uk",
+                    "name": "OSCE, EU & UK",
+                    "level": "global",
+                    "role": "At the 27 March 2025 OSCE Permanent Council, the EU and UK commended Bishkek and Dushanbe for resolving the border directly without outside mediators as Russia's war narrowed Moscow's role.",
+                    "sourceUrl": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/osce-permanent-council-no-1514-vienna-27-march-2025-1_en",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "treaty-reopens-border",
+                    "from": "kyrgyz-gov",
+                    "to": "tajik-gov",
+                    "label": "Signs Mar 2025 treaty",
+                    "type": "support",
+                    "side": 0.44,
+                    "noShadow": true,
+                    "text": "On 13 March 2025, Presidents Japarov and Rahmon signed the final border treaty in Bishkek, reopening Kairagach and Kyzyl-Bel checkpoints and banning drones and heavy weapons.",
+                    "sourceUrl": "https://president.kg/ru/news/21/38920",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "tri-junction-pillars",
+                    "from": "uzbekistan-gov",
+                    "to": "batken-communities",
+                    "label": "Khujand pact; Jul pillars",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "The 31 March 2025 Khujand trilateral pact fixed the Kyrgyz-Tajik-Uzbek tri-junction, where joint survey crews installed the first boundary pillars in July 2026.",
+                    "sourceUrl": "https://en.kabar.kg/news/kyrgyzstan-and-tajikistan-installing-first-pillars-on-state-borders/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "fencing-and-swap",
+                    "from": "kyrgyz-gov",
+                    "to": "batken-communities",
+                    "label": "327.5km fence; 73 swaps",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "By October 2026, authorities finished 327.5 km of fencing and 338.5 km of patrol roads while 73 relocated Zhany-Dostuk families pressed President Japarov over uneven compensation.",
+                    "sourceUrl": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "closed-bazaars-redress",
+                    "from": "tajik-gov",
+                    "to": "batken-communities",
+                    "label": "Bazaars shut; 2022 redress",
+                    "type": "pressure",
+                    "side": -0.26,
+                    "noShadow": true,
+                    "text": "Even as bilateral trade rose from US$12.2M to US$33.1M in 2025, border bazaars at Arka and Khistevarz remained closed in March 2026 and neither capital published 2022 accountability findings.",
+                    "sourceUrl": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "hrw-urges-accountability",
+                    "from": "un-pbf-hrw",
+                    "to": "tajik-gov",
+                    "label": "Seeks 2022 civilian redress",
+                    "type": "pressure",
+                    "side": -0.30,
+                    "noShadow": true,
+                    "text": "Human Rights Watch documented at least 37 civilians killed and up to 121 injured in September 2022 apparent war crimes, urging both governments to deliver public redress.",
+                    "sourceUrl": "https://www.hrw.org/news/2025/03/28/kyrgyzstan-tajikistan-put-rights-center-border-deal",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "un-pbf-women-grants",
+                    "from": "un-pbf-hrw",
+                    "to": "batken-communities",
+                    "label": "62 grants; 44 councillors",
+                    "type": "support",
+                    "side": 0.28,
+                    "noShadow": true,
+                    "text": "Across seven border municipalities, 44 women won local council seats and 62 UN Peacebuilding Fund grants paired hydroponics, clean water, and pasture care.",
+                    "sourceUrl": "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "shared-water-pastures",
+                    "from": "batken-communities",
+                    "to": "tajik-gov",
+                    "label": "Shared streams & cooperatives",
+                    "type": "support",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "In Sumbula, ethnic Tajik councillor Feiruza organized 15 women across neighboring Kyrgyz and Tajik communities around shared water, seasonal pastures, and cross-border markets.",
+                    "sourceUrl": "https://unsdg.un.org/latest/stories/women-leaders-build-interethnic-cohesion-border-communities-kyrgyzstan",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "osce-commends-settlement",
+                    "from": "osce-eu-uk",
+                    "to": "kyrgyz-gov",
+                    "label": "Commends direct border deal",
+                    "type": "support",
+                    "side": 0.22,
+                    "noShadow": true,
+                    "text": "On 27 March 2025 at the OSCE Permanent Council, the EU and UK commended Kyrgyzstan and Tajikistan for settling the frontier directly without outside mediators.",
+                    "sourceUrl": "https://www.gov.uk/government/speeches/the-uk-commends-the-historic-border-agreement-between-kyrgyzstan-and-tajikistan-uk-statement-to-the-osce",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "regional-transit-corridors",
+                    "from": "uzbekistan-gov",
+                    "to": "kyrgyz-gov",
+                    "label": "Unified transit; $500M target",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Carnegie notes that resolving every Soviet-era border dispute among Kyrgyzstan, Tajikistan, and Uzbekistan lets capitals pitch integrated trade corridors and a US$500M 2030 trade goal.",
+                    "sourceUrl": "https://carnegieendowment.org/russia-eurasia/politika/2025/04/kyrgyzstan-tajikistan-border-deal",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "State treaty",
+                    "note": "Not drawn: Parliaments in Bishkek and Dushanbe ratified the 13 March 2025 treaty within days, banning drones and heavy weapons along the demarcated frontier (Times of Central Asia).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 40.7, "lng": 71.2, "dist": 0.28, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "kyrgyz-gov", "preferredSide": "t", "note": "13 Mar 2025 signing" },
+                        { "id": "tajik-gov", "preferredSide": "b", "note": "Ratified treaty" },
+                        { "id": "batken-communities", "preferredSide": "r", "note": "327.5km fence" },
+                        { "id": "uzbekistan-gov", "preferredSide": "l", "note": "31 Mar Khujand pact" }
+                    ],
+                    "connections": ["treaty-reopens-border", "tri-junction-pillars"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Border test",
+                    "note": "Not drawn: Bilateral trade rose from US$12.2M in 2024 to US$33.1M in 2025, yet Arka and Khistevarz bazaars remained closed by March 2026 (Times of Central Asia; HRW).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 40.6, "lng": 71.6, "dist": 0.28, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-pbf-hrw" },
+                        { "id": "kyrgyz-gov", "preferredSide": "t", "note": "Oct 2026 Batken visit" },
+                        { "id": "batken-communities", "preferredSide": "r", "note": "73 relocated families" },
+                        { "id": "tajik-gov", "preferredSide": "l", "note": "No 2022 inquiry release" }
+                    ],
+                    "connections": ["fencing-and-swap", "closed-bazaars-redress", "hrw-urges-accountability"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Local peace",
+                    "note": "Not drawn: Women's representation in Batken's Sumbula municipality rose from 28.5% to 38%, with 44 women winning council seats across seven border municipalities (UNSDG).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 39.4, "lng": 69.8, "dist": 0.18, "tilt": 22 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "un-pbf-hrw" },
+                        { "id": "batken-communities", "preferredSide": "r", "note": "Sumbula women leaders" },
+                        { "id": "tajik-gov", "preferredSide": "l", "note": "Cross-border markets" }
+                    ],
+                    "connections": ["un-pbf-women-grants", "shared-water-pastures"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Regional shift",
+                    "note": "Not drawn: Carnegie highlights that Russia's war in Ukraine narrowed Moscow's traditional mediator role while Central Asian capitals pursued direct deals and transit corridors.",
+                    "levels": ["state", "global"],
+                    "cam": { "lat": 41.8, "lng": 71.8, "dist": 0.26, "tilt": 20 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "osce-eu-uk" },
+                        { "id": "kyrgyz-gov", "preferredSide": "r", "note": "US$500M 2030 goal" },
+                        { "id": "uzbekistan-gov", "preferredSide": "l", "note": "Integrated corridors" }
+                    ],
+                    "connections": ["osce-commends-settlement", "regional-transit-corridors"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Kyrgyzstan, Tajikistan, Uzbekistan, Batken border communities, UN Peacebuilding Fund and HRW, and OSCE/EU/UK observers.",
+                    "note": "Not drawn: Long-term stability depends on fair land compensation and local inclusion alongside state demarcation.",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 40.7, "lng": 71.4, "dist": 0.34, "tilt": 18 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "tajik-batken-cluster",
+                            "name": "Tajik-Batken: 2",
+                            "note": "Tap or hover to list",
+                            "level": "local",
+                            "lat": 39.3,
+                            "lng": 69.8,
+                            "preferredSide": "b",
+                            "memberIds": ["batken-communities", "tajik-gov"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "un-pbf-hrw" },
+                        { "id": "osce-eu-uk" },
+                        { "id": "kyrgyz-gov", "preferredSide": "r" },
+                        { "id": "tajik-gov" },
+                        { "id": "batken-communities" },
+                        { "id": "uzbekistan-gov", "preferredSide": "l" }
+                    ],
+                    "connections": [
+                        "treaty-reopens-border",
+                        "tri-junction-pillars",
+                        "fencing-and-swap",
+                        "closed-bazaars-redress",
+                        "hrw-urges-accountability",
+                        "un-pbf-women-grants",
+                        "shared-water-pastures",
+                        "osce-commends-settlement",
+                        "regional-transit-corridors"
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "mongolia-coal-critical-minerals-transition",

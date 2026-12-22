@@ -21,6 +21,10 @@ export const EXPECTED_ACTOR_MAP_IDS = Object.freeze([
     'syria-transition-return-sanctions',
     'guyana-venezuela-essequibo-icj',
     'greenland-autonomy-security-minerals',
+    'libya-roadmap-elections-oil-assets',
+    'western-sahara-autonomy-self-determination',
+    'haiti-security-legitimacy-haitian-ownership',
+    'kyrgyzstan-tajikistan-border-peace',
 ]);
 
 export const EXPECTED_ACTOR_MAP_ID_SET = new Set(EXPECTED_ACTOR_MAP_IDS);
