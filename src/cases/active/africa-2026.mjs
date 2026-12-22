@@ -4416,6 +4416,566 @@ export const AFRICA_CASES_2026 = [
                 "supports": "Supports 12 closed key-population clinics, >60,000 patients needing to register at state facilities, 30 Sept 2026 program end, 31 March 2027 personnel deadline, and 56,000–65,000 projected 2025–2028 deaths under no replacement."
             }
         ],
+        "actorMap": {
+            "focusCountry": "South Africa",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and do not imply a position on disputed territories visible at wider views, including Western Sahara.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/south-africa-region.jpg",
+                    "bounds": [
+                        8,
+                        -40,
+                        42,
+                        -12
+                    ],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/south-africa-local.jpg",
+                    "bounds": [
+                        16,
+                        -36,
+                        34,
+                        -22
+                    ],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "South Africa",
+                    "latitude": -29,
+                    "longitude": 24,
+                    "gazetteer": "GeoNames 953987 (Republic of South Africa)"
+                },
+                {
+                    "name": "Lesotho",
+                    "latitude": -29.5,
+                    "longitude": 28.25,
+                    "gazetteer": "GeoNames 932692 (Kingdom of Lesotho)"
+                },
+                {
+                    "name": "Eswatini",
+                    "latitude": -26.5,
+                    "longitude": 31.5,
+                    "gazetteer": "GeoNames 934841 (Kingdom of Eswatini)"
+                },
+                {
+                    "name": "Botswana",
+                    "latitude": -22,
+                    "longitude": 24,
+                    "gazetteer": "GeoNames 933860 (Republic of Botswana)"
+                },
+                {
+                    "name": "Namibia",
+                    "latitude": -22,
+                    "longitude": 17,
+                    "gazetteer": "GeoNames 3355338 (Republic of Namibia)"
+                },
+                {
+                    "name": "Zimbabwe",
+                    "latitude": -19,
+                    "longitude": 29.75,
+                    "gazetteer": "GeoNames 878675 (Republic of Zimbabwe)"
+                },
+                {
+                    "name": "Mozambique",
+                    "latitude": -18.25,
+                    "longitude": 35,
+                    "gazetteer": "GeoNames 1036973 (Republic of Mozambique)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "constitutional-court",
+                    "name": "Constitutional Court",
+                    "level": "state",
+                    "role": "Unanimously ordered South Africa's government on 5 July 2002 to lift pilot-site restrictions on nevirapine across public hospitals and clinics where testing and counseling exist.",
+                    "sourceUrl": "https://www.saflii.org/za/cases/ZACC/2002/15.html",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Johannesburg",
+                        "latitude": -26.20227,
+                        "longitude": 28.04363,
+                        "gazetteer": "GeoNames 993800 (Johannesburg)"
+                    }
+                },
+                {
+                    "id": "sa-health-dept",
+                    "name": "National Health Department",
+                    "level": "state",
+                    "role": "South Africa's health ministry, which stated that life-saving antiretroviral drugs were funded separately from PEPFAR, with most paid by the government.",
+                    "sourceUrl": "https://www.bbc.com/news/articles/cdr457lxr71o",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Pretoria",
+                        "latitude": -25.74486,
+                        "longitude": 28.18783,
+                        "gazetteer": "GeoNames 964137 (Pretoria)"
+                    }
+                },
+                {
+                    "id": "tac-activists",
+                    "name": "Treatment Action Campaign",
+                    "level": "local",
+                    "role": "Founded in December 1998; won the landmark 2002 Constitutional Court ruling ordering antiretroviral medicine to prevent mother-to-child HIV transmission and organized 285 clinic-monitoring branches.",
+                    "sourceUrl": "https://www.tac.org.za/about/",
+                    "location": {
+                        "kind": "area",
+                        "label": "South Africa (285 TAC branches)",
+                        "countries": [
+                            "South Africa"
+                        ],
+                        "anchor": {
+                            "latitude": -29,
+                            "longitude": 24,
+                            "gazetteer": "GeoNames 953987 (Republic of South Africa)"
+                        }
+                    }
+                },
+                {
+                    "id": "kwanobuhle-tac",
+                    "name": "KwaNobuhle TAC branch",
+                    "level": "local",
+                    "role": "Eastern Cape branch where TAC General Secretary Anele Yawa joined the Treatment Action Campaign in 2002.",
+                    "sourceUrl": "https://www.tac.org.za/about/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "KwaNobuhle",
+                        "latitude": -33.81756,
+                        "longitude": 25.38841,
+                        "gazetteer": "GeoNames 985417 (KwaNobuhle)"
+                    }
+                },
+                {
+                    "id": "sa-art-patients",
+                    "name": "People on HIV therapy",
+                    "level": "local",
+                    "role": "6.3 million people in South Africa accessing antiretroviral therapy by December 2024 out of 7.8 million living with HIV.",
+                    "sourceUrl": "https://bhekisisa.org/wp-content/uploads/2025/07/2025-SA-Fact-sheet.pdf",
+                    "location": {
+                        "kind": "area",
+                        "label": "South Africa (nationwide)",
+                        "countries": [
+                            "South Africa"
+                        ],
+                        "anchor": {
+                            "latitude": -29,
+                            "longitude": 24,
+                            "gazetteer": "GeoNames 953987 (Republic of South Africa)"
+                        }
+                    }
+                },
+                {
+                    "id": "anova-hillbrow",
+                    "name": "Anova & Hillbrow clinic",
+                    "level": "local",
+                    "role": "Anova Health Institute laid off 3,000 staff in February and April 2025 after US funding ended, and the Engage men's health clinic in Hillbrow closed its doors.",
+                    "sourceUrl": "https://thepolitic.org/article/the-fragility-of-aid-the-fallout-of-hiv-funding-cuts-in-south-africa/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Johannesburg (Hillbrow)",
+                        "latitude": -26.20227,
+                        "longitude": 28.04363,
+                        "gazetteer": "GeoNames 993800 (Johannesburg)"
+                    }
+                },
+                {
+                    "id": "secunda-rollout",
+                    "name": "Secunda & 360-clinic rollout",
+                    "level": "local",
+                    "role": "Mpumalanga launch site where 21-year-old Jane Mndebele received South Africa's first lenacapavir prevention injection on 5 June 2026 under the 360-facility national prevention programme.",
+                    "sourceUrl": "https://www.unaids.org/en/resources/presscentre/featurestories/2026/june/20260619_SA_lenacapavir_rollout",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Secunda",
+                        "latitude": -26.55,
+                        "longitude": 29.16667,
+                        "gazetteer": "GeoNames 956767 (Secunda)"
+                    }
+                },
+                {
+                    "id": "us-gov",
+                    "name": "United States (PEPFAR)",
+                    "level": "state",
+                    "role": "Scheduled most PEPFAR-funded programs in South Africa to end by 30 September 2026 and critical personnel support by 31 March 2027, leaving annual losses near US$400 million.",
+                    "sourceUrl": "https://hsph.harvard.edu/news/what-the-end-of-pepfar-funding-could-mean-for-south-africas-hiv-response/",
+                    "location": {
+                        "kind": "area",
+                        "label": "United States",
+                        "countries": [
+                            "United States of America"
+                        ],
+                        "anchor": {
+                            "latitude": 38.89511,
+                            "longitude": -77.03637,
+                            "gazetteer": "GeoNames 4140963 (Washington)"
+                        }
+                    }
+                },
+                {
+                    "id": "global-fund-ciff",
+                    "name": "Global Fund & CIFF",
+                    "level": "global",
+                    "role": "Combined R1.3 billion investment from the Global Fund and Children's Investment Fund Foundation alongside government funding to support the lenacapavir prevention rollout.",
+                    "sourceUrl": "https://www.unaids.org/en/resources/presscentre/featurestories/2026/june/20260619_SA_lenacapavir_rollout",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "court-orders-nevirapine",
+                    "from": "constitutional-court",
+                    "to": "sa-health-dept",
+                    "label": "Orders nationwide nevirapine",
+                    "type": "pressure",
+                    "side": -0.26,
+                    "sideFlat": 0.26,
+                    "noShadow": true,
+                    "text": "On 5 July 2002, South Africa's Constitutional Court unanimously ordered Pretoria to lift pilot-site limits on nevirapine across public hospitals and clinics.",
+                    "sourceUrl": "https://www.saflii.org/za/cases/ZACC/2002/15.html",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "tac-wins-court-order",
+                    "from": "tac-activists",
+                    "to": "sa-health-dept",
+                    "label": "Wins court treatment suit",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "TAC counts the 2002 Constitutional Court ruling, which ordered the government to provide antiretroviral medicines to prevent HIV passing from mothers to babies during birth, among its most significant victories.",
+                    "sourceUrl": "https://www.tac.org.za/about/",
+                    "steps": [
+                        1,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "health-dept-funds-art",
+                    "from": "sa-health-dept",
+                    "to": "sa-art-patients",
+                    "label": "Funds HIV drugs",
+                    "type": "support",
+                    "side": -0.48,
+                    "sideFlat": 0.32,
+                    "noShadow": true,
+                    "text": "South Africa's health ministry stated that life-saving antiretroviral drugs were funded separately from PEPFAR, with most paid by the government.",
+                    "sourceUrl": "https://www.bbc.com/news/articles/cdr457lxr71o",
+                    "steps": [
+                        2,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "us-cuts-anova-grants",
+                    "from": "us-gov",
+                    "to": "anova-hillbrow",
+                    "label": "Cuts grants; 3,000 layoffs",
+                    "type": "pressure",
+                    "side": 0.2,
+                    "sideFlat": -0.24,
+                    "noShadow": true,
+                    "text": "After US funding termination notices arrived in early 2025, Anova Health Institute laid off 3,000 workers and the Engage clinic in Hillbrow closed.",
+                    "sourceUrl": "https://thepolitic.org/article/the-fragility-of-aid-the-fallout-of-hiv-funding-cuts-in-south-africa/",
+                    "steps": [
+                        3,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "health-dept-secunda-rollout",
+                    "from": "sa-health-dept",
+                    "to": "secunda-rollout",
+                    "label": "Launches 360-clinic rollout",
+                    "type": "support",
+                    "side": 0.26,
+                    "sideFlat": -0.26,
+                    "noShadow": true,
+                    "text": "On 5 June 2026 in Secunda, Health Minister Aaron Motsoaledi administered the first lenacapavir shot launching a 360-facility rollout across six provinces.",
+                    "sourceUrl": "https://www.unaids.org/en/resources/presscentre/featurestories/2026/june/20260619_SA_lenacapavir_rollout",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "global-fund-co-finances",
+                    "from": "global-fund-ciff",
+                    "to": "sa-health-dept",
+                    "label": "Co-finances R1.3B rollout",
+                    "type": "support",
+                    "side": 0.14,
+                    "sideFlat": -0.24,
+                    "noShadow": true,
+                    "text": "The Global Fund and Children's Investment Fund Foundation provided a combined R1.3 billion investment alongside government funds for the lenacapavir rollout.",
+                    "sourceUrl": "https://www.unaids.org/en/resources/presscentre/featurestories/2026/june/20260619_SA_lenacapavir_rollout",
+                    "steps": [
+                        4,
+                        "all"
+                    ]
+                },
+                {
+                    "id": "us-sets-pepfar-exit",
+                    "from": "us-gov",
+                    "to": "sa-health-dept",
+                    "label": "Ends aid March 2027",
+                    "type": "pressure",
+                    "side": 0.22,
+                    "sideFlat": -0.22,
+                    "noShadow": true,
+                    "text": "Most US PEPFAR programs in South Africa were scheduled to end by 30 September 2026, with critical personnel support ending 31 March 2027 amid near-US$400 million annual losses.",
+                    "sourceUrl": "https://hsph.harvard.edu/news/what-the-end-of-pepfar-funding-could-mean-for-south-africas-hiv-response/",
+                    "steps": [
+                        5,
+                        "all"
+                    ]
+                }
+            ],
+            "steps": [
+                {
+                    "key": 1,
+                    "shortLabel": "2002 court order",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -26.5,
+                        "lng": 27,
+                        "dist": 0.16,
+                        "tilt": 22
+                    },
+                    "actors": [
+                        {
+                            "id": "constitutional-court",
+                            "note": "2002 nevirapine ruling",
+                            "preferredSide": "b"
+                        },
+                        {
+                            "id": "sa-health-dept",
+                            "note": "Pretoria",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "tac-activists",
+                            "note": "Founded Dec 1998",
+                            "preferredSide": "l"
+                        }
+                    ],
+                    "connections": [
+                        "court-orders-nevirapine",
+                        "tac-wins-court-order"
+                    ]
+                },
+                {
+                    "key": 2,
+                    "shortLabel": "Domestic care scale-up",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": -29.5,
+                        "lng": 26,
+                        "dist": 0.34,
+                        "tilt": 20
+                    },
+                    "actors": [
+                        {
+                            "id": "sa-health-dept",
+                            "note": "Funds most ARV drugs",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "sa-art-patients",
+                            "note": "6.3M on ART (end-2024)",
+                            "preferredSide": "l"
+                        },
+                        {
+                            "id": "kwanobuhle-tac",
+                            "note": "Anele Yawa joined TAC",
+                            "preferredSide": "r"
+                        }
+                    ],
+                    "connections": [
+                        "health-dept-funds-art"
+                    ]
+                },
+                {
+                    "key": 3,
+                    "shortLabel": "PEPFAR cuts & layoffs",
+                    "levels": [
+                        "local",
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 2,
+                        "lng": -20,
+                        "dist": 1.8,
+                        "tilt": 10
+                    },
+                    "actors": [
+                        {
+                            "id": "us-gov",
+                            "note": "United States",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "anova-hillbrow",
+                            "note": "3,000 staff laid off",
+                            "preferredSide": "l"
+                        }
+                    ],
+                    "connections": [
+                        "us-cuts-anova-grants"
+                    ]
+                },
+                {
+                    "key": 4,
+                    "shortLabel": "Secunda launch & co-financing",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": -26.2,
+                        "lng": 28.6,
+                        "dist": 0.22,
+                        "tilt": 18
+                    },
+                    "actors": [
+                        {
+                            "id": "global-fund-ciff"
+                        },
+                        {
+                            "id": "sa-health-dept",
+                            "note": "Pretoria",
+                            "preferredSide": "l"
+                        },
+                        {
+                            "id": "secunda-rollout",
+                            "note": "First shot, 5 Jun 2026",
+                            "preferredSide": "r"
+                        }
+                    ],
+                    "connections": [
+                        "health-dept-secunda-rollout",
+                        "global-fund-co-finances"
+                    ]
+                },
+                {
+                    "key": 5,
+                    "shortLabel": "2027 PEPFAR exit",
+                    "levels": [
+                        "state"
+                    ],
+                    "cam": {
+                        "lat": 0,
+                        "lng": -24,
+                        "dist": 1.75,
+                        "tilt": 12
+                    },
+                    "actors": [
+                        {
+                            "id": "us-gov",
+                            "note": "Ends staff aid Mar 2027",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "sa-health-dept",
+                            "note": "About US$400M lost a year",
+                            "preferredSide": "l"
+                        }
+                    ],
+                    "connections": [
+                        "us-sets-pepfar-exit"
+                    ]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All actors",
+                    "levels": [
+                        "local",
+                        "state",
+                        "global"
+                    ],
+                    "cam": {
+                        "lat": 2,
+                        "lng": -20,
+                        "dist": 1.85,
+                        "tilt": 10
+                    },
+                    "clusters": [
+                        {
+                            "id": "south-africa-all-actors",
+                            "name": "South Africa: 7 actors",
+                            "note": "Tap or hover to list",
+                            "level": "state",
+                            "lat": -26.20227,
+                            "lng": 28.04363,
+                            "preferredSide": "b",
+                            "memberIds": [
+                                "constitutional-court",
+                                "sa-health-dept",
+                                "tac-activists",
+                                "kwanobuhle-tac",
+                                "sa-art-patients",
+                                "anova-hillbrow",
+                                "secunda-rollout"
+                            ]
+                        }
+                    ],
+                    "actors": [
+                        {
+                            "id": "constitutional-court"
+                        },
+                        {
+                            "id": "sa-health-dept"
+                        },
+                        {
+                            "id": "tac-activists"
+                        },
+                        {
+                            "id": "kwanobuhle-tac"
+                        },
+                        {
+                            "id": "sa-art-patients"
+                        },
+                        {
+                            "id": "anova-hillbrow"
+                        },
+                        {
+                            "id": "secunda-rollout"
+                        },
+                        {
+                            "id": "us-gov",
+                            "preferredSide": "r"
+                        },
+                        {
+                            "id": "global-fund-ciff"
+                        }
+                    ],
+                    "connections": [
+                        "court-orders-nevirapine",
+                        "tac-wins-court-order",
+                        "health-dept-funds-art",
+                        "us-cuts-anova-grants",
+                        "health-dept-secunda-rollout",
+                        "global-fund-co-finances",
+                        "us-sets-pepfar-exit"
+                    ]
+                }
+            ]
+        },
         "waypoints": [
             {
                 "nodeId": "Africa",
