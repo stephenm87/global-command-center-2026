@@ -2,6 +2,12 @@
 
 Newest entry first. Each agent adds an entry before it stops. Keep entries short.
 
+## 2026-12-23 - Antigravity - South Africa Step 1 Phone Flat Arrow Clearance (`fix/south-africa-step1-phone-arrow`; DO NOT MERGE - awaiting owner sign-off)
+- **Changes (`src/cases/active/africa-2026.mjs`, `sideFlat` only; `side` untouched so 3D stays identical):**
+  - `tac-wins-court-order`: added `sideFlat: -1.25` (keeping `side: 0.24`), moving its `390x844` flat clearance from the Constitutional Court marker center from `1.9px` to `24.1px` (`>= 12px` required; `2.4px -> 25.9px` at `1440px` flat), keeping the arrowhead visibly separated at the National Health Department (`[194.9, 192.1]` vs `[193.6, 196.9]`, zero arc crossing) and preserving the `"Wins court treatment suit"` label at both `390px` and `1440px` flat.
+  - `court-orders-nevirapine`: changed `sideFlat` from `0.26` to `-0.26` (keeping `side: -0.26`), moving its `390x844` flat clearance from the Secunda diamond center from `4.8px` to `37.1px` (`>= 8px` required; `22.9px -> 57.1px` at `1440px` flat).
+- **Verified:** `npm test` (`121/121` pass) and `npm run build` (`0` errors). `"All"` at `390px` flat is unchanged (`south-africa-all-actors` clusters the 7 domestic actors; the 3 visible external links keep identical lengths and distances to Cape Town and Durban, `keyHit: false`, `overflow: false`). `1440px` 3D Step 1 and `"All"` confirmed visually and numerically unchanged (`side` untouched). PR open and held for owner sign-off.
+
 ## 2026-12-22 - Antigravity - Add EU Critical Medicines Act & Pacific Correspondent Banking v2 Briefings (`feat/briefings-eu-medicines-and-pacific-banking`; DO NOT MERGE - awaiting owner sign-off)
 - **Prior Live Merge (`main` at `fe53a8d`):** Squash-merged PR #90 (`feat/briefings-eu-fimi-and-subsea-cables`) live with 2 new v2 briefings (`40 -> 42` active cases), verified on `https://globalcommandcenter2026.netlify.app` with CI and Secret Scan green, `0` console/page errors, `0` em dashes, and `0` horizontal overflow.
 - **Changes (`feat/briefings-eu-medicines-and-pacific-banking`; strictly data, terrain assets, registries, and catalog docs only - `0` component edits, `0` loosened assertions, `KNOWN_MAIN_PLACE_GRAZES` and `countries-50m.json` untouched):**
