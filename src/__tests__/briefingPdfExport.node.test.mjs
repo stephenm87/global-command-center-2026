@@ -483,3 +483,30 @@ test('Print Where section includes actor connections table only for cases with a
         assert.doesNotMatch(markup, /gcc-print-table--connections/, `${tour.id} must not render connections table`);
     }
 });
+
+test('A4 print briefing renders actorMap boundaryNote, superscript citations in At a glance and Debate, and 3-column key figures', async t => {
+    const vite = await createTestViteServer(t);
+    const { CaseBriefingPrintContent } = await vite.ssrLoadModule('/src/components/PrintBriefingDocument.jsx');
+    const { GUIDED_TOURS } = await vite.ssrLoadModule('/src/nexusTours.js');
+
+    const highSeas = GUIDED_TOURS.find(item => item.id === 'high-seas-bbnj-implementation');
+    assert.ok(highSeas, 'Expected high-seas-bbnj-implementation tour');
+
+    const markup = renderToStaticMarkup(React.createElement(CaseBriefingPrintContent, {
+        tour: highSeas,
+        exportedAt: '22 December 2026',
+    }));
+
+    const glanceSlice = markup.slice(markup.indexOf('>At a glance</h2>'), markup.indexOf('>Where</h2>'));
+    const whereSlice = markup.slice(markup.indexOf('>Where</h2>'), markup.indexOf('>The briefing</h2>'));
+    const debateSlice = markup.slice(markup.indexOf('>Debate and what to watch</h2>'), markup.indexOf('>Exam practice</h2>'));
+
+    assert.match(glanceSlice, /<sup class="cite-group">/, 'Status summary and uncertainty citations should render as superscripts');
+    assert.ok(
+        decodeHtmlEntities(whereSlice).includes(highSeas.actorMap.boundaryNote),
+        'Where section should print actorMap.boundaryNote',
+    );
+    assert.match(markup, /class="gcc-print-figures-grid gcc-print-figures-grid--3"/, '3-figure briefings should use 3-column A4 grid');
+    assert.match(debateSlice, /<sup class="cite-group">/, 'Debate claims should render citations as superscripts');
+});
+

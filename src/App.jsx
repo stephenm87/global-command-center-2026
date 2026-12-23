@@ -60,7 +60,7 @@ class GlobeErrorBoundary extends Component {
             <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', height: '100%', color: '#ff4444', fontFamily: 'Roboto Mono', textAlign: 'center', padding: '40px' }}>
                 <div style={{ fontSize: '3rem', marginBottom: '16px' }}>⚠️</div>
                 <h2 style={{ color: '#ff6666', marginBottom: '8px' }}>Globe Rendering Failed</h2>
-                <p style={{ color: '#888', fontSize: '0.85rem', maxWidth: '400px' }}>WebGL could not initialize. This may be due to your browser or device not supporting 3D graphics. Try using Chrome or Firefox on a desktop computer.</p>
+                <p style={{ color: '#a8b6c4', fontSize: '0.85rem', maxWidth: '400px' }}>WebGL could not initialize. This may be due to your browser or device not supporting 3D graphics. Try using Chrome or Firefox on a desktop computer.</p>
                 <button onClick={() => this.setState({ hasError: false })} style={{ marginTop: '16px', padding: '8px 16px', background: 'rgba(0,255,136,0.1)', border: '1px solid #00ff88', color: '#00ff88', borderRadius: '4px', cursor: 'pointer', fontFamily: 'Roboto Mono' }}>⟳ Retry</button>
             </div>
         );
@@ -84,8 +84,8 @@ class BriefingsErrorBoundary extends React.Component {
                 },
                 React.createElement('h2', { style: { color: '#ff0066', marginBottom: '16px' } }, '⚠ BRIEFINGS COMPONENT CRASHED'),
                 React.createElement('div', { style: { color: '#ff9900', marginBottom: '8px' } }, 'Error: ' + this.state.error.message),
-                React.createElement('pre', { style: { color: '#888', fontSize: '11px', whiteSpace: 'pre-wrap', maxHeight: '300px', overflow: 'auto', background: 'rgba(255,255,255,0.03)', padding: '12px', borderRadius: '4px' } }, this.state.error.stack),
-                this.state.info && React.createElement('pre', { style: { color: '#555', fontSize: '10px', whiteSpace: 'pre-wrap', marginTop: '12px' } }, this.state.info.componentStack),
+                React.createElement('pre', { style: { color: '#a8b6c4', fontSize: '11px', whiteSpace: 'pre-wrap', maxHeight: '300px', overflow: 'auto', background: 'rgba(255,255,255,0.03)', padding: '12px', borderRadius: '4px' } }, this.state.error.stack),
+                this.state.info && React.createElement('pre', { style: { color: '#9aa8b6', fontSize: '10px', whiteSpace: 'pre-wrap', marginTop: '12px' } }, this.state.info.componentStack),
                 React.createElement('button', {
                     onClick: () => this.setState({ error: null, info: null }),
                     style: { marginTop: '20px', padding: '8px 16px', background: '#00ff88', color: '#000', border: 'none', cursor: 'pointer', fontFamily: 'monospace', fontWeight: 'bold' },
@@ -158,6 +158,7 @@ function App() {
     const clusterDialogRef = useRef();
     const arcDetailRef = useRef();
     const previousFocusRef = useRef();
+    const globeIntelLoadedRef = useRef(false);
 
     const navigateView = useCallback((mode, params = {}) => {
         const nextMode = VIEW_MODES.includes(mode) ? mode : 'globe';
@@ -386,9 +387,12 @@ function App() {
         setKeyMetrics(metrics);
     };
 
-    // Load the public reference library independently from protected provider updates
+    // Load the public reference library only when the Live Globe view is active
     useEffect(() => {
+        if (viewMode !== 'globe' || globeIntelLoadedRef.current) return undefined;
+        globeIntelLoadedRef.current = true;
         let cancelled = false;
+        let settled = false;
         const fetchCSV = fetch('/Global_Forecasts_2026_Enriched.csv')
             .then(response => {
                 if (!response.ok) throw new Error(`Forecast library unavailable (${response.status})`);
@@ -468,6 +472,7 @@ function App() {
 
         Promise.all([publicDataPromise, fetchProviderUpdates]).then(([publicData, providerResponse]) => {
             if (cancelled || !publicData) return;
+            settled = true;
             const providerItems = Array.isArray(providerResponse) ? providerResponse : (providerResponse.items || []);
             const mineralData = Array.isArray(providerResponse) ? {} : (providerResponse.minerals || {});
             const providerMeta = Array.isArray(providerResponse) ? null : (providerResponse.meta || null);
@@ -482,10 +487,11 @@ function App() {
 
         return () => {
             cancelled = true;
+            if (!settled) globeIntelLoadedRef.current = false;
             providerController.abort();
             window.clearTimeout(providerTimeout);
         };
-    }, []);
+    }, [viewMode]);
 
     // Load historical data when year is 2023 / 2024 / 2025
     useEffect(() => {

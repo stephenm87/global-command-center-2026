@@ -159,3 +159,18 @@ test('MineralsModal contrast passes WCAG AA, modals use dark scrollbars, mobile 
     assert.match(appJsx, /const handleModalTab = e => \{\s*if \(e\.key !== 'Tab'\) return;/);
     assert.match(appJsx, /document\.addEventListener\('keydown', handleModalTab\)/);
 });
+
+test('App.css dark-surface rules pass WCAG AA, public/robots.txt is valid, and CaseActorMapFlat aria-labels include visible text', () => {
+    const appCss = fs.readFileSync(path.join(REPO_ROOT, 'src/App.css'), 'utf8');
+    const screenCss = appCss.slice(0, appCss.indexOf('@media print'));
+    assert.doesNotMatch(screenCss, /color:\s*#(?:666|888)\b/i, 'App.css dark-mode rules must not use low-contrast #666 or #888 text');
+
+    const robots = fs.readFileSync(path.join(REPO_ROOT, 'public/robots.txt'), 'utf8');
+    assert.match(robots, /^User-agent:\s*\*/m, 'public/robots.txt must declare User-agent');
+    assert.match(robots, /^Allow:\s*\//m, 'public/robots.txt must allow crawling');
+
+    const flatMap = fs.readFileSync(path.join(REPO_ROOT, 'src/components/CaseActorMapFlat.jsx'), 'utf8');
+    assert.match(flatMap, /aria-label=\{\`\$\{slot\.actor\.name\} No single place, global level\`\}/);
+    assert.match(flatMap, /const ariaLabel = visibleNote\s*\?\s*\`\$\{m\.actor\.name\} \$\{visibleNote\}, \$\{m\.actor\.level\} level\`/);
+});
+
