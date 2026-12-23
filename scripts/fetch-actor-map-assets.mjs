@@ -584,6 +584,34 @@ const TEXTURES = [
         height: 900,
         quality: 74,
     },
+    {
+        file: 'eu-fimi-region.jpg',
+        bbox: [-12, 36, 46, 64],
+        width: 2320,
+        height: 1120,
+        quality: 74,
+    },
+    {
+        file: 'eu-fimi-local.jpg',
+        bbox: [-2, 42, 40, 58],
+        width: 2520,
+        height: 960,
+        quality: 74,
+    },
+    {
+        file: 'subsea-cables-region.jpg',
+        bbox: [88, -42, 162, 34],
+        width: 2220,
+        height: 2280,
+        quality: 74,
+    },
+    {
+        file: 'subsea-cables-local.jpg',
+        bbox: [96, -38, 156, 30],
+        width: 1920,
+        height: 2176,
+        quality: 74,
+    },
 ];
 
 // Matches the mockup's Canvas 2D compositing pass byte-for-byte:

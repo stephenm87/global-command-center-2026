@@ -578,17 +578,18 @@ test('GuidedBriefings handles legacy ?view=nexus&actor= links without an Explore
         1,
         'Archived tour= + actor= must select matching waypoint step index',
     );
+    const toursWithoutCyber = GUIDED_TOURS.filter(tour => !tour.waypoints.some(wp => wp.nodeId === 'CyberActors'));
     assert.equal(
-        resolveInitialTour(GUIDED_TOURS, GUIDED_TOURS, undefined, 'CyberActors')?.id,
-        GUIDED_TOURS[0].id,
+        resolveInitialTour(toursWithoutCyber, toursWithoutCyber, undefined, 'CyberActors')?.id,
+        toursWithoutCyber[0].id,
         'Known actor with no active tour waypoints falls back to first active tour on initial load',
     );
     assert.equal(
-        resolveStepIndex(GUIDED_TOURS, GUIDED_TOURS, undefined, 'CyberActors', undefined),
+        resolveStepIndex(toursWithoutCyber, toursWithoutCyber, undefined, 'CyberActors', undefined),
         0,
     );
     assert.equal(
-        resolveInitialTour(GUIDED_TOURS, GUIDED_TOURS, undefined, 'CyberActors', { fallbackToFirst: false }),
+        resolveInitialTour(toursWithoutCyber, toursWithoutCyber, undefined, 'CyberActors', { fallbackToFirst: false }),
         null,
         'Dynamic route sync returns null when actor has no matching active tour so active tour stays unchanged',
     );

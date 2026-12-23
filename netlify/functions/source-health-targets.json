@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "caseStudyCount": 40,
+  "caseStudyCount": 42,
   "staticPageCount": 1,
-  "targetCount": 557,
+  "targetCount": 578,
   "targets": [
     {
       "id": "sudan-displacement-regional-spillover:core:0",
@@ -6117,6 +6117,237 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://www.ibfd.org/news/australia-passes-law-levy-tech-giants-fail-pay-local-news"
+    },
+    {
+      "id": "eu-democracy-shield-fimi-blueprint:core:0",
+      "caseStudyId": "eu-democracy-shield-fimi-blueprint",
+      "caseStudyTitle": "European Democracy Shield: Countering Foreign Disinformation",
+      "sourceTitle": "MFRR Summit 2026: Independent Journalism, Anti-SLAPP Protection, and FIMI",
+      "publisher": "Media Freedom Rapid Response",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.mfrr.eu/summit/2026/"
+    },
+    {
+      "id": "eu-democracy-shield-fimi-blueprint:core:1",
+      "caseStudyId": "eu-democracy-shield-fimi-blueprint",
+      "caseStudyTitle": "European Democracy Shield: Countering Foreign Disinformation",
+      "sourceTitle": "Commission and High Representative present Blueprint to counter foreign information manipulation and interference",
+      "publisher": "European External Action Service",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en"
+    },
+    {
+      "id": "eu-democracy-shield-fimi-blueprint:core:2",
+      "caseStudyId": "eu-democracy-shield-fimi-blueprint",
+      "caseStudyTitle": "European Democracy Shield: Countering Foreign Disinformation",
+      "sourceTitle": "The EU's new FIMI Blueprint: countering interference without suppressing dissent",
+      "publisher": "International Law in a Changing World",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/"
+    },
+    {
+      "id": "eu-democracy-shield-fimi-blueprint:supplemental:0",
+      "caseStudyId": "eu-democracy-shield-fimi-blueprint",
+      "caseStudyTitle": "European Democracy Shield: Countering Foreign Disinformation",
+      "sourceTitle": "Russian hybrid threats: EU lists eight individuals and three entities over foreign information manipulation and interference",
+      "publisher": "European External Action Service (Delegation to Moldova)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en"
+    },
+    {
+      "id": "eu-democracy-shield-fimi-blueprint:supplemental:1",
+      "caseStudyId": "eu-democracy-shield-fimi-blueprint",
+      "caseStudyTitle": "European Democracy Shield: Countering Foreign Disinformation",
+      "sourceTitle": "EU Foreign Policy in Action in 2026",
+      "publisher": "European External Action Service",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.eeas.europa.eu/eeas/eu-foreign-policy-action-2026_en"
+    },
+    {
+      "id": "eu-democracy-shield-fimi-blueprint:supplemental:2",
+      "caseStudyId": "eu-democracy-shield-fimi-blueprint",
+      "caseStudyTitle": "European Democracy Shield: Countering Foreign Disinformation",
+      "sourceTitle": "Countering information manipulation",
+      "publisher": "European Commission",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://commission.europa.eu/topics/countering-information-manipulation_en"
+    },
+    {
+      "id": "eu-democracy-shield-fimi-blueprint:supplemental:3",
+      "caseStudyId": "eu-democracy-shield-fimi-blueprint",
+      "caseStudyTitle": "European Democracy Shield: Countering Foreign Disinformation",
+      "sourceTitle": "Blueprint for countering foreign information manipulation and interference, building resilience to disinformation and safeguarding information integrity",
+      "publisher": "European Commission and EEAS",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://commission.europa.eu/document/download/2089fce7-5130-490c-aabb-5ab4b9c07ffd_en?filename=Blueprint_FIMI_document.pdf"
+    },
+    {
+      "id": "eu-democracy-shield-fimi-blueprint:supplemental:4",
+      "caseStudyId": "eu-democracy-shield-fimi-blueprint",
+      "caseStudyTitle": "European Democracy Shield: Countering Foreign Disinformation",
+      "sourceTitle": "Joint Communication: European Democracy Shield: Empowering Strong and Resilient Democracies (JOIN(2025) 791 final)",
+      "publisher": "EUR-Lex (European Commission and High Representative)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025JC0791"
+    },
+    {
+      "id": "eu-democracy-shield-fimi-blueprint:supplemental:5",
+      "caseStudyId": "eu-democracy-shield-fimi-blueprint",
+      "caseStudyTitle": "European Democracy Shield: Countering Foreign Disinformation",
+      "sourceTitle": "What now, not what if: How democratic actors can reclaim Europe's agenda",
+      "publisher": "European Policy Centre",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.epc.eu/publication/what-now-not-what-if-how-democratic-actors-can-reclaim-europes-agenda/"
+    },
+    {
+      "id": "eu-democracy-shield-fimi-blueprint:supplemental:6",
+      "caseStudyId": "eu-democracy-shield-fimi-blueprint",
+      "caseStudyTitle": "European Democracy Shield: Countering Foreign Disinformation",
+      "sourceTitle": "European Democracy Support Annual Review 2025",
+      "publisher": "Carnegie Europe",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://carnegieendowment.org/europe/research/2026/02/european-democracy-support-annual-review-2025"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:core:0",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "17 Countries Launch GUIDE Framework for Cross-Regional Defence Cooperation on Critical Underwater Infrastructure",
+      "publisher": "Ministry of Defence of Singapore",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-nr6/"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:core:1",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "International Advisory Body approves landmark report to strengthen submarine cable resilience",
+      "publisher": "International Telecommunication Union",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:core:2",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "Marles says the seabed is a \"battlefield\". But should militaries lead the fight?",
+      "publisher": "Lowy Institute",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.lowyinstitute.org/the-interpreter/marles-says-seabed-battlefield-should-militaries-lead-fight"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:supplemental:0",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "Guiding Principles for Underwater Infrastructure Defence Exchanges (GUIDE)",
+      "publisher": "Ministry of Defence of Singapore",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-fs/"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:supplemental:1",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "Porto Summit drives critical cooperation on submarine cable resilience",
+      "publisher": "International Telecommunication Union",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-02-03-Porto-Submarine-Cable-Resilience-Summit.aspx"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:supplemental:2",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "€9.5 million EU support for fast emergency repair of Baltic Sea submarine cables",
+      "publisher": "European Commission",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eur95-million-eu-support-fast-emergency-repair-baltic-sea-submarine-cables"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:supplemental:3",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "Submarine cable resilience",
+      "publisher": "APNIC Blog",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:supplemental:4",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "After the Cable Breaks: Subsea Repair Capacity and Strategy",
+      "publisher": "Centre for Critical Digital Infrastructure",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.cc-dm.com/en/insights/subsea-cable-repair-capacity-strategic-choices"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:supplemental:5",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "The UN's AI Agenda Must Prioritize Undersea Cables",
+      "publisher": "Tech Policy Press",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.techpolicy.press/the-uns-ai-agenda-must-prioritize-undersea-cables/"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:supplemental:6",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "2026 in review: AI is redrawing subsea cable map",
+      "publisher": "Light Reading",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.lightreading.com/cable-technology/2026-in-review-ai-is-redrawing-subsea-cable-map"
+    },
+    {
+      "id": "subsea-cables-ai-infrastructure-security:supplemental:7",
+      "caseStudyId": "subsea-cables-ai-infrastructure-security",
+      "caseStudyTitle": "Subsea Cables: AI Infrastructure and Seabed Security",
+      "sourceTitle": "The seabed doesn't end at Southeast Asia",
+      "publisher": "Lowy Institute",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.lowyinstitute.org/the-interpreter/the-seabed-doesn-t-end-at-southeast-asia"
     },
     {
       "id": "context-cards:citation:0",
