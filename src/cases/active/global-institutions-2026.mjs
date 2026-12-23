@@ -3590,5 +3590,743 @@ export const GLOBAL_INSTITUTIONS_CASES_2026 = [
                 }
             ]
         }
+    },
+    {
+        "id": "subsea-cables-ai-infrastructure-security",
+        "status": "active",
+        "briefingVersion": 2,
+        "title": "Subsea Cables: AI Infrastructure and Seabed Security",
+        "subtitle": "How undersea cable cuts, defense pacts, and cloud hyperscalers test global digital governance",
+        "coverageRegion": "Global / Transnational",
+        "regionTags": [
+            "Global",
+            "Indo-Pacific",
+            "Baltic Sea",
+            "Red Sea"
+        ],
+        "issueLens": "Technology & Information",
+        "broadCategory": "Technology & Science",
+        "issueDimensions": [
+            "Critical infrastructure",
+            "AI compute geography",
+            "Maritime governance",
+            "Corporate power"
+        ],
+        "concepts": [
+            "Interdependence",
+            "Sovereignty",
+            "Power",
+            "Legitimacy"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "peace-and-conflict"
+        ],
+        "actors": [
+            "Singapore and 17 GUIDE partner governments",
+            "Australia and AUKUS Pillar II defense partners",
+            "UN International Telecommunication Union and ICPC",
+            "European Commission and Baltic repair operators",
+            "Taiwanese island communities and regional cable operators",
+            "Global cloud and AI hyperscalers"
+        ],
+        "nexusNodeIds": [
+            "TechAIHub",
+            "AsiaPacific",
+            "Europe",
+            "UN_OPEC"
+        ],
+        "statusSummary": "Carrying over 99% of intercontinental data traffic across roughly 607 active systems, submarine cables moved to the center of global security and AI infrastructure policy in 2026 [2, 6, 7]. On 30 May 2026 in Singapore, 17 countries launched the voluntary GUIDE framework for underwater infrastructure defense exchanges while affirming civilian leadership [1, 4]. On 10 July 2026, the UN ITU-ICPC International Advisory Body approved global resilience recommendations, followed in November by 9.5 million euros in EU funding for fast Baltic modular repair capacity [2, 6]. Meanwhile, major cloud hyperscalers fund most new subsea routes to link massive AI data centers, raising sovereign-dependency concerns alongside aging repair fleets [7, 10].",
+        "whyItMatters": "The global internet and AI economy rest on garden-hose-sized cables on the seabed, exposing how maritime choke points, slow coastal permitting, aging repair ships, and private tech-giant ownership outpace traditional state governance.",
+        "updatedAt": "2026-12-22",
+        "confidence": "high",
+        "uncertainty": "Determining whether specific anchor-drag breaks are deliberate sabotage or maritime accidents remains legally difficult: across major Baltic and Taiwan cases investigated by 2026, state involvement was not legally established [7, 8]. Both GUIDE and the ITU-ICPC recommendations are non-binding, coastal permitting delays have pushed average repair start waits to over 50 days, and the United States, China, and Japan stayed outside the initial 17-nation GUIDE grouping [3, 4, 8].",
+        "sensitivity": "standard",
+        "editorialCaution": "Distinguish accidental fishing or anchor faults (around 86% of roughly 200 annual breaks worldwide) from suspected sabotage, note that GUIDE is non-binding, and attribute military versus civilian resilience arguments directly to their sources.",
+        "featured": false,
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-06-20",
+        "coordinates": {
+            "latitude": 1.2903,
+            "longitude": 103.8519
+        },
+        "map": {
+            "mode": "route",
+            "locations": [
+                {
+                    "label": "Singapore Strait",
+                    "latitude": 1.2903,
+                    "longitude": 103.8519,
+                    "role": "Shallow maritime junction for 35 cable systems and host of the May 2026 17-nation GUIDE launch"
+                },
+                {
+                    "label": "Matsu Islands, Taiwan",
+                    "latitude": 26.16,
+                    "longitude": 119.9499,
+                    "role": "Outlying archipelago affected by repeated shallow-water cable faults before a fourth cable entered service in September 2026"
+                },
+                {
+                    "label": "Perth, Australia",
+                    "latitude": -31.9505,
+                    "longitude": 115.8605,
+                    "role": "Indian Ocean landing hub where Indigo West and Indigo Central cables suffered damage in August 2026"
+                },
+                {
+                    "label": "Canberra, Australia",
+                    "latitude": -35.2809,
+                    "longitude": 149.13,
+                    "role": "Defense policy center endorsing GUIDE and AUKUS Pillar II subsea drones while debating domestic repair capacity"
+                },
+                {
+                    "label": "Geneva, Switzerland",
+                    "latitude": 46.2044,
+                    "longitude": 6.1432,
+                    "role": "UN ITU headquarters where the International Advisory Body approved global cable resilience recommendations on 10 July 2026"
+                }
+            ]
+        },
+        "sources": [
+            {
+                "title": "17 Countries Launch GUIDE Framework for Cross-Regional Defence Cooperation on Critical Underwater Infrastructure",
+                "publisher": "Ministry of Defence of Singapore",
+                "publishedAt": "2026-05-30",
+                "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-nr6/",
+                "perspectiveType": "local",
+                "perspective": "Official Singapore release announcing the 30 May 2026 launch of GUIDE at the 23rd Shangri-La Dialogue",
+                "supports": "Supports Defence Minister Chan Chun Sing's remarks on network disruption, the 30 May 2026 launch in Singapore, and the list of 17 endorsing countries across Europe, the Middle East, Oceania, and Southeast Asia."
+            },
+            {
+                "title": "International Advisory Body approves landmark report to strengthen submarine cable resilience",
+                "publisher": "International Telecommunication Union",
+                "publishedAt": "2026-07-10",
+                "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx",
+                "perspectiveType": "institutional",
+                "perspective": "Official UN agency release detailing the ITU-ICPC Advisory Body's final recommendations on cable resilience",
+                "supports": "Supports cables carrying over 99% of global data traffic, approval of the final report on 10 July 2026 in Geneva alongside the first UN Global Dialogue on AI Governance, remarks by Doreen Bogdan-Martin, Sandra Maximiano, and Bosun Tijani, and heightened vulnerability of SIDS and LDCs."
+            },
+            {
+                "title": "Marles says the seabed is a \"battlefield\". But should militaries lead the fight?",
+                "publisher": "Lowy Institute",
+                "publishedAt": "2026-06-01",
+                "url": "https://www.lowyinstitute.org/the-interpreter/marles-says-seabed-battlefield-should-militaries-lead-fight",
+                "perspectiveType": "independent",
+                "perspective": "Independent security commentary by Dr. Samuel Bashfield contrasting military framing with civilian cable-repair priorities",
+                "supports": "Supports Australian Defence Minister Richard Marles's Shangri-La Dialogue speech, the AUKUS Pillar II underwater drone project, Australia lacking domestic repair capability, GUIDE Principle 4 on civilian leadership, and the absence of the US, China, and Japan from GUIDE."
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "Guiding Principles for Underwater Infrastructure Defence Exchanges (GUIDE)",
+                "publisher": "Ministry of Defence of Singapore",
+                "publishedAt": "2026-05-30",
+                "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-fs/",
+                "perspective": "Primary text of the voluntary 17-nation GUIDE principles endorsed at the Shangri-La Dialogue",
+                "supports": "Supports GUIDE's voluntary, non-binding status, explicit respect for 1982 UNCLOS sovereignty and cable-laying freedoms, Principle 4 placing primary responsibility on civilian agencies and private operators, and cross-regional information sharing."
+            },
+            {
+                "title": "Porto Summit drives critical cooperation on submarine cable resilience",
+                "publisher": "International Telecommunication Union",
+                "publishedAt": "2026-02-03",
+                "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-02-03-Porto-Submarine-Cable-Resilience-Summit.aspx",
+                "perspective": "Official UN ITU summary of the February 2026 Porto Submarine Cable Resilience Summit",
+                "supports": "Supports the February 2026 Porto Summit advancing ITU-ICPC recommendations on permitting, repair coordination, and route diversity ahead of the July 2026 Geneva final report."
+            },
+            {
+                "title": "€9.5 million EU support for fast emergency repair of Baltic Sea submarine cables",
+                "publisher": "European Commission",
+                "publishedAt": "2026-11-16",
+                "url": "https://digital-strategy.ec.europa.eu/en/news/eur95-million-eu-support-fast-emergency-repair-baltic-sea-submarine-cables",
+                "perspective": "Official European Commission announcement funding modular Baltic repair capacity under Connecting Europe Facility Digital",
+                "supports": "Supports the 16 November 2026 9.5 million euro award to Project Merikarhu for modular repair kits deployable within three days, the June 2026 40 million euro follow-on call, and the February 2026 347 million euro EU cable-security investment."
+            },
+            {
+                "title": "Submarine cable resilience",
+                "publisher": "APNIC Blog",
+                "publishedAt": "2026-10-14",
+                "url": "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/",
+                "perspective": "Technical internet-governance analysis by Geoff Huston on cable inventory, fault causes, aging repair ships, and hyperscaler ownership",
+                "supports": "Supports 1.5 million km across 607 in-service cables, 27 Matsu cuts in 2018-2022, 35 cables in Singapore Strait, 16 in Bab al-Mandab, ~200 annual faults (86% fishing/anchoring, 2% high seas), ~60 repair ships globally with two-thirds retiring by 2040 ($3B renewal gap), August 2026 Indigo cuts off Perth, and Google projected to hold over 50% of Indo-Pacific cable inventory by 2028."
+            },
+            {
+                "title": "After the Cable Breaks: Subsea Repair Capacity and Strategy",
+                "publisher": "Centre for Critical Digital Infrastructure",
+                "publishedAt": "2026-10-24",
+                "url": "https://www.cc-dm.com/en/insights/subsea-cable-repair-capacity-strategic-choices",
+                "perspective": "Independent policy analysis comparing Baltic and Taiwan cable investigations, permitting delays, and repair-ship bottlenecks",
+                "supports": "Supports findings across Yi Peng 3, Eagle S, Vezhen, and Hong Tai 58 (none establishing state involvement; Taiwan's 3-year conviction for indirect intent), repair wait times rising from under 20 days in 2012 to over 50 days in 2024 due to permitting, Asia-Pacific accounting for over 40% of global repairs, and the fourth Taiwan-Matsu cable entering service in September 2026."
+            },
+            {
+                "title": "The UN's AI Agenda Must Prioritize Undersea Cables",
+                "publisher": "Tech Policy Press",
+                "publishedAt": "2026-09-22",
+                "url": "https://www.techpolicy.press/the-uns-ai-agenda-must-prioritize-undersea-cables/",
+                "perspective": "Independent technology-policy commentary linking global AI governance discussions to physical subsea cable vulnerability",
+                "supports": "Supports linking AI cloud services and UN AI governance debates directly to subsea cable breaks in the Baltic, Red Sea, and East Asia."
+            },
+            {
+                "title": "2026 in review: AI is redrawing subsea cable map",
+                "publisher": "Light Reading",
+                "publishedAt": "2026-12-20",
+                "url": "https://www.lightreading.com/cable-technology/2026-in-review-ai-is-redrawing-subsea-cable-map",
+                "perspective": "Telecom industry reporting on how hyperscalers' AI compute campuses are reshaping global subsea cable routes",
+                "supports": "Supports Google, Meta, Microsoft, and Amazon funding most new cable builds, 300 MW to 1 GW AI training campuses dictating landing-station geography, and direct point-to-point compute routes replacing traditional carrier-neutral exchanges."
+            },
+            {
+                "title": "The seabed doesn't end at Southeast Asia",
+                "publisher": "Lowy Institute",
+                "publishedAt": "2026-06-09",
+                "url": "https://www.lowyinstitute.org/the-interpreter/the-seabed-doesn-t-end-at-southeast-asia",
+                "perspective": "Regional strategic analysis linking GUIDE and AUKUS Pillar II seabed payloads to wider Indo-Pacific and Indian Ocean connectivity",
+                "supports": "Supports AUKUS Pillar II uncrewed undersea vehicle payloads slated for delivery from 2027 and Australia's connectivity dependence extending across Southeast Asia and the Indian Ocean."
+            }
+        ],
+        "background": "Although cloud computing sounds weightless, more than 99% of intercontinental internet and financial data travels through roughly 607 active submarine fiber-optic cable systems stretching 1.5 million kilometres across the ocean floor [2, 7]. Roughly 200 cable faults occur worldwide each year, with around 86% caused by fishing gear or dragging ship anchors in shallow coastal waters and exclusive economic zones rather than the deep sea [7].\n\nHigh-profile disruptions between 2023 and 2026 in the Red Sea, the Baltic Sea, the Taiwan Strait, and off Western Australia pushed undersea cables to the top of international security agendas [7, 8]. Governments launched parallel responses across 2026. The UN International Telecommunication Union (ITU) and International Cable Protection Committee (ICPC) held the Porto Summit in February and approved global resilience recommendations in July [2, 5]. Seventeen countries also launched the GUIDE defense-exchange framework in Singapore in May, while the European Commission awarded 9.5 million euros in November for Baltic modular repair kits [1, 6].\n\nYet physical and commercial bottlenecks remain unresolved. Roughly 60 specialist repair ships maintain the entire global network, permitting delays have pushed average repair start waits past 50 days, and US cloud hyperscalers now fund most new routes linking gigawatt-scale AI campuses [7, 8, 10].",
+        "backgroundSources": [
+            "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-nr6/",
+            "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx",
+            "https://www.lowyinstitute.org/the-interpreter/marles-says-seabed-battlefield-should-militaries-lead-fight",
+            "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-fs/",
+            "https://www.itu.int/en/mediacentre/Pages/PR-2026-02-03-Porto-Submarine-Cable-Resilience-Summit.aspx",
+            "https://digital-strategy.ec.europa.eu/en/news/eur95-million-eu-support-fast-emergency-repair-baltic-sea-submarine-cables",
+            "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/",
+            "https://www.cc-dm.com/en/insights/subsea-cable-repair-capacity-strategic-choices",
+            "https://www.techpolicy.press/the-uns-ai-agenda-must-prioritize-undersea-cables/",
+            "https://www.lightreading.com/cable-technology/2026-in-review-ai-is-redrawing-subsea-cable-map",
+            "https://www.lowyinstitute.org/the-interpreter/the-seabed-doesn-t-end-at-southeast-asia"
+        ],
+        "timeline": [
+            {
+                "date": "2026-02-03",
+                "label": "UN ITU and ICPC convene the Porto Submarine Cable Resilience Summit to align governments and operators on permitting and route diversity.",
+                "sourceUrl": "https://www.itu.int/en/mediacentre/Pages/PR-2026-02-03-Porto-Submarine-Cable-Resilience-Summit.aspx"
+            },
+            {
+                "date": "2026-05-30",
+                "label": "Singapore and 16 partner nations launch the voluntary GUIDE defense-exchange framework on the sidelines of the 23rd Shangri-La Dialogue.",
+                "sourceUrl": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-nr6/"
+            },
+            {
+                "date": "2026-07-10",
+                "label": "The ITU-ICPC International Advisory Body approves its final submarine cable resilience report in Geneva alongside the first UN Global Dialogue on AI Governance.",
+                "sourceUrl": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx"
+            },
+            {
+                "date": "2026-08-15",
+                "label": "Indigo West and Indigo Central cables off Perth suffer damage, triggering an Australian Federal Police investigation, before a fourth Taiwan-Matsu cable enters service in September.",
+                "sourceUrl": "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/"
+            },
+            {
+                "date": "2026-11-16",
+                "label": "European Commission awards 9.5 million euros to Project Merikarhu for modular Baltic cable repair kits deployable within three days.",
+                "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eur95-million-eu-support-fast-emergency-repair-baltic-sea-submarine-cables"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "over 99%",
+                "unit": "of global data",
+                "label": "Share of intercontinental internet and financial traffic carried by roughly 607 active submarine cable systems",
+                "asOf": "July 2026",
+                "sourceUrl": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx"
+            },
+            {
+                "value": "17",
+                "unit": "countries in GUIDE",
+                "label": "Cross-regional states endorsing the May 2026 Singapore framework for underwater infrastructure defense exchanges",
+                "asOf": "30 May 2026",
+                "sourceUrl": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-nr6/"
+            },
+            {
+                "value": "over 50 days",
+                "unit": "wait to start repair",
+                "label": "Global average delay from cable fault to start of repair (up from under 20 days in 2012), driven mainly by permitting",
+                "asOf": "October 2026",
+                "sourceUrl": "https://www.cc-dm.com/en/insights/subsea-cable-repair-capacity-strategic-choices"
+            }
+        ],
+        "conceptLens": {
+            "interdependence": "Singapore's defence minister noted that disruption on one link ripples across the entire network, binding island states, financial hubs, and AI cloud providers to shared narrow maritime corridors.",
+            "sovereignty": "Under 1982 UNCLOS, nearly half of cable faults occur inside 12-mile territorial seas and most of the rest in exclusive economic zones, meaning coastal states control repair permits even for international cables.",
+            "power": "Hyperscale US cloud firms now fund most new subsea cables and are projected to hold a dominant share of Indo-Pacific capacity, shifting structural infrastructural power away from traditional national telecom consortia.",
+            "legitimacy": "Small island developing states and low-income nations depend on a handful of cables and push through the UN ITU-ICPC body for equitable route diversity rather than defense-only clubs that exclude major powers."
+        },
+        "keyTerms": [
+            {
+                "term": "GUIDE (Guiding Principles for Underwater Infrastructure Defence Exchanges)",
+                "definition": "A voluntary, non-binding framework launched by 17 countries in Singapore on 30 May 2026 to coordinate defense support for civilian-led subsea cable security under UNCLOS.",
+                "sourceUrl": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-fs/"
+            },
+            {
+                "term": "Cable Landing Station",
+                "definition": "The secured coastal facility where a submarine fiber-optic cable comes ashore to connect with terrestrial power, internet exchanges, or hyperscale data centers.",
+                "sourceUrl": "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/"
+            },
+            {
+                "term": "Hyperscaler",
+                "definition": "A massive global cloud and AI operator such as Google, Meta, Microsoft, or Amazon that builds and finances private intercontinental data-center and subsea cable networks.",
+                "sourceUrl": "https://www.lightreading.com/cable-technology/2026-in-review-ai-is-redrawing-subsea-cable-map"
+            },
+            {
+                "term": "UNCLOS (1982)",
+                "definition": "The United Nations Convention on the Law of the Sea, which protects the freedom to lay and maintain submarine cables while giving coastal states jurisdiction over territorial seas.",
+                "sourceUrl": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-fs/"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Defense Ministers & AUKUS Partners (May–June 2026)",
+                "claim": "Unprecedented seabed disruptions turn undersea cables into strategic targets requiring cross-regional defense exchanges, maritime surveillance, and uncrewed undersea drones [1, 3, 11].",
+                "counterBy": "Civilian Resilience Researchers (June–Oct 2026)",
+                "counterClaim": "Militarizing cable policy risks crowding out the core civilian fixes that actually keep networks online: pre-permitted repair ships, route diversity, and renewing a global fleet of roughly 60 aging vessels [3, 7, 8].",
+                "sourceUrls": [
+                    "https://www.lowyinstitute.org/the-interpreter/marles-says-seabed-battlefield-should-militaries-lead-fight",
+                    "https://www.cc-dm.com/en/insights/subsea-cable-repair-capacity-strategic-choices"
+                ]
+            },
+            {
+                "claimBy": "Cloud Hyperscalers & Industry Builders (Dec 2026)",
+                "claim": "Private investment by Google, Meta, Microsoft, and Amazon is funding rapid subsea route diversification and high-capacity bypass lines needed to handle surging AI workloads [10].",
+                "counterBy": "Internet-Governance & SIDS Advocates (July–Oct 2026)",
+                "counterClaim": "Concentrating more than half of Indo-Pacific cable kilometres under a single US firm creates acute sovereign dependency while leaving pooled repair fleets underfunded and small island states underserved [2, 7].",
+                "sourceUrls": [
+                    "https://www.lightreading.com/cable-technology/2026-in-review-ai-is-redrawing-subsea-cable-map",
+                    "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "2027 AUKUS & EU deliveries",
+                "indicator": "Initial delivery of AUKUS Pillar II undersea surveillance payloads and deployment of Europe's Project Merikarhu three-day modular Baltic repair kits.",
+                "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eur95-million-eu-support-fast-emergency-repair-baltic-sea-submarine-cables"
+            },
+            {
+                "date": "2027–2028 permitting & ownership shifts",
+                "indicator": "Whether coastal states adopt ITU-ICPC fast-track repair permitting and how governments respond as legacy telecom cables retire and hyperscaler ownership crosses 50% in the Indo-Pacific.",
+                "sourceUrl": "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate whether protecting global submarine communications cables is primarily a military-security problem or a civilian-governance challenge.",
+            "To what extent does private hyperscaler ownership of undersea cables strengthen global connectivity at the expense of state sovereignty?"
+        ],
+        "essayBuilder": {
+            "prompt": "Evaluate whether protecting global submarine communications cables is primarily a military-security problem or a civilian-governance challenge.",
+            "claim": "Although naval patrols and defense pacts deter deliberate seabed tampering, keeping global data moving depends above all on civilian repair capacity, permitting reform, and route diversity.",
+            "evidence": "Around 86% of roughly 200 annual cable faults stem from fishing gear or dragging anchors, and permitting delays have pushed global average repair start waits past 50 days across a pooled fleet of just 60 ships.",
+            "counterClaim": "Nevertheless, defense leaders launched the 17-nation GUIDE framework in Singapore and AUKUS Pillar II drone payloads because deliberate anchor-dragging in choke points can sever national connectivity below the threshold of war.",
+            "judgment": "Consequently, military surveillance works best strictly in its agreed supporting role under GUIDE Principle 4, while durable resilience requires civilian fleet renewal and pre-permitted repairs.",
+            "sourceUrls": [
+                "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-fs/",
+                "https://www.lowyinstitute.org/the-interpreter/marles-says-seabed-battlefield-should-militaries-lead-fight",
+                "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/",
+                "https://www.cc-dm.com/en/insights/subsea-cable-repair-capacity-strategic-choices"
+            ]
+        },
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Cable breaks in the Red Sea, Baltic, Taiwan Strait, and off Perth elevated subsea infrastructure to headline sessions at the Shangri-La Dialogue and UN Geneva Digital Week.",
+                "sourceUrls": [
+                    "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-nr6/",
+                    "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "Seventeen states launched GUIDE in May 2026, the ITU-ICPC body approved its global resilience report in July, and the EU awarded 9.5 million euros for Baltic modular repair kits in November.",
+                "sourceUrls": [
+                    "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-fs/",
+                    "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx",
+                    "https://digital-strategy.ec.europa.eu/en/news/eur95-million-eu-support-fast-emergency-repair-baltic-sea-submarine-cables"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "A fourth Taiwan-Matsu cable entered service and EU repair pilots launched, yet GUIDE is non-binding without the US, China, or Japan, repair waits exceed 50 days, and fleet renewal faces a 3 billion dollar gap.",
+                "sourceUrls": [
+                    "https://www.lowyinstitute.org/the-interpreter/marles-says-seabed-battlefield-should-militaries-lead-fight",
+                    "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/",
+                    "https://www.cc-dm.com/en/insights/subsea-cable-repair-capacity-strategic-choices"
+                ]
+            }
+        ],
+        "waypoints": [
+            {
+                "nodeId": "AsiaPacific",
+                "title": "When Island Lifelines Snap",
+                "perspectiveLabel": "Taiwan Strait and Perth cable disruptions",
+                "perspectiveType": "local",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-08-15",
+                "narration": "Residents of Taiwan's Matsu Islands know how fragile undersea connectivity feels when shallow cables fail. Between 2018 and 2022, cables linking Matsu to Taiwan's main island were cut 27 times, and a fourth cable finally entered service in September 2026 after earlier outages forced weeks of microwave backup [7, 8]. In August 2026, damage to the Indigo West and Indigo Central cables off Perth prompted an Australian Federal Police inquiry [7].\n\nGlobally, over 99% of intercontinental data travels through roughly 607 cable systems, yet around 86% of the 200 annual faults stem from fishing gear or ship anchors in shallow coastal waters [2, 7]. Asia-Pacific waters alone account for over 40% of global repairs, while 35 cable systems funnel through the narrow Singapore Strait [7, 8]. Shared seabed bottlenecks turn a local anchor drag into an international communications shock.",
+                "focusQuestion": "Why do narrow shallow straits make global internet traffic vulnerable even when deep-ocean cables rarely fail?"
+            },
+            {
+                "nodeId": "AsiaPacific",
+                "title": "Seventeen States Launch GUIDE",
+                "perspectiveLabel": "Singapore Shangri-La Dialogue pact",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-05-30",
+                "narration": "On 30 May 2026 in Singapore, Defence Minister Chan Chun Sing joined ministers and officials from 16 partner nations to launch GUIDE, the Guiding Principles for Underwater Infrastructure Defence Exchanges. The 17 signatories spanned Southeast Asia, Oceania, Europe, and the Gulf, from Australia and the Philippines to Estonia, Finland, France, Qatar, and the United Kingdom [1].\n\nChan warned that disrupting any segment ripples across the entire global network [1]. Yet GUIDE is explicitly voluntary and non-binding, respects 1982 UNCLOS maritime sovereignty, and states in Principle 4 that civilian agencies and private operators hold primary responsibility [4]. Notably, the United States, China, and Japan did not join the initial 17-nation framework [3]. Respecting coastal sovereignty limits how far defense coalitions can regulate waters outside their own territories.",
+                "focusQuestion": "What do the voluntary rules and missing major powers in GUIDE reveal about the limits of cross-regional maritime coalitions?"
+            },
+            {
+                "nodeId": "Europe",
+                "title": "Drones Versus Repair Ships",
+                "perspectiveLabel": "Military deterrence vs. civilian repair capacity",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-11-16",
+                "narration": "At the same Singapore summit, Australian Defence Minister Richard Marles called the seabed a battlefield as AUKUS partners announced underwater drone payloads slated from 2027 [3, 11]. Security researcher Samuel Bashfield countered that Australia has virtually no domestic cable repair capability and warned that military headlines risk crowding out unglamorous civilian fixes [3].\n\nInvestigations in Europe and East Asia underline that gap. Across four major Baltic and Taiwan cases, including Eagle S and Hong Tai 58, state involvement was never legally established, even where Taiwan jailed a ship captain for indirect intent [7, 8]. Meanwhile, coastal permitting pushed average repair start waits from under 20 days in 2012 to over 50 days in 2024 [8]. In November 2026, the European Commission answered that bottleneck with 9.5 million euros for Project Merikarhu, funding modular Baltic repair kits deployable within three days [6].",
+                "focusQuestion": "Why have slow coastal repair permits and aging repair vessels become a bigger operational bottleneck than proving who cut a cable?"
+            },
+            {
+                "nodeId": "TechAIHub",
+                "title": "AI Hyperscalers Redraw the Seabed",
+                "perspectiveLabel": "UN ITU-ICPC report and cloud giants",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-07-10",
+                "narration": "On 10 July 2026 in Geneva, alongside the first UN Global Dialogue on AI Governance, the ITU-ICPC International Advisory Body approved its final resilience report [2]. Co-chaired by Portugal's Sandra Maximiano and Nigeria's Bosun Tijani, the body warned that small island developing states and least developed countries depend heavily on few cable links [2]. Earlier in February, the Porto Summit had urged faster repair permits and broader route diversity [5].\n\nPrivate capital is also transforming seabed control. Tech Policy Press linked AI services directly to undersea cables, and Light Reading reported that Google, Meta, Microsoft, and Amazon fund most new routes linking 300-megawatt to 1-gigawatt AI campuses [9, 10]. APNIC's Geoff Huston projected Google will hold over half of Indo-Pacific cable kilometres by 2028 as two-thirds of the 60-ship repair fleet retires [7]. Structural power over digital arteries is shifting from telecom consortia to cloud giants.",
+                "focusQuestion": "How does hyperscaler ownership of AI-driven subsea cables reshape power between technology corporations and sovereign states?"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "high-seas-bbnj-implementation",
+                "note": "Compare subsea cable protection under 1982 UNCLOS with high-seas biodiversity governance beyond national borders."
+            },
+            {
+                "caseId": "red-sea-yemen-humanitarian-economy",
+                "note": "Compare Bab al-Mandab subsea cable chokepoint risks with Red Sea shipping and humanitarian disruptions."
+            },
+            {
+                "caseId": "pacific-seabed-governance",
+                "note": "Compare competing governance rules over seabed communications infrastructure with deep-sea mineral regulation."
+            }
+        ],
+        "actorMap": {
+            "focusCountry": "Australia",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict East Asian, Southeast Asian, and Australian coastlines without implying positions on maritime claims.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/subsea-cables-region.jpg",
+                    "bounds": [88, -42, 162, 34],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/subsea-cables-local.jpg",
+                    "bounds": [96, -38, 156, 30],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Indonesia",
+                    "latitude": -2.5,
+                    "longitude": 118.0,
+                    "gazetteer": "GeoNames 1643084 (Republic of Indonesia)"
+                },
+                {
+                    "name": "Australia",
+                    "latitude": -25.0,
+                    "longitude": 134.0,
+                    "gazetteer": "GeoNames 2077456 (Commonwealth of Australia)"
+                },
+                {
+                    "name": "Philippines",
+                    "latitude": 12.8,
+                    "longitude": 122.0,
+                    "gazetteer": "GeoNames 1694008 (Republic of the Philippines)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "singapore-guide",
+                    "name": "Singapore (GUIDE)",
+                    "level": "regional",
+                    "role": "Hosted the 30 May 2026 launch of the 17-nation GUIDE defense-exchange framework at the Shangri-La Dialogue and sits at the Singapore Strait junction of 35 subsea cable systems.",
+                    "sourceUrl": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-nr6/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Singapore",
+                        "latitude": 1.2903,
+                        "longitude": 103.8519,
+                        "gazetteer": "GeoNames 1880252 (Singapore, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "taiwan-matsu",
+                    "name": "Taiwan & Matsu",
+                    "level": "local",
+                    "role": "Outlying islands hit by 27 cable cuts in 2018-2022 and subsequent outages before a fourth Taiwan-Matsu cable entered service in September 2026 alongside Taiwan's Hong Tai 58 conviction.",
+                    "sourceUrl": "https://www.cc-dm.com/en/insights/subsea-cable-repair-capacity-strategic-choices",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Matsu Islands",
+                        "latitude": 26.16,
+                        "longitude": 119.9499,
+                        "gazetteer": "GeoNames 1672581 (Lienchiang / Matsu Islands, Taiwan, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "perth-indigo",
+                    "name": "Perth (Indigo Hub)",
+                    "level": "local",
+                    "role": "Indian Ocean cable landing hub where Indigo West and Indigo Central cables were damaged in August 2026, highlighting Australia's lack of domestic repair ships.",
+                    "sourceUrl": "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Perth",
+                        "latitude": -31.9505,
+                        "longitude": 115.8605,
+                        "gazetteer": "GeoNames 2063523 (Perth, Australia, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "canberra-aukus",
+                    "name": "Australia",
+                    "level": "state",
+                    "role": "Endorsed GUIDE and announced AUKUS Pillar II undersea drone payloads for 2027 as Defence Minister Richard Marles called the seabed a battlefield while analysts urged civilian repair capacity.",
+                    "sourceUrl": "https://www.lowyinstitute.org/the-interpreter/marles-says-seabed-battlefield-should-militaries-lead-fight",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Canberra",
+                        "latitude": -35.2809,
+                        "longitude": 149.13,
+                        "gazetteer": "GeoNames 2172517 (Canberra, Australia, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "itu-icpc-eu",
+                    "name": "UN ITU & EU",
+                    "level": "global",
+                    "role": "Approved July 2026 global submarine cable resilience recommendations for SIDS and permitting reform, paired with the EU's 9.5 million euro Baltic modular repair pilot.",
+                    "sourceUrl": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "ai-hyperscalers",
+                    "name": "Hyperscalers",
+                    "level": "global",
+                    "role": "Google, Meta, Microsoft, and Amazon fund most new subsea routes linking 300 MW to 1 GW AI campuses, with Google projected to control over 50% of Indo-Pacific cable length by 2028.",
+                    "sourceUrl": "https://www.lightreading.com/cable-technology/2026-in-review-ai-is-redrawing-subsea-cable-map",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "matsu-cable-resilience",
+                    "from": "itu-icpc-eu",
+                    "to": "taiwan-matsu",
+                    "label": "40%+ repairs in APAC",
+                    "type": "support",
+                    "side": -0.24,
+                    "sideFlat": 0.24,
+                    "noShadow": true,
+                    "text": "Asia-Pacific waters account for over 40% of global cable repairs as Matsu added a fourth cable in September 2026 after 27 faults in 2018-2022.",
+                    "sourceUrl": "https://www.cc-dm.com/en/insights/subsea-cable-repair-capacity-strategic-choices",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "perth-indigo-faults",
+                    "from": "perth-indigo",
+                    "to": "taiwan-matsu",
+                    "label": "Shared shallow-water risk",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "sideFlat": -0.24,
+                    "noShadow": true,
+                    "text": "Around 86% of roughly 200 annual cable faults stem from anchors and fishing in shallow coastal zones, including the August 2026 Indigo cuts off Perth.",
+                    "sourceUrl": "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "guide-17-nation-pact",
+                    "from": "singapore-guide",
+                    "to": "canberra-aukus",
+                    "label": "17-nation GUIDE launch",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "On 30 May 2026 in Singapore, 17 countries across four regions launched voluntary, UNCLOS-respecting GUIDE principles placing civilian operators first.",
+                    "sourceUrl": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-nr6/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "guide-civilian-unclos",
+                    "from": "itu-icpc-eu",
+                    "to": "singapore-guide",
+                    "label": "UNCLOS & civilian lead",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "GUIDE Principle 4 aligns defense information sharing behind civilian agencies, private operators, and international bodies such as the UN and ICPC.",
+                    "sourceUrl": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-fs/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "aukus-drones-vs-repair",
+                    "from": "canberra-aukus",
+                    "to": "perth-indigo",
+                    "label": "AUKUS drones; repair gap",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "sideFlat": 0.32,
+                    "noShadow": true,
+                    "text": "AUKUS Pillar II announced seabed surveillance drones for 2027, yet analysts warn Australia lacks domestic repair ships to close civilian recovery gaps.",
+                    "sourceUrl": "https://www.lowyinstitute.org/the-interpreter/marles-says-seabed-battlefield-should-militaries-lead-fight",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "eu-merikarhu-permitting",
+                    "from": "itu-icpc-eu",
+                    "to": "canberra-aukus",
+                    "label": "EUR 9.5M modular repair",
+                    "type": "support",
+                    "side": 0.24,
+                    "sideFlat": 0.28,
+                    "noShadow": true,
+                    "text": "As permitting delays pushed average repair starts past 50 days, the EU funded 9.5 million euros for three-day modular Baltic repair kits under Project Merikarhu.",
+                    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eur95-million-eu-support-fast-emergency-repair-baltic-sea-submarine-cables",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "hyperscalers-redraw-routes",
+                    "from": "ai-hyperscalers",
+                    "to": "singapore-guide",
+                    "label": "AI campuses; >50% Indo-Pac",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Cloud giants fund most new cables linking 300 MW-1 GW AI campuses, with Google projected to control over half of Indo-Pacific cable kilometres by 2028.",
+                    "sourceUrl": "https://www.lightreading.com/cable-technology/2026-in-review-ai-is-redrawing-subsea-cable-map",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "itu-sids-route-diversity",
+                    "from": "itu-icpc-eu",
+                    "to": "taiwan-matsu",
+                    "label": "July 2026 resilience report",
+                    "type": "support",
+                    "side": -0.24,
+                    "sideFlat": 0.14,
+                    "noShadow": true,
+                    "text": "The ITU-ICPC Advisory Body approved July 2026 recommendations in Geneva urging route diversity, faster permitting, and support for vulnerable island states.",
+                    "sourceUrl": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Island lifelines",
+                    "note": "Not drawn: The Bab al-Mandab Strait carries 16 cables where September 2025 cuts disrupted an estimated 25% of Asia-Europe-Middle East capacity (APNIC).",
+                    "levels": ["local", "global"],
+                    "cam": { "lat": -2.0, "lng": 118.0, "dist": 0.78, "tilt": 15 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "itu-icpc-eu" },
+                        { "id": "taiwan-matsu", "preferredSide": "r", "note": "4th cable Sept 2026" },
+                        { "id": "perth-indigo", "preferredSide": "b", "note": "Indigo cuts Aug 2026" }
+                    ],
+                    "connections": ["matsu-cable-resilience", "perth-indigo-faults"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "GUIDE pact",
+                    "note": "Not drawn: European and Gulf signatories joined GUIDE alongside Southeast Asia and Oceania, while the United States, China, and Japan stayed outside (MINDEF; Lowy).",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": -16.0, "lng": 126.0, "dist": 0.78, "tilt": 15 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "itu-icpc-eu" },
+                        { "id": "singapore-guide", "preferredSide": "l", "note": "35 cables; GUIDE host" },
+                        { "id": "canberra-aukus", "preferredSide": "b", "note": "GUIDE signatory" }
+                    ],
+                    "connections": ["guide-17-nation-pact", "guide-civilian-unclos"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Drones vs. ships",
+                    "note": "Not drawn: In Europe, NATO's Baltic Sentry patrols pair with the EU's 9.5 million euro Project Merikarhu modular repair pilot launched in November 2026 (European Commission).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": -33.0, "lng": 132.0, "dist": 0.70, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "itu-icpc-eu" },
+                        { "id": "perth-indigo", "preferredSide": "t", "note": "Repair fleet gap" },
+                        { "id": "canberra-aukus", "preferredSide": "b", "note": "2027 UUVs" }
+                    ],
+                    "connections": ["aukus-drones-vs-repair", "eu-merikarhu-permitting"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "AI hyperscalers",
+                    "note": "Not drawn: Geneva hosted the July 2026 ITU-ICPC report approval alongside the first UN Global Dialogue on AI Governance, following the February 2026 Porto Summit (ITU).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": 14.0, "lng": 112.0, "dist": 0.54, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "ai-hyperscalers" },
+                        { "id": "itu-icpc-eu" },
+                        { "id": "singapore-guide", "preferredSide": "b", "note": "35-cable AI hub" },
+                        { "id": "taiwan-matsu", "preferredSide": "r", "note": "Island resilience" }
+                    ],
+                    "connections": ["hyperscalers-redraw-routes", "itu-sids-route-diversity"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking Singapore's 17-nation GUIDE launch, Matsu and Perth cable disruptions, Australia's AUKUS debate, UN ITU-ICPC and EU repair initiatives, and AI cloud hyperscalers.",
+                    "note": "Not drawn: Baltic Sea repair hubs, Red Sea Bab al-Mandab cables, and Geneva ITU headquarters operate alongside Indo-Pacific routes.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 2.0, "lng": 122.0, "dist": 1.32, "tilt": 14 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "australia-subsea-cluster",
+                            "name": "Australia: 2",
+                            "note": "Tap to list",
+                            "level": "state",
+                            "lat": -33.6,
+                            "lng": 132.5,
+                            "preferredSide": "b",
+                            "memberIds": ["perth-indigo", "canberra-aukus"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "ai-hyperscalers" },
+                        { "id": "itu-icpc-eu" },
+                        { "id": "singapore-guide", "preferredSide": "l" },
+                        { "id": "taiwan-matsu", "preferredSide": "r" },
+                        { "id": "perth-indigo" },
+                        { "id": "canberra-aukus" }
+                    ],
+                    "connections": [
+                        "matsu-cable-resilience",
+                        "perth-indigo-faults",
+                        "guide-17-nation-pact",
+                        "guide-civilian-unclos",
+                        "aukus-drones-vs-repair",
+                        "eu-merikarhu-permitting",
+                        "hyperscalers-redraw-routes",
+                        "itu-sids-route-diversity"
+                    ]
+                }
+            ]
+        }
     }
 ];

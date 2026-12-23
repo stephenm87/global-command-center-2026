@@ -100,7 +100,7 @@ test('auditCaseVoice flags repeated same-source citations, staccato runs, formul
     assert.ok(rules.has('uncited-source'), 'should flag listed source never cited in prose or depth modules');
 });
 
-test('parseCliArgs and auditBriefingPortfolio enforce zero issues across all 40 active v2 briefings', () => {
+test('parseCliArgs and auditBriefingPortfolio enforce zero issues across all 42 active v2 briefings', () => {
     assert.deepEqual(parseCliArgs(['--strict', '--case=a,b']), { strict: true, caseIds: ['a', 'b'] });
     assert.deepEqual(parseCliArgs(['--case', 'moldova-transnistria-energy-eu-accession']), {
         strict: false,
@@ -108,12 +108,12 @@ test('parseCliArgs and auditBriefingPortfolio enforce zero issues across all 40 
     });
 
     const report = auditBriefingPortfolio(CASE_STUDIES_2026);
-    assert.equal(report.checkedCount, 40, 'audit should inspect all 40 active v2 briefings');
+    assert.equal(report.checkedCount, 42, 'audit should inspect all 42 active v2 briefings');
     assert.equal(report.cleanCount + report.flaggedCount, report.checkedCount);
     assert.equal(
         report.totalIssues,
         0,
-        `All 40 active v2 briefings must pass voice and zero-em-dash audit with 0 issues (found ${report.totalIssues})`,
+        `All 42 active v2 briefings must pass voice and zero-em-dash audit with 0 issues (found ${report.totalIssues})`,
     );
 
     const batch3And4Report = auditBriefingPortfolio(CASE_STUDIES_2026, {
@@ -126,9 +126,11 @@ test('parseCliArgs and auditBriefingPortfolio enforce zero issues across all 40 
             'kyrgyzstan-tajikistan-border-peace',
             'indonesia-nickel-development-bargain',
             'rio-bravo-rio-grande-water-treaty',
+            'eu-democracy-shield-fimi-blueprint',
+            'subsea-cables-ai-infrastructure-security',
         ],
         strictBudgets: true,
     });
-    assert.equal(batch3And4Report.checkedCount, 8);
-    assert.equal(batch3And4Report.totalIssues, 0, 'Batch 3 and Batch 4 upgraded briefings must pass strict voice check with 0 issues');
+    assert.equal(batch3And4Report.checkedCount, 10);
+    assert.equal(batch3And4Report.totalIssues, 0, 'Batch 3, Batch 4, and new 2026 briefings must pass strict voice check with 0 issues');
 });

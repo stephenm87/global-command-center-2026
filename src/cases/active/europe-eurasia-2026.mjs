@@ -2866,5 +2866,745 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 "note": "Compare Brussels' accession benchmarks and conditional energy grants in Moldova with EU single-market regulatory leverage."
             }
         ]
+    },
+    {
+        "id": "eu-democracy-shield-fimi-blueprint",
+        "status": "active",
+        "briefingVersion": 2,
+        "title": "European Democracy Shield: Countering Foreign Disinformation",
+        "subtitle": "How the EU pairs sanctions with a non-binding playbook while testing free-speech safeguards",
+        "coverageRegion": "Europe & Eurasia",
+        "regionTags": [
+            "Europe",
+            "European Union",
+            "Eastern Europe",
+            "Moldova"
+        ],
+        "issueLens": "Technology & Information",
+        "broadCategory": "Technology & Science",
+        "issueDimensions": [
+            "Information manipulation",
+            "Democratic resilience",
+            "Freedom of expression",
+            "Hybrid sanctions"
+        ],
+        "concepts": [
+            "Sovereignty",
+            "Power",
+            "Legitimacy",
+            "Interdependence"
+        ],
+        "ibThemes": [
+            "rights-and-justice",
+            "peace-and-conflict"
+        ],
+        "actors": [
+            "European Commission and European External Action Service",
+            "Council of the European Union",
+            "Russian Presidential Administration and state-linked media networks",
+            "Independent journalists and fact-checkers in Moldova and Central Europe",
+            "European rights courts and constitutional safeguards",
+            "Global online platforms"
+        ],
+        "nexusNodeIds": [
+            "Europe",
+            "Russia",
+            "CyberActors",
+            "TechAIHub"
+        ],
+        "statusSummary": "On 14 December 2026, the European Commission and the High Representative published the EU Blueprint for countering Foreign Information Manipulation and Interference (FIMI) across 6 non-binding areas [2, 6, 7]. That same day, the Council sanctioned eight individuals and three entities tied to Kremlin influence operations targeting the EU, Armenia, and Moldova, capping November and December listings of 38 individuals and five entities and bringing cumulative hybrid-threat listings to 118 individuals and 24 entities [4, 5]. Legal scholars and press advocates now scrutinize how authorities will deter covert foreign campaigns without chilling lawful domestic dissent or overstepping member-state security powers [1, 3, 9].",
+        "whyItMatters": "Europe's Democracy Shield tests whether democracies can defend elections and public trust against covert foreign influence operations while upholding free expression and dividing security powers between Brussels and national capitals.",
+        "updatedAt": "2026-12-22",
+        "confidence": "high",
+        "uncertainty": "The December 2026 FIMI Blueprint introduces no new legal obligations, so implementation depends on voluntary national adoption, existing Digital Services Act enforcement, and the operational rollout of the European Centre for Democratic Resilience [2, 3, 6]. Measuring whether foreign influence operations actually shift election outcomes remains contested, and legal attribution to a state is harder than technical network attribution [3].",
+        "sensitivity": "high",
+        "editorialCaution": "Distinguish covert foreign-directed manipulation from lawful domestic political criticism, note that the FIMI Blueprint is non-binding, and attribute EU sanctions designations, legal critiques, and press-freedom findings directly to their sources.",
+        "featured": false,
+        "reviewCadenceDays": 90,
+        "reviewBy": "2027-03-22",
+        "coordinates": {
+            "latitude": 50.8503,
+            "longitude": 4.3517
+        },
+        "map": {
+            "mode": "regional",
+            "locations": [
+                {
+                    "label": "Brussels, Belgium",
+                    "latitude": 50.8503,
+                    "longitude": 4.3517,
+                    "role": "Seat of the European Commission, EEAS, and Council issuing the FIMI Blueprint and hybrid-threat sanctions"
+                },
+                {
+                    "label": "Chișinău, Moldova",
+                    "latitude": 47.0105,
+                    "longitude": 28.8638,
+                    "role": "Frontline EU candidate capital where investigative newsrooms face both Kremlin-linked interference and legal harassment"
+                },
+                {
+                    "label": "Moscow, Russia",
+                    "latitude": 55.7558,
+                    "longitude": 37.6173,
+                    "role": "Base of sanctioned Presidential Administration officials, EISI, ANO Dialog Regions, and Readovka"
+                },
+                {
+                    "label": "Budapest, Hungary",
+                    "latitude": 47.4979,
+                    "longitude": 19.0402,
+                    "role": "Central European media hub highlighted in European media-freedom reviews and democratic-resilience debates"
+                },
+                {
+                    "label": "Strasbourg, France",
+                    "latitude": 48.5734,
+                    "longitude": 7.7521,
+                    "role": "Seat of the European Court of Human Rights guarding Article 10 free-expression limits on state intervention"
+                }
+            ]
+        },
+        "sources": [
+            {
+                "title": "MFRR Summit 2026: Independent Journalism, Anti-SLAPP Protection, and FIMI",
+                "publisher": "Media Freedom Rapid Response",
+                "publishedAt": "2026-10-12",
+                "url": "https://www.mfrr.eu/summit/2026/",
+                "perspectiveType": "local",
+                "perspective": "European and Moldovan journalists and press-freedom monitors examining SLAPP suits, public-media pressure, and FIMI",
+                "supports": "Supports Moldovan investigative fact-checker Felicia Cretu at CU SENS facing four SLAPP claims totaling 50,000 euros, Hungarian weekly HVG editor Marton Gergely, patchy implementation of the European Media Freedom Act, and journalists' call for resilient free media against FIMI."
+            },
+            {
+                "title": "Commission and High Representative present Blueprint to counter foreign information manipulation and interference",
+                "publisher": "European External Action Service",
+                "publishedAt": "2026-12-15",
+                "url": "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en",
+                "perspectiveType": "institutional",
+                "perspective": "Official EU release presenting the 14 December 2026 FIMI Blueprint and quotes from Kaja Kallas, Henna Virkkunen, and Michael McGrath",
+                "supports": "Supports publication of the FIMI Blueprint on 14 December 2026 across six areas, the three pillars of the European Democracy Shield, the European Centre for Democratic Resilience, and remarks by Virkkunen, Kallas, and McGrath."
+            },
+            {
+                "title": "The EU's new FIMI Blueprint: countering interference without suppressing dissent",
+                "publisher": "International Law in a Changing World",
+                "publishedAt": "2026-12-16",
+                "url": "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/",
+                "perspectiveType": "independent",
+                "perspective": "Independent European international-law commentary by Antonino Ali assessing speech safeguards and member-state competences",
+                "supports": "Supports the Blueprint's non-binding Joint Staff Working Document status, its definition of FIMI as mostly non-illegal behavior, DSA Articles 34-35 systemic-risk duties, Article 4(2) TEU national-security competence, Article 10 ECHR and EU Charter limits, and attribution risks."
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "Russian hybrid threats: EU lists eight individuals and three entities over foreign information manipulation and interference",
+                "publisher": "European External Action Service (Delegation to Moldova)",
+                "publishedAt": "2026-12-14",
+                "url": "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en",
+                "perspective": "Official EU release detailing the 14 December 2026 FIMI sanctions package and cumulative hybrid-regime totals",
+                "supports": "Supports the 14 December 2026 listing of Sergey Kiriyenko, Tatiana Matveyeva, Sergey Novikov, Vadim Petrovich Titov, Andrei Tsepelev of ANO Dialog Regions, EISI, Readovka, and Cats Who Play, targeting EU states, Armenia, and Moldova, bringing totals to 118 individuals and 24 entities."
+            },
+            {
+                "title": "EU Foreign Policy in Action in 2026",
+                "publisher": "European External Action Service",
+                "publishedAt": "2026-11-30",
+                "url": "https://www.eeas.europa.eu/eeas/eu-foreign-policy-action-2026_en",
+                "perspective": "Year-end official overview of EU foreign-policy actions including FIMI sanctions totals and the Democracy Shield",
+                "supports": "Supports the cumulative November and December 2026 addition of 38 individuals and 5 entities to EU FIMI sanctions lists alongside the 14 December 2026 Blueprint."
+            },
+            {
+                "title": "Countering information manipulation",
+                "publisher": "European Commission",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-12-22",
+                "url": "https://commission.europa.eu/topics/countering-information-manipulation_en",
+                "perspective": "Official European Commission policy portal summarizing the December 2026 FIMI Blueprint's six non-binding areas",
+                "supports": "Supports the Blueprint offering practical, non-binding options across six areas: structures, situational awareness, strategic communication, resilience building, disruption, and international cooperation."
+            },
+            {
+                "title": "Blueprint for countering foreign information manipulation and interference, building resilience to disinformation and safeguarding information integrity",
+                "publisher": "European Commission and EEAS",
+                "publishedAt": "2026-12-14",
+                "url": "https://commission.europa.eu/document/download/2089fce7-5130-490c-aabb-5ab4b9c07ffd_en?filename=Blueprint_FIMI_document.pdf",
+                "perspective": "Primary Joint Staff Working Document published on 14 December 2026 under the European Democracy Shield",
+                "supports": "Supports primary document text defining the EU's whole-of-society approach, analytical frameworks, and non-binding options for national authorities."
+            },
+            {
+                "title": "Joint Communication: European Democracy Shield: Empowering Strong and Resilient Democracies (JOIN(2025) 791 final)",
+                "publisher": "EUR-Lex (European Commission and High Representative)",
+                "publishedAt": "2025-11-12",
+                "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025JC0791",
+                "perspective": "Foundational 12 November 2025 Joint Communication launching the European Democracy Shield",
+                "supports": "Supports the November 2025 launch of the European Democracy Shield and its mandate to prepare an EU Blueprint for countering FIMI."
+            },
+            {
+                "title": "What now, not what if: How democratic actors can reclaim Europe's agenda",
+                "publisher": "European Policy Centre",
+                "publishedAt": "2026-12-22",
+                "url": "https://www.epc.eu/publication/what-now-not-what-if-how-democratic-actors-can-reclaim-europes-agenda/",
+                "perspective": "Independent Brussels think-tank assessment of domestic politics, digital platform power, and European Democracy Shield resources",
+                "supports": "Supports the argument that foreign influence supplies the amplifier while domestic grievances compose much of the music, platform control mediates citizen attention, and some ideological networks brand European regulation as censorship."
+            },
+            {
+                "title": "European Democracy Support Annual Review 2025",
+                "publisher": "Carnegie Europe",
+                "publishedAt": "2026-02-17",
+                "url": "https://carnegieendowment.org/europe/research/2026/02/european-democracy-support-annual-review-2025",
+                "perspective": "Independent policy review documenting Europe's shift toward defending democratic norms internally and in candidate countries",
+                "supports": "Supports the EU's structural recalibration toward protecting democratic norms inside Europe and tripling civil-society and independent-media support in candidate states facing hybrid pressure."
+            }
+        ],
+        "background": "Following Russia's invasion of Ukraine and covert influence campaigns around European elections, the European Union (EU) shifted from treating disinformation as a communications problem to framing it as a core democratic-security threat [5, 10]. On 12 November 2025, the European Commission and the High Representative launched the European Democracy Shield to safeguard the information space, strengthen free elections and independent media, and establish a European Centre for Democratic Resilience [2, 8].\n\nAcross 2026, Brussels paired regulatory tools such as the Digital Services Act and the European Media Freedom Act with targeted foreign-policy sanctions under its October 2024 Russia hybrid-threats regime [1, 3, 4]. Between November and December 2026, the Council added 38 individuals and five entities to those lists, lifting cumulative designations to 118 individuals and 24 entities [4, 5].\n\nOn 14 December 2026, the Commission and the European External Action Service published the FIMI Blueprint, offering non-binding options across six areas [2, 6, 7]. Yet journalists, legal scholars, and policy analysts note a sharp tension: much manipulative activity is not strictly illegal, national security stays with member states, and domestic media capture cannot be solved by foreign sanctions alone [1, 3, 9].",
+        "backgroundSources": [
+            "https://www.mfrr.eu/summit/2026/",
+            "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en",
+            "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/",
+            "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en",
+            "https://www.eeas.europa.eu/eeas/eu-foreign-policy-action-2026_en",
+            "https://commission.europa.eu/topics/countering-information-manipulation_en",
+            "https://commission.europa.eu/document/download/2089fce7-5130-490c-aabb-5ab4b9c07ffd_en?filename=Blueprint_FIMI_document.pdf",
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025JC0791",
+            "https://www.epc.eu/publication/what-now-not-what-if-how-democratic-actors-can-reclaim-europes-agenda/",
+            "https://carnegieendowment.org/europe/research/2026/02/european-democracy-support-annual-review-2025"
+        ],
+        "timeline": [
+            {
+                "date": "2024-10-08",
+                "label": "Council of the EU establishes a dedicated sanctions framework targeting Russia's destabilizing hybrid and disinformation activities.",
+                "sourceUrl": "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en"
+            },
+            {
+                "date": "2025-11-12",
+                "label": "European Commission and High Representative publish the Joint Communication launching the European Democracy Shield.",
+                "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025JC0791"
+            },
+            {
+                "date": "2026-10-12",
+                "label": "Journalists and rights groups at the MFRR Summit highlight SLAPP suits, patchy media-law enforcement, and FIMI pressure across Europe and Moldova.",
+                "sourceUrl": "https://www.mfrr.eu/summit/2026/"
+            },
+            {
+                "date": "2026-12-14",
+                "label": "Commission and EEAS release the six-area FIMI Blueprint as the Council sanctions eight more officials and three entities, bringing the regime to 118 individuals and 24 entities.",
+                "sourceUrl": "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en"
+            },
+            {
+                "date": "2026-12-16",
+                "label": "European international-law commentary evaluates the Blueprint's mostly non-illegal FIMI scope against Article 10 ECHR free-expression safeguards and Article 4(2) TEU national-security limits.",
+                "sourceUrl": "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "118",
+                "unit": "individuals listed",
+                "label": "People sanctioned under the EU Russia hybrid-threats regime alongside 24 entities after December 2026 listings",
+                "asOf": "14 December 2026",
+                "sourceUrl": "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en"
+            },
+            {
+                "value": "38",
+                "unit": "new listings",
+                "label": "Individuals plus 5 entities added to EU FIMI sanctions lists across November and December 2026",
+                "asOf": "December 2026",
+                "sourceUrl": "https://www.eeas.europa.eu/eeas/eu-foreign-policy-action-2026_en"
+            },
+            {
+                "value": "6",
+                "unit": "action areas",
+                "label": "Non-binding domains in the December 2026 FIMI Blueprint, from situational awareness to disruption",
+                "asOf": "14 December 2026",
+                "sourceUrl": "https://commission.europa.eu/topics/countering-information-manipulation_en"
+            }
+        ],
+        "conceptLens": {
+            "power": "The EU wields structural regulatory power over large platforms via the Digital Services Act and coercive economic power via asset freezes and travel bans on 118 individuals and 24 entities, while covert networks try to exercise narrative power at low cost.",
+            "sovereignty": "Under Article 4(2) of the Treaty on European Union, national security remains each member state's sole responsibility, forcing Brussels to frame the FIMI Blueprint as non-binding coordination rather than a centralized EU speech regulator.",
+            "legitimacy": "Democratic governments claim legitimacy to shield elections from foreign manipulation, yet critics warn that overbroad intervention or faulty public attribution can erode Article 10 free-expression rights and public trust.",
+            "interdependence": "Cross-border social platforms, diaspora media, and shared European elections link EU member states and candidate countries like Moldova into a single information space where disruptions travel rapidly across borders."
+        },
+        "keyTerms": [
+            {
+                "term": "Foreign Information Manipulation and Interference (FIMI)",
+                "definition": "A pattern of intentional, coordinated, and manipulative conduct by foreign actors, often using mostly non-illegal content or proxies, that threatens democratic processes and values.",
+                "sourceUrl": "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/"
+            },
+            {
+                "term": "European Centre for Democratic Resilience",
+                "definition": "A flagship hub under the European Democracy Shield designed to pool EU and member-state expertise to anticipate, detect, and respond to disinformation and hybrid threats.",
+                "sourceUrl": "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en"
+            },
+            {
+                "term": "SLAPP (Strategic Lawsuit Against Public Participation)",
+                "definition": "Abusive civil or criminal litigation brought against journalists and watchdogs to drain resources and deter public-interest reporting.",
+                "sourceUrl": "https://www.mfrr.eu/summit/2026/"
+            },
+            {
+                "term": "Article 4(2) TEU",
+                "definition": "The European Union treaty clause reserving national security as the sole responsibility of each individual member state.",
+                "sourceUrl": "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "EU Commission & EEAS (14–15 Dec 2026)",
+                "claim": "Coordinated foreign campaigns use fake accounts, hacked material, and Kremlin-linked outlets to erode public trust ahead of European elections, requiring systematic whole-of-society resilience and targeted sanctions [2, 4, 5].",
+                "counterBy": "Legal Scholars & Free-Expression Critics (Dec 2026)",
+                "counterClaim": "Because FIMI covers mostly non-illegal conduct, vague attribution or heavy-handed responses risk violating Article 10 ECHR and chilling citizens whose lawful views happen to align with a foreign power [3].",
+                "sourceUrls": [
+                    "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en",
+                    "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/"
+                ]
+            },
+            {
+                "claimBy": "Independent Journalists & MFRR Monitors (Oct 2026)",
+                "claim": "Defending information integrity starts with enforcing the European Media Freedom Act, shielding reporters from SLAPP suits, and funding independent newsrooms in member and candidate states [1, 10].",
+                "counterBy": "Policy Analysts on Domestic & Platform Dynamics (Dec 2026)",
+                "counterClaim": "Foreign interference supplies the amplifier, yet domestic grievances and global platform algorithms shape much of Europe's polarization, while ideological networks brand EU rules as censorship [9].",
+                "sourceUrls": [
+                    "https://www.mfrr.eu/summit/2026/",
+                    "https://www.epc.eu/publication/what-now-not-what-if-how-democratic-actors-can-reclaim-europes-agenda/"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "2027 election supercycle",
+                "indicator": "Whether EU member states adopt the Blueprint's six non-binding coordination mechanisms and operationalize the European Centre for Democratic Resilience ahead of national votes.",
+                "sourceUrl": "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en"
+            },
+            {
+                "date": "2027 legal & DSA tests",
+                "indicator": "Court challenges or Digital Services Act systemic-risk enforcement testing where covert foreign manipulation ends and protected political speech begins under Article 10 ECHR.",
+                "sourceUrl": "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate the extent to which regional organizations like the European Union can counter foreign information manipulation without undermining freedom of expression or member-state sovereignty.",
+            "Compare the effectiveness of targeted sanctions and non-binding resilience frameworks in strengthening democratic legitimacy against hybrid threats."
+        ],
+        "essayBuilder": {
+            "prompt": "Evaluate the extent to which regional organizations like the European Union can counter foreign information manipulation without undermining freedom of expression or member-state sovereignty.",
+            "claim": "The European Democracy Shield strengthens collective detection and deterrence against covert foreign networks, yet treaty limits and free-speech safeguards sharply bound how far Brussels can police public debate.",
+            "evidence": "By 14 December 2026, the EU paired its six-area FIMI Blueprint with sanctions on 118 individuals and 24 entities under its Russia hybrid-threats regime while funding independent media in member and candidate states.",
+            "counterClaim": "However, the Blueprint carries no binding legal force, national security stays with individual member states under Article 4(2) TEU, and legal scholars warn that targeting mostly non-illegal conduct risks chilling lawful dissent under Article 10 ECHR.",
+            "judgment": "Overall, Brussels is most effective when it exposes covert networks and funds independent journalism rather than attempting to police controversial political opinions directly.",
+            "sourceUrls": [
+                "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en",
+                "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en",
+                "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/",
+                "https://www.mfrr.eu/summit/2026/"
+            ]
+        },
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "The November 2025 European Democracy Shield and European Parliament committee placed foreign information interference at the center of EU security and elections planning.",
+                "sourceUrls": [
+                    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025JC0791",
+                    "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "Brussels published the six-area FIMI Blueprint on 14 December 2026 and expanded its Russia hybrid-threats sanctions list to 118 individuals and 24 entities.",
+                "sourceUrls": [
+                    "https://commission.europa.eu/topics/countering-information-manipulation_en",
+                    "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Sanctions freeze European assets of Kremlin propagandists, yet the Blueprint is non-binding, media-freedom enforcement remains patchy, and domestic polarization and platform algorithms still amplify disinformation.",
+                "sourceUrls": [
+                    "https://www.mfrr.eu/summit/2026/",
+                    "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/",
+                    "https://www.epc.eu/publication/what-now-not-what-if-how-democratic-actors-can-reclaim-europes-agenda/"
+                ]
+            }
+        ],
+        "waypoints": [
+            {
+                "nodeId": "Europe",
+                "title": "Frontline Newsrooms Under Pressure",
+                "perspectiveLabel": "Independent journalists and press monitors",
+                "perspectiveType": "local",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-10-12",
+                "narration": "At the October 2026 Media Freedom Rapid Response Summit, Moldovan investigative fact-checker Felicia Cretu described how reporting on corruption and sanctioned Kremlin proxy Ilan Shor drew four lawsuits seeking 50,000 euros in damages. Those claims were later dismissed, yet journalists from Hungary, Lithuania, and the Czech Republic warned that political pressure on public media persisted even after the European Media Freedom Act took effect [1].\n\nEarlier in 2026, Carnegie Europe tracked how Brussels pivoted toward defending democratic norms inside Europe and tripled funding for independent media and civil society in candidate states facing hybrid interference [10]. Press advocates argue that outside propaganda gains traction wherever local journalism is weakened by legal harassment or state capture [1]. Public trust rests on independent local reporting that citizens can verify for themselves.",
+                "focusQuestion": "Why do press-freedom monitors argue that protecting local investigative newsrooms matters as much as sanctioning foreign propagandists?"
+            },
+            {
+                "nodeId": "Russia",
+                "title": "Sanctions Target Kremlin Influence Networks",
+                "perspectiveLabel": "Council of the EU hybrid-threats listings",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-12-14",
+                "narration": "On 14 December 2026, the Council of the European Union froze the European assets of eight more individuals and three entities accused of running foreign information manipulation against EU states, Armenia, and Moldova. The list named senior Russian Presidential Administration figures including Sergey Kiriyenko, Kremlin-linked think tank EISI, ANO Dialog Regions executive Andrei Tsepelev, and pro-Kremlin outlet Readovka [4].\n\nAcross November and December 2026, Brussels added 38 individuals and five entities, lifting total listings under its October 2024 Russia hybrid-threats regime to 118 people and 24 organizations [4, 5]. Officials said the travel bans and asset freezes aim to disrupt networks behind election interference and raise the cost of covert campaigns [4, 5]. Economic sanctions let the bloc exercise coercive leverage beyond its borders even without direct jurisdiction in Moscow.",
+                "focusQuestion": "How effectively can asset freezes and travel bans deter state-backed disinformation networks operating from outside the European Union?"
+            },
+            {
+                "nodeId": "TechAIHub",
+                "title": "The Six-Area FIMI Blueprint",
+                "perspectiveLabel": "European Commission and EEAS",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-12-14",
+                "narration": "Alongside those sanctions on 14 December 2026, the European Commission and High Representative Kaja Kallas released the FIMI Blueprint, fulfilling a central pledge of the November 2025 European Democracy Shield [2, 8]. Executive Vice-President Henna Virkkunen said false narratives spread rapidly online to blur the truth, while Kallas urged systematic preparation before Europe's upcoming election supercycle [2].\n\nRather than creating new laws, the Joint Staff Working Document lays out practical, non-binding options across six areas: structures, situational awareness, strategic communication, resilience building, disruption, and international cooperation [6, 7]. It pairs those guides with the new European Centre for Democratic Resilience and existing Digital Services Act systemic-risk rules for very large online platforms [2, 3]. Member states still hold sole responsibility for national security under Article 4(2) TEU, leaving shared European defense dependent on voluntary cooperation [3].",
+                "focusQuestion": "Why did Brussels issue the FIMI Blueprint as a non-binding playbook instead of a single binding European security law?"
+            },
+            {
+                "nodeId": "CyberActors",
+                "title": "Drawing the Line on Free Speech",
+                "perspectiveLabel": "European legal scholars and policy analysts",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-12-16",
+                "narration": "Two days after the Blueprint's launch, international-law scholar Antonino Ali highlighted a decisive line in the official text defining FIMI as a mostly non-illegal pattern of behavior. He noted that proving technical network ties differs from proving state responsibility or showing that posts changed votes. Mistaken public attribution, he warned, can still harm citizens even without formal sanctions [3].\n\nIn Brussels, European Policy Centre analysts added that foreign networks mainly amplify tensions already present inside European politics, while global platforms mediate attention and ideological opponents label EU regulation censorship [9]. Under Article 10 of the European Convention on Human Rights, democracies must still tolerate citizens voicing unwelcome political opinions that happen to align with a foreign power [3]. Shared digital networks leave Europe balancing collective defense against individual speech rights.",
+                "focusQuestion": "Where should democratic governments draw the boundary between countering covert foreign manipulation and protecting lawful political dissent?"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "eu-ai-act-transparency-implementation",
+                "note": "Compare the EU's non-binding FIMI Blueprint with binding AI Act transparency obligations on technology firms."
+            },
+            {
+                "caseId": "moldova-transnistria-energy-eu-accession",
+                "note": "Compare hybrid disinformation targeting Moldova with energy leverage and EU accession talks across the Dniester."
+            },
+            {
+                "caseId": "australia-meta-news-bargaining-tax",
+                "note": "Compare European platform oversight and media resilience with Australia's funding clash with Meta over local news."
+            }
+        ],
+        "actorMap": {
+            "focusCountry": "Belgium",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict internationally recognized European and Moldovan boundaries for geographic orientation.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/eu-fimi-region.jpg",
+                    "bounds": [-12, 36, 46, 64],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/eu-fimi-local.jpg",
+                    "bounds": [-2, 42, 40, 58],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "France",
+                    "latitude": 46.6,
+                    "longitude": 2.2,
+                    "gazetteer": "GeoNames 3017382 (French Republic)"
+                },
+                {
+                    "name": "Poland",
+                    "latitude": 52.1,
+                    "longitude": 19.4,
+                    "gazetteer": "GeoNames 798544 (Republic of Poland)"
+                },
+                {
+                    "name": "Ukraine",
+                    "latitude": 49.0,
+                    "longitude": 31.4,
+                    "gazetteer": "GeoNames 690791 (Ukraine)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "eu-institutions",
+                    "name": "EU & EEAS",
+                    "level": "regional",
+                    "role": "Published the 14 December 2026 six-area FIMI Blueprint, launched the European Centre for Democratic Resilience, and imposed hybrid-threat sanctions on 118 individuals and 24 entities.",
+                    "sourceUrl": "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Brussels",
+                        "latitude": 50.8503,
+                        "longitude": 4.3517,
+                        "gazetteer": "GeoNames 2800866 (Brussels, Belgium, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "moscow-fimi-network",
+                    "name": "Kremlin FIMI",
+                    "level": "state",
+                    "role": "Sanctioned Russian Presidential Administration officials, EISI, ANO Dialog Regions, and Readovka cited by the EU for election interference and propaganda operations across Europe and Moldova.",
+                    "sourceUrl": "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Moscow",
+                        "latitude": 55.7558,
+                        "longitude": 37.6173,
+                        "gazetteer": "GeoNames 524901 (Moscow, Russia, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "moldova-media",
+                    "name": "Moldova Press",
+                    "level": "local",
+                    "role": "Investigative fact-checkers in Chisinau confronting Kremlin-linked influence campaigns and 50,000-euro SLAPP suits while documenting corruption.",
+                    "sourceUrl": "https://www.mfrr.eu/summit/2026/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Chisinau",
+                        "latitude": 47.0105,
+                        "longitude": 28.8638,
+                        "gazetteer": "GeoNames 618426 (Chisinau, Moldova, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "central-eu-press",
+                    "name": "Central EU Press",
+                    "level": "local",
+                    "role": "Independent outlets such as Hungary's HVG and MFRR monitors pressing for stronger enforcement of the European Media Freedom Act and Anti-SLAPP protections.",
+                    "sourceUrl": "https://www.mfrr.eu/summit/2026/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Budapest",
+                        "latitude": 47.4979,
+                        "longitude": 19.0402,
+                        "gazetteer": "GeoNames 3054643 (Budapest, Hungary, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "european-rights-courts",
+                    "name": "ECHR & Charter Courts",
+                    "level": "regional",
+                    "role": "Article 10 ECHR and EU Charter fundamental-rights safeguards cited by legal scholars as the boundary preventing FIMI countermeasures from suppressing lawful dissent.",
+                    "sourceUrl": "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Strasbourg",
+                        "latitude": 48.5734,
+                        "longitude": 7.7521,
+                        "gazetteer": "GeoNames 2973783 (Strasbourg, France, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "global-platforms",
+                    "name": "Global Online Platforms",
+                    "level": "global",
+                    "role": "Very large online platforms subject to Digital Services Act Articles 34-35 systemic-risk duties while mediating citizen attention across borders.",
+                    "sourceUrl": "https://www.epc.eu/publication/what-now-not-what-if-how-democratic-actors-can-reclaim-europes-agenda/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "kremlin-targets-moldova",
+                    "from": "moscow-fimi-network",
+                    "to": "moldova-media",
+                    "label": "FIMI & proxy campaigns",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "EU sanctions cited Russian Presidential Administration officials and media networks for information manipulation targeting Moldova, Armenia, and EU member states.",
+                    "sourceUrl": "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "mfrr-links-newsrooms",
+                    "from": "central-eu-press",
+                    "to": "moldova-media",
+                    "label": "Anti-SLAPP & media solidarity",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "The Media Freedom Rapid Response consortium links European and Moldovan investigative outlets confronting SLAPP suits and public-media pressure.",
+                    "sourceUrl": "https://www.mfrr.eu/summit/2026/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "eu-sanctions-moscow-fimi",
+                    "from": "eu-institutions",
+                    "to": "moscow-fimi-network",
+                    "label": "118 listed; asset freezes",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Adding 38 individuals and five entities across November and December 2026 brought the EU Russia hybrid-threats sanctions regime to 118 individuals and 24 entities.",
+                    "sourceUrl": "https://www.eeas.europa.eu/eeas/eu-foreign-policy-action-2026_en",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "eu-funds-candidate-media",
+                    "from": "eu-institutions",
+                    "to": "moldova-media",
+                    "label": "Triples civil-society aid",
+                    "type": "support",
+                    "side": 0.24,
+                    "sideFlat": -0.34,
+                    "noShadow": true,
+                    "text": "Carnegie Europe documented the EU's structural shift toward defending democratic norms and tripling independent-media and civil-society funding in candidate states.",
+                    "sourceUrl": "https://carnegieendowment.org/europe/research/2026/02/european-democracy-support-annual-review-2025",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "eu-dsa-platform-duties",
+                    "from": "eu-institutions",
+                    "to": "global-platforms",
+                    "label": "6-area Blueprint & DSA",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "The December 2026 FIMI Blueprint offers six non-binding areas of coordination alongside Digital Services Act systemic-risk duties for very large online platforms.",
+                    "sourceUrl": "https://commission.europa.eu/topics/countering-information-manipulation_en",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "eu-resilience-member-media",
+                    "from": "eu-institutions",
+                    "to": "central-eu-press",
+                    "label": "EMFA & resilience hub",
+                    "type": "support",
+                    "side": 0.24,
+                    "sideFlat": 0.28,
+                    "noShadow": true,
+                    "text": "The European Democracy Shield pairs the European Centre for Democratic Resilience with media-freedom rules, though member states retain Article 4(2) TEU security powers.",
+                    "sourceUrl": "https://www.eeas.europa.eu/delegations/ukraine/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and_en",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "echr-bounds-eu-actions",
+                    "from": "european-rights-courts",
+                    "to": "eu-institutions",
+                    "label": "Art. 10 speech safeguards",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "Legal scholars emphasize that national and EU FIMI measures must comply with Article 10 ECHR and EU Charter safeguards when addressing mostly non-illegal conduct.",
+                    "sourceUrl": "https://www.dirittoue.info/en/the-eus-new-fimi-blueprint-countering-interference-without-suppressing-dissent/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "platforms-amplify-debates",
+                    "from": "global-platforms",
+                    "to": "european-rights-courts",
+                    "label": "Censorship vs. accountability",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Analysts warn that platforms mediate citizen attention while ideological networks brand European regulation censorship, testing judicial boundaries over online speech.",
+                    "sourceUrl": "https://www.epc.eu/publication/what-now-not-what-if-how-democratic-actors-can-reclaim-europes-agenda/",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Frontline press",
+                    "note": "Not drawn: Press-freedom monitors also highlighted media-independence flashpoints in the Czech Republic and Lithuania after the European Media Freedom Act took effect (MFRR).",
+                    "levels": ["local", "state"],
+                    "cam": { "lat": 50.5, "lng": 28.0, "dist": 0.44, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "moscow-fimi-network", "preferredSide": "t", "note": "Kremlin FIMI hub" },
+                        { "id": "moldova-media", "preferredSide": "b", "note": "50k EUR SLAPP dismissed" },
+                        { "id": "central-eu-press", "preferredSide": "l", "note": "EMFA & MFRR monitors" }
+                    ],
+                    "connections": ["kremlin-targets-moldova", "mfrr-links-newsrooms"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "FIMI sanctions",
+                    "note": "Not drawn: December 2026 sanctions also cited influence operations in Armenia and Latin America plus Russian video-game studio Cats Who Play (EEAS).",
+                    "levels": ["local", "state", "regional"],
+                    "cam": { "lat": 51.2, "lng": 21.0, "dist": 0.62, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "eu-institutions", "preferredSide": "b", "note": "38 listed Nov-Dec" },
+                        { "id": "moscow-fimi-network", "preferredSide": "r", "note": "Kiriyenko & EISI" },
+                        { "id": "moldova-media", "preferredSide": "b", "note": "Candidate-state aid" }
+                    ],
+                    "connections": ["eu-sanctions-moscow-fimi", "eu-funds-candidate-media"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Six-area playbook",
+                    "note": "Not drawn: Member-state capitals retain sole responsibility for national security under Article 4(2) TEU, making Blueprint adoption voluntary across the 27 states (Commission; Ali).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": 49.5, "lng": 11.5, "dist": 0.42, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "global-platforms" },
+                        { "id": "eu-institutions", "preferredSide": "l", "note": "Non-binding Blueprint" },
+                        { "id": "central-eu-press", "preferredSide": "r", "note": "Resilience & EMFA" }
+                    ],
+                    "connections": ["eu-dsa-platform-duties", "eu-resilience-member-media"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Speech limits",
+                    "note": "Not drawn: Legal commentary also noted that under the ICJ Nicaragua standard, hostile information campaigns rarely meet the coercion threshold of unlawful intervention (Ali).",
+                    "levels": ["regional", "global"],
+                    "cam": { "lat": 49.8, "lng": 6.0, "dist": 0.28, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "global-platforms" },
+                        { "id": "eu-institutions", "preferredSide": "l", "note": "Mostly non-illegal FIMI" },
+                        { "id": "european-rights-courts", "preferredSide": "r", "note": "Art. 10 ECHR limits" }
+                    ],
+                    "connections": ["echr-bounds-eu-actions", "platforms-amplify-debates"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection across the European Democracy Shield: Brussels institutions, Strasbourg rights safeguards, global platforms, Central European and Moldovan newsrooms, and sanctioned Kremlin FIMI networks.",
+                    "note": "Not drawn: National security agencies across 27 member states and partner governments in Armenia operate alongside EU coordination structures.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 51.0, "lng": 20.5, "dist": 0.68, "tilt": 15 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "west-eu-institutions-cluster",
+                            "name": "EU & Rights: 2",
+                            "note": "Tap to list",
+                            "level": "regional",
+                            "lat": 49.8,
+                            "lng": 6.0,
+                            "preferredSide": "l",
+                            "memberIds": ["eu-institutions", "european-rights-courts"]
+                        },
+                        {
+                            "id": "frontline-press-cluster",
+                            "name": "Press: 2",
+                            "note": "Tap to list",
+                            "level": "local",
+                            "lat": 47.25,
+                            "lng": 24.0,
+                            "preferredSide": "b",
+                            "memberIds": ["central-eu-press", "moldova-media"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "global-platforms" },
+                        { "id": "eu-institutions" },
+                        { "id": "european-rights-courts" },
+                        { "id": "central-eu-press" },
+                        { "id": "moldova-media" },
+                        { "id": "moscow-fimi-network", "preferredSide": "t" }
+                    ],
+                    "connections": [
+                        "kremlin-targets-moldova",
+                        "mfrr-links-newsrooms",
+                        "eu-sanctions-moscow-fimi",
+                        "eu-funds-candidate-media",
+                        "eu-dsa-platform-duties",
+                        "eu-resilience-member-media",
+                        "echr-bounds-eu-actions",
+                        "platforms-amplify-debates"
+                    ]
+                }
+            ]
+        }
     }
 ];

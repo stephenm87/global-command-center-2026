@@ -39,6 +39,8 @@ export const EXPECTED_ACTOR_MAP_IDS = Object.freeze([
     'high-seas-bbnj-implementation',
     'vanuatu-pacific-icj-climate-opinion',
     'ilo-seafarers-global-wage-floor',
+    'eu-democracy-shield-fimi-blueprint',
+    'subsea-cables-ai-infrastructure-security',
 ]);
 
 export const EXPECTED_ACTOR_MAP_ID_SET = new Set(EXPECTED_ACTOR_MAP_IDS);
