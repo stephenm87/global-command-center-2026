@@ -3606,5 +3606,727 @@ export const EUROPE_EURASIA_CASES_2026 = [
                 }
             ]
         }
+    },
+    {
+        "id": "eu-critical-medicines-act-supply-chains",
+        "status": "active",
+        "briefingVersion": 2,
+        "title": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+        "subtitle": "How Europe's new drug-supply law pairs reshoring and joint buying with pricing and equity trade-offs",
+        "coverageRegion": "Europe & Eurasia",
+        "regionTags": [
+            "Europe",
+            "European Union"
+        ],
+        "issueLens": "Health & Human Security",
+        "broadCategory": "Health & Society",
+        "issueDimensions": [
+            "Health security",
+            "Pharmaceutical supply chains",
+            "Industrial policy",
+            "Global health equity"
+        ],
+        "concepts": [
+            "Sovereignty",
+            "Interdependence",
+            "Power",
+            "Legitimacy"
+        ],
+        "ibThemes": [
+            "rights-and-justice",
+            "development-and-sustainability"
+        ],
+        "actors": [
+            "European Commission and Council of the European Union",
+            "European Parliament co-legislators",
+            "European community pharmacists and consumer groups",
+            "European oncology clinicians and patient advocates",
+            "Pharmaceutical associations and global active-ingredient suppliers",
+            "African health organizations and partner governments"
+        ],
+        "nexusNodeIds": [
+            "Europe",
+            "BiotechHub",
+            "Africa",
+            "UN_OPEC"
+        ],
+        "statusSummary": "On 11 December 2026, the Council of the European Union formally adopted the Critical Medicines Act following European Parliament approval on 25 November 2026, aiming to curb chronic shortages after community pharmacists reported spending 11 hours per week managing missing drugs [1, 2]. Expected to apply from the first quarter of 2027 across around 300 active substances including antibiotics, insulin, and cancer treatments, the regulation lets five or more states pool demand and allows contracting authorities to reserve at least 50% of vulnerable tender volumes for EU-based production [2, 8].",
+        "whyItMatters": "Europe's drive to bring essential drug manufacturing home tests whether regional health sovereignty strengthens patient safety or raises medicine costs and drains supply from lower-income regions.",
+        "updatedAt": "2026-12-22",
+        "confidence": "high",
+        "uncertainty": "The regulation enters into force 20 days after Official Journal publication and applies once an implementing act finalizes the Union list of critical medicinal products in early 2027, alongside a January 2027 EU4Health manufacturing funding call [2]. Industry groups, competition lawyers, and African health advocates still question whether EU-preference tenders and national stockpiles will raise prices, distort procurement, or divert global supplies during future disruptions [3, 6, 8].",
+        "sensitivity": "standard",
+        "editorialCaution": "Distinguish binding Critical Medicines Act rules applying from Q1 2027 from voluntary collaborative procurement, and attribute European patient, industry, legal, and African health perspectives directly to their sources.",
+        "featured": false,
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-06-20",
+        "coordinates": {
+            "latitude": 50.8503,
+            "longitude": 4.3517
+        },
+        "map": {
+            "mode": "regional",
+            "locations": [
+                {
+                    "label": "Brussels, Belgium",
+                    "latitude": 50.8503,
+                    "longitude": 4.3517,
+                    "role": "Seat of the European Commission, Council, PGEU, BEUC, and EFPIA shaping Critical Medicines Act adoption and guidelines"
+                },
+                {
+                    "label": "Dublin, Ireland",
+                    "latitude": 53.3498,
+                    "longitude": -6.2603,
+                    "role": "Smaller EU member-state market examining how 5-state joint procurement and EU State aid rules affect rare and critical medicines"
+                },
+                {
+                    "label": "Berlin, Germany",
+                    "latitude": 52.52,
+                    "longitude": 13.405,
+                    "role": "Major European pharmaceutical market where lawmakers and Amref Health Germany debated EU reshoring versus Global South equity"
+                },
+                {
+                    "label": "Zagreb, Croatia",
+                    "latitude": 45.815,
+                    "longitude": 15.9819,
+                    "role": "Home country of lead rapporteur Tomislav Sokol highlighting how large-state stockpiles worsen shortages in smaller EU markets"
+                }
+            ]
+        },
+        "sources": [
+            {
+                "title": "PGEU Position Paper on the Critical Medicines Act",
+                "publisher": "Pharmaceutical Group of the European Union (PGEU)",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-12-22",
+                "url": "https://www.pgeu.eu/publications/pgeu-position-paper-on-the-critical-medicines-act/",
+                "perspectiveType": "local",
+                "perspective": "European community pharmacists documenting frontline patient distress and weekly time lost to medicine shortages",
+                "supports": "Supports EU community pharmacists spending an average of 11 hours per week managing drug shortages in 2024 (three times a decade earlier), urging MEAT tenders, split awards, and binding supply duties tied to public funding."
+            },
+            {
+                "title": "Critical Medicines Act",
+                "publisher": "European Commission",
+                "publishedAt": null,
+                "sourceType": "living-reference",
+                "reviewedAt": "2026-12-22",
+                "url": "https://health.ec.europa.eu/critical-medicines-act_en",
+                "perspectiveType": "institutional",
+                "perspective": "Official European Commission policy page confirming November and December 2026 adoption dates, scope, and Q1 2027 rollout",
+                "supports": "Supports European Parliament approval on 25 November 2026, Council formal adoption on 11 December 2026, Q1 2027 application, around 300 active substances on the Union list, strategic projects, voluntary collaborative procurement, and the January 2027 EU4Health call."
+            },
+            {
+                "title": "EU Parliament Backs Critical Medicines Act, Sparking Supply Concerns in Africa",
+                "publisher": "Health Policy Watch",
+                "publishedAt": "2026-01-21",
+                "url": "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/",
+                "perspectiveType": "independent",
+                "perspective": "Independent global health reporting quoting MEPs Tomislav Sokol and Tiemo Wolken alongside Amref Health Africa leaders",
+                "supports": "Supports heavy EU reliance on India and China for active pharmaceutical ingredients, over 50% of shortages linked to manufacturing issues, estimated 20% to 40% price increases for some critical drugs, lowering joint procurement from nine to five states, and warnings from Boniface Mbuthia and Ralph Achenbach over supply diversion away from African markets."
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "Commission welcomes political agreement on Critical Medicines Act (IP/26/1017)",
+                "publisher": "European Commission",
+                "publishedAt": "2026-05-12",
+                "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1017/IP_26_1017_EN.pdf",
+                "perspective": "Official press release marking the 12 May 2026 political deal between Parliament and Council",
+                "supports": "Supports the 12 May 2026 provisional political agreement linking the Critical Medicines Act with broader EU pharmaceutical legislation reform."
+            },
+            {
+                "title": "The EU agrees to improve patients' access to critical medicines",
+                "publisher": "BEUC (The European Consumer Organisation)",
+                "publishedAt": "2026-05-12",
+                "url": "https://www.beuc.eu/press-releases/eu-agrees-improve-patients-access-critical-medicines",
+                "perspective": "European consumer advocacy statement by Director General Agustin Reyna supporting supply-security criteria in hospital tenders",
+                "supports": "Supports BEUC Director General Agustin Reyna welcoming joint buying and public hospital procurement factoring in supply security alongside price for antibiotics, vaccines, and insulin."
+            },
+            {
+                "title": "EFPIA statement on the Council's adoption of the Critical Medicines Act",
+                "publisher": "European Federation of Pharmaceutical Industries and Associations (EFPIA)",
+                "publishedAt": "2026-12-11",
+                "url": "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/efpia-statement-on-the-councils-adoption-of-the-critical-medicines-act/",
+                "perspective": "European innovative pharmaceutical industry response to formal Council adoption on 11 December 2026",
+                "supports": "Supports EFPIA Director General Nathalie Moll warning that resilience cannot be legislated into existence, supporting targeted scope while questioning broader collaborative procurement and fragmented single-market rules."
+            },
+            {
+                "title": "European Parliament Adopts Its Position on the Critical Medicines Act, Strengthening Security of Cancer Care in Europe",
+                "publisher": "European Society for Medical Oncology (ESMO)",
+                "publishedAt": "2026-01-22",
+                "url": "https://www.esmo.org/policy-news/european-parliament-adopts-its-position-on-the-critical-medicines-act-strengthening-security-of-cancer-care-in-europe",
+                "perspective": "European oncology society warning that brief cancer-drug interruptions cause irreversible patient harm",
+                "supports": "Supports oncology clinicians praising clinical procurement criteria while noting gaps in patient-harm methodology, off-patent cancer APIs, and indirect pressure from US most-favored-nation drug pricing."
+            },
+            {
+                "title": "The EU Critical Medicines Act: Overview and key competition considerations",
+                "publisher": "Arthur Cox LLP",
+                "publishedAt": "2026-11-26",
+                "url": "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/",
+                "perspective": "Irish competition and life-sciences legal briefing analyzing Articles 15, 18, 21, and 22 of the adopted regulation",
+                "supports": "Supports Article 18(2) reserving at least 50% of tender volume or applying weighted EU-production criteria, Article 21 three-state facilitation, Article 22 five-state Commission joint procurement, Article 15 EU-market supply priority for funded projects, and State aid and buyer-power risks."
+            },
+            {
+                "title": "Proposal for a Regulation: Critical Medicines Act (COM(2025) 102 final)",
+                "publisher": "EUR-Lex (European Commission)",
+                "publishedAt": "2025-03-11",
+                "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0102",
+                "perspective": "Original March 2025 European Commission legislative proposal initiating the Critical Medicines Act",
+                "supports": "Supports the 11 March 2025 formal tabling of COM(2025) 102 final to address structural vulnerabilities in European pharmaceutical supply chains."
+            },
+            {
+                "title": "EUCOPE concerns on the provisional trilogue agreement of EU institutions on the Critical Medicines Act (CMA)",
+                "publisher": "European Confederation of Pharmaceutical Entrepreneurs (EUCOPE)",
+                "publishedAt": "2026-05-12",
+                "url": "https://www.eucope.org/eucope-concerns-on-the-provisional-trilogue-agreement-of-eu-institutions-on-the-critical-medicines-act-cma/",
+                "perspective": "Small and mid-sized biotech federation warning over collaborative procurement pressure on rare-disease medicines",
+                "supports": "Supports small biotech developers warning that broad collaborative procurement risks squeezing pricing and investment incentives for specialized orphan medicines."
+            }
+        ],
+        "background": "Persistent shortages of everyday antibiotics, insulin, painkillers, and cancer drugs have strained clinics and pharmacies across the European Union (EU) since the pandemic [1, 2, 7]. Community pharmacists reported spending an average of 11 hours per week managing missing medicines in 2024, three times the burden a decade earlier [1]. A European Commission exploratory study linked more than half of recent critical shortages to manufacturing disruptions worsened by heavy reliance on active pharmaceutical ingredients imported from India and China [3].\n\nOn 11 March 2025, the European Commission proposed the Critical Medicines Act (CMA) to pair regulatory reform with targeted industrial policy [4, 9]. Parliament and Council negotiators reached a provisional deal on 12 May 2026, lowering the threshold for Commission-led joint procurement from nine member states to five [3, 4, 8]. Parliament approved the regulation on 25 November 2026, and the Council formally adopted it on 11 December 2026 [2].\n\nExpected to apply in early 2027 across around 300 active substances, the law backs EU manufacturing projects and adds supply-security rules to public tenders [2, 8]. Yet pharmaceutical associations, legal scholars, and African health leaders warn that EU preferences could lift prices, test competition rules, and divert supplies away from lower-income regions [3, 6, 8, 10].",
+        "backgroundSources": [
+            "https://www.pgeu.eu/publications/pgeu-position-paper-on-the-critical-medicines-act/",
+            "https://health.ec.europa.eu/critical-medicines-act_en",
+            "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/",
+            "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1017/IP_26_1017_EN.pdf",
+            "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/efpia-statement-on-the-councils-adoption-of-the-critical-medicines-act/",
+            "https://www.esmo.org/policy-news/european-parliament-adopts-its-position-on-the-critical-medicines-act-strengthening-security-of-cancer-care-in-europe",
+            "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/",
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0102",
+            "https://www.eucope.org/eucope-concerns-on-the-provisional-trilogue-agreement-of-eu-institutions-on-the-critical-medicines-act-cma/"
+        ],
+        "timeline": [
+            {
+                "date": "2025-03-11",
+                "label": "European Commission tables the Critical Medicines Act proposal (COM(2025) 102 final) to tackle structural drug-supply vulnerabilities.",
+                "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0102"
+            },
+            {
+                "date": "2026-01-21",
+                "label": "European Parliament adopts its negotiating position backing EU manufacturing preferences, prompting warnings from Amref Health Africa and oncology groups.",
+                "sourceUrl": "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/"
+            },
+            {
+                "date": "2026-05-12",
+                "label": "Parliament and Council reach a provisional political deal cutting the joint-procurement threshold to five states; BEUC welcomes supply-security tenders while EUCOPE flags pricing risks.",
+                "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1017/IP_26_1017_EN.pdf"
+            },
+            {
+                "date": "2026-11-25",
+                "label": "European Parliament gives final plenary approval to the Critical Medicines Act alongside broader EU pharmaceutical reform.",
+                "sourceUrl": "https://health.ec.europa.eu/critical-medicines-act_en"
+            },
+            {
+                "date": "2026-12-11",
+                "label": "Council of the EU formally adopts the Critical Medicines Act for Q1 2027 application as EFPIA urges pragmatic implementation.",
+                "sourceUrl": "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/efpia-statement-on-the-councils-adoption-of-the-critical-medicines-act/"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "11 hours",
+                "unit": "per week",
+                "label": "Average weekly time EU community pharmacists spent managing medicine shortages in 2024, triple the burden a decade earlier",
+                "asOf": "PGEU 2024 survey cited 2026",
+                "sourceUrl": "https://www.pgeu.eu/publications/pgeu-position-paper-on-the-critical-medicines-act/"
+            },
+            {
+                "value": "300",
+                "unit": "active substances",
+                "label": "Approximate number of essential substances on the EU Union list of critical medicines targeted by the Act",
+                "asOf": "11 December 2026",
+                "sourceUrl": "https://health.ec.europa.eu/critical-medicines-act_en"
+            },
+            {
+                "value": "50%",
+                "unit": "EU tender lot",
+                "label": "Minimum procurement volume contracting authorities may reserve for EU-made supplies where foreign dependency is high",
+                "asOf": "November 2026 text",
+                "sourceUrl": "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/"
+            }
+        ],
+        "conceptLens": {
+            "sovereignty": "Healthcare budgets and national contingency stockpiles stay under national authority, yet the Act coordinates stock rules and allows voluntary five-state joint procurement to protect smaller EU markets.",
+            "interdependence": "European hospitals rely heavily on active pharmaceutical ingredients synthesized in India and China, while EU stockpiling and buy-European rules ripple outward into African medicine markets and global prices.",
+            "power": "Public purchasing power across a single market of 27 states lets Brussels reward domestic manufacturing and supply reliability, though aggregated buyer power can also squeeze smaller generic and biotech suppliers.",
+            "legitimacy": "Patients, pharmacists, and oncologists judge the law by whether empty shelves disappear without triggering 20% to 40% price spikes or repeating pandemic-era hoarding against lower-income nations."
+        },
+        "keyTerms": [
+            {
+                "term": "Active Pharmaceutical Ingredient (API)",
+                "definition": "The biologically active chemical component inside a medicine, heavily concentrated in manufacturing hubs in India and China for generic drugs.",
+                "sourceUrl": "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/"
+            },
+            {
+                "term": "Most Economically Advantageous Tender (MEAT)",
+                "definition": "Public purchasing rules requiring hospitals and ministries to weigh supply reliability, diversification, and delivery speed alongside lowest price.",
+                "sourceUrl": "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/"
+            },
+            {
+                "term": "Strategic Project",
+                "definition": "An EU-recognized industrial project that builds or expands European production of critical medicines or ingredients in exchange for faster permits, funding access, and EU supply priority.",
+                "sourceUrl": "https://health.ec.europa.eu/critical-medicines-act_en"
+            },
+            {
+                "term": "Collaborative Procurement",
+                "definition": "Voluntary joint buying under Articles 21 and 22 enabling three states to seek Commission facilitation or five states to pool demand for critical and rare-disease medicines.",
+                "sourceUrl": "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "EU Lawmakers, Pharmacists & BEUC (May–Dec 2026)",
+                "claim": "Lowest-price tenders drove drug production offshore and left pharmacists spending 11 hours a week hunting shortages, so EU manufacturing incentives and five-state joint buying are vital for patient care [1, 3, 5].",
+                "counterBy": "EFPIA, EUCOPE & Competition Lawyers (May–Dec 2026)",
+                "counterClaim": "Resilience cannot be legislated into existence: rigid local-content preferences and over-broad joint procurement risk weakening global diversification, squeezing small biotech innovators, and testing EU competition rules [6, 8, 10].",
+                "sourceUrls": [
+                    "https://www.pgeu.eu/publications/pgeu-position-paper-on-the-critical-medicines-act/",
+                    "https://www.beuc.eu/press-releases/eu-agrees-improve-patients-access-critical-medicines",
+                    "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/efpia-statement-on-the-councils-adoption-of-the-critical-medicines-act/",
+                    "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/"
+                ]
+            },
+            {
+                "claimBy": "MEPs Tomislav Sokol & Tiemo Wolken (Jan 2026)",
+                "claim": "Spending European funds inside Europe trades modest cost increases for reliable supply and shields patients from US trade pressure and concentrated Asian API dependencies [3].",
+                "counterBy": "Amref Health Africa & Oncology Advocates (Jan 2026)",
+                "counterClaim": "EU stockpiling and buy-European rules could raise some critical drug prices by 20% to 40%, divert supplies from African markets, and undercut the African Union's own pharmaceutical sovereignty push [3, 7].",
+                "sourceUrls": [
+                    "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/",
+                    "https://www.esmo.org/policy-news/european-parliament-adopts-its-position-on-the-critical-medicines-act-strengthening-security-of-cancer-care-in-europe"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "January 2027",
+                "indicator": "Launch of the EU4Health call for proposals funding European manufacturing capacity for critical medicines and active ingredients.",
+                "sourceUrl": "https://health.ec.europa.eu/critical-medicines-act_en"
+            },
+            {
+                "date": "Q1 2027",
+                "indicator": "Application of the Critical Medicines Act alongside the implementing act finalizing the Union list of critical medicinal products and Commission procurement guidance.",
+                "sourceUrl": "https://health.ec.europa.eu/critical-medicines-act_en"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate the extent to which regional industrial policy such as the EU Critical Medicines Act can resolve global pharmaceutical interdependence without undermining global health equity.",
+            "Compare the competing priorities of affordability, national sovereignty, and supply-chain security in public medicine procurement."
+        ],
+        "essayBuilder": {
+            "prompt": "Evaluate the extent to which regional industrial policy such as the EU Critical Medicines Act can resolve global pharmaceutical interdependence without undermining global health equity.",
+            "claim": "The Critical Medicines Act strengthens European leverage over fragile drug supply chains through joint buying and non-price tenders, yet regional reshoring carries real cost and global-equity risks.",
+            "evidence": "Adopted on 11 December 2026 to cover around 300 active substances, the law addresses a crisis in which EU pharmacists averaged 11 hours a week managing shortages by letting five states procure jointly and reserving 50% of vulnerable tenders for EU production.",
+            "counterClaim": "However, analysts estimate price increases of 20% to 40% for some critical drugs, pharmaceutical groups warn against weakening diversified supply chains, and Amref Health Africa cautions that EU stockpiling could divert essential medicines from African markets.",
+            "judgment": "Overall, Europe can only make health sovereignty sustainable if it pairs non-price tenders and domestic API investment with transparent international partnerships that include Global South manufacturers.",
+            "sourceUrls": [
+                "https://health.ec.europa.eu/critical-medicines-act_en",
+                "https://www.pgeu.eu/publications/pgeu-position-paper-on-the-critical-medicines-act/",
+                "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/",
+                "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/efpia-statement-on-the-councils-adoption-of-the-critical-medicines-act/"
+            ]
+        },
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Pharmacist shortage surveys (11 hours per week) and post-pandemic supply shocks pushed medicine security to the top of the European Health Union agenda.",
+                "sourceUrls": [
+                    "https://www.pgeu.eu/publications/pgeu-position-paper-on-the-critical-medicines-act/",
+                    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0102"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "Parliament approved the regulation on 25 November 2026 and the Council formally adopted it on 11 December 2026 with EU-preference tenders and five-state joint procurement.",
+                "sourceUrls": [
+                    "https://health.ec.europa.eu/critical-medicines-act_en",
+                    "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Application begins in Q1 2027 alongside a January EU4Health call, leaving actual factory buildout, State aid clearance, and global supply spillovers still untested.",
+                "sourceUrls": [
+                    "https://health.ec.europa.eu/critical-medicines-act_en",
+                    "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/efpia-statement-on-the-councils-adoption-of-the-critical-medicines-act/",
+                    "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/"
+                ]
+            }
+        ],
+        "waypoints": [
+            {
+                "nodeId": "Europe",
+                "title": "Empty Shelves at European Pharmacies",
+                "perspectiveLabel": "Community pharmacists, oncologists, and consumers",
+                "perspectiveType": "local",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2025-03-11",
+                "narration": "Across Europe, missing antibiotics, insulin, and cancer drugs have turned routine prescriptions into daily searches for pharmacists and families. The Pharmaceutical Group of the European Union reported that community pharmacists spent an average of 11 hours per week managing drug shortages in 2024, three times the burden a decade earlier [1]. Oncologists at the European Society for Medical Oncology warned that even brief interruptions in time-critical cancer treatment can cause irreversible harm to patients [7].\n\nConsumer advocates at BEUC joined pharmacists in blaming lowest-price hospital tenders that squeezed generic suppliers out of smaller national markets and left pharmacies facing empty shelves [1, 5]. They pressed Brussels to require multi-winner public tenders weighing delivery reliability alongside cost [1, 5]. When patients lose trust in basic pharmacy shelves, public health legitimacy erodes rapidly.",
+                "focusQuestion": "Why did European pharmacists and patient groups argue that lowest-price public tenders helped create chronic medicine shortages?"
+            },
+            {
+                "nodeId": "Europe",
+                "title": "Brussels Adopts the Critical Medicines Act",
+                "perspectiveLabel": "European Commission, Parliament, and Council",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-12-11",
+                "narration": "Following the Commission's March 2025 proposal and a May 2026 political deal, the European Parliament approved the Critical Medicines Act on 25 November 2026 and the Council formally adopted it on 11 December 2026 [2, 4, 9]. Expected to apply in early 2027 across around 300 active substances, the regulation pairs fast-tracked strategic manufacturing projects with a January 2027 EU4Health funding call [2].\n\nUnder Articles 18 and 22, authorities must favor EU-based production where foreign dependency is high, including reserving at least 50% of vulnerable tender volumes, while five or more member states can trigger Commission-led joint procurement [8]. Lead lawmaker Tomislav Sokol warned that big-state national stockpiles often worsen shortages in smaller countries [3]. Balancing national health authority against regional solidarity now drives EU implementation.",
+                "focusQuestion": "How does the Critical Medicines Act divide responsibility between national health ministries and European Union institutions?"
+            },
+            {
+                "nodeId": "BiotechHub",
+                "title": "Industry and Competition Law Push Back",
+                "perspectiveLabel": "Pharmaceutical associations and legal analysts",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-05-12",
+                "narration": "Pharmaceutical groups welcomed efforts to stabilize supply but questioned how far Brussels should intervene in markets. Upon Council adoption on 11 December 2026, EFPIA Director General Nathalie Moll warned that resilience cannot be legislated into existence and urged Europe to keep diversified global supply chains alongside domestic production [6]. Small biotech federation EUCOPE similarly cautioned that broad joint buying could squeeze pricing and investment for rare-disease therapies [10].\n\nCompetition lawyers in Dublin noted another friction point: under Article 15, companies taking public funding must prioritize EU supply, yet funding still requires separate EU State aid review [8]. Concentrating buyer power across five or more states may lower short-term bills while deterring smaller suppliers from bidding [8]. Market leverage cuts both ways in specialized drug production.",
+                "focusQuestion": "Why do pharmaceutical groups and legal analysts warn that strong EU buying power and local-content rules could backfire?"
+            },
+            {
+                "nodeId": "Africa",
+                "title": "Global South Supply Risks Beyond Europe",
+                "perspectiveLabel": "African health leaders and global-health reporters",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-01-21",
+                "narration": "Europe's push for pharmaceutical autonomy carries sharp consequences beyond its borders. Because European hospitals rely heavily on active pharmaceutical ingredients made in India and China, analysts cited by Health Policy Watch estimate EU reshoring mandates could raise prices for some critical drugs by 20% to 40% [3]. Co-legislator Tiemo Wolken called higher spending a bargain for European security of supply, yet acknowledged that talks focused mainly on internal EU needs [3].\n\nBoniface Mbuthia of Amref Health Africa warned that EU stockpiling and buy-European rules could drain global stocks, raise raw-ingredient costs, and undercut the African Union's own pharmaceutical manufacturing drive [3]. Amref Health Germany's Ralph Achenbach urged Europe to align the Act with shared global resilience [3]. Regional supply security in wealthy markets directly tests health equity elsewhere.",
+                "focusQuestion": "How can wealthy blocs reduce their own medicine vulnerabilities without diverting essential supplies or raising prices in lower-income regions?"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "who-pathogen-access-benefit-sharing",
+                "note": "Compare Europe's internal medicine supply-chain regulation with global WHO negotiations over pandemic product sharing."
+            },
+            {
+                "caseId": "south-africa-hiv-constitutional-court-pepfar",
+                "note": "Compare European health-sovereignty industrial policy with African clinic vulnerability to external health funding shifts."
+            },
+            {
+                "caseId": "eu-ai-act-transparency-implementation",
+                "note": "Compare EU market leverage in pharmaceutical procurement with Brussels regulation of global AI firms."
+            }
+        ],
+        "actorMap": {
+            "focusCountry": "Belgium",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict internationally recognized European national boundaries for geographic orientation.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/eu-medicines-region.jpg",
+                    "bounds": [-14, 36, 30, 62],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/eu-medicines-local.jpg",
+                    "bounds": [-10, 42, 22, 58],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "France",
+                    "latitude": 46.6,
+                    "longitude": 2.2,
+                    "gazetteer": "GeoNames 3017382 (French Republic)"
+                },
+                {
+                    "name": "Germany",
+                    "latitude": 51.1,
+                    "longitude": 10.4,
+                    "gazetteer": "GeoNames 2921044 (Federal Republic of Germany)"
+                },
+                {
+                    "name": "Italy",
+                    "latitude": 42.8,
+                    "longitude": 12.6,
+                    "gazetteer": "GeoNames 3175395 (Italian Republic)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "eu-institutions",
+                    "name": "EU Council & EC",
+                    "level": "regional",
+                    "role": "Proposed the Critical Medicines Act in March 2025, adopted it on 11 December 2026 across around 300 active substances, and set a January 2027 EU4Health call.",
+                    "sourceUrl": "https://health.ec.europa.eu/critical-medicines-act_en",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Brussels",
+                        "latitude": 50.8503,
+                        "longitude": 4.3517,
+                        "gazetteer": "GeoNames 2800866 (Brussels, Belgium, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "small-markets-pharmacies",
+                    "name": "Small EU & Care",
+                    "level": "local",
+                    "role": "Smaller member-state health buyers and community pharmacists spending 11 hours weekly on shortages, backing MEAT tenders and five-state joint procurement.",
+                    "sourceUrl": "https://www.pgeu.eu/publications/pgeu-position-paper-on-the-critical-medicines-act/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Dublin",
+                        "latitude": 53.3498,
+                        "longitude": -6.2603,
+                        "gazetteer": "GeoNames 2964574 (Dublin, Ireland, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "berlin-co-legislators",
+                    "name": "Berlin Debate",
+                    "level": "state",
+                    "role": "Co-legislator Tiemo Wolken defending European production funding alongside Amref Health Germany urging complementary partnerships with African manufacturing.",
+                    "sourceUrl": "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Berlin",
+                        "latitude": 52.52,
+                        "longitude": 13.405,
+                        "gazetteer": "GeoNames 2950159 (Berlin, Germany, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "zagreb-rapporteur",
+                    "name": "Zagreb & East EU",
+                    "level": "local",
+                    "role": "Lead rapporteur Tomislav Sokol highlighting how large-state stockpiles worsen shortages in smaller EU countries and steering the 50% EU manufacturing preference.",
+                    "sourceUrl": "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Zagreb",
+                        "latitude": 45.815,
+                        "longitude": 15.9819,
+                        "gazetteer": "GeoNames 3186886 (Zagreb, Croatia, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "pharma-industry",
+                    "name": "Pharma & APIs",
+                    "level": "global",
+                    "role": "EFPIA, EUCOPE, and global active-ingredient makers in India and China warning against rigid local-content mandates and pricing squeezes from broad joint buying.",
+                    "sourceUrl": "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/efpia-statement-on-the-councils-adoption-of-the-critical-medicines-act/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "africa-health-equity",
+                    "name": "Africa Health",
+                    "level": "global",
+                    "role": "Amref Health Africa and African Union health-sovereignty advocates warning EU stockpiling could raise prices 20% to 40% and divert essential supplies.",
+                    "sourceUrl": "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "shortages-drive-cma",
+                    "from": "small-markets-pharmacies",
+                    "to": "eu-institutions",
+                    "label": "11 hrs/wk shortage toll",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Community pharmacists averaged 11 hours per week managing drug shortages in 2024, joining BEUC and oncologists to push for supply-security tenders.",
+                    "sourceUrl": "https://www.pgeu.eu/publications/pgeu-position-paper-on-the-critical-medicines-act/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "big-stockpiles-hurt-small",
+                    "from": "berlin-co-legislators",
+                    "to": "zagreb-rapporteur",
+                    "label": "National stockpiles strain",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Lead lawmaker Tomislav Sokol warned that uncoordinated national stockpiling in larger EU states directly worsens medicine shortages in smaller members.",
+                    "sourceUrl": "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "eu-5state-procurement",
+                    "from": "eu-institutions",
+                    "to": "small-markets-pharmacies",
+                    "label": "5-state joint buying",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Adopted on 11 December 2026, the CMA lowers Commission-led joint procurement to five states and extends pooling to rare-disease medicines.",
+                    "sourceUrl": "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "eu-50pct-preference",
+                    "from": "eu-institutions",
+                    "to": "zagreb-rapporteur",
+                    "label": "50% EU tender option",
+                    "type": "support",
+                    "side": -0.24,
+                    "sideFlat": 0.28,
+                    "noShadow": true,
+                    "text": "Article 18 allows authorities to reserve at least 50% of vulnerable tender volumes for EU production alongside January 2027 EU4Health grants.",
+                    "sourceUrl": "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "pharma-warns-rigidity",
+                    "from": "pharma-industry",
+                    "to": "eu-institutions",
+                    "label": "Cautions on joint buying",
+                    "type": "conflict",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "EFPIA and EUCOPE warned that resilience cannot be legislated into existence and that broad joint buying could squeeze rare-disease innovation.",
+                    "sourceUrl": "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/efpia-statement-on-the-councils-adoption-of-the-critical-medicines-act/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "state-aid-review",
+                    "from": "eu-institutions",
+                    "to": "berlin-co-legislators",
+                    "label": "EU supply; State aid",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Article 15 requires publicly funded strategic projects to prioritize EU supply while still clearing EU competition and State aid scrutiny.",
+                    "sourceUrl": "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "africa-warns-diversion",
+                    "from": "africa-health-equity",
+                    "to": "berlin-co-legislators",
+                    "label": "20%-40% cost & diversion",
+                    "type": "conflict",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Amref Health Africa warned EU stockpiling and buy-European rules could lift drug costs 20% to 40% and divert supplies away from African markets.",
+                    "sourceUrl": "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "api-dependence-global",
+                    "from": "pharma-industry",
+                    "to": "zagreb-rapporteur",
+                    "label": "India & China APIs",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Over half of recent EU critical shortages involved manufacturing issues compounded by heavy dependence on active ingredients from India and China.",
+                    "sourceUrl": "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "Pharmacy toll",
+                    "note": "Not drawn: Oncology clinicians at ESMO warned that even brief cancer-drug interruptions cause irreversible patient harm across European clinics (ESMO).",
+                    "levels": ["local", "state", "regional"],
+                    "cam": { "lat": 50.0, "lng": 5.5, "dist": 0.56, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "small-markets-pharmacies", "preferredSide": "b", "note": "11 hrs/wk shortages" },
+                        { "id": "eu-institutions", "preferredSide": "t", "note": "300 critical drugs" },
+                        { "id": "berlin-co-legislators", "preferredSide": "t", "note": "Large-state stocks" },
+                        { "id": "zagreb-rapporteur", "preferredSide": "b", "note": "Smaller-state squeeze" }
+                    ],
+                    "connections": ["shortages-drive-cma", "big-stockpiles-hurt-small"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "Dec 2026 law",
+                    "note": "Not drawn: The European Commission expects the Act to apply in Q1 2027 alongside a January 2027 EU4Health call for manufacturing grants (Commission).",
+                    "levels": ["local", "regional"],
+                    "cam": { "lat": 49.8, "lng": 5.0, "dist": 0.54, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "small-markets-pharmacies", "preferredSide": "b", "note": "5-state joint buying" },
+                        { "id": "eu-institutions", "preferredSide": "t", "note": "Adopted 11 Dec 2026" },
+                        { "id": "zagreb-rapporteur", "preferredSide": "b", "note": "50% EU lot option" }
+                    ],
+                    "connections": ["eu-5state-procurement", "eu-50pct-preference"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "Market pushback",
+                    "note": "Not drawn: Small biotech federation EUCOPE cautioned that extending collaborative procurement to rare diseases risks chilling investment (EUCOPE).",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": 51.6, "lng": 8.9, "dist": 0.36, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "pharma-industry" },
+                        { "id": "eu-institutions", "preferredSide": "l", "note": "Art. 15 State aid" },
+                        { "id": "berlin-co-legislators", "preferredSide": "r", "note": "Reshoring bargain" }
+                    ],
+                    "connections": ["pharma-warns-rigidity", "state-aid-review"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Global equity",
+                    "note": "Not drawn: Amref Health Africa warned EU rules could undercut the African Union's African Health Sovereignty manufacturing push (Health Policy Watch).",
+                    "levels": ["local", "state", "global"],
+                    "cam": { "lat": 49.2, "lng": 14.5, "dist": 0.42, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "pharma-industry" },
+                        { "id": "africa-health-equity" },
+                        { "id": "berlin-co-legislators", "preferredSide": "l", "note": "Global equity debate" },
+                        { "id": "zagreb-rapporteur", "preferredSide": "b", "note": "India & China APIs" }
+                    ],
+                    "connections": ["africa-warns-diversion", "api-dependence-global"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection linking EU institutions, national lawmakers, smaller member-state pharmacies, global pharmaceutical suppliers, and African health advocates.",
+                    "note": "Not drawn: Offshore API synthesis hubs in India and China and African Union health-sovereignty partners sit outside the European map frame.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": 50.0, "lng": 5.5, "dist": 0.66, "tilt": 15 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "eu-policy-core-cluster",
+                            "name": "EU Policy: 2",
+                            "note": "Tap to list",
+                            "level": "regional",
+                            "lat": 51.6,
+                            "lng": 8.9,
+                            "preferredSide": "t",
+                            "memberIds": ["eu-institutions", "berlin-co-legislators"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "pharma-industry" },
+                        { "id": "africa-health-equity" },
+                        { "id": "eu-institutions" },
+                        { "id": "berlin-co-legislators" },
+                        { "id": "small-markets-pharmacies", "preferredSide": "b" },
+                        { "id": "zagreb-rapporteur", "preferredSide": "b" }
+                    ],
+                    "connections": [
+                        "shortages-drive-cma",
+                        "big-stockpiles-hurt-small",
+                        "eu-5state-procurement",
+                        "eu-50pct-preference",
+                        "pharma-warns-rigidity",
+                        "state-aid-review",
+                        "africa-warns-diversion",
+                        "api-dependence-global"
+                    ]
+                }
+            ]
+        }
     }
 ];

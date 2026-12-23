@@ -41,6 +41,8 @@ export const EXPECTED_ACTOR_MAP_IDS = Object.freeze([
     'ilo-seafarers-global-wage-floor',
     'eu-democracy-shield-fimi-blueprint',
     'subsea-cables-ai-infrastructure-security',
+    'eu-critical-medicines-act-supply-chains',
+    'pacific-correspondent-banking-financial-lifelines',
 ]);
 
 export const EXPECTED_ACTOR_MAP_ID_SET = new Set(EXPECTED_ACTOR_MAP_IDS);

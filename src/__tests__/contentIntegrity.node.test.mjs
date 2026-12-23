@@ -289,10 +289,10 @@ test('curated case studies remain balanced across 7 regions x 6 lenses, auditabl
         assert.deepEqual(tour.waypoints, caseStudy.waypoints);
     }
 
-    // Verify docs/CASE_STUDY_EDITORIAL_STANDARD.md 42-case catalog table stays in sync with CASE_STUDIES_2026
+    // Verify docs/CASE_STUDY_EDITORIAL_STANDARD.md 44-case catalog table stays in sync with CASE_STUDIES_2026
     const standardDoc = fs.readFileSync(path.join(REPO_ROOT, 'docs/CASE_STUDY_EDITORIAL_STANDARD.md'), 'utf8');
     const tableRows = [...standardDoc.matchAll(/^\|\s*\d+\s*\|\s*`([^`]+)`\s*\|\s*`([^`]+)`\s*\|\s*`([^`]+)`\s*\|\s*`([^`]+)`\s*\|\s*`([^`]+)`\s*\|$/gm)];
-    assert.equal(tableRows.length, 42, 'CASE_STUDY_EDITORIAL_STANDARD.md must list all 42 active cases');
+    assert.equal(tableRows.length, 44, 'CASE_STUDY_EDITORIAL_STANDARD.md must list all 44 active cases');
     const byId = new Map(ALL_CASE_STUDIES_2026.map(item => [item.id, item]));
     for (const [, id, , docRegion, docLens, docBroad] of tableRows) {
         const record = byId.get(id);
@@ -309,9 +309,9 @@ test('curated case studies remain balanced across 7 regions x 6 lenses, auditabl
     assert.throws(() => stalenessCli.parseCliArgs(['--as-of=not-a-date']), RangeError);
     assert.throws(() => stalenessCli.parseCliArgs(['--as-of=2026-02-30']), RangeError);
     const stalenessReport = stalenessCli.analyzeCaseStaleness(CASE_STUDIES_2026, [], '2026-11-20');
-    assert.equal(stalenessReport.overdueCount, 0, 'all 42 active cases are fresh after Upgrade 3 cleared the final 3 Group 2 update-in-progress cases');
+    assert.equal(stalenessReport.overdueCount, 0, 'all 44 active cases are fresh after Upgrade 3 cleared the final 3 Group 2 update-in-progress cases');
     assert.equal(stalenessReport.dueWithin14DaysCount, 0);
-    assert.equal(stalenessReport.freshCount, 42);
+    assert.equal(stalenessReport.freshCount, 44);
 
     const expectedGroup2Ids = [];
     assert.deepEqual(
