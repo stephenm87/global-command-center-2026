@@ -612,6 +612,34 @@ const TEXTURES = [
         height: 2176,
         quality: 74,
     },
+    {
+        file: 'eu-medicines-region.jpg',
+        bbox: [-14, 36, 30, 62],
+        width: 2200,
+        height: 1300,
+        quality: 74,
+    },
+    {
+        file: 'eu-medicines-local.jpg',
+        bbox: [-10, 42, 22, 58],
+        width: 2240,
+        height: 1120,
+        quality: 74,
+    },
+    {
+        file: 'pacific-banking-region.jpg',
+        bbox: [136, -42, 180, 16],
+        width: 1760,
+        height: 2320,
+        quality: 75,
+    },
+    {
+        file: 'pacific-banking-local.jpg',
+        bbox: [154, -24, 180, 12],
+        width: 1560,
+        height: 2160,
+        quality: 75,
+    },
 ];
 
 // Matches the mockup's Canvas 2D compositing pass byte-for-byte:

@@ -2,7 +2,7 @@
 
 ## Purpose and current scope
 
-The case-study library is an educational editorial product, not a live intelligence service. Active regional modules live under `src/cases/active/*.mjs` (`42` active cases across `7` canonical regions; `29` baseline plus `4` Batch 1, `4` Batch 2, `3` Batch 3, and `2` Technology & Europe expansion additions) and retired historical snapshots live under `src/cases/archive/archived-2026.mjs`, re-exported through `src/caseStudies2026.js`. Every active case is available as a Guided Briefing and as an Editorial Cases globe item.
+The case-study library is an educational editorial product, not a live intelligence service. Active regional modules live under `src/cases/active/*.mjs` (`44` active cases across `7` canonical regions; `29` baseline plus `4` Batch 1, `4` Batch 2, `3` Batch 3, `2` Technology & Europe additions, and `2` Health & Pacific Economy additions) and retired historical snapshots live under `src/cases/archive/archived-2026.mjs`, re-exported through `src/caseStudies2026.js`. Every active case is available as a Guided Briefing and as an Editorial Cases globe item.
 
 This standard applies whenever a case is added, materially revised, reviewed, or archived.
 
@@ -130,7 +130,7 @@ Guided Briefings search indexes case titles, subtitles, region tags, issue dimen
 
 The application performs a daily reachability check (`refresh-source-health` -> `refresh-source-health-background` when `CRON_SECRET` is configured, with a `36h` staleness safety fallback to the inline `24s` bounded check) for active core, supplemental, and alternate URLs. Archived snapshots (`status: 'archived'`) are excluded from daily link probing so their historical record stays frozen and live link-health badges are omitted; editors should attach durable institutional or repository `alternateUrls` before archiving. Sources and supplemental sources may declare `alternateUrls: [{ label, url }]` pointing to legitimate publisher, institutional, repository, or PDF mirrors. Run `npm run content:staleness` (or `--strict` in scheduled CI) to inspect overdue and upcoming `reviewBy` dates.
 
-## 42-Case Catalog Mapping (`7 Regions × 6 Issue Lenses`)
+## 44-Case Catalog Mapping (`7 Regions × 6 Issue Lenses`)
 
 | # | Case `id` | Module (`src/cases/active/`) | `coverageRegion` | `issueLens` | `broadCategory` |
 |---:|---|---|---|---|---|
@@ -176,3 +176,5 @@ The application performs a daily reachability check (`refresh-source-health` -> 
 | 40 | `australia-meta-news-bargaining-tax` | `asia-pacific-2026.mjs` | `Asia-Pacific` | `Technology & Information` | `Technology & Science` |
 | 41 | `eu-democracy-shield-fimi-blueprint` | `europe-eurasia-2026.mjs` | `Europe & Eurasia` | `Technology & Information` | `Technology & Science` |
 | 42 | `subsea-cables-ai-infrastructure-security` | `global-institutions-2026.mjs` | `Global / Transnational` | `Technology & Information` | `Technology & Science` |
+| 43 | `eu-critical-medicines-act-supply-chains` | `europe-eurasia-2026.mjs` | `Europe & Eurasia` | `Health & Human Security` | `Health & Society` |
+| 44 | `pacific-correspondent-banking-financial-lifelines` | `pacific-islands-2026.mjs` | `Pacific Islands` | `Economy & Development` | `Economy & Trade` |

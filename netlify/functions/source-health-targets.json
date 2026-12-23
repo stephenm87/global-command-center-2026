@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "caseStudyCount": 42,
+  "caseStudyCount": 44,
   "staticPageCount": 1,
-  "targetCount": 578,
+  "targetCount": 598,
   "targets": [
     {
       "id": "sudan-displacement-regional-spillover:core:0",
@@ -6227,6 +6227,226 @@
       "kind": "primary",
       "lifecycle": "active",
       "url": "https://carnegieendowment.org/europe/research/2026/02/european-democracy-support-annual-review-2025"
+    },
+    {
+      "id": "eu-critical-medicines-act-supply-chains:core:0",
+      "caseStudyId": "eu-critical-medicines-act-supply-chains",
+      "caseStudyTitle": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+      "sourceTitle": "PGEU Position Paper on the Critical Medicines Act",
+      "publisher": "Pharmaceutical Group of the European Union (PGEU)",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.pgeu.eu/publications/pgeu-position-paper-on-the-critical-medicines-act/"
+    },
+    {
+      "id": "eu-critical-medicines-act-supply-chains:core:1",
+      "caseStudyId": "eu-critical-medicines-act-supply-chains",
+      "caseStudyTitle": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+      "sourceTitle": "Critical Medicines Act",
+      "publisher": "European Commission",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://health.ec.europa.eu/critical-medicines-act_en"
+    },
+    {
+      "id": "eu-critical-medicines-act-supply-chains:core:2",
+      "caseStudyId": "eu-critical-medicines-act-supply-chains",
+      "caseStudyTitle": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+      "sourceTitle": "EU Parliament Backs Critical Medicines Act, Sparking Supply Concerns in Africa",
+      "publisher": "Health Policy Watch",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://healthpolicy-watch.news/eu-parliament-backs-critical-medicines-act/"
+    },
+    {
+      "id": "eu-critical-medicines-act-supply-chains:supplemental:0",
+      "caseStudyId": "eu-critical-medicines-act-supply-chains",
+      "caseStudyTitle": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+      "sourceTitle": "Commission welcomes political agreement on Critical Medicines Act (IP/26/1017)",
+      "publisher": "European Commission",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1017/IP_26_1017_EN.pdf"
+    },
+    {
+      "id": "eu-critical-medicines-act-supply-chains:supplemental:1",
+      "caseStudyId": "eu-critical-medicines-act-supply-chains",
+      "caseStudyTitle": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+      "sourceTitle": "The EU agrees to improve patients' access to critical medicines",
+      "publisher": "BEUC (The European Consumer Organisation)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.beuc.eu/press-releases/eu-agrees-improve-patients-access-critical-medicines"
+    },
+    {
+      "id": "eu-critical-medicines-act-supply-chains:supplemental:2",
+      "caseStudyId": "eu-critical-medicines-act-supply-chains",
+      "caseStudyTitle": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+      "sourceTitle": "EFPIA statement on the Council's adoption of the Critical Medicines Act",
+      "publisher": "European Federation of Pharmaceutical Industries and Associations (EFPIA)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/efpia-statement-on-the-councils-adoption-of-the-critical-medicines-act/"
+    },
+    {
+      "id": "eu-critical-medicines-act-supply-chains:supplemental:3",
+      "caseStudyId": "eu-critical-medicines-act-supply-chains",
+      "caseStudyTitle": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+      "sourceTitle": "European Parliament Adopts Its Position on the Critical Medicines Act, Strengthening Security of Cancer Care in Europe",
+      "publisher": "European Society for Medical Oncology (ESMO)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.esmo.org/policy-news/european-parliament-adopts-its-position-on-the-critical-medicines-act-strengthening-security-of-cancer-care-in-europe"
+    },
+    {
+      "id": "eu-critical-medicines-act-supply-chains:supplemental:4",
+      "caseStudyId": "eu-critical-medicines-act-supply-chains",
+      "caseStudyTitle": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+      "sourceTitle": "The EU Critical Medicines Act: Overview and key competition considerations",
+      "publisher": "Arthur Cox LLP",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.arthurcox.com/knowledge/the-eu-critical-medicines-act-overview-and-key-competition-considerations/"
+    },
+    {
+      "id": "eu-critical-medicines-act-supply-chains:supplemental:5",
+      "caseStudyId": "eu-critical-medicines-act-supply-chains",
+      "caseStudyTitle": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+      "sourceTitle": "Proposal for a Regulation: Critical Medicines Act (COM(2025) 102 final)",
+      "publisher": "EUR-Lex (European Commission)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0102"
+    },
+    {
+      "id": "eu-critical-medicines-act-supply-chains:supplemental:6",
+      "caseStudyId": "eu-critical-medicines-act-supply-chains",
+      "caseStudyTitle": "EU Critical Medicines Act: Health Sovereignty vs. Global Supply",
+      "sourceTitle": "EUCOPE concerns on the provisional trilogue agreement of EU institutions on the Critical Medicines Act (CMA)",
+      "publisher": "European Confederation of Pharmaceutical Entrepreneurs (EUCOPE)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.eucope.org/eucope-concerns-on-the-provisional-trilogue-agreement-of-eu-institutions-on-the-critical-medicines-act-cma/"
+    },
+    {
+      "id": "pacific-correspondent-banking-financial-lifelines:core:0",
+      "caseStudyId": "pacific-correspondent-banking-financial-lifelines",
+      "caseStudyTitle": "Pacific Correspondent Banking: Defending Financial Lifelines",
+      "sourceTitle": "Pacific financial system under threat as banking links shrink, Forum report warns",
+      "publisher": "Island Times (PACNEWS)",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://islandtimes.org/pacific-financial-system-under-threat-as-banking-links-shrink-forum-report-warns/"
+    },
+    {
+      "id": "pacific-correspondent-banking-financial-lifelines:core:1",
+      "caseStudyId": "pacific-correspondent-banking-financial-lifelines",
+      "caseStudyTitle": "Pacific Correspondent Banking: Defending Financial Lifelines",
+      "sourceTitle": "Safeguarding Financial Lifelines in the Pacific",
+      "publisher": "World Bank",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific"
+    },
+    {
+      "id": "pacific-correspondent-banking-financial-lifelines:core:2",
+      "caseStudyId": "pacific-correspondent-banking-financial-lifelines",
+      "caseStudyTitle": "Pacific Correspondent Banking: Defending Financial Lifelines",
+      "sourceTitle": "The Pacific Banking Guarantee Act: mysterious but clever",
+      "publisher": "Devpolicy Blog (Australian National University)",
+      "group": "core",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://devpolicy.org/the-pacific-banking-guarantee-act-mysterious-but-clever/"
+    },
+    {
+      "id": "pacific-correspondent-banking-financial-lifelines:supplemental:0",
+      "caseStudyId": "pacific-correspondent-banking-financial-lifelines",
+      "caseStudyTitle": "Pacific Correspondent Banking: Defending Financial Lifelines",
+      "sourceTitle": "Pacific advances efforts to strengthen banking links",
+      "publisher": "Islands Business",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://islandsbusiness.com/news-break/pacific-advances-efforts-to-strengthen-banking-links/"
+    },
+    {
+      "id": "pacific-correspondent-banking-financial-lifelines:supplemental:1",
+      "caseStudyId": "pacific-correspondent-banking-financial-lifelines",
+      "caseStudyTitle": "Pacific Correspondent Banking: Defending Financial Lifelines",
+      "sourceTitle": "Pacific countries convene in Fiji to tackle cross-border remittance barriers with the European Union, Australia, and New Zealand support",
+      "publisher": "UN Capital Development Fund (UNCDF)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://www.uncdf.org/article/9370/pacific-countries-convene-in-fiji-to-tackle-cross-border-remittance-barriers"
+    },
+    {
+      "id": "pacific-correspondent-banking-financial-lifelines:supplemental:2",
+      "caseStudyId": "pacific-correspondent-banking-financial-lifelines",
+      "caseStudyTitle": "Pacific Correspondent Banking: Defending Financial Lifelines",
+      "sourceTitle": "Pacific moves to secure banking lifeline as correspondent links dry up",
+      "publisher": "Pacific Islands News Association (PINA / PACNEWS)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://pina.com.fj/2025/09/09/pacific-moves-to-secure-banking-lifeline-as-correspondent-links-dry-up/"
+    },
+    {
+      "id": "pacific-correspondent-banking-financial-lifelines:supplemental:3",
+      "caseStudyId": "pacific-correspondent-banking-financial-lifelines",
+      "caseStudyTitle": "Pacific Correspondent Banking: Defending Financial Lifelines",
+      "sourceTitle": "The Pacific Banking Guarantee Act: the need for transparency",
+      "publisher": "Devpolicy Blog (Australian National University)",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://devpolicy.org/the-pacific-banking-guarantee-act-the-need-for-transparency/"
+    },
+    {
+      "id": "pacific-correspondent-banking-financial-lifelines:supplemental:4",
+      "caseStudyId": "pacific-correspondent-banking-financial-lifelines",
+      "caseStudyTitle": "Pacific Correspondent Banking: Defending Financial Lifelines",
+      "sourceTitle": "Outcomes Statement of the Pacific Banking Forum",
+      "publisher": "U.S. Department of the Treasury",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://home.treasury.gov/news/press-releases/jy2463"
+    },
+    {
+      "id": "pacific-correspondent-banking-financial-lifelines:supplemental:5",
+      "caseStudyId": "pacific-correspondent-banking-financial-lifelines",
+      "caseStudyTitle": "Pacific Correspondent Banking: Defending Financial Lifelines",
+      "sourceTitle": "Pacific Strengthening Correspondent Banking Relationships Project (P502591) Implementation Status Report",
+      "publisher": "World Bank",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://documents1.worldbank.org/curated/en/099070926105012302/pdf/P502591-d0d4da9f-9701-40de-8d84-2c2da86b9b0e.pdf"
+    },
+    {
+      "id": "pacific-correspondent-banking-financial-lifelines:supplemental:6",
+      "caseStudyId": "pacific-correspondent-banking-financial-lifelines",
+      "caseStudyTitle": "Pacific Correspondent Banking: Defending Financial Lifelines",
+      "sourceTitle": "The Decline of Correspondent Banking in Pacific Island Countries",
+      "publisher": "World Bank",
+      "group": "supplemental",
+      "kind": "primary",
+      "lifecycle": "active",
+      "url": "https://documents1.worldbank.org/curated/en/099012726172536227/pdf/P174933-60e1eed0-eb84-4694-aa7e-f41a2ae0bcdb.pdf"
     },
     {
       "id": "subsea-cables-ai-infrastructure-security:core:0",

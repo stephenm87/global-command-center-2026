@@ -2594,5 +2594,726 @@ export const PACIFIC_ISLANDS_CASES_2026 = [
                 }
             ]
         }
+    },
+    {
+        "id": "pacific-correspondent-banking-financial-lifelines",
+        "status": "active",
+        "briefingVersion": 2,
+        "title": "Pacific Correspondent Banking: Defending Financial Lifelines",
+        "subtitle": "How island states, the World Bank, and Australia counter a 60% collapse in cross-border bank links",
+        "coverageRegion": "Pacific Islands",
+        "regionTags": [
+            "Pacific Islands",
+            "Oceania"
+        ],
+        "issueLens": "Economy & Development",
+        "broadCategory": "Economy & Trade",
+        "issueDimensions": [
+            "Financial inclusion",
+            "Remittances and trade",
+            "Development finance",
+            "Economic sovereignty"
+        ],
+        "concepts": [
+            "Interdependence",
+            "Power",
+            "Sovereignty",
+            "Legitimacy"
+        ],
+        "ibThemes": [
+            "development-and-sustainability",
+            "rights-and-justice"
+        ],
+        "actors": [
+            "Pacific Islands Forum Secretariat and central banks",
+            "Small island governments and local banks across eight Pacific states",
+            "World Bank and UN Capital Development Fund",
+            "Australian government and ANZ Bank",
+            "International correspondent banks",
+            "United States, European Union, and New Zealand partners"
+        ],
+        "nexusNodeIds": [
+            "AsiaPacific",
+            "UN_OPEC",
+            "Europe",
+            "USA"
+        ],
+        "statusSummary": "Since 2011, correspondent banking relationships across the Pacific Islands have fallen by 60%, double the global average, threatening remittances, trade, and disaster aid [2]. Through 2026, eight Pacific nations and the Pacific Islands Forum advanced a US$77 million World Bank-backed regional project featuring an emergency stand-by facility and a proposed Pacific Payments Mechanism, while Australia enacted a confidential 10 years guarantee backing ANZ's regional presence [2, 4, 7]. In November 2026, Pacific central banks and UN agencies met in Suva to cut cross-border remittance friction alongside anti-money-laundering upgrades [5].",
+        "whyItMatters": "Losing correspondent banking links can cut small island economies off from global trade and family remittances overnight, showing how private risk rules in distant financial centers shape sovereign development.",
+        "updatedAt": "2026-12-22",
+        "confidence": "high",
+        "uncertainty": "The Pacific Islands Forum's 2025 Annual Report warned in April 2026 that early project implementation lagged behind targets after an April 2025 start, with emergency service contracting and the Pacific Payments Mechanism architecture still under development [1, 4]. Independent economists also note that Australia's 10 years guarantee for ANZ lacks public terms and reporting rules, leaving value for money unverified [3, 7].",
+        "sensitivity": "standard",
+        "editorialCaution": "Distinguish the Pacific-led World Bank multilateral project (US$77 million across eight IDA states, rising toward US$86 million if PNG joins) from Australia's bilateral ANZ guarantee, and attribute competing transparency and market-distortion arguments directly to their sources.",
+        "featured": false,
+        "reviewCadenceDays": 180,
+        "reviewBy": "2027-06-20",
+        "coordinates": {
+            "latitude": -18.1416,
+            "longitude": 178.4419
+        },
+        "map": {
+            "mode": "regional",
+            "locations": [
+                {
+                    "label": "Suva, Fiji",
+                    "latitude": -18.1416,
+                    "longitude": 178.4419,
+                    "role": "Pacific Islands Forum Secretariat project hub and host of the November 2026 Pacific Regional Conference on Cross-Border Remittances"
+                },
+                {
+                    "label": "Funafuti, Tuvalu",
+                    "latitude": -8.5211,
+                    "longitude": 179.1962,
+                    "role": "Small island banking system whose National Bank of Tuvalu testimony galvanized regional action on correspondent banking losses"
+                },
+                {
+                    "label": "Majuro, Marshall Islands",
+                    "latitude": 7.0897,
+                    "longitude": 171.3803,
+                    "role": "Host of the June 2026 Project Steering Committee meeting advancing the Pacific Payments Mechanism feasibility study"
+                },
+                {
+                    "label": "Canberra, Australia",
+                    "latitude": -35.2809,
+                    "longitude": 149.13,
+                    "role": "Capital enacting the Pacific Banking Guarantee Act 2025 to keep ANZ operating across the Pacific for ten years"
+                }
+            ]
+        },
+        "sources": [
+            {
+                "title": "Pacific financial system under threat as banking links shrink, Forum report warns",
+                "publisher": "Island Times (PACNEWS)",
+                "publishedAt": "2026-04-03",
+                "url": "https://islandtimes.org/pacific-financial-system-under-threat-as-banking-links-shrink-forum-report-warns/",
+                "perspectiveType": "local",
+                "perspective": "Pacific regional journalism reporting the Forum's 2025 Annual Report warning on shrinking correspondent banking links",
+                "supports": "Supports active correspondent links dropping to unsustainably low levels, risks to seasonal workers and SMEs, CBR Resilience Index pilots in Fiji, Samoa, Tonga, and Marshall Islands, four institutional bids with three advancing, and acknowledgment of slow early progress."
+            },
+            {
+                "title": "Safeguarding Financial Lifelines in the Pacific",
+                "publisher": "World Bank",
+                "publishedAt": "2025-09-02",
+                "url": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific",
+                "perspectiveType": "institutional",
+                "perspective": "Official World Bank feature detailing the US$77 million Pacific Strengthening Correspondent Banking Relationships Project",
+                "supports": "Supports the 60% decline in Pacific CBRs since 2011 (double the global average), US$77 million pooled across eight countries (US$9 million each from IDA), quotes from Rodney Kirarock, Denton Rarawa, Julian Casal, and Ilias Skamenlos, the National Bank of Tuvalu's Brisbane testimony, and the economies-of-scale diagnostic."
+            },
+            {
+                "title": "The Pacific Banking Guarantee Act: mysterious but clever",
+                "publisher": "Devpolicy Blog (Australian National University)",
+                "publishedAt": "2026-03-27",
+                "url": "https://devpolicy.org/the-pacific-banking-guarantee-act-mysterious-but-clever/",
+                "perspectiveType": "independent",
+                "perspective": "Independent economic analysis by Prof. Stephen Howes unpacking Australia's Pacific Banking Guarantee Act 2025",
+                "supports": "Supports Australia's September 2025 Pacific Banking Guarantee Act cutting APRA's 100% risk weighting on ANZ's Pacific sovereign exposures to zero at near-zero expected taxpayer cost, while questioning claims that it is not a subsidy or levels the field with Bank South Pacific."
+            }
+        ],
+        "supplementalSources": [
+            {
+                "title": "Pacific advances efforts to strengthen banking links",
+                "publisher": "Islands Business",
+                "publishedAt": "2026-06-24",
+                "url": "https://islandsbusiness.com/news-break/pacific-advances-efforts-to-strengthen-banking-links/",
+                "perspective": "Pacific regional business reporting on the June 2026 Majuro Project Steering Committee meeting",
+                "supports": "Supports the second Project Steering Committee meeting in Majuro alongside the Forum Economic Ministers Meeting and PIF Secretary General Baron Waqa linking banking access to the 2050 Blue Pacific Strategy."
+            },
+            {
+                "title": "Pacific countries convene in Fiji to tackle cross-border remittance barriers with the European Union, Australia, and New Zealand support",
+                "publisher": "UN Capital Development Fund (UNCDF)",
+                "publishedAt": "2026-11-22",
+                "url": "https://www.uncdf.org/article/9370/pacific-countries-convene-in-fiji-to-tackle-cross-border-remittance-barriers",
+                "perspective": "Official UN release on the November 2026 Suva regional remittances conference with RBF, EU, Australia, and New Zealand",
+                "supports": "Supports Reserve Bank of Fiji Governor Ariff Ali, EU Ambassador Barbara Plinkert, Australian High Commissioner Peter Roberts (Fijian PALM workers sending A$1,459/month, A$90.6 million in 2025), Munkhtuya Altangerel, and over 375,000 digital finance users onboarded via PDEP."
+            },
+            {
+                "title": "Pacific moves to secure banking lifeline as correspondent links dry up",
+                "publisher": "Pacific Islands News Association (PINA / PACNEWS)",
+                "publishedAt": "2025-09-09",
+                "url": "https://pina.com.fj/2025/09/09/pacific-moves-to-secure-banking-lifeline-as-correspondent-links-dry-up/",
+                "perspective": "Honiara press briefing with former Solomon Islands central bank governor Denton Rarawa",
+                "supports": "Supports US$77 million expanding toward US$86 million once Papua New Guinea joins, four emergency-facility bidders (two UK banks, one French bank, one Mauritius firm), and donor trust-fund coverage for non-IDA nations such as Nauru, Palau, Cook Islands, and Niue."
+            },
+            {
+                "title": "The Pacific Banking Guarantee Act: the need for transparency",
+                "publisher": "Devpolicy Blog (Australian National University)",
+                "publishedAt": "2026-03-27",
+                "url": "https://devpolicy.org/the-pacific-banking-guarantee-act-the-need-for-transparency/",
+                "perspective": "Independent governance critique by Stephen Howes on confidential ANZ terms and missing public reporting",
+                "supports": "Supports ANZ's 10-year foreign service obligation (A$50 million investment, fee-free digital Pacific transfers, unknown annual fee) and criticism that confidential terms and zero public reporting prevent taxpayers from verifying outcomes."
+            },
+            {
+                "title": "Outcomes Statement of the Pacific Banking Forum",
+                "publisher": "U.S. Department of the Treasury",
+                "publishedAt": "2024-07-15",
+                "url": "https://home.treasury.gov/news/press-releases/jy2463",
+                "perspective": "Official July 2024 Brisbane Pacific Banking Forum statement co-hosted by the United States and Australia",
+                "supports": "Supports the July 2024 Brisbane Pacific Banking Forum mobilizing Pacific finance ministers, central banks, global commercial banks, and multilateral partners behind the regional correspondent banking roadmap."
+            },
+            {
+                "title": "Pacific Strengthening Correspondent Banking Relationships Project (P502591) Implementation Status Report",
+                "publisher": "World Bank",
+                "publishedAt": "2026-07-09",
+                "url": "https://documents1.worldbank.org/curated/en/099070926105012302/pdf/P502591-d0d4da9f-9701-40de-8d84-2c2da86b9b0e.pdf",
+                "perspective": "Official mid-2026 World Bank project status record for P502591",
+                "supports": "Supports ongoing mid-2026 implementation monitoring of the Pacific Strengthening Correspondent Banking Relationships Project."
+            },
+            {
+                "title": "The Decline of Correspondent Banking in Pacific Island Countries",
+                "publisher": "World Bank",
+                "publishedAt": "2026-01-27",
+                "url": "https://documents1.worldbank.org/curated/en/099012726172536227/pdf/P174933-60e1eed0-eb84-4694-aa7e-f41a2ae0bcdb.pdf",
+                "perspective": "Updated World Bank analytical report tracking the CBR Roadmap and Pacific De-risking Group through 2025",
+                "supports": "Supports diagnostic findings that small transaction scale drove de-risking alongside compliance costs, and documents Pacific De-risking Group meetings across 2024 and 2025."
+            }
+        ],
+        "background": "Small island economies rely on correspondent banking relationships, cross-border accounts connecting local banks with major global banks, to clear trade payments, family remittances, tourism revenue, and disaster aid [2, 6]. Since 2011, active correspondent links in the Pacific dropped by 60%, double the global average, as US and European banks exited small, low-volume jurisdictions over compliance costs and perceived money-laundering risks [2, 6, 10].\n\nAfter years of warnings by Pacific central banks, a World Bank diagnostic found that tiny national market scale mattered even more than compliance gaps [2, 10]. Following the July 2024 Pacific Banking Forum in Brisbane, eight countries pooled US$77 million in World Bank International Development Association financing [2, 8]. Effective April 2025, that package funds an emergency stand-by bank facility and a proposed Pacific Payments Mechanism to aggregate regional transaction volumes [2, 6].\n\nIn September 2025, Australia added a bilateral track by passing the Pacific Banking Guarantee Act to keep ANZ operating in the region for ten years [3, 7]. Across 2026, steering meetings in Majuro and a November remittance summit in Suva pushed interoperability forward, even as critics questioned confidential ANZ terms and slow early project milestones [1, 4, 5, 7].",
+        "backgroundSources": [
+            "https://islandtimes.org/pacific-financial-system-under-threat-as-banking-links-shrink-forum-report-warns/",
+            "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific",
+            "https://devpolicy.org/the-pacific-banking-guarantee-act-mysterious-but-clever/",
+            "https://islandsbusiness.com/news-break/pacific-advances-efforts-to-strengthen-banking-links/",
+            "https://www.uncdf.org/article/9370/pacific-countries-convene-in-fiji-to-tackle-cross-border-remittance-barriers",
+            "https://pina.com.fj/2025/09/09/pacific-moves-to-secure-banking-lifeline-as-correspondent-links-dry-up/",
+            "https://devpolicy.org/the-pacific-banking-guarantee-act-the-need-for-transparency/",
+            "https://home.treasury.gov/news/press-releases/jy2463",
+            "https://documents1.worldbank.org/curated/en/099012726172536227/pdf/P174933-60e1eed0-eb84-4694-aa7e-f41a2ae0bcdb.pdf"
+        ],
+        "timeline": [
+            {
+                "date": "2024-07-15",
+                "label": "US and Australia co-host the Pacific Banking Forum in Brisbane with Pacific ministers, central banks, and global lenders ahead of the regional CBR roadmap.",
+                "sourceUrl": "https://home.treasury.gov/news/press-releases/jy2463"
+            },
+            {
+                "date": "2025-09-02",
+                "label": "World Bank highlights the US$77 million Pacific Strengthening CBR Project, effective April 2025 across eight countries with a Suva management unit.",
+                "sourceUrl": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific"
+            },
+            {
+                "date": "2026-03-27",
+                "label": "Economist Stephen Howes critiques Australia's September 2025 Pacific Banking Guarantee Act as a low-cost but opaque subsidy to ANZ.",
+                "sourceUrl": "https://devpolicy.org/the-pacific-banking-guarantee-act-mysterious-but-clever/"
+            },
+            {
+                "date": "2026-04-03",
+                "label": "Pacific Islands Forum 2025 Annual Report warns correspondent links have fallen to critical levels while noting three bids advancing for the emergency facility.",
+                "sourceUrl": "https://islandtimes.org/pacific-financial-system-under-threat-as-banking-links-shrink-forum-report-warns/"
+            },
+            {
+                "date": "2026-06-24",
+                "label": "CBR Project Steering Committee meets in Majuro alongside Pacific Economic Ministers to advance the Pacific Payments Mechanism feasibility study.",
+                "sourceUrl": "https://islandsbusiness.com/news-break/pacific-advances-efforts-to-strengthen-banking-links/"
+            },
+            {
+                "date": "2026-11-22",
+                "label": "Pacific central banks, UNCDF, EU, Australia, and New Zealand convene in Suva to lower cross-border remittance barriers.",
+                "sourceUrl": "https://www.uncdf.org/article/9370/pacific-countries-convene-in-fiji-to-tackle-cross-border-remittance-barriers"
+            }
+        ],
+        "keyFigures": [
+            {
+                "value": "60%",
+                "unit": "drop since 2011",
+                "label": "Decline in Pacific Island correspondent banking relationships since 2011, double the global average",
+                "asOf": "September 2025 World Bank data",
+                "sourceUrl": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific"
+            },
+            {
+                "value": "US$77 million",
+                "unit": "IDA regional pool",
+                "label": "World Bank-backed Pacific Strengthening CBR Project funded across eight Forum Island states",
+                "asOf": "June 2026 steering review",
+                "sourceUrl": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific"
+            },
+            {
+                "value": "10 years",
+                "unit": "ANZ guarantee",
+                "label": "Duration of Australia's Pacific Banking Guarantee Act deal keeping ANZ in Pacific markets with fee-free digital transfers",
+                "asOf": "March 2026 analysis",
+                "sourceUrl": "https://devpolicy.org/the-pacific-banking-guarantee-act-the-need-for-transparency/"
+            }
+        ],
+        "conceptLens": {
+            "interdependence": "Pacific families, exporters, and disaster agencies rely on cross-border payment rails run by foreign commercial banks, so risk-aversion rules in New York, London, or Sydney directly affect island households.",
+            "power": "Global correspondent banks and major regional lenders like ANZ hold structural gatekeeping power over small island jurisdictions, enabling ANZ to negotiate confidential capital relief from Canberra.",
+            "sovereignty": "Pooling eight national IDA allocations into a proposed Pacific Payments Mechanism trades narrow national isolation for collective regional scale while keeping central banks in charge of domestic oversight.",
+            "legitimacy": "Regional officials champion a Pacific-led multilateral platform that leaves no non-IDA island behind, whereas economists warn confidential bilateral bank subsidies erode public accountability."
+        },
+        "keyTerms": [
+            {
+                "term": "Correspondent Banking Relationship (CBR)",
+                "definition": "An arrangement in which a major global bank holds deposits and clears cross-border wire transfers, trade payments, and remittances for a smaller local bank.",
+                "sourceUrl": "https://pina.com.fj/2025/09/09/pacific-moves-to-secure-banking-lifeline-as-correspondent-links-dry-up/"
+            },
+            {
+                "term": "De-risking",
+                "definition": "The decision by international banks to terminate accounts for entire small countries or remittance providers rather than manage compliance costs on low-margin flows.",
+                "sourceUrl": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific"
+            },
+            {
+                "term": "Pacific Payments Mechanism (PPM)",
+                "definition": "A proposed regional clearing platform pooling transaction volumes across Pacific nations under shared standards so international banks find the combined market commercially viable.",
+                "sourceUrl": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific"
+            },
+            {
+                "term": "Pacific Banking Guarantee Act 2025",
+                "definition": "Australian legislation authorizing sovereign guarantees for Australian banks in the Pacific, first used to lower ANZ's regulatory capital charge in exchange for a ten-year regional commitment.",
+                "sourceUrl": "https://devpolicy.org/the-pacific-banking-guarantee-act-mysterious-but-clever/"
+            }
+        ],
+        "debate": [
+            {
+                "claimBy": "Australian Officials & Bilateral Partners (2025–2026)",
+                "claim": "Backing ANZ's ten-year Pacific commitment through a low-cost sovereign guarantee protects trusted compliance standards, secures A$50 million in upgrades, and keeps digital remittances fee free [3, 7].",
+                "counterBy": "Stephen Howes (Devpolicy) & Domestic Bank Critics (Mar 2026)",
+                "counterClaim": "The guarantee acts as an unmeasured regulatory-capital subsidy to ANZ with secret terms and zero public performance reporting, potentially distorting competition against local lenders such as Bank South Pacific [3, 7].",
+                "sourceUrls": [
+                    "https://devpolicy.org/the-pacific-banking-guarantee-act-mysterious-but-clever/",
+                    "https://devpolicy.org/the-pacific-banking-guarantee-act-the-need-for-transparency/"
+                ]
+            },
+            {
+                "claimBy": "PIFS, World Bank & UNCDF Leaders (2025–2026)",
+                "claim": "Aggregating regional flows through the US$77 million CBR project, a Pacific Payments Mechanism, and interoperable digital finance tackles small-market scale while preserving Pacific ownership [2, 4, 5].",
+                "counterBy": "Forum Annual Report & EU Envoy Caution (Apr & Nov 2026)",
+                "counterClaim": "First-year project milestones lagged after an April 2025 start, active correspondent links remain critically low, and remittances cannot substitute for building stronger domestic productive capacity [1, 5].",
+                "sourceUrls": [
+                    "https://islandtimes.org/pacific-financial-system-under-threat-as-banking-links-shrink-forum-report-warns/",
+                    "https://www.uncdf.org/article/9370/pacific-countries-convene-in-fiji-to-tackle-cross-border-remittance-barriers"
+                ]
+            }
+        ],
+        "watchFor": [
+            {
+                "date": "Late 2026–2027",
+                "indicator": "Contract signing for the regional emergency correspondent-banking provider and completion of the Pacific Payments Mechanism feasibility architecture.",
+                "sourceUrl": "https://islandtimes.org/pacific-financial-system-under-threat-as-banking-links-shrink-forum-report-warns/"
+            },
+            {
+                "date": "2027 Papua New Guinea & transparency tests",
+                "indicator": "Whether Papua New Guinea formally joins the multilateral pool (lifting funding toward US$86 million) and whether Canberra publishes reporting metrics on ANZ's guarantee.",
+                "sourceUrl": "https://pina.com.fj/2025/09/09/pacific-moves-to-secure-banking-lifeline-as-correspondent-links-dry-up/"
+            }
+        ],
+        "examPrompts": [
+            "Evaluate the extent to which regional financial pooling can overcome the structural vulnerabilities of small island states in the global economy.",
+            "Compare multilateral development solutions and bilateral state-backed corporate guarantees in safeguarding essential economic infrastructure."
+        ],
+        "essayBuilder": {
+            "prompt": "Evaluate the extent to which regional financial pooling can overcome the structural vulnerabilities of small island states in the global economy.",
+            "claim": "Regional pooling through the Pacific Payments Mechanism directly addresses the small-market scale problem driving global bank exits, though transition delays still leave islands dependent on external partners.",
+            "evidence": "After correspondent links dropped 60% since 2011, eight Pacific nations pooled US$77 million via the World Bank for an emergency stand-by bank and regional clearing platform, while UNCDF's PDEP onboarded over 375,000 digital finance users.",
+            "counterClaim": "Yet the Forum's 2025 Annual Report acknowledged slow early progress, forcing countries to rely in the interim on Australia's ten-year guarantee for ANZ despite economists warning over opaque terms and missing public reporting.",
+            "judgment": "Overall, regional aggregation offers the most durable path to financial sovereignty, provided Pacific regulators sustain anti-money-laundering upgrades and bilateral interim deals adopt transparent accountability.",
+            "sourceUrls": [
+                "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific",
+                "https://islandtimes.org/pacific-financial-system-under-threat-as-banking-links-shrink-forum-report-warns/",
+                "https://www.uncdf.org/article/9370/pacific-countries-convene-in-fiji-to-tackle-cross-border-remittance-barriers",
+                "https://devpolicy.org/the-pacific-banking-guarantee-act-the-need-for-transparency/"
+            ]
+        },
+        "influenceCheck": [
+            {
+                "stage": "Setting the agenda",
+                "rating": "STRONG",
+                "evidence": "Twenty years of Pacific central-bank advocacy and the National Bank of Tuvalu's 2024 Brisbane testimony galvanized the US, Australia, New Zealand, and World Bank behind a regional roadmap.",
+                "sourceUrls": [
+                    "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific",
+                    "https://home.treasury.gov/news/press-releases/jy2463"
+                ]
+            },
+            {
+                "stage": "The formal decision",
+                "rating": "STRONG",
+                "evidence": "Eight Pacific states pooled US$77 million in IDA financing effective April 2025, and Australia enacted the Pacific Banking Guarantee Act in September 2025.",
+                "sourceUrls": [
+                    "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific",
+                    "https://devpolicy.org/the-pacific-banking-guarantee-act-mysterious-but-clever/"
+                ]
+            },
+            {
+                "stage": "What changed in practice",
+                "rating": "MIXED",
+                "evidence": "Over 375,000 users joined digital finance platforms and ANZ committed to stay ten years, yet active correspondent links remain critically low and the regional clearing platform is still in design.",
+                "sourceUrls": [
+                    "https://islandtimes.org/pacific-financial-system-under-threat-as-banking-links-shrink-forum-report-warns/",
+                    "https://www.uncdf.org/article/9370/pacific-countries-convene-in-fiji-to-tackle-cross-border-remittance-barriers",
+                    "https://documents1.worldbank.org/curated/en/099070926105012302/pdf/P502591-d0d4da9f-9701-40de-8d84-2c2da86b9b0e.pdf"
+                ]
+            }
+        ],
+        "waypoints": [
+            {
+                "nodeId": "AsiaPacific",
+                "title": "Islands on the Edge of Financial Isolation",
+                "perspectiveLabel": "Pacific central banks and local lenders",
+                "perspectiveType": "local",
+                "conceptInFocus": "Interdependence",
+                "relatedTimelineDate": "2026-04-03",
+                "narration": "When the general manager of the National Bank of Tuvalu spoke at the July 2024 Pacific Banking Forum in Brisbane, delegates heard the human cost of vanishing cross-border bank accounts for island families [2, 8]. Since 2011, correspondent banking relationships in the Pacific have dropped by 60%, double the global average, as US and European lenders cited compliance costs and tiny transaction volumes [2, 6].\n\nIn April 2026, a Pacific Islands Forum annual report warned that active links had shrunk to unsustainably low levels, exposing seasonal workers, small businesses, importers, and disaster-relief transfers to higher fees and disruption [1]. A January 2026 World Bank diagnostic confirmed that small national market scale mattered even more than local regulatory compliance weaknesses [2, 10]. Distant corporate risk rules can rapidly squeeze entire island economies, trade flows, and household livelihoods.",
+                "focusQuestion": "Why did international banks cut Pacific correspondent links at twice the global rate even where local regulators upgraded oversight?"
+            },
+            {
+                "nodeId": "UN_OPEC",
+                "title": "Pooling Scale Through a Regional Platform",
+                "perspectiveLabel": "Pacific Islands Forum and World Bank",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Sovereignty",
+                "relatedTimelineDate": "2026-06-24",
+                "narration": "To overcome tiny national volumes, eight Forum Island states pooled US$77 million through the World Bank's International Development Association, with each contributing US$9 million [2]. Effective in April 2025 with a Suva management unit, the project pairs an emergency stand-by banking facility with a proposed Pacific Payments Mechanism to aggregate cross-border flows under shared standards [2, 9].\n\nForum adviser Denton Rarawa noted that four international institutions bid on the emergency service and that donor trust funds aim to include non-IDA islands such as Nauru, Palau, Cook Islands, and Niue [6]. Meeting in Majuro in June 2026, Secretary General Baron Waqa framed banking access as a pillar of the 2050 Blue Pacific Strategy [4]. Collective regional pooling lets small states bargain for scale without surrendering domestic supervision.",
+                "focusQuestion": "How does aggregating payment volumes across eight island states change their bargaining position with global banks?"
+            },
+            {
+                "nodeId": "USA",
+                "title": "Australia's Guarantee for ANZ Sparks Debate",
+                "perspectiveLabel": "Australian policy and independent economists",
+                "perspectiveType": "independent",
+                "conceptInFocus": "Power",
+                "relatedTimelineDate": "2026-03-27",
+                "narration": "Alongside multilateral reform, Canberra pursued a bilateral backstop by passing the Pacific Banking Guarantee Act in September 2025 [3]. Under a ten-year deal, ANZ pledged to remain in Pacific markets, invest A$50 million, and keep digital Pacific transfers fee free in exchange for an Australian sovereign guarantee [7].\n\nEconomist Stephen Howes at the Australian National University described the design as clever because lowering APRA's 100% risk weighting on ANZ's Pacific sovereign loans costs taxpayers almost nothing unless governments default [3]. Yet he criticized official denials that the deal is a subsidy, noted complaints from Bank South Pacific over market distortion, and warned that secret terms and zero public reporting prevent accountability [3, 7]. Corporate bargaining power rises sharply when only two foreign banks anchor a region.",
+                "focusQuestion": "What are the trade-offs between using a confidential state guarantee to keep a commercial bank in the Pacific and building a transparent regional utility?"
+            },
+            {
+                "nodeId": "Europe",
+                "title": "Remittances and Digital Rails in Suva",
+                "perspectiveLabel": "Reserve Bank of Fiji, UNCDF, EU, and partners",
+                "perspectiveType": "institutional",
+                "conceptInFocus": "Legitimacy",
+                "relatedTimelineDate": "2026-11-22",
+                "narration": "In November 2026, central banks, financial regulators, and payment providers from Fiji, Tonga, Samoa, Solomon Islands, Vanuatu, and Kiribati convened in Suva with UNCDF, UNDP, the European Union, Australia, and New Zealand [5]. Reserve Bank of Fiji Governor Ariff Ali stressed that while domestic digital payment systems had improved rapidly, cross-border interoperability across Pacific corridors remained costly and fragmented [5].\n\nBacked by those partners, the Pacific Digital Economy Programme has onboarded over 375,000 digital finance users since 2021, supporting flows like the A$90.6 million remitted by Fijian workers in Australia in 2025 [5]. Yet EU Ambassador Barbara Plinkert cautioned delegates that remittances remain a vital household lifeline rather than a long-term substitute for stronger local jobs and productive capacity [5]. Durable economic legitimacy in small island states requires affordable cross-border transfer channels alongside sustained domestic growth.",
+                "focusQuestion": "Why do Pacific central banks and donors treat cross-border digital payments as necessary for household resilience but insufficient on their own?"
+            }
+        ],
+        "relatedCases": [
+            {
+                "caseId": "tuvalu-australia-falepili-union",
+                "note": "Compare Australia's bilateral ANZ banking guarantee and Pacific ties with the Australia-Tuvalu Falepili Union."
+            },
+            {
+                "caseId": "sri-lanka-imf-debt-sovereignty",
+                "note": "Compare Pacific small-state financial de-risking with sovereign debt restructuring and IMF conditionality."
+            },
+            {
+                "caseId": "vanuatu-pacific-icj-climate-opinion",
+                "note": "Compare Pacific Islands collective regionalism in cross-border banking with Pacific legal diplomacy on climate obligations."
+            }
+        ],
+        "actorMap": {
+            "focusCountry": "Fiji",
+            "boundaryNote": "Borders shown come from the Natural Earth dataset and depict South Pacific island nations and Australia for geographic orientation.",
+            "terrainPatches": [
+                {
+                    "url": "/assets/actor-map/pacific-banking-region.jpg",
+                    "bounds": [136, -42, 180, 16],
+                    "altitude": 0.00015,
+                    "order": 1
+                },
+                {
+                    "url": "/assets/actor-map/pacific-banking-local.jpg",
+                    "bounds": [154, -24, 180, 12],
+                    "altitude": 0.0003,
+                    "order": 2
+                }
+            ],
+            "contextLabels": [
+                {
+                    "name": "Australia",
+                    "latitude": -25.0,
+                    "longitude": 141.0,
+                    "gazetteer": "GeoNames 2077456 (Commonwealth of Australia)"
+                },
+                {
+                    "name": "Fiji",
+                    "latitude": -17.8,
+                    "longitude": 177.9,
+                    "gazetteer": "GeoNames 2205218 (Republic of Fiji)"
+                },
+                {
+                    "name": "Solomon Islands",
+                    "latitude": -9.4,
+                    "longitude": 160.2,
+                    "gazetteer": "GeoNames 2103350 (Solomon Islands)"
+                }
+            ],
+            "actors": [
+                {
+                    "id": "pifs-suva",
+                    "name": "PIFS & Fiji",
+                    "level": "regional",
+                    "role": "Pacific Islands Forum Secretariat project hub and Reserve Bank of Fiji hosting the November 2026 cross-border remittances conference and coordinating regional CBR reforms.",
+                    "sourceUrl": "https://www.uncdf.org/article/9370/pacific-countries-convene-in-fiji-to-tackle-cross-border-remittance-barriers",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Suva",
+                        "latitude": -18.1416,
+                        "longitude": 178.4419,
+                        "gazetteer": "GeoNames 2198148 (Suva, Fiji, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "tuvalu-islands",
+                    "name": "Tuvalu",
+                    "level": "local",
+                    "role": "Small island state whose National Bank of Tuvalu testimony at the 2024 Brisbane Forum illustrated the acute risk of losing final correspondent banking links.",
+                    "sourceUrl": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Funafuti",
+                        "latitude": -8.5211,
+                        "longitude": 179.1962,
+                        "gazetteer": "GeoNames 2110394 (Funafuti, Tuvalu, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "majuro-steering",
+                    "name": "Majuro",
+                    "level": "local",
+                    "role": "Hosted the June 2026 CBR Project Steering Committee alongside Forum Economic Ministers and participates in the CBR Resilience Index data pilot.",
+                    "sourceUrl": "https://islandsbusiness.com/news-break/pacific-advances-efforts-to-strengthen-banking-links/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Majuro",
+                        "latitude": 7.0897,
+                        "longitude": 171.3803,
+                        "gazetteer": "GeoNames 2113779 (Majuro, Marshall Islands, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "australia-anz",
+                    "name": "Australia & ANZ",
+                    "level": "state",
+                    "role": "Passed the September 2025 Pacific Banking Guarantee Act backing ANZ's ten-year regional commitment (A$50 million investment and fee-free digital transfers) amid transparency critiques.",
+                    "sourceUrl": "https://devpolicy.org/the-pacific-banking-guarantee-act-mysterious-but-clever/",
+                    "location": {
+                        "kind": "pin",
+                        "place": "Canberra",
+                        "latitude": -35.2809,
+                        "longitude": 149.13,
+                        "gazetteer": "GeoNames 2172517 (Canberra, Australia, matched to map.locations)"
+                    }
+                },
+                {
+                    "id": "global-banks",
+                    "name": "Global Banks",
+                    "level": "global",
+                    "role": "International US and European correspondent lenders whose de-risking cut Pacific cross-border links by 60% since 2011 over compliance costs and small market scale.",
+                    "sourceUrl": "https://islandtimes.org/pacific-financial-system-under-threat-as-banking-links-shrink-forum-report-warns/",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                },
+                {
+                    "id": "world-bank-donors",
+                    "name": "World Bank & UN",
+                    "level": "global",
+                    "role": "Supports the US$77 million IDA correspondent-banking project (P502591) and UNCDF/UNDP's PDEP digital finance platform alongside the EU, US, and New Zealand.",
+                    "sourceUrl": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific",
+                    "location": {
+                        "kind": "noSinglePlace"
+                    }
+                }
+            ],
+            "connections": [
+                {
+                    "id": "global-banks-derisk",
+                    "from": "global-banks",
+                    "to": "tuvalu-islands",
+                    "label": "60% drop since 2011",
+                    "type": "pressure",
+                    "side": 0.24,
+                    "sideFlat": -0.24,
+                    "noShadow": true,
+                    "text": "Active correspondent banking links across the Pacific fell 60% since 2011, double the global average, leaving small lenders like Tuvalu's exposed.",
+                    "sourceUrl": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "tuvalu-alerts-pifs",
+                    "from": "tuvalu-islands",
+                    "to": "pifs-suva",
+                    "label": "Forum warns tipping point",
+                    "type": "pressure",
+                    "side": 0.26,
+                    "noShadow": true,
+                    "text": "The Pacific Islands Forum's 2025 Annual Report warned active links dropped to unsustainably low levels, threatening seasonal workers and small firms.",
+                    "sourceUrl": "https://islandtimes.org/pacific-financial-system-under-threat-as-banking-links-shrink-forum-report-warns/",
+                    "steps": [1, "all"]
+                },
+                {
+                    "id": "wb-77m-ida-pool",
+                    "from": "world-bank-donors",
+                    "to": "pifs-suva",
+                    "label": "US$77M IDA regional pool",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Eight Pacific nations pooled US$77 million through the World Bank's IDA for an emergency stand-by facility and Pacific Payments Mechanism.",
+                    "sourceUrl": "https://www.worldbank.org/en/news/feature/2025/09/02/safeguarding-financial-lifelines-in-the-pacific",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "majuro-ppm-steering",
+                    "from": "majuro-steering",
+                    "to": "pifs-suva",
+                    "label": "June 2026 PPM review",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Meeting in Majuro in June 2026, the Steering Committee advanced the Pacific Payments Mechanism feasibility study and regional AML/CFT upgrades.",
+                    "sourceUrl": "https://islandsbusiness.com/news-break/pacific-advances-efforts-to-strengthen-banking-links/",
+                    "steps": [2, "all"]
+                },
+                {
+                    "id": "au-anz-10yr-guarantee",
+                    "from": "australia-anz",
+                    "to": "pifs-suva",
+                    "label": "10-yr ANZ capital guarantee",
+                    "type": "support",
+                    "side": 0.24,
+                    "noShadow": true,
+                    "text": "Australia's September 2025 Guarantee Act lowers ANZ's regulatory capital charge in exchange for a ten-year Pacific commitment and fee-free digital transfers.",
+                    "sourceUrl": "https://devpolicy.org/the-pacific-banking-guarantee-act-mysterious-but-clever/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "global-banks-scale-gap",
+                    "from": "global-banks",
+                    "to": "australia-anz",
+                    "label": "Confidential deal & scale",
+                    "type": "pressure",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "With global rivals exiting, ANZ wielded strong bargaining leverage, prompting economists to criticize secret terms and zero public reporting.",
+                    "sourceUrl": "https://devpolicy.org/the-pacific-banking-guarantee-act-the-need-for-transparency/",
+                    "steps": [3, "all"]
+                },
+                {
+                    "id": "uncdf-suva-remittances",
+                    "from": "world-bank-donors",
+                    "to": "majuro-steering",
+                    "label": "375k+ digital users",
+                    "type": "support",
+                    "side": -0.24,
+                    "sideFlat": 0.24,
+                    "noShadow": true,
+                    "text": "UNCDF, UNDP, EU, Australia, and New Zealand backed PDEP to onboard over 375,000 digital finance users and cut cross-border remittance barriers.",
+                    "sourceUrl": "https://www.uncdf.org/article/9370/pacific-countries-convene-in-fiji-to-tackle-cross-border-remittance-barriers",
+                    "steps": [4, "all"]
+                },
+                {
+                    "id": "au-palm-remittances",
+                    "from": "australia-anz",
+                    "to": "pifs-suva",
+                    "label": "A$90.6M Fiji remittances",
+                    "type": "support",
+                    "side": -0.24,
+                    "noShadow": true,
+                    "text": "Fijian PALM workers in Australia remitted an estimated A$90.6 million in 2025, making interoperable payment rails vital for household resilience.",
+                    "sourceUrl": "https://www.uncdf.org/article/9370/pacific-countries-convene-in-fiji-to-tackle-cross-border-remittance-barriers",
+                    "steps": [4, "all"]
+                }
+            ],
+            "steps": [
+                {
+                    "key": "1",
+                    "shortLabel": "60% CBR drop",
+                    "note": "Not drawn: A World Bank diagnostic showed small national transaction scale mattered even more than compliance gaps in driving global bank exits (World Bank).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": -13.5, "lng": 175.0, "dist": 0.42, "tilt": 16 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "global-banks" },
+                        { "id": "tuvalu-islands", "preferredSide": "l", "note": "Final-link risk" },
+                        { "id": "pifs-suva", "preferredSide": "l", "note": "Apr 2026 Forum alert" }
+                    ],
+                    "connections": ["global-banks-derisk", "tuvalu-alerts-pifs"]
+                },
+                {
+                    "key": "2",
+                    "shortLabel": "US$77M pool",
+                    "note": "Not drawn: Four international firms bid on the emergency stand-by service, while donor trust funds cover non-IDA islands like Nauru, Palau, Cook Islands, and Niue (PINA).",
+                    "levels": ["local", "regional", "global"],
+                    "cam": { "lat": -5.5, "lng": 173.0, "dist": 0.62, "tilt": 15 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "world-bank-donors" },
+                        { "id": "majuro-steering", "preferredSide": "l", "note": "June 2026 steering" },
+                        { "id": "pifs-suva", "preferredSide": "l", "note": "Suva project hub" }
+                    ],
+                    "connections": ["wb-77m-ida-pool", "majuro-ppm-steering"]
+                },
+                {
+                    "key": "3",
+                    "shortLabel": "ANZ guarantee",
+                    "note": "Not drawn: Papua New Guinea's dominant Bank South Pacific raised competitive concerns during Australia's Senate inquiry into the guarantee bill (Devpolicy).",
+                    "levels": ["state", "regional", "global"],
+                    "cam": { "lat": -27.0, "lng": 163.5, "dist": 0.72, "tilt": 15 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "global-banks" },
+                        { "id": "australia-anz", "preferredSide": "t", "note": "A$50M; 10-yr deal" },
+                        { "id": "pifs-suva", "preferredSide": "l", "note": "Fee-free transfers" }
+                    ],
+                    "connections": ["au-anz-10yr-guarantee", "global-banks-scale-gap"]
+                },
+                {
+                    "key": "4",
+                    "shortLabel": "Suva summit",
+                    "note": "Not drawn: EU Ambassador Barbara Plinkert emphasized at the November 2026 Suva conference that remittances cannot substitute for domestic job creation (UNCDF).",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": -14.0, "lng": 165.0, "dist": 1.05, "tilt": 14 },
+                    "bloc": false,
+                    "actors": [
+                        { "id": "world-bank-donors" },
+                        { "id": "majuro-steering", "preferredSide": "l", "note": "Cross-border rails" },
+                        { "id": "pifs-suva", "preferredSide": "l", "note": "Nov 2026 Suva talks" },
+                        { "id": "australia-anz", "preferredSide": "t", "note": "PALM remittances" }
+                    ],
+                    "connections": ["uncdf-suva-remittances", "au-palm-remittances"]
+                },
+                {
+                    "key": "all",
+                    "shortLabel": "All",
+                    "summary": "Every sourced actor and connection across Pacific correspondent banking: Forum hubs in Suva and Majuro, Tuvalu's small-state lifeline, Australia's ANZ guarantee, the World Bank and UNCDF, and exiting global banks.",
+                    "note": "Not drawn: Samoa, Tonga, Vanuatu, Kiribati, Solomon Islands, and prospective member Papua New Guinea participate alongside non-IDA Pacific nations.",
+                    "levels": ["local", "state", "regional", "global"],
+                    "cam": { "lat": -16.0, "lng": 164.0, "dist": 1.25, "tilt": 14 },
+                    "bloc": false,
+                    "quietLabels": true,
+                    "clusters": [
+                        {
+                            "id": "central-pacific-hub-cluster",
+                            "name": "Fiji & Tuvalu: 2",
+                            "note": "Tap to list",
+                            "level": "regional",
+                            "lat": -14.0,
+                            "lng": 178.5,
+                            "preferredSide": "l",
+                            "memberIds": ["pifs-suva", "tuvalu-islands"]
+                        }
+                    ],
+                    "actors": [
+                        { "id": "global-banks" },
+                        { "id": "world-bank-donors" },
+                        { "id": "majuro-steering", "preferredSide": "l" },
+                        { "id": "pifs-suva" },
+                        { "id": "tuvalu-islands" },
+                        { "id": "australia-anz", "preferredSide": "t" }
+                    ],
+                    "connections": [
+                        "global-banks-derisk",
+                        "tuvalu-alerts-pifs",
+                        "wb-77m-ida-pool",
+                        "majuro-ppm-steering",
+                        "au-anz-10yr-guarantee",
+                        "global-banks-scale-gap",
+                        "uncdf-suva-remittances",
+                        "au-palm-remittances"
+                    ]
+                }
+            ]
+        }
     }
 ];
